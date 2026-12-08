@@ -18,8 +18,10 @@ key. Output is a first pass for audit, not a reproducible run.
 
 ## Input
 data/units/{doc_id}.jsonl, one unit per line, with fields unit_seq, unit_id,
-page_start, page_end, section_path, word_count and text. Code only the doc_ids
-named in the session. If a named document has no units file, say so and stop.
+page_start, page_end, section_path, word_count and text. Code only the
+documents named in the session; if told to code every PDF, work through them one
+at a time. If a document has no units file, prepare it as described under
+"Preparing documents" in CLAUDE_revised.md, then code it.
 
 ## What to code, per unit
 - summary: one line on what the paragraph is doing.
@@ -60,5 +62,5 @@ country,doc_id,page,unit_seq,unit_id,summary,T1,T2,T3,T4,T5,T6,RR,dual_use_note,
 - Batches of 20 units; after each batch report done, remaining, and how many
   have RR = 1 or confidence 1, then continue.
 - To resume, read the CSV and skip any unit_seq already present.
-- Never edit the codebook, benchmarks, units or existing outputs. Write only to
-  data/coded_revised/.
+- Never edit the codebook, benchmarks, existing units or existing outputs. Write
+  only to data/coded_revised/, plus the files created under "Preparing documents".
