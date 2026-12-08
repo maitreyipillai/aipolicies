@@ -346,7 +346,7 @@ variation is manufactured at the document level, not asked of the coder.
 ### 4.4 Study measures derived from the codes (computed in R, never by the coder) — v2.0.2
 
 These document how the paper's variables are built from the coded fields. They add no coding
-instructions. Script: [R/derive_measures.R or equivalent; confirm].
+instructions. Script: R/derive_measures.R.
 
 1. **Capability expansion.** A unit with `T1 ≥ 1`, `T3 ≥ 1` or `T5 ≥ 1`. T2 and T6 are excluded
    (modes of governance and geopolitical motive, not material AI capability). Robustness:
@@ -367,12 +367,12 @@ instructions. Script: [R/derive_measures.R or equivalent; confirm].
    little constraint also has a small gap.
 10. **Aggregate constraint index (secondary).** Weighted sum of z(1 − rate) and z(rights
     density), baseline weights 2:1, fixed before outcome data are examined. Sensitivity from 1:0
-    to 1:1 is reported, and the two components are analysed separately. [Confirm that the
-    normalisation matches the code.]
+    to 1:1 is reported, and the two components are analysed separately. The exact
+    normalisation is set in the analysis script.
 11. **Rollback.** Count and share of units with `RR = 1`, per document.
 12. **Executive summaries** carry `is_exec_summary: true` and can be excluded in robustness checks.
-13. **Multiple strategies per country.** [Aggregation rule to be specified before the outcome
-    analysis.]
+13. **Multiple strategies per country.** Aggregation rule: to be specified before the outcome
+    analysis.
 
 ---
 
