@@ -6,11 +6,12 @@ START HERE (revised run, 2026-12-08)
 - Code every document from scratch. Part A below is the record of an earlier
   trial in a different repo, kept for history only. By decision, none of its
   outputs are reused; the full run starts fresh in this repo.
-- Source PDFs: data/raw_policies/<Country>/ (downloaded from Box on 2026-12-07).
-  Two files, Greece and Costa Rica, were over GitHub's 25 MB browser upload
-  limit and are added to the repo separately.
-- Segmented units: data/units/. A document with no units file needs
-  01_extract.R and 02_segment.R first.
+- Source PDFs: Policy Documents/ (English national strategies, downloaded from
+  Box on 2026-12-07). Files over GitHub's 25 MB browser upload limit are added
+  to the repo separately. The run copies them into data/raw_policies/ before
+  extraction.
+- Segmented units: data/units/. For any document without units, the run adds a
+  manifest row and runs 01_extract.R and 02_segment.R before coding.
 - Output: data/coded_revised/{doc_id}.csv
 
 PART A. EARLIER TRIAL (different repo, kept for history only)
