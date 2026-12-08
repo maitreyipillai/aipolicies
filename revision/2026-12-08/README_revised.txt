@@ -10,7 +10,7 @@ Files (all in revision/2026-12-08/):
                                 (use instead of prompts/coder_interactive.md)
 - codebook_detailed_revised.md  codebook v2.0.2
                                 (use instead of codebook/codebook_detailed.md)
-- METHODS_LOG_revised.txt       what was done in the pilot, models and prompts
+- METHODS_LOG_revised.txt       run history, models and prompts
 - README_revised.txt            this file
 
 Output goes to data/coded_revised/ (not data/coded_interactive/).
@@ -32,8 +32,9 @@ What changed in the coding instructions:
 
 Suggested prompt: "Follow revision/2026-12-08/CLAUDE_revised.md and
 revision/2026-12-08/coder_interactive_revised.md. The codebook is
-revision/2026-12-08/codebook_detailed_revised.md. Code [doc_ids]. Write output
-to data/coded_revised/."
+revision/2026-12-08/codebook_detailed_revised.md. Code every PDF in
+Policy Documents/ that is not yet in data/coded_revised/, preparing documents
+first as CLAUDE_revised.md says. Write output to data/coded_revised/."
 
 Deliberately not changed: prompts/coder_v1.md and prompts/output_schema.json
 (used by the API run; R/03_evaluate.R expects these names). Before the API
