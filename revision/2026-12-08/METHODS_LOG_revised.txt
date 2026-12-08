@@ -1,0 +1,171 @@
+NATIONAL AI STRATEGY CODING: STEPS TAKEN
+
+START HERE (revised run, 2026-12-08)
+- Use the files in revision/2026-12-08/. README_revised.txt lists them and gives
+  the suggested prompt.
+- Code every document from scratch. Part A below is the record of an earlier
+  trial in a different repo, kept for history only. By decision, none of its
+  outputs are reused; the full run starts fresh in this repo.
+- Source PDFs: data/raw_policies/<Country>/ (downloaded from Box on 2026-12-07).
+  Two files, Greece and Costa Rica, were over GitHub's 25 MB browser upload
+  limit and are added to the repo separately.
+- Segmented units: data/units/. A document with no units file needs
+  01_extract.R and 02_segment.R first.
+- Output: data/coded_revised/{doc_id}.csv
+
+PART A. EARLIER TRIAL (different repo, kept for history only)
+
+1. Source
+National AI strategies listed on the OECD.AI Policy Observatory. English
+versions only, downloaded as PDFs from the issuing government or the link in
+the database. First pass: 38 PDFs.
+
+2. Text extraction (01_extract.R)
+Script taken from the original repo; no changes were made. pdftools extracts
+text page by page.
+
+3. Segmentation (02_segment.R)
+Script taken from the original repo; no changes were made. Text is split into
+units of roughly 100 to 350 words, keeping the section heading and page. One
+file per document: data/units/{doc_id}.jsonl. doc_id is the PDF file name
+without extension and any trailing "(n)". The manifest
+(data/corpus_manifest.csv) lists doc_id, country and is_translation (FALSE for
+all). The manifest builder and its checks (stopifnot: every PDF has a manifest
+row and every row has units) were written for this trial with Claude in the
+claude.ai chat, as was the language check.
+
+4. Cleaning
+- Language check removed non-English documents: BENIN1, BENIN2, CHILE1,
+  MAURITIUS1, HUN1.
+- Very large documents (more than 60 units) were moved to
+  data/units_held_back/ so each coding batch fits in one usage window.
+- 17 documents were kept for the trial; 16 held back.
+
+5. Coding
+Claude Code (web, private GitHub repo) coded each unit, following CLAUDE.md
+and prompts/coder_interactive.md. Six themes, 0 to 3:
+T1 state surveillance, T2 executive power, T3 information control,
+T4 civil rights, T5 economic baseline and infrastructure,
+T6 international competition.
+Output: data/coded_interactive/{doc_id}.csv with fields country, doc_id,
+page, unit_seq, unit_id, summary, T1-T6, RR, dual_use_note, confidence,
+rationale, notes. Forewords and front/back matter were scored all zeros with
+the note "front/back matter". Batches were merged by pull request.
+
+5a. AI tools and environment (earlier trial)
+- Coding tool: Claude Code on the web (claude.ai/code), used in a web browser.
+  The desktop app and the command-line version were NOT used.
+- Account: Claude Pro subscription. No API key was used.
+- Model used for coding: Claude Opus 5.5 (claude-opus-5-5), selected in the
+  Claude Code on the web session.
+- Model used for drafting scripts, prompts and paper text: Claude Sonnet 5.5
+  (claude-sonnet-5-5), in the claude.ai chat.
+- Repository: private GitHub repo (maitreyipillai/textanalysissandbox) with
+  the Claude GitHub App installed. Each session ran in the cloud, wrote its
+  coded CSVs to a branch (claude/...), and the branch was merged into main by
+  pull request.
+- Sessions were interactive: coding was done in batches, and I checked outputs
+  (a verification reply on NZ1, then a full batch report) before merging.
+- Settings: defaults. No temperature or other parameters were set.
+- Everything outside the coding sessions (extraction, segmentation, derived
+  measures, event study, figures) was run by me in R (RStudio, on a Mac) in
+  /Users/maitreyipillai/Desktop/aipolicies_trial.
+- Scripts reused from the original repo, with no changes: 01_extract.R,
+  02_segment.R. The manifest builder, language check, event study and figure
+  code were written new for this trial.
+- Other AI assistance: scripts for the manifest, language check, event study
+  and figures were drafted with Claude in the claude.ai chat, and I ran and
+  checked them. The chat was also used to help draft and revise paper text.
+
+5b. Prompts used (earlier trial)
+Instruction files (read by every coding session): CLAUDE.md and
+prompts/coder_interactive.md.
+
+First prompt (document NZ1, 23 units):
+"Follow CLAUDE.md and prompts/coder_interactive.md. Code only
+data/units/NZ1.jsonl (all 23 units) in batches of 20, then the remaining 3.
+Write data/coded_interactive/NZ1.csv with the exact header specified, using
+Python's csv module. Front or back matter units get all zeros, confidence 3,
+notes "front/back matter". When finished, update
+data/coded_interactive/README.md, report the number of units written and any
+units you were unsure about, then commit and push to a branch. Do not code any
+other document."
+
+Batch prompt (16 documents, in this order): ICL3, ICL2, ICL4, FIN2, SWE3,
+SWE2, ICL1, SWE1, SAU1, FIN1, US1, UAE1, SING2, AUS1, ZAM1, ITA2.
+"Follow CLAUDE.md and prompts/coder_interactive.md. Code every document in
+data/units/ that does not yet have a complete data/coded_interactive/{doc_id}.csv
+(NZ1 is already done; skip it). Work one document at a time, in this order:
+ICL3, ICL2, ICL4, FIN2, SWE3, SWE2, ICL1, SWE1, SAU1, FIN1, US1, UAE1, SING2,
+AUS1, ZAM1, ITA2. Batches of 20 units, resuming from any partial CSV. After
+finishing each document, update data/coded_interactive/README.md, commit and
+push to the branch, then continue with the next one. If you hit a usage limit,
+make sure everything finished so far is committed and pushed, and report which
+document and unit you stopped at."
+
+6. Measures (R/derive_measures.R)
+Origin of this script: not recorded.
+Outputs: output/coded_paragraphs_derived.csv, output/document_measures.csv,
+output/review_queue.csv.
+- Capability expansion: T1, T3 or T5 >= 1 (T2 and T6 excluded).
+- Concrete safeguard: T4 >= 2.
+- Unconstrained mandate: expansion with no safeguard.
+- Unconstrained mandate rate (main IV): unconstrained units divided by
+  capability-expanding units.
+- Silent share: unconstrained units with T4 = 0. Cheap talk share: T4 = 1.
+- Rights density: share of all units with T4 >= 1.
+- Standalone rights share, attachment share, symbolic gap (z-score of rights
+  density minus z-score of 1 minus the rate), rollback flag RR (T4 = 0 only).
+
+7. Results of the earlier trial (13 valid strategies, 11 countries, 439 units)
+Rate ranges 0.68 to 1.00 (median 0.95). Silent share of unconstrained units
+0.30 to 0.88. Rights density 0.09 to 0.75. No rollback flags.
+Exclusions: ICL2, ICL3, ICL4 and FIN2 are OECD.AI database pages, not national
+strategy documents. They were excluded from all analysis in the earlier trial.
+Its derived files still contained rows for them, so they had to be filtered out.
+
+8. Outcomes (R/event_study.R)
+V-Dem via the vdemdata package. DVs: v2smgovshut, v2smgovsmmon,
+v2smgovsmcenprc (higher = fewer restrictions). Change from t-3 to t+3 around
+the adoption year. Moderator: v2x_jucon at t0. Adoption years used so far:
+AUS1 2021, FIN1 2020, ICL1 2021, ITA2 2021, SAU1 2020, UAE1 2018.
+
+9. Figures (R/make_figures.R)
+Fig 1: rights density against unconstrained mandate rate.
+Fig 2: stacked bars of constrained, cheap talk and silent shares.
+
+PART B. REVISED RUN (2026-12-08)
+
+10. Why revised
+There were two repos and the instructions differed between them. All files for
+the full run now live in this repo, in revision/2026-12-08/, with names ending
+in "_revised" so a session cannot confuse them with older versions.
+
+11. Decisions made (author rulings)
+- Score 3 follows the codebook's Score-3 Evidence Test (instrument, addressee,
+  consequence). The paper's wording is being aligned to this.
+- AI Verify-type testing toolkits score T4 = 2 (already in the codebook).
+- RR (rights rollback) is added to the codebook (section 3.1). RR = 1 only when
+  T4 = 0. A unit that removes a protection does not score T4 for it.
+- Theme 4 is unit-bound: score only what the unit itself contains.
+- Forewords and prefaces are excluded at segmentation (codebook section 6.2).
+- binding_status is not coded in the interactive run; the API run produces it.
+- Codebook version is 2.0.2. Study measures are documented in section 4.4.
+
+12. Revised run details (to be filled in by whoever runs it)
+- Run by:
+- Plan and tool:
+- Model:
+- Prompts used:
+- Documents coded:
+
+13. Open issues
+- Adoption years for several strategies are unverified.
+- No human validation sample yet.
+- All interactive output is a first pass and is not reproducible. An API run
+  must supersede it before anything is reported.
+- The origin of derive_measures.R (step 6) is not recorded.
+- Country aggregation rule for multiple strategies and the index normalisation
+  (codebook section 4.4) are still to be specified.
+- prompts/output_schema.json and prompts/coder_v1.md need the RR update before
+  the API run (see README_revised.txt).
