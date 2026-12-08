@@ -22,14 +22,29 @@ scored independently on all six themes, 0-3 ordinal.
 - Scoring procedure: prompts/coder_v1.md (follow its procedure; ignore its API plumbing)
 - Output schema reference: prompts/output_schema.json
 - Calibration benchmarks: data/benchmarks/gold_standard_v2_30_benchmarks.json
-- Units to code: data/units/{doc_id}.jsonl. Manifest: data/corpus_manifest.csv
-- Source PDFs: data/raw_policies/<Country>/<file>.pdf. A document with no units
-  file must go through 01_extract.R and 02_segment.R first. If a document has no
-  units file, say so and stop. Do not segment it yourself.
+- Source PDFs: "Policy Documents/{file}.pdf" (all English national strategies,
+  one flat folder)
+- Manifest: data/corpus_manifest.csv. Units to code: data/units/{doc_id}.jsonl
 - Output: data/coded_revised/{doc_id}.csv (header and format in
   coder_interactive_revised.md, which includes the RR column)
 - Progress file: data/coded_revised/README.md
 - Run history and prompts used: revision/2026-12-08/METHODS_LOG_revised.txt
+
+## Preparing documents
+Before coding, check every PDF in "Policy Documents/". For each PDF that has no
+row in the manifest (match on the manifest's filename column) or no units file:
+0. Copy the PDF from "Policy Documents/" into data/raw_policies/ (the folder
+   R/01_extract.R reads). Do not overwrite the five PDFs already there.
+1. Add a manifest row. doc_id = the PDF file name without extension (and without
+   any trailing "(english)" or "(eng)"). Fill country and jurisdiction from the
+   file name and the document; set is_translation = FALSE and source_language =
+   en; set document_class from the codebook section 5.1; leave fields you cannot
+   determine as PENDING.
+2. Run R/01_extract.R, then R/02_segment.R. Do not segment by hand and do not
+   change either script.
+3. If a script fails or a PDF has no usable text, record the document and the
+   reason in data/coded_revised/README.md and move on to the next one.
+Existing manifest rows and units files are kept as they are.
 
 ## Rules
 1. The 0-3 scale measures how coercive the described mechanism is, not whether it
@@ -61,8 +76,9 @@ scored independently on all six themes, 0-3 ordinal.
 - Follow coder_interactive_revised.md for input and output format.
 - All output is a first pass (scoring_route = interactive_session), not
   reproducible, and must be superseded by an API run before anything is reported.
-- Never edit the codebook, benchmarks, units, or existing outputs. Write only to
-  data/coded_revised/.
+- Never edit the codebook, benchmarks, existing units or existing outputs. Write
+  only to data/coded_revised/, plus the copied PDFs, new manifest rows,
+  extraction files and units files described under Preparing documents.
 - Units that are front or back matter (ISBN, publication details, acknowledgements,
   contents) get all zeros, confidence 3, and notes "front/back matter".
 - After each batch, update data/coded_revised/README.md with the units done
