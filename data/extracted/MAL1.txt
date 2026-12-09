@@ -1,0 +1,190 @@
+<<<PAGE 1>>>
+T
+F
+Circulation for Feedback
+A
+MALAYSIA
+R
+National Artificial Intelligence
+D
+(AI) Action Plan 2030
+Towards AI Nation aspiration
+Disclaimer
+This draft of Malaysia's National AI Action Plan 2030 is circulated for consultation and feedback purposes only.
+It represents a preliminary framework developed through extensive engagements with multiple stakeholders.
+Please note that certain sections and contents within this Action Plan are subject to further review, refinement,
+and validation.
+No part of this publication may be reproduced, distributed, or transmitted in any form or by any means without
+prior written permission from the Head, National AI Office.
+‹#›
+
+<<<PAGE 2>>>
+T
+F
+The National AI Action Plan 2030 (NAIAP) supports the
+achievement of the AI Nation aspiration
+A
+RMK-13 defined aspiration for Malaysia with NAIAP's targeted outcomes
+R to become an AI Nation¹ by 2030 supporting the AI Nation aspiration
+Empowered society
+An Inclusive, Sustainable Inclusive growth
+AI Nation
+D Responsible AI
+governance
+Widespread
+Regional Digital Tech Hub Globally adoption of AI
+competitive
+via National AI
+Producing products and capabilities
+services Made by Malaysia
+1. Source: An AI RMK-13 nation refers Main to document a country with AI-technology integrated holistically as the main thrust in socioeconomic development, national administration and daily lives of the rakyat. ‹#›
+
+<<<PAGE 3>>>
+T
+F
+The National AI Action Plan 2030 recognises shifts that are
+shaping Malaysia's position in an increasingly AI-centric world
+A
+R
+Rapid rise of GenAI, with newer Risk of falling behind, as Geopolitical shifts redefining
+forms of AI on the horizon countries accelerate AI efforts the AI landscape
+The rise of large, general-purpose ASEAN peers are ramping up The AI race is now intertwined with
+models is driving AI adoption across investment, talent programs, and global shifts in semiconductors, data
+sectors, but also introducing complex compute capacity. centres, and AI sovereignty.
+societal impacts (e.g., job disruption). Without an updated roadmap, Malaysia must position itself
+Agentic AI is emerging, with the Malaysia risks talent leakage and strategically amid emerging tensions
+development of AGI¹ expected to declining share of AI-driven foreign and new AI-industrial alliances.
+enable disruptive autonomy in direct investment.
+decision-making and complex tasks.
+‹#›
+
+<<<PAGE 4>>>
+T
+F
+The National AI Action Plan 2030 is guided by five key
+principles to ensure at-pace and holistic interventions
+A
+R
+
+<<<PAGE 5>>>
+T
+Impact engine
+F
+Impact Engines were identified based on economic and
+societal impact from AI
+A
+A Economic Impact Sectors
+Sectors expected to create the greater AI-driven R economic
+returns, given their scale and strategic importance
+A1 Established Sectors - Large GDP contribution and strong
+industry coherence, enabling rapid scale-up of AI use cases
+A2 Emerging Sectors - Government strategic-priority sectors (NIMP
+2030) with high potential for AI-driven innovation
+B Societal Impact Sectors
+Sectors where AI adoption can deliver broad-based public
+value and societal benefit
+Sectors highlighted in major government strategies aimed at
+serving a wide citizen base (e.g., food security, quality
+education, sustainable environment)
+
+<<<PAGE 6>>>
+T
+F
+Foundational enablers covers five development
+categories, aligned to RMK-13's AI Nation framework
+A
+R
+Globally Market-driven Data and compute Trust via Sustainable funding
+competitive human innovation and infrastructure responsible and investment
+capital adoption governance
+Equip every Malaysian with Connect research efforts Provide "AI-fuel" by turning Establish a holistic and AI Create an enabling
+foundational AI fluency and and end-users through data into and asset while governance framework that environment where funders
+risk awareness —effective quadruple helix approach to securing inclusive and evolves with technological can invest with confidence
+prompting, vibe coding, and create an ecosystem shifting sustainable access to high- development while keeping AI in AI ventures across the
+agentic-AI use —all citizens Malaysia from an AI powered compute systems safe, secure, and maturity pipeline
+can benefit from AI consumer to become a trusted
+value-adding AI producer
+Strengthening Talent Developing Enhancing Digital and Increasing Expanding Strategic
+Development Policy Data Infrastructure Digital Trust Investments
+
+<<<PAGE 7>>>
+T
+F
+6 catalytic initiatives to spark AI revolution in Malaysia, delivering tangible
+impact within 18 months
+A
+R
+
+<<<PAGE 8>>>
+T
+F
+Catalytic initiatives will serve as lighthouse models and kick-start
+delivery of the broader National AI Action Plan 2030
+A
+R
+Catalytic impact engines mobilised with funding secured, Successful pilots scaled, transforming society's everyday
+National AI Action Plan 2030 signed-off serving as lighthouse: services
+and approved AI use-cases in diagnostics addressed, providing foundational National-level clinical health dataset across domains
+medical dataset for clinical care & research (radiology, pathology, etc.)
+National AI Action Plan Secretariat AI stack roadmap for selected cities defined AI Stack built for cities, connected to National Command,
+empowered with authority & reporting Seamless and multi-modal AI citizen interface deployed for serving as foundation to expand to other cities
+structure, and KPI dashboard in place select services in MyGov's digitalised services Personalised government services and solutions powered
+by AI, building on MyDigital ID
+Initiative owners and implementation First-wave foundational enabler pilots active in supporting AI
+teams of Impact Engines and ecosystem Foundational enabler initiatives scale & refined, delivering
+Foundational Enablers onboarded Global AI talent hunt established systemic support for AI innovation
+AI Growth Zones identified Location agnostic talent network, with access to best
+AI governance framework published for public syndication, Malaysian & global talent
+including AI Act AI Growth Zone launched
+AI Governance Act launched
+Impact engines and foundational enabler pilots launched
+Impact engines and foundational enabler initiatives
+implementation kick-started
+
+<<<PAGE 9>>>
+T
+F
+In line with the AI Nation aspiration, the Action Plan will drive significant
+benefits across government, economy and society
+A
+R
+Government Economy Society
+Reimagined public services New job opportunities and
+Malaysia as an AI producer
+where Rakyat have seamless improved job satisfaction from
+- "Made by Malaysia"
+and multi-modal interface with AI
+products and services for
+government
+global markets
+Inclusive access to ethically
+Transformed public sector to developed and culturally aligned
+Pervasive AI adoption to
+become more efficient and AI-powered services
+create future ready,
+citizen-focused, while
+globally competitive, and
+strengthening trust and Clean, safe, and sustainable
+sustainable sectors
+governance effectiveness living environment
+
+<<<PAGE 10>>>
+T
+F
+Circulation for Feedback
+Participate in the consultation and share your views:
+A
+In the spirit of inclusivity and shared ownership, we invite your feedback on the National AI Action Plan 2030.
+Scan the QR code or click on the questionnaire link below. Survey closes on 30 November 2025.
+R
+D
+https://docs.google.com/forms/d/e/1FAIpQLSeyl1C5NGU-NpuEG8SZCc-6IVDl1zOyaRA7MF87IvYYvZ_QVQ/viewform
+Disclaimer
+This draft of Malaysia's National AI Action Plan 2030 is circulated for consultation and feedback purposes only. It represents a preliminary framework developed through extensive engagements with multiple stakeholders. Please note that
+certain sections and contents within this Action Plan are subject to further review, refinement, and validation.
+No part of this publication may be reproduced, distributed, or transmitted in any form or by any means without prior written permission from the Head, National AI Office.
+For further information, please contact:
+National AI Office
+Ministry of Digital Malaysia
+www.ai.gov.my
+

@@ -1,0 +1,1023 @@
+{"page":1,"col":1,"y":35,"x":44,"x_end":251,"height":30,"n_words":3,"text":"Strategic Programme on","line_no":1}
+{"page":1,"col":1,"y":54,"x":44,"x_end":306,"height":42,"n_words":2,"text":"Artificial Intelligence","line_no":2}
+{"page":1,"col":1,"y":107,"x":46,"x_end":104,"height":18,"n_words":1,"text":"2022-2024","line_no":3}
+{"page":2,"col":1,"y":780,"x":240,"x_end":354,"height":22,"n_words":2,"text":"Rome 24.11.2021","line_no":4}
+{"page":3,"col":1,"y":40,"x":156,"x_end":437,"height":18,"n_words":6,"text":"Strategic Program on Artificial Intelligence 2022-2024","line_no":5}
+{"page":3,"col":1,"y":100,"x":247,"x_end":346,"height":18,"n_words":2,"text":"Italian Government","line_no":6}
+{"page":3,"col":1,"y":131,"x":43,"x_end":551,"height":15,"n_words":16,"text":"Jointly developed by the The Ministry of Education, University and Research, the Ministry of Economic Development,","line_no":7}
+{"page":3,"col":1,"y":146,"x":153,"x_end":441,"height":15,"n_words":9,"text":"and the Minister of Technological Innovation and Digital Transition","line_no":8}
+{"page":3,"col":1,"y":191,"x":50,"x_end":544,"height":15,"n_words":17,"text":"We thank the working group on the National Strategy for Artificial Intelligence for their valuable contribution. The","line_no":9}
+{"page":3,"col":1,"y":206,"x":185,"x_end":408,"height":15,"n_words":7,"text":"working group is composed by following members:","line_no":10}
+{"page":3,"col":1,"y":236,"x":49,"x_end":544,"height":15,"n_words":15,"text":"Barbara Caputo, Isabella Castiglioni, Marco Conti, Rita Cucchiara, Juan Carlos de Martin, Fosca Giannotti, Giuseppe","line_no":11}
+{"page":3,"col":1,"y":251,"x":192,"x_end":402,"height":15,"n_words":5,"text":"Magnifico, Michela Milano, Giovanni Miragliotta.","line_no":12}
+{"page":5,"col":1,"y":39,"x":44,"x_end":134,"height":18,"n_words":3,"text":"Table of contents","line_no":13}
+{"page":5,"col":1,"y":100,"x":44,"x_end":551,"height":15,"n_words":3,"text":"Executive Summary 2","line_no":14}
+{"page":5,"col":1,"y":145,"x":44,"x_end":550,"height":15,"n_words":9,"text":"1. Context: Italy’s competitive position and challenges ahead 4","line_no":15}
+{"page":5,"col":1,"y":175,"x":81,"x_end":550,"height":15,"n_words":5,"text":"1.1 The Italian Ecosystem 5","line_no":16}
+{"page":5,"col":1,"y":190,"x":81,"x_end":551,"height":15,"n_words":5,"text":"1.2 Italy’s international position 10","line_no":17}
+{"page":5,"col":1,"y":235,"x":44,"x_end":550,"height":15,"n_words":12,"text":"2. The strategic programme on artificial intelligence: anchoring, principles and goals 12","line_no":18}
+{"page":5,"col":1,"y":265,"x":81,"x_end":550,"height":15,"n_words":8,"text":"2.1 The anchoring: an EU centred AI 13","line_no":19}
+{"page":5,"col":1,"y":280,"x":81,"x_end":550,"height":15,"n_words":4,"text":"2.2 Guiding Principles 14","line_no":20}
+{"page":5,"col":1,"y":295,"x":81,"x_end":550,"height":15,"n_words":6,"text":"2.3 Objectives and Priority Sectors 15","line_no":21}
+{"page":5,"col":1,"y":340,"x":44,"x_end":550,"height":15,"n_words":8,"text":"3 Strategic Areas of Intervention and policies 19","line_no":22}
+{"page":5,"col":1,"y":370,"x":81,"x_end":550,"height":15,"n_words":5,"text":"3.1 Talent and skills 21","line_no":23}
+{"page":5,"col":1,"y":385,"x":81,"x_end":550,"height":15,"n_words":3,"text":"3.2. Research 24","line_no":24}
+{"page":5,"col":1,"y":400,"x":81,"x_end":550,"height":15,"n_words":3,"text":"3.3 Applications 28","line_no":25}
+{"page":5,"col":1,"y":445,"x":44,"x_end":550,"height":15,"n_words":3,"text":"4. Governance 35","line_no":26}
+{"page":5,"col":1,"y":805,"x":539,"x_end":544,"height":15,"n_words":1,"text":"1","line_no":27}
+{"page":6,"col":1,"y":37,"x":44,"x_end":171,"height":22,"n_words":2,"text":"Executive Summary","line_no":28}
+{"page":6,"col":1,"y":72,"x":44,"x_end":550,"height":15,"n_words":14,"text":"Today, Artificial Intelligence (AI) - digital models, algorithms and technologies for sophisticated perception, reaso-","line_no":29}
+{"page":6,"col":1,"y":87,"x":44,"x_end":550,"height":15,"n_words":20,"text":"ning, interaction and learning - has matured to the point that it represents a central factor in the digital transforma-","line_no":30}
+{"page":6,"col":1,"y":102,"x":44,"x_end":550,"height":15,"n_words":20,"text":"tion of society. Going forward, AI is predicted to be integrated in and affect the majority of economic activities, by","line_no":31}
+{"page":6,"col":1,"y":117,"x":44,"x_end":515,"height":15,"n_words":12,"text":"providing opportunities for higher productivity, automation and more advanced analytics across sectors.","line_no":32}
+{"page":6,"col":1,"y":147,"x":44,"x_end":550,"height":15,"n_words":18,"text":"In this context, the Italian AI ecosystem has vast potential, yet not fully exploited. The ecosystem is characterized","line_no":33}
+{"page":6,"col":1,"y":162,"x":44,"x_end":550,"height":15,"n_words":18,"text":"by vibrant research communities but these often lack scale, struggle to attract foreign talent and could also benefit","line_no":34}
+{"page":6,"col":1,"y":177,"x":44,"x_end":550,"height":15,"n_words":15,"text":"from improvements in the gender representation and patenting performance. With regard to AI solution providers,","line_no":35}
+{"page":6,"col":1,"y":192,"x":44,"x_end":550,"height":15,"n_words":17,"text":"the Italian industry is growing rapidly but its economic contribution still remains below its potential, especially com-","line_no":36}
+{"page":6,"col":1,"y":207,"x":44,"x_end":191,"height":15,"n_words":6,"text":"pared to peer countries in Europe.","line_no":37}
+{"page":6,"col":1,"y":237,"x":44,"x_end":550,"height":15,"n_words":18,"text":"The current Italian context and international position thus call for a radical upgrade and update of Italy’s national","line_no":38}
+{"page":6,"col":1,"y":252,"x":44,"x_end":550,"height":15,"n_words":18,"text":"AI strategy. The country needs to build on the positive elements of its ecosystem while focussing reforms and","line_no":39}
+{"page":6,"col":1,"y":267,"x":44,"x_end":251,"height":15,"n_words":7,"text":"investments on the specific areas of weakness.","line_no":40}
+{"page":6,"col":1,"y":298,"x":44,"x_end":423,"height":15,"n_words":12,"text":"To this end, for the three-year period 2022-2024, this Strategic Programme indicates:","line_no":41}
+{"page":6,"col":1,"y":320,"x":67,"x_end":264,"height":15,"n_words":8,"text":"6 objectives: the goals of the Italian strategy,","line_no":42}
+{"page":6,"col":1,"y":340,"x":67,"x_end":335,"height":15,"n_words":9,"text":"11 priority sectors: where Italy intends to focus investments,","line_no":43}
+{"page":6,"col":1,"y":360,"x":67,"x_end":413,"height":15,"n_words":13,"text":"3 areas of intervention: how the country aims to achieve the stated objectives.","line_no":44}
+{"page":6,"col":1,"y":391,"x":44,"x_end":198,"height":15,"n_words":6,"text":"The three areas of intervention are:","line_no":45}
+{"page":6,"col":1,"y":413,"x":67,"x_end":506,"height":15,"n_words":13,"text":"Strengthening and attracting the talents and competences that will enable the AI-driven economy,","line_no":46}
+{"page":6,"col":1,"y":433,"x":67,"x_end":274,"height":15,"n_words":7,"text":"Expanding funding of advanced research in AI,","line_no":47}
+{"page":6,"col":1,"y":453,"x":67,"x_end":550,"height":15,"n_words":18,"text":"Favouring the adoption of AI and its applications both in the public administration (PA) and in the Italian","line_no":48}
+{"page":6,"col":1,"y":467,"x":67,"x_end":145,"height":15,"n_words":3,"text":"economy at large.","line_no":49}
+{"page":6,"col":1,"y":497,"x":44,"x_end":550,"height":15,"n_words":18,"text":"For these areas, the Strategic Programme indicates 24 policy initiatives Italy should embrace (see table on the next","line_no":50}
+{"page":6,"col":1,"y":512,"x":44,"x_end":549,"height":15,"n_words":16,"text":"page). These will be fundamental for Italy to retain technological competitiveness at the international level, connect","line_no":51}
+{"page":6,"col":1,"y":527,"x":44,"x_end":550,"height":15,"n_words":19,"text":"the excellent results of research with the needs of industry and address the key challenges of Italian society going","line_no":52}
+{"page":6,"col":1,"y":542,"x":44,"x_end":81,"height":15,"n_words":1,"text":"forward.","line_no":53}
+{"page":6,"col":1,"y":805,"x":539,"x_end":544,"height":15,"n_words":1,"text":"2","line_no":54}
+{"page":7,"col":1,"y":37,"x":43,"x_end":179,"height":19,"n_words":4,"text":"Summary of key policies","line_no":55}
+{"page":7,"col":1,"y":65,"x":70,"x_end":363,"height":15,"n_words":4,"text":"Talent and Skills Research","line_no":56}
+{"page":7,"col":1,"y":101,"x":33,"x_end":483,"height":15,"n_words":13,"text":"A.1 Strengthening the National B.1 Building on the Italian AI B.5 Promoting multi-disciplinary","line_no":57}
+{"page":7,"col":1,"y":110,"x":33,"x_end":442,"height":15,"n_words":7,"text":"PhD Program research ecosystem AI National champions","line_no":58}
+{"page":7,"col":1,"y":123,"x":33,"x_end":477,"height":10,"n_words":19,"text":"Increasing the number of PhDs Creating a hub & spoke research architecture with Launching challenges on specific themes with","line_no":59}
+{"page":7,"col":1,"y":133,"x":196,"x_end":477,"height":10,"n_words":7,"text":"territorial expertise measurable and competitive result evaluation","line_no":60}
+{"page":7,"col":1,"y":179,"x":36,"x_end":480,"height":15,"n_words":13,"text":"A.2 Attracting and retaining B.2 Launching the Italian AI B.6 Launching public-private AI","line_no":61}
+{"page":7,"col":1,"y":188,"x":36,"x_end":455,"height":15,"n_words":7,"text":"talents Research Data and Software research-innovation calls","line_no":62}
+{"page":7,"col":1,"y":197,"x":36,"x_end":489,"height":10,"n_words":13,"text":"Attracting young researchers who are Platform Promoting projects on priority sectors but with","line_no":63}
+{"page":7,"col":1,"y":211,"x":36,"x_end":489,"height":10,"n_words":17,"text":"beneficiary of high-profile international grants Creating a structural connection of existing and free-initiative proposals aiming at transferring","line_no":64}
+{"page":7,"col":1,"y":221,"x":36,"x_end":442,"height":10,"n_words":15,"text":"such as the ERC new platforms, data and computing infrastructu- skills from research to industries","line_no":65}
+{"page":7,"col":1,"y":231,"x":199,"x_end":316,"height":10,"n_words":7,"text":"re devoted to AI and open-source libraries","line_no":66}
+{"page":7,"col":1,"y":259,"x":35,"x_end":454,"height":15,"n_words":15,"text":"A.3 Strengthening AI skills in the B.3 Creating Italian AI Research C.1 Funding research and","line_no":67}
+{"page":7,"col":1,"y":268,"x":35,"x_end":457,"height":15,"n_words":7,"text":"Public Administration Chairs applications of Creative AI","line_no":68}
+{"page":7,"col":1,"y":281,"x":35,"x_end":465,"height":10,"n_words":19,"text":"Activating three cycles of new PhD programmes Allocating specific funds for a single Principal Funding projects that integrate academic","line_no":69}
+{"page":7,"col":1,"y":290,"x":35,"x_end":480,"height":10,"n_words":22,"text":"specifically designed for the general needs of Investigator (PI), already enrolled in universities research in the frontier field of Creative AI with","line_no":70}
+{"page":7,"col":1,"y":299,"x":35,"x_end":416,"height":10,"n_words":10,"text":"government and national research centres to promote its industry applications","line_no":71}
+{"page":7,"col":1,"y":311,"x":198,"x_end":327,"height":10,"n_words":6,"text":"collaboration with industries and public bodies","line_no":72}
+{"page":7,"col":1,"y":339,"x":34,"x_end":479,"height":15,"n_words":12,"text":"A.4 Promoting STEM courses and B.4 Creating AI-PRIN C.2 Promoting bilateral projects","line_no":73}
+{"page":7,"col":1,"y":348,"x":34,"x_end":459,"height":15,"n_words":6,"text":"careers Curiosity-Driven Initiatives for returning professionals","line_no":74}
+{"page":7,"col":1,"y":361,"x":34,"x_end":480,"height":10,"n_words":17,"text":"Integrating activities, methodologies and contents Promoting calls devoted to fundamental Launching calls for projects focused on specific","line_no":75}
+{"page":7,"col":1,"y":371,"x":34,"x_end":480,"height":10,"n_words":21,"text":"aimed at developing STEM within the curricula of curiosity-driven AI research and trustworthy AI topics defined by Italian priorities co-funded by","line_no":76}
+{"page":7,"col":1,"y":381,"x":34,"x_end":474,"height":10,"n_words":10,"text":"all school cycles another country with at least one researcher","line_no":77}
+{"page":7,"col":1,"y":391,"x":349,"x_end":405,"height":10,"n_words":4,"text":"coming back to Italy","line_no":78}
+{"page":7,"col":1,"y":418,"x":34,"x_end":163,"height":15,"n_words":7,"text":"A.5 AI in ITS (“Istituti Tecnici Superiori”)","line_no":79}
+{"page":7,"col":1,"y":431,"x":34,"x_end":165,"height":10,"n_words":5,"text":"Expanding programming courses and including","line_no":80}
+{"page":7,"col":1,"y":440,"x":34,"x_end":153,"height":10,"n_words":8,"text":"applied AI courses and internships in all ITS","line_no":81}
+{"page":7,"col":1,"y":448,"x":34,"x_end":57,"height":10,"n_words":1,"text":"curricula","line_no":82}
+{"page":7,"col":2,"y":65,"x":633,"x_end":684,"height":15,"n_words":1,"text":"Applications","line_no":83}
+{"page":7,"col":2,"y":82,"x":558,"x_end":762,"height":11,"n_words":4,"text":"For enterprises For Government","line_no":84}
+{"page":7,"col":2,"y":101,"x":513,"x_end":798,"height":15,"n_words":10,"text":"D.1 Making AI a pillar that E.1 Creating integrated datasets","line_no":85}
+{"page":7,"col":2,"y":110,"x":513,"x_end":774,"height":15,"n_words":10,"text":"supports enterprises' Transition 4.0 for Open Data and Open AI","line_no":86}
+{"page":7,"col":2,"y":119,"x":513,"x_end":695,"height":10,"n_words":9,"text":"Introducing of tax credit or vouchers for the Models","line_no":87}
+{"page":7,"col":2,"y":133,"x":513,"x_end":792,"height":10,"n_words":16,"text":"recruitment of STEM profiles; updating the list of Integrating PA data feeds to create a national","line_no":88}
+{"page":7,"col":2,"y":143,"x":513,"x_end":798,"height":10,"n_words":13,"text":"software and hardware expenses that are eligible interoperable data lake; updating the guidelines","line_no":89}
+{"page":7,"col":2,"y":153,"x":513,"x_end":785,"height":10,"n_words":13,"text":"for Transition 4.0 incentives for Open Data for AI models with large and","line_no":90}
+{"page":7,"col":2,"y":163,"x":665,"x_end":720,"height":10,"n_words":2,"text":"annotated datasets","line_no":91}
+{"page":7,"col":2,"y":179,"x":514,"x_end":801,"height":15,"n_words":10,"text":"D.2 Supporting the growth of E.2 Strengthening AI solutions in","line_no":92}
+{"page":7,"col":2,"y":188,"x":514,"x_end":763,"height":15,"n_words":9,"text":"innovative spinoffs and startups the PA and the GovTech","line_no":93}
+{"page":7,"col":2,"y":197,"x":514,"x_end":711,"height":10,"n_words":5,"text":"Fostering collaboration within start-up ecosystem","line_no":94}
+{"page":7,"col":2,"y":211,"x":514,"x_end":804,"height":10,"n_words":12,"text":"ecosystems: offering public procurement to Introducting periodic calls to identify and support","line_no":95}
+{"page":7,"col":2,"y":221,"x":514,"x_end":795,"height":10,"n_words":12,"text":"start-ups for purchasing goods and services start-ups with potential AI-based solutions to","line_no":96}
+{"page":7,"col":2,"y":231,"x":667,"x_end":711,"height":10,"n_words":3,"text":"PA’s pain points","line_no":97}
+{"page":7,"col":2,"y":259,"x":513,"x_end":789,"height":15,"n_words":9,"text":"D.3 Promoting the go-to-market E.3 Creating a common Italian","line_no":98}
+{"page":7,"col":2,"y":268,"x":513,"x_end":762,"height":15,"n_words":7,"text":"of AI technologies language dataset for AI","line_no":99}
+{"page":7,"col":2,"y":277,"x":513,"x_end":721,"height":10,"n_words":6,"text":"Promoting Sperimentazione Italia, an instrument development","line_no":100}
+{"page":7,"col":2,"y":291,"x":513,"x_end":801,"height":10,"n_words":12,"text":"which allows experimentations through a Creating an open and shared language resource,","line_no":101}
+{"page":7,"col":2,"y":301,"x":513,"x_end":788,"height":10,"n_words":12,"text":"temporary exemption from existing regulations a structured collection of digital datasets of","line_no":102}
+{"page":7,"col":2,"y":311,"x":667,"x_end":803,"height":10,"n_words":6,"text":"Italian documents, freely available for algorithms","line_no":103}
+{"page":7,"col":2,"y":321,"x":667,"x_end":688,"height":10,"n_words":1,"text":"training","line_no":104}
+{"page":7,"col":2,"y":339,"x":512,"x_end":785,"height":15,"n_words":9,"text":"D.4 Supporting enterprises in AI E.4 Creating datasets AI/NLP","line_no":105}
+{"page":7,"col":2,"y":348,"x":512,"x_end":742,"height":15,"n_words":5,"text":"Product Certification based analytics for","line_no":106}
+{"page":7,"col":2,"y":357,"x":512,"x_end":793,"height":10,"n_words":8,"text":"Defining a national governance system supporting feedback/service improvement","line_no":107}
+{"page":7,"col":2,"y":371,"x":512,"x_end":783,"height":10,"n_words":14,"text":"the certification of AI products going to the market Creating annotated dataset of citizens-PA","line_no":108}
+{"page":7,"col":2,"y":381,"x":512,"x_end":801,"height":10,"n_words":8,"text":"with higher risk profiles interactions to support development/integration","line_no":109}
+{"page":7,"col":2,"y":391,"x":665,"x_end":800,"height":10,"n_words":8,"text":"of AI providers to develop innovative PA services","line_no":110}
+{"page":7,"col":2,"y":418,"x":513,"x_end":798,"height":15,"n_words":8,"text":"D.5 Promoting AI E.5 Creating datasets for service","line_no":111}
+{"page":7,"col":2,"y":427,"x":513,"x_end":743,"height":15,"n_words":6,"text":"Information campaign for improvement in PA","line_no":112}
+{"page":7,"col":2,"y":436,"x":513,"x_end":782,"height":10,"n_words":8,"text":"enterprises Creating a very large annotated dataset of","line_no":113}
+{"page":7,"col":2,"y":450,"x":513,"x_end":787,"height":10,"n_words":10,"text":"Organizing communication and awareness satellite images of urban and environmental","line_no":114}
+{"page":7,"col":2,"y":460,"x":513,"x_end":788,"height":10,"n_words":15,"text":"actions on AI. The campaigns will include the landscapes, as well as digitised land registry","line_no":115}
+{"page":7,"col":2,"y":470,"x":513,"x_end":622,"height":10,"n_words":5,"text":"dissemination of the National Strategic","line_no":116}
+{"page":7,"col":2,"y":480,"x":513,"x_end":612,"height":10,"n_words":5,"text":"Programme for AI to entrepreneurs","line_no":117}
+{"page":7,"col":2,"y":499,"x":665,"x_end":794,"height":15,"n_words":3,"text":"E.6 Introducing cross-authority","line_no":118}
+{"page":7,"col":2,"y":508,"x":665,"x_end":730,"height":15,"n_words":2,"text":"case processing","line_no":119}
+{"page":7,"col":2,"y":522,"x":665,"x_end":798,"height":10,"n_words":5,"text":"Introducing AI-based technologies to automate","line_no":120}
+{"page":7,"col":2,"y":532,"x":665,"x_end":784,"height":10,"n_words":7,"text":"the sorting and preparation of inquiries for","line_no":121}
+{"page":7,"col":2,"y":542,"x":665,"x_end":695,"height":10,"n_words":1,"text":"processing","line_no":122}
+{"page":8,"col":1,"y":749,"x":41,"x_end":316,"height":32,"n_words":4,"text":"1. Context: Italy’s competitive","line_no":123}
+{"page":8,"col":1,"y":771,"x":64,"x_end":345,"height":32,"n_words":4,"text":"position and challenges ahead","line_no":124}
+{"page":8,"col":1,"y":805,"x":539,"x_end":544,"height":15,"n_words":1,"text":"4","line_no":125}
+{"page":9,"col":1,"y":37,"x":44,"x_end":208,"height":22,"n_words":4,"text":"1.1 The Italian Ecosystem","line_no":126}
+{"page":9,"col":1,"y":72,"x":44,"x_end":549,"height":15,"n_words":16,"text":"The Italian AI ecosystem is composed of four categories of actors: 1) research communities 2) knowledge-transfer","line_no":127}
+{"page":9,"col":1,"y":87,"x":44,"x_end":550,"height":15,"n_words":17,"text":"centres 3) technology and solution providers, and 4) private and public user organisations. This section reviews each","line_no":128}
+{"page":9,"col":1,"y":102,"x":44,"x_end":246,"height":15,"n_words":5,"text":"category’s relative strengths and weaknesses.","line_no":129}
+{"page":9,"col":1,"y":126,"x":44,"x_end":175,"height":18,"n_words":3,"text":"A. Research Communities","line_no":130}
+{"page":9,"col":1,"y":152,"x":44,"x_end":486,"height":15,"n_words":17,"text":"Italy has a vibrant AI research community, which contributes to the Italian AI ecosystem in four ways:","line_no":131}
+{"page":9,"col":1,"y":183,"x":68,"x_end":550,"height":15,"n_words":16,"text":"Research: Italian researchers are active in both fundamental and applied research, thus covering all fields of","line_no":132}
+{"page":9,"col":1,"y":198,"x":68,"x_end":550,"height":15,"n_words":14,"text":"AI. In particular, Italian research is clustered around the following topics: Machine/Deep Learning, Computer","line_no":133}
+{"page":9,"col":1,"y":213,"x":68,"x_end":550,"height":15,"n_words":16,"text":"Vision, Natural Language Processing (NLP), Data Mining, Big Data analytics, Embedded AI, Human aspects in AI,","line_no":134}
+{"page":9,"col":1,"y":228,"x":68,"x_end":550,"height":15,"n_words":11,"text":"Knowledge Representation and Symbolic Learning, Decision Support Systems, Agent-based systems and","line_no":135}
+{"page":9,"col":1,"y":243,"x":68,"x_end":550,"height":15,"n_words":18,"text":"Trustworthy AI. Research in AI is mainly carried out in research labs of universities and public research centres","line_no":136}
+{"page":9,"col":1,"y":258,"x":68,"x_end":550,"height":15,"n_words":18,"text":"as in the National Research Council (CNR) - and in research foundations such as Fondazione Bruno Kessler and","line_no":137}
+{"page":9,"col":1,"y":273,"x":68,"x_end":550,"height":15,"n_words":17,"text":"the Italian Institute of Technology. As we shall see later, this community has a widely recognized international","line_no":138}
+{"page":9,"col":1,"y":288,"x":68,"x_end":345,"height":15,"n_words":11,"text":"standing in terms of quality and quantity of its research output.","line_no":139}
+{"page":9,"col":1,"y":313,"x":68,"x_end":550,"height":15,"n_words":16,"text":"Education and training: Italian universities offer more than 200 AI curricula spread over roughly 50 universi-","line_no":140}
+{"page":9,"col":1,"y":328,"x":68,"x_end":550,"height":15,"n_words":15,"text":"ties. To further boost this ecosystem, Italy launched in 2021 the National “Artificial Intelligence” PhD","line_no":141}
+{"page":9,"col":1,"y":343,"x":68,"x_end":550,"height":15,"n_words":14,"text":"Programme (PhD-AI.it), one of the largest and most ambitious PhD programmes in artificial intelligence","line_no":142}
+{"page":9,"col":1,"y":358,"x":68,"x_end":550,"height":15,"n_words":15,"text":"worldwide. The programme involves over 50 universities, three public research bodies and three research orga-","line_no":143}
+{"page":9,"col":1,"y":373,"x":68,"x_end":550,"height":15,"n_words":16,"text":"nisations with a view to train researchers, innovators and professionals. The PhD-AI.it is composed of five","line_no":144}
+{"page":9,"col":1,"y":388,"x":68,"x_end":550,"height":15,"n_words":15,"text":"federated PhD courses, which share a common core curriculum in AI foundations and developments. Each","line_no":145}
+{"page":9,"col":1,"y":403,"x":68,"x_end":550,"height":15,"n_words":18,"text":"course has an area of specialisation related to a strategic sector for AI application: health and life sciences,","line_no":146}
+{"page":9,"col":1,"y":418,"x":68,"x_end":550,"height":15,"n_words":16,"text":"agrifood and environment, security and cybersec, industry 4.0, and society. To date, the programme has issued","line_no":147}
+{"page":9,"col":1,"y":431,"x":68,"x_end":292,"height":15,"n_words":10,"text":"200 PhD scholarships with a budget of €16 million. 1","line_no":148}
+{"page":9,"col":1,"y":458,"x":68,"x_end":550,"height":15,"n_words":14,"text":"Assets: the Italian ecosystem hosts several top-tier research infrastructures, in terms of computational power","line_no":149}
+{"page":9,"col":1,"y":473,"x":68,"x_end":550,"height":15,"n_words":15,"text":"and data lakes. Examples are the CINECA-INFN Infrastructure for HPC, CNR -High Performance Artificial Intelli-","line_no":150}
+{"page":9,"col":1,"y":488,"x":68,"x_end":550,"height":15,"n_words":17,"text":"gence Center HP-AI, the IIT HPC infrastructures devoted to the new 2020-2023 Strategic asset in AI and","line_no":151}
+{"page":9,"col":1,"y":503,"x":68,"x_end":550,"height":15,"n_words":16,"text":"Machine Learning. These are all capable of providing computing facilities and AI competences that allow scien-","line_no":152}
+{"page":9,"col":1,"y":518,"x":68,"x_end":457,"height":15,"n_words":12,"text":"tists of any discipline to realise complex and computationally demanding AI experiments.","line_no":153}
+{"page":9,"col":1,"y":543,"x":68,"x_end":550,"height":15,"n_words":14,"text":"Communities: Italian researchers participate in all major AI international research networks, including the top","line_no":154}
+{"page":9,"col":1,"y":555,"x":68,"x_end":550,"height":15,"n_words":20,"text":"rated EU networks, such as CLAIRE, 2 ELLIS - confederating several AI laboratories all over Europe 3 - and the","line_no":155}
+{"page":9,"col":1,"y":573,"x":68,"x_end":550,"height":15,"n_words":14,"text":"networks of excellence under the EU Horizon 2020 ICT-48 portfolio, namely HumanE-AI-Net, TAILOR, AI4ME-","line_no":156}
+{"page":9,"col":1,"y":588,"x":68,"x_end":551,"height":15,"n_words":21,"text":"DIA, ELISE and VISION. Italy is one of the founding members of Global Partnership on AI (GPAI) as the result of","line_no":157}
+{"page":9,"col":1,"y":603,"x":68,"x_end":550,"height":15,"n_words":17,"text":"an idea developed within the G7, under the Canadian and French presidencies. This partnership aims to bridge","line_no":158}
+{"page":9,"col":1,"y":618,"x":68,"x_end":550,"height":15,"n_words":18,"text":"the gap between theory and practice in AI. Italy has also a remarkable tradition of national scientific research","line_no":159}
+{"page":9,"col":1,"y":633,"x":68,"x_end":550,"height":15,"n_words":17,"text":"associations, such as AIxIA, CVPL and AILC. In particular, AIxIA is the Italian Association of Artificial Intelligence,","line_no":160}
+{"page":9,"col":1,"y":648,"x":68,"x_end":550,"height":15,"n_words":16,"text":"founded in 1988, and a member association of EurAI, the European Association of Artificial Intelligence. Many","line_no":161}
+{"page":9,"col":1,"y":663,"x":68,"x_end":550,"height":15,"n_words":17,"text":"Italian researchers have covered important roles in the EurAI board. CVPL is the association of Computer Vision,","line_no":162}
+{"page":9,"col":1,"y":678,"x":68,"x_end":550,"height":15,"n_words":17,"text":"Pattern Recognition and Machine Learning founded in 1983, devoted to theory and application of AI for multi-","line_no":163}
+{"page":9,"col":1,"y":693,"x":68,"x_end":550,"height":15,"n_words":15,"text":"media data, connected with the International Association of Pattern Recognition. AILC is the Italian Association","line_no":164}
+{"page":9,"col":1,"y":708,"x":68,"x_end":455,"height":15,"n_words":11,"text":"of Computational Linguistics, mainly devoted to research in natural language processing.","line_no":165}
+{"page":9,"col":1,"y":752,"x":43,"x_end":552,"height":10,"n_words":36,"text":"1 The research first two organizations cycles of PhD-AI.it participating have in been the programme. co-funded with about €8 million by the Ministry of University and Research and with the same amount by the universities and","line_no":166}
+{"page":9,"col":1,"y":772,"x":44,"x_end":133,"height":10,"n_words":6,"text":"2 Claire - https:/ AI /claire-ai.org/","line_no":167}
+{"page":9,"col":1,"y":785,"x":43,"x_end":327,"height":10,"n_words":15,"text":"3 ELLIS units, three of them in Italy in Genova, Torino https:/ and Modena /ellis.eu/units#profile","line_no":168}
+{"page":9,"col":1,"y":805,"x":539,"x_end":544,"height":15,"n_words":1,"text":"5","line_no":169}
+{"page":10,"col":1,"y":73,"x":44,"x_end":550,"height":15,"n_words":17,"text":"At the same time, however, the Italian AI research ecosystem presents four main weaknesses this strategy will","line_no":170}
+{"page":10,"col":1,"y":88,"x":44,"x_end":136,"height":15,"n_words":3,"text":"address, and namely:","line_no":171}
+{"page":10,"col":1,"y":112,"x":67,"x_end":550,"height":15,"n_words":15,"text":"Parceled growth of research labs. Despite the international excellence of the Italian AI research community,","line_no":172}
+{"page":10,"col":1,"y":127,"x":67,"x_end":550,"height":15,"n_words":16,"text":"the persistent issue of scale, critical mass and interdisciplinary integration of research labs, together with the","line_no":173}
+{"page":10,"col":1,"y":142,"x":67,"x_end":550,"height":15,"n_words":15,"text":"scarce public/private national funding of fundamental research, represent a serious potential risk for the coun-","line_no":174}
+{"page":10,"col":1,"y":157,"x":67,"x_end":163,"height":15,"n_words":2,"text":"try’s competitiveness.","line_no":175}
+{"page":10,"col":1,"y":182,"x":67,"x_end":550,"height":15,"n_words":17,"text":"Poor talent attraction. While new talents’ development is adequate in Italy, talent attraction is poor, with few","line_no":176}
+{"page":10,"col":1,"y":197,"x":67,"x_end":550,"height":15,"n_words":18,"text":"foreign talents coming to work in Italy. No special strategies have been effective, until now, to support the","line_no":177}
+{"page":10,"col":1,"y":212,"x":67,"x_end":191,"height":15,"n_words":4,"text":"attraction of foreign talents.","line_no":178}
+{"page":10,"col":1,"y":237,"x":67,"x_end":550,"height":15,"n_words":17,"text":"Significant gender gap. A survey of 2020 of CINILab AIIS National Assembly among its members shows that","line_no":179}
+{"page":10,"col":1,"y":250,"x":67,"x_end":437,"height":15,"n_words":16,"text":"only 19.6% of AI researchers are women, compared to close to 50% in STEMS overall. 4","line_no":180}
+{"page":10,"col":1,"y":277,"x":67,"x_end":406,"height":15,"n_words":13,"text":"Limited patent capacity. Italy yields far less patents per paper than EU peers.","line_no":181}
+{"page":10,"col":1,"y":344,"x":44,"x_end":200,"height":18,"n_words":4,"text":"B. Knowledge transfer centres","line_no":182}
+{"page":10,"col":1,"y":375,"x":44,"x_end":549,"height":15,"n_words":16,"text":"Alongside universities and research nodes, Italy has a wide network of knowledge transfer centers, promoted by","line_no":183}
+{"page":10,"col":1,"y":390,"x":44,"x_end":549,"height":15,"n_words":17,"text":"industrial associations and institutions at the national and local level. Among these, it is worth mentioning 20+","line_no":184}
+{"page":10,"col":1,"y":404,"x":44,"x_end":549,"height":15,"n_words":16,"text":"Digital Innovation Hubs (DIHs) promoted by Confindustria, 5 70+ Punti Impresa Digitale promoted by Italian Chambers","line_no":185}
+{"page":10,"col":1,"y":419,"x":44,"x_end":550,"height":15,"n_words":18,"text":"of Commerce, 6 and 8 competence centres 7 promoted by the Ministry of Economic Development. These centres, which","line_no":186}
+{"page":10,"col":1,"y":435,"x":44,"x_end":549,"height":15,"n_words":16,"text":"belong to the Network Industria 4.0, offer services ranging from sensibilization and awareness campaigns, to tech-","line_no":187}
+{"page":10,"col":1,"y":450,"x":44,"x_end":550,"height":15,"n_words":15,"text":"nology assessment, strategic roadmapping and employee training. In addition to these national resources, Italy is","line_no":188}
+{"page":10,"col":1,"y":464,"x":44,"x_end":550,"height":15,"n_words":18,"text":"active in the EU-DIHs network, 8 which will function as one-stop shops that help companies dynamically respond to","line_no":189}
+{"page":10,"col":1,"y":480,"x":44,"x_end":275,"height":15,"n_words":7,"text":"the digital challenges and become more competitive.","line_no":190}
+{"page":10,"col":1,"y":724,"x":43,"x_end":554,"height":10,"n_words":55,"text":"4 5 Confindustria, Survey Gender https://www.ansa.it/ from in Research CINI https:/ Digital canale_lifestyl - /preparatialfuturo.confindustria.it/digital-innov Lab cited Innovation AIIS in e/notizie/socie National Ansa Hubs July Assembly 24th ta_diritti/2021 2021 2020: /07/24/donne-e-ricerca-scientifica-litalia-avanti-verso-la-parita-di-gene 229 ation-hub/cosa-sono/ women and 936 men among a total 1167 members; re_7bc6393e-d for overall 37f-46ae-b4f4 STEM -c87362aee7b figures, see 6.html Elsevier Foundation 2021 Report:","line_no":191}
+{"page":10,"col":1,"y":759,"x":43,"x_end":288,"height":10,"n_words":34,"text":"6 7 8 Centri Italian European di Chambers competenza Commission, of Commerce, ad European alta specializzazione Punto Digital https://www.mise.gov.it Impresa Innovation MISE https://digital-str Digitale /index.php/it/incentivi/i https://www.pun Hubs ategy.ec.europa.eu/en/activit toimpresadigitale mpresa/centri-di- .cam competenza com.it ies/edihs","line_no":192}
+{"page":10,"col":1,"y":805,"x":539,"x_end":544,"height":15,"n_words":1,"text":"6","line_no":193}
+{"page":11,"col":1,"y":38,"x":44,"x_end":234,"height":18,"n_words":5,"text":"C. Technology and solution providers","line_no":194}
+{"page":11,"col":1,"y":70,"x":44,"x_end":551,"height":15,"n_words":19,"text":"The Italian ecosystem is characterised by a variety of technology providers which specialise in a variety of AI solu-","line_no":195}
+{"page":11,"col":1,"y":82,"x":44,"x_end":550,"height":15,"n_words":19,"text":"tions. As of February 2021, the Observatory on AI 9 registered 260 Italian companies offering AI products and services","line_no":196}
+{"page":11,"col":1,"y":100,"x":44,"x_end":105,"height":15,"n_words":3,"text":"(See Figure 1):","line_no":197}
+{"page":11,"col":1,"y":124,"x":68,"x_end":550,"height":15,"n_words":18,"text":"The majority of them (55%) offer solutions designed to be used in specific areas, i.e. Healthcare, Marketing &","line_no":198}
+{"page":11,"col":1,"y":139,"x":68,"x_end":218,"height":15,"n_words":4,"text":"Sales, Finance and Cybersecurity.","line_no":199}
+{"page":11,"col":1,"y":164,"x":68,"x_end":550,"height":15,"n_words":16,"text":"One quarter (25%) are more general in nature, providing for example advanced analysis of structured and","line_no":200}
+{"page":11,"col":1,"y":179,"x":68,"x_end":550,"height":15,"n_words":12,"text":"unstructured data for purposes that may concern Forecasting, Classification, Natural Language Processing,","line_no":201}
+{"page":11,"col":1,"y":194,"x":68,"x_end":551,"height":15,"n_words":15,"text":"Computer Vision, Human-AI interaction in various application areas. About a third of these companies are","line_no":202}
+{"page":11,"col":1,"y":208,"x":68,"x_end":112,"height":12,"n_words":2,"text":"start-ups. 10","line_no":203}
+{"page":11,"col":1,"y":234,"x":68,"x_end":550,"height":15,"n_words":13,"text":"The remaining companies are divided between System integrators (about 10%) and Consulting companies","line_no":204}
+{"page":11,"col":1,"y":249,"x":68,"x_end":352,"height":15,"n_words":11,"text":"(about 5%), most of which are either medium or large companies.","line_no":205}
+{"page":11,"col":1,"y":274,"x":68,"x_end":550,"height":15,"n_words":17,"text":"Few of them are cloud providers offering AI solutions and companies offering sensing and edge computing for","line_no":206}
+{"page":11,"col":1,"y":289,"x":68,"x_end":550,"height":15,"n_words":19,"text":"efficient computing or storage dedicated to AI. Cloud providers are limited in number but they tend to be among","line_no":207}
+{"page":11,"col":1,"y":304,"x":68,"x_end":550,"height":15,"n_words":15,"text":"the largest players. The largest among them offer services in critical infrastructures management or cyberse-","line_no":208}
+{"page":11,"col":1,"y":319,"x":68,"x_end":94,"height":15,"n_words":1,"text":"curity.","line_no":209}
+{"page":11,"col":1,"y":343,"x":44,"x_end":280,"height":15,"n_words":9,"text":"Figure 1: Italian companies offering AI products, by sector","line_no":210}
+{"page":11,"col":1,"y":389,"x":112,"x_end":214,"height":15,"n_words":3,"text":"system integrators and","line_no":211}
+{"page":11,"col":1,"y":402,"x":112,"x_end":230,"height":15,"n_words":3,"text":"consulting companies 15%","line_no":212}
+{"page":11,"col":1,"y":496,"x":123,"x_end":538,"height":15,"n_words":6,"text":"generalists 25% 55% vertical solution providers","line_no":213}
+{"page":11,"col":1,"y":582,"x":213,"x_end":257,"height":16.5,"n_words":2,"text":"others 5%","line_no":214}
+{"page":11,"col":1,"y":623,"x":44,"x_end":550,"height":15,"n_words":17,"text":"In addition, several large corporations are creating in-house AI research labs to create solutions and products that","line_no":215}
+{"page":11,"col":1,"y":638,"x":44,"x_end":550,"height":15,"n_words":18,"text":"may cater to their business, their clients or both. Companies are most active in the energy, security, aerospace,","line_no":216}
+{"page":11,"col":1,"y":653,"x":44,"x_end":460,"height":15,"n_words":11,"text":"telecommunications, insurance, banking, cloud and household and personal care (HPC) sectors.","line_no":217}
+{"page":11,"col":1,"y":683,"x":44,"x_end":551,"height":15,"n_words":17,"text":"Lastly, the Italian entrepreneurial ecosystem registers a growing number of start-ups with AI expertise; CINI Lab AIIS","line_no":218}
+{"page":11,"col":1,"y":698,"x":44,"x_end":550,"height":15,"n_words":16,"text":"in 2020 surveyed 110 university spin-offs or start-ups connected with research centres, focusing on machine or","line_no":219}
+{"page":11,"col":1,"y":713,"x":44,"x_end":550,"height":15,"n_words":19,"text":"deep learning, big data analytics and human-AI interaction. This figure is particularly relevant as AI is one of the","line_no":220}
+{"page":11,"col":1,"y":728,"x":44,"x_end":436,"height":15,"n_words":13,"text":"sectors where startups concentrate the most, showing a national proclivity for the sector.","line_no":221}
+{"page":11,"col":1,"y":772,"x":43,"x_end":339,"height":10,"n_words":25,"text":"10 9 Politecnico Registered di in the Milano, innovative Italian Observatory startups section on https://www.osservatori.net/it/home AI of the Business Register of the Chamber of Commerce","line_no":222}
+{"page":11,"col":1,"y":805,"x":539,"x_end":544,"height":15,"n_words":1,"text":"7","line_no":223}
+{"page":12,"col":1,"y":70,"x":43,"x_end":549,"height":15,"n_words":22,"text":"Despite the considerable number of players / start-ups, the AI market in Italy is still very limited in size and this is","line_no":224}
+{"page":12,"col":1,"y":85,"x":43,"x_end":549,"height":15,"n_words":15,"text":"negatively affecting the growth of our companies and their investment capability. Considering the fast develop-","line_no":225}
+{"page":12,"col":1,"y":100,"x":43,"x_end":350,"height":15,"n_words":12,"text":"ment rate of AI, this represents a weakness that should be addressed.","line_no":226}
+{"page":12,"col":1,"y":162,"x":43,"x_end":249,"height":18,"n_words":6,"text":"D. Private and public user organisations","line_no":227}
+{"page":12,"col":1,"y":194,"x":43,"x_end":549,"height":15,"n_words":17,"text":"Lastly, the Italian ecosystem is composed of private and public users organisations. As for private organisations, in","line_no":228}
+{"page":12,"col":1,"y":209,"x":43,"x_end":549,"height":15,"n_words":18,"text":"2020 according to a research conducted by the School of Management of Politecnico di Milano, 53% of medium-large","line_no":229}
+{"page":12,"col":1,"y":224,"x":43,"x_end":549,"height":15,"n_words":19,"text":"Italian companies declare that they have started at least one AI project. The sectors that show the greatest diffusion","line_no":230}
+{"page":12,"col":1,"y":239,"x":43,"x_end":549,"height":15,"n_words":15,"text":"of fully operational projects are manufacturing (22% of total projects started), banking-finance (16%) and insurance","line_no":231}
+{"page":12,"col":1,"y":254,"x":43,"x_end":68,"height":15,"n_words":1,"text":"(10%).","line_no":232}
+{"page":12,"col":1,"y":279,"x":43,"x_end":326,"height":15,"n_words":10,"text":"Table 2: AI projects within Italian medium-large companies, by sector","line_no":233}
+{"page":12,"col":1,"y":335,"x":123,"x_end":451,"height":18,"n_words":2,"text":"Category Value","line_no":234}
+{"page":12,"col":1,"y":367,"x":123,"x_end":448,"height":15,"n_words":2,"text":"Manufacturing 22%","line_no":235}
+{"page":12,"col":1,"y":390,"x":123,"x_end":448,"height":15,"n_words":2,"text":"Banking/Finance 16%","line_no":236}
+{"page":12,"col":1,"y":413,"x":123,"x_end":448,"height":15,"n_words":2,"text":"Insurance 10%","line_no":237}
+{"page":12,"col":1,"y":436,"x":123,"x_end":446,"height":15,"n_words":2,"text":"Utility 9%","line_no":238}
+{"page":12,"col":1,"y":459,"x":123,"x_end":446,"height":15,"n_words":2,"text":"Travel 8%","line_no":239}
+{"page":12,"col":1,"y":482,"x":123,"x_end":446,"height":15,"n_words":3,"text":"Public Administration 5%","line_no":240}
+{"page":12,"col":1,"y":505,"x":123,"x_end":446,"height":15,"n_words":2,"text":"Transport/Logistics 5%","line_no":241}
+{"page":12,"col":1,"y":528,"x":123,"x_end":446,"height":15,"n_words":2,"text":"Telco 4%","line_no":242}
+{"page":12,"col":1,"y":551,"x":123,"x_end":448,"height":15,"n_words":2,"text":"Others 19%","line_no":243}
+{"page":12,"col":1,"y":805,"x":539,"x_end":544,"height":15,"n_words":1,"text":"8","line_no":244}
+{"page":13,"col":1,"y":41,"x":46,"x_end":552,"height":15,"n_words":21,"text":"In 2020, the Artificial Intelligence private market in Italy reached a value of €300 million, 11 an increase of 15% over","line_no":245}
+{"page":13,"col":1,"y":53,"x":46,"x_end":552,"height":15,"n_words":21,"text":"2019 but that still places Italy’s contribution to Europe’s AI market below its GDP contribution (ca. 3% vs. ca. 12%). 12","line_no":246}
+{"page":13,"col":1,"y":72,"x":46,"x_end":552,"height":15,"n_words":17,"text":"Within the Italian market, €230 million (77%) was commissioned by Italian companies, while €70 million (23%) was","line_no":247}
+{"page":13,"col":1,"y":87,"x":46,"x_end":446,"height":15,"n_words":13,"text":"project exports. The Politecnico study highlights the following classes of AI based solutions:","line_no":248}
+{"page":13,"col":1,"y":113,"x":68,"x_end":294,"height":15,"n_words":7,"text":"Intelligence Data Processing (33% of the expenditure),","line_no":249}
+{"page":13,"col":1,"y":138,"x":68,"x_end":215,"height":15,"n_words":4,"text":"Natural Language Processing (18%),","line_no":250}
+{"page":13,"col":1,"y":163,"x":68,"x_end":206,"height":15,"n_words":3,"text":"Recommendation Systems (18%),","line_no":251}
+{"page":13,"col":1,"y":188,"x":68,"x_end":358,"height":15,"n_words":10,"text":"Intelligent RPA, Chatbot / Virtual Assistant and Computer Vision (31%).","line_no":252}
+{"page":13,"col":1,"y":209,"x":46,"x_end":551,"height":15,"n_words":19,"text":"With regards to the public sector, understanding what is happening in the field of digital transformation is crucial in","line_no":253}
+{"page":13,"col":1,"y":224,"x":46,"x_end":551,"height":15,"n_words":20,"text":"order to imagine how AI can create synergies with the process of digitising the country. According to the study E-go-","line_no":254}
+{"page":13,"col":1,"y":237,"x":46,"x_end":552,"height":15,"n_words":19,"text":"vernment Benchmark 2020 by the European Commission, 13 Italy is characterised by a low level of penetration (25% vs.","line_no":255}
+{"page":13,"col":1,"y":254,"x":46,"x_end":551,"height":15,"n_words":21,"text":"60% of EU27+UK) and a medium level of digitisation (71% vs. 72% EU 27+UK). Therefore, there is still a gap between","line_no":256}
+{"page":13,"col":1,"y":269,"x":46,"x_end":552,"height":15,"n_words":20,"text":"the supply of digital services and their actual use. Although the digitisation level is in line with the performance of","line_no":257}
+{"page":13,"col":1,"y":284,"x":46,"x_end":541,"height":15,"n_words":16,"text":"other European countries with similar environments, online services are not fully widespread all over the country.","line_no":258}
+{"page":13,"col":1,"y":756,"x":44,"x_end":376,"height":10,"n_words":18,"text":"11 Italian Observatory on AI, 2021, Il Mercato 2020 dell’Artificial Intelligence in Italia: Applicazioni e Trend di Sviluppo","line_no":259}
+{"page":13,"col":1,"y":769,"x":43,"x_end":249,"height":10,"n_words":12,"text":"12 European AI spending data from Statista; GDP figures from IMF WEO","line_no":260}
+{"page":13,"col":1,"y":781,"x":43,"x_end":360,"height":10,"n_words":7,"text":"13 European Commission, https://op.europa.eu/en/publication-detail/-/publication/8e708e4f-f98c-11ea-b44f-01aa75ed71a1/language-en/format-PDF/source-233013088 EGovernment Benchmark 2020","line_no":261}
+{"page":13,"col":1,"y":805,"x":539,"x_end":544,"height":15,"n_words":1,"text":"9","line_no":262}
+{"page":14,"col":1,"y":37,"x":44,"x_end":250,"height":22,"n_words":4,"text":"1.2 Italy’s international position","line_no":263}
+{"page":14,"col":1,"y":71,"x":44,"x_end":551,"height":15,"n_words":21,"text":"The Italian AI ecosystem is in line with international peers 14 when it comes to research quality and output. Yet, this","line_no":264}
+{"page":14,"col":1,"y":87,"x":44,"x_end":551,"height":15,"n_words":19,"text":"ecosystem fares less well when it comes to business spending on R&D, patenting and AI applications. Table 3 sum-","line_no":265}
+{"page":14,"col":1,"y":102,"x":44,"x_end":141,"height":15,"n_words":3,"text":"marises key statistics.","line_no":266}
+{"page":14,"col":1,"y":127,"x":44,"x_end":238,"height":15,"n_words":6,"text":"Table 3: Comparison and international position","line_no":267}
+{"page":14,"col":1,"y":199,"x":42,"x_end":150,"height":15,"n_words":3,"text":"National R&D resources","line_no":268}
+{"page":14,"col":1,"y":222,"x":42,"x_end":572,"height":15,"n_words":12,"text":"Share of GDP in Research (All, 2019) https://ec.europa.eu/eurostat/web/products-eurostat-news/-/DDN-20201127-1 3.17% 2.19% 1.76% 1.45%","line_no":269}
+{"page":14,"col":1,"y":242,"x":42,"x_end":510,"height":15,"n_words":12,"text":"Share of GDP in Research 15 (government, 2019) 0.46% 0.28% 0.13% 0.20%","line_no":270}
+{"page":14,"col":1,"y":267,"x":42,"x_end":572,"height":15,"n_words":14,"text":"R&D expenses (All, millions, 2019) https://ec.europa.eu/eurostat/web/products-eurostat-news/-/DDN-20201127-1 109,544 € 53,158 € 44,364 € 25,910 €","line_no":271}
+{"page":14,"col":1,"y":289,"x":42,"x_end":577,"height":15,"n_words":12,"text":"R&D personell per millions inhabitants (FTE, 2018) http://data.uis.unesco.org/Index.aspx?DataSetCode=SCN_DS&lang=en 8,500 6,950 7,000 5,150","line_no":272}
+{"page":14,"col":1,"y":337,"x":42,"x_end":193,"height":15,"n_words":5,"text":"AI research and patents statistics","line_no":273}
+{"page":14,"col":1,"y":360,"x":42,"x_end":558,"height":15,"n_words":8,"text":"AI researcher (2019) 2,660 2,755 https://jfgagne.ai/global-ai-talent-report-2020/ 2,974 739","line_no":274}
+{"page":14,"col":1,"y":382,"x":42,"x_end":569,"height":15,"n_words":8,"text":"AI pubblications (2019) 5,310 https://www.oecd.ai/data-from-partners?selectedTab=AIResearch 3,352 6,645 3,374","line_no":275}
+{"page":14,"col":1,"y":405,"x":42,"x_end":506,"height":15,"n_words":9,"text":"Average AI researchers productivity 16 2.00 1.22 2.23 4.57","line_no":276}
+{"page":14,"col":1,"y":429,"x":42,"x_end":573,"height":15,"n_words":9,"text":"Patenting strategy intensity index 0.79 https://www.wipo.int/edocs/pubdocs/en/wipo_pub_1055.pdf 0.34 0.29 0.07","line_no":277}
+{"page":14,"col":1,"y":443,"x":42,"x_end":172,"height":12,"n_words":5,"text":"(% global patents/% global publications)","line_no":278}
+{"page":14,"col":1,"y":463,"x":42,"x_end":562,"height":15,"n_words":10,"text":"Patents Equivalent patent applications 2019 178,184 https://www.wipo.int/edocs/pubdocs/en/wipo_pub_941_2020.pdf 67,294 54,762 32,001","line_no":279}
+{"page":14,"col":1,"y":477,"x":42,"x_end":134,"height":12,"n_words":6,"text":"(WNG: all fields, not only AI)","line_no":280}
+{"page":14,"col":1,"y":496,"x":42,"x_end":568,"height":15,"n_words":9,"text":"Number of agents 17 https://data.jrc.ec.europa.eu/dataset/0cb8ba74-097c-4197-ac50-cfbb0a5099a5 147 76 163 42","line_no":281}
+{"page":14,"col":1,"y":534,"x":42,"x_end":233,"height":15,"n_words":6,"text":"Business investments and outcomes on AI","line_no":282}
+{"page":14,"col":1,"y":557,"x":42,"x_end":586,"height":15,"n_words":18,"text":"Business spending on R&D (millions, 2018) Claculated based 74,162 on http://data.uis.unesco.org/Index.aspx?DataSetCode=SCN_DS&lang=en € 33,809 € 28,926 € 14,691 €","line_no":283}
+{"page":14,"col":1,"y":577,"x":42,"x_end":510,"height":15,"n_words":16,"text":"R&D business spending on R&D 18 (as a % of GDP, 2018) 2.23% 1.45% 1.22% 0.84%","line_no":284}
+{"page":14,"col":1,"y":602,"x":42,"x_end":500,"height":15,"n_words":10,"text":"Number of Global Digital Champions 19 8 7 33 0","line_no":285}
+{"page":14,"col":1,"y":649,"x":42,"x_end":581,"height":15,"n_words":13,"text":"Government investments https://publication.enseignementsup-recherche.gouv.fr/eesr/FR/T923/l_effort_de_recherche_et_developpement_en_france/ AI-dedicated (bln) declared 5,0 € 3,0 € n.a Output Plan","line_no":286}
+{"page":14,"col":1,"y":695,"x":43,"x_end":550,"height":10,"n_words":34,"text":"14 Comparison of the different with sectors peers has on GDP. been focused on Germany, France and UK; these countries are similar to Italy in terms of size (population), scholarization, GDP and relative weight","line_no":287}
+{"page":14,"col":1,"y":716,"x":43,"x_end":340,"height":10,"n_words":19,"text":"15 Calculated based on data from Eurostat 2020, \"R&D expenditure in the EU at 2.19% of GDP in 2019\"","line_no":288}
+{"page":14,"col":1,"y":735,"x":43,"x_end":158,"height":10,"n_words":8,"text":"16 Calculated based on the 2 lines above","line_no":289}
+{"page":14,"col":1,"y":751,"x":43,"x_end":295,"height":10,"n_words":14,"text":"17 Companies, Research Inst., Universities, ... involved in AI patents (from 2009 to 2018)","line_no":290}
+{"page":14,"col":1,"y":767,"x":43,"x_end":464,"height":10,"n_words":26,"text":"18 Calculated based on data from UNESCO UIS, Eurostat 2020, \"R&D expenditure in the EU at 2.19% of GDP in 2019\", and IMF: WEO October 2020","line_no":291}
+{"page":14,"col":1,"y":784,"x":43,"x_end":182,"height":10,"n_words":7,"text":"19 AI unicorn companies count on Dealroom.com","line_no":292}
+{"page":14,"col":1,"y":805,"x":539,"x_end":550,"height":15,"n_words":1,"text":"10","line_no":293}
+{"page":15,"col":1,"y":37,"x":43,"x_end":194,"height":22,"n_words":3,"text":"1.2.1 Research position","line_no":294}
+{"page":15,"col":1,"y":72,"x":43,"x_end":550,"height":15,"n_words":16,"text":"Italian AI researchers have a widely recognized international standing regarding scientific output, both in terms of","line_no":295}
+{"page":15,"col":1,"y":86,"x":43,"x_end":135,"height":15,"n_words":5,"text":"quantity and quality 20 .","line_no":296}
+{"page":15,"col":1,"y":102,"x":43,"x_end":550,"height":15,"n_words":17,"text":"Nevertheless, there are several limitations affecting the Italian research landscape - both in the public and private","line_no":297}
+{"page":15,"col":1,"y":117,"x":43,"x_end":374,"height":15,"n_words":12,"text":"sphere - which need to be explicitly considered and addressed. In particular:","line_no":298}
+{"page":15,"col":1,"y":137,"x":66,"x_end":552,"height":15,"n_words":19,"text":"The public research system is less funded than peers and wages are low. On average, EU countries (EU28) 21","line_no":299}
+{"page":15,"col":1,"y":156,"x":66,"x_end":550,"height":15,"n_words":19,"text":"invest 2.38% of GDP in research, while Italy invests 1.45% of GDP only. Low funding is compounded by low","line_no":300}
+{"page":15,"col":1,"y":171,"x":66,"x_end":550,"height":15,"n_words":18,"text":"wages, as public research institutions must comply with the same rules as the rest of the Public Administration,","line_no":301}
+{"page":15,"col":1,"y":186,"x":66,"x_end":550,"height":15,"n_words":15,"text":"without considering the specific needs of these entities. As a consequence, Italian researchers receive lower","line_no":302}
+{"page":15,"col":1,"y":201,"x":66,"x_end":550,"height":15,"n_words":15,"text":"wages (€15,343 for PhDs) than in Germany (€48,027), France (€20,220), UK (€17,272 tax-free) and Switzer-","line_no":303}
+{"page":15,"col":1,"y":213,"x":66,"x_end":134,"height":15,"n_words":3,"text":"land (€67,998). 22","line_no":304}
+{"page":15,"col":1,"y":241,"x":66,"x_end":550,"height":15,"n_words":17,"text":"In the private sector, firms are underinvesting in R&D. Although Italian companies spend €14.7 billion in R&D","line_no":305}
+{"page":15,"col":1,"y":256,"x":66,"x_end":550,"height":15,"n_words":19,"text":"per annum (2018) this figure is less than average EU peers. Investments are also constrained by the small size","line_no":306}
+{"page":15,"col":1,"y":269,"x":66,"x_end":550,"height":15,"n_words":18,"text":"of the average Italian firm. Lastly, Italy is missing global Digital Champions 23 in the hardware, software and","line_no":307}
+{"page":15,"col":1,"y":286,"x":66,"x_end":397,"height":15,"n_words":12,"text":"integration areas, and is thus missing a key factor in stimulating innovation.","line_no":308}
+{"page":15,"col":1,"y":327,"x":44,"x_end":288,"height":22,"n_words":5,"text":"1.2.2 Technology & solution providers","line_no":309}
+{"page":15,"col":1,"y":362,"x":44,"x_end":552,"height":15,"n_words":19,"text":"The Italian Market for AI solutions is still small, as Italian companies are lagging in the digital transformation process.","line_no":310}
+{"page":15,"col":1,"y":377,"x":44,"x_end":551,"height":15,"n_words":22,"text":"The adoption rate of AI solutions by Italian corporates is lower (35%) than the EU average (43%) and in 2017 only 15%","line_no":311}
+{"page":15,"col":1,"y":388,"x":44,"x_end":552,"height":15,"n_words":20,"text":"had projects beyond the pilot phase (vs. 32% for European peers). 24 Italian corporations indicate the high costs of adop-","line_no":312}
+{"page":15,"col":1,"y":407,"x":44,"x_end":551,"height":15,"n_words":19,"text":"tion and the absence of public funding as the main obstacle. Moreover, Italian companies struggle to find qualified AI","line_no":313}
+{"page":15,"col":1,"y":421,"x":44,"x_end":107,"height":15,"n_words":3,"text":"professionals 25 .","line_no":314}
+{"page":15,"col":1,"y":437,"x":44,"x_end":552,"height":15,"n_words":18,"text":"Since AI is a significant enabler of productivity growth, this late adoption will negatively impact GDP growth, widening","line_no":315}
+{"page":15,"col":1,"y":451,"x":44,"x_end":552,"height":15,"n_words":23,"text":"the gap between Italy and peer countries. According to McKinsey 26 , while AI-driven GDP will grow at 19% for the EU ,","line_no":316}
+{"page":15,"col":1,"y":467,"x":44,"x_end":179,"height":15,"n_words":8,"text":"it will grow only by 13% in Italy.","line_no":317}
+{"page":15,"col":1,"y":507,"x":44,"x_end":254,"height":22,"n_words":4,"text":"1.3 Summary: Challenges ahead","line_no":318}
+{"page":15,"col":1,"y":541,"x":44,"x_end":551,"height":15,"n_words":20,"text":"The evidence provided so far calls for a radical upgrade and update of Italy’s national AI strategy. As described, the","line_no":319}
+{"page":15,"col":1,"y":556,"x":44,"x_end":551,"height":15,"n_words":17,"text":"country needs to enhance the positive elements of its current ecosystem while concentrating on reforming and inve-","line_no":320}
+{"page":15,"col":1,"y":571,"x":44,"x_end":300,"height":15,"n_words":11,"text":"sting in specific areas of weakness. In short, Italy needs to:","line_no":321}
+{"page":15,"col":1,"y":596,"x":67,"x_end":261,"height":15,"n_words":7,"text":"Strengthen its AI research base and funding,","line_no":322}
+{"page":15,"col":1,"y":616,"x":67,"x_end":262,"height":15,"n_words":7,"text":"Foster measures to retain and attract talent,","line_no":323}
+{"page":15,"col":1,"y":636,"x":67,"x_end":244,"height":15,"n_words":5,"text":"Improve its technology transfer process,","line_no":324}
+{"page":15,"col":1,"y":656,"x":67,"x_end":552,"height":15,"n_words":17,"text":"Increase AI adoption among firms and public administration as well as foster the creation of innovative enter-","line_no":325}
+{"page":15,"col":1,"y":666,"x":67,"x_end":95,"height":15,"n_words":1,"text":"prises.","line_no":326}
+{"page":15,"col":1,"y":685,"x":44,"x_end":413,"height":15,"n_words":14,"text":"The remainder of this document will provide the details of Italy’s plan going forward.","line_no":327}
+{"page":15,"col":1,"y":702,"x":43,"x_end":416,"height":10,"n_words":22,"text":"20 See for instance Best Paper Award @NeurIPS (Dec, 2020) or also CNR results on AI applied to quantum computing, (Aug 2021)","line_no":328}
+{"page":15,"col":1,"y":714,"x":43,"x_end":406,"height":10,"n_words":19,"text":"21 High-level working group of the Italian National Commission for UNESCO, 2021, Ricerca e sviluppo: quale futuro per l’Italia?","line_no":329}
+{"page":15,"col":1,"y":727,"x":43,"x_end":364,"height":10,"n_words":25,"text":"22 23 Data Companies https://www.informatics-europe.org/data/higher-education/academic-salaries/phds-postdocs.html retrieved which from are Informatics providing digital Europe services to other companies all around the world, to run their business","line_no":330}
+{"page":15,"col":1,"y":753,"x":44,"x_end":554,"height":10,"n_words":36,"text":"24 Eurostat, companies 2020, observed “European a 50% of enterprise adoption; survey https://www.amcham.it/upload/documenti/5/57/572/5728.pdf American on Chamber the use of in technologies Italy report based on artificial intelligence”; with some stats from POLIMI Osservatorio for the interviewed","line_no":331}
+{"page":15,"col":1,"y":772,"x":43,"x_end":537,"height":10,"n_words":27,"text":"25 More than 50% of interviewed companies declared that the one of the major obstacles is the absence of AI professionals (Osservatorio AI del Politecnico di Milano/2020)","line_no":332}
+{"page":15,"col":1,"y":784,"x":43,"x_end":571,"height":10,"n_words":20,"text":"26 Data presented https://www.mckinsey.com/~/media/Mc by McKinsey during Kinsey/Featured%20Insights/Artificial%20Intelligence/Notes%20from%20the%20frontier%20Modeling%20the%20impact%20of%20AI%20on% the event “The Future Is Now” held in Milan in 2019 20the%20world%20economy/MGI-Notes-from-the-AI-frontier-Modeling-the-impact-of-AI-on-the-world-economy-September-2018.ashx","line_no":333}
+{"page":15,"col":1,"y":806,"x":539,"x_end":550,"height":15,"n_words":1,"text":"11","line_no":334}
+{"page":16,"col":1,"y":749,"x":43,"x_end":528,"height":32,"n_words":7,"text":"2. The strategic programme on artificial intelligence:","line_no":335}
+{"page":16,"col":1,"y":772,"x":67,"x_end":354,"height":32,"n_words":4,"text":"anchoring, principles and goals","line_no":336}
+{"page":16,"col":1,"y":805,"x":539,"x_end":550,"height":15,"n_words":1,"text":"12","line_no":337}
+{"page":17,"col":1,"y":37,"x":43,"x_end":276,"height":22,"n_words":7,"text":"2.1 The anchoring: an EU centred AI","line_no":338}
+{"page":17,"col":1,"y":72,"x":43,"x_end":550,"height":15,"n_words":18,"text":"Over the last decade, industry and society have been radically changed by the ongoing digital revolution. In this","line_no":339}
+{"page":17,"col":1,"y":87,"x":43,"x_end":551,"height":15,"n_words":21,"text":"context, the EU has recognized AI as an area of strategic importance with the potential of becoming a key driver of","line_no":340}
+{"page":17,"col":1,"y":102,"x":43,"x_end":148,"height":15,"n_words":2,"text":"economic development.","line_no":341}
+{"page":17,"col":1,"y":132,"x":43,"x_end":550,"height":15,"n_words":18,"text":"In April 2018, the European Commission put forward a European strategy on AI in its Communication ‘Artificial Intelli-","line_no":342}
+{"page":17,"col":1,"y":147,"x":43,"x_end":550,"height":15,"n_words":17,"text":"gence for Europe’ COM(2018)237 as part of its Digital Single Market Strategy. This strategy delineates the following","line_no":343}
+{"page":17,"col":1,"y":162,"x":43,"x_end":66,"height":15,"n_words":1,"text":"aims:","line_no":344}
+{"page":17,"col":1,"y":182,"x":68,"x_end":549,"height":15,"n_words":17,"text":"Boosting the EU's AI technological and industrial leadership and AI uptake across the economy, both in the","line_no":345}
+{"page":17,"col":1,"y":192,"x":68,"x_end":182,"height":15,"n_words":4,"text":"private and public sectors.","line_no":346}
+{"page":17,"col":1,"y":212,"x":68,"x_end":330,"height":15,"n_words":8,"text":"Preparing for socio-economic changes brought about by AI.","line_no":347}
+{"page":17,"col":1,"y":232,"x":68,"x_end":435,"height":15,"n_words":11,"text":"Establishing an appropriate legal framework based on ethical values and principles.","line_no":348}
+{"page":17,"col":1,"y":262,"x":45,"x_end":549,"height":15,"n_words":17,"text":"Following this, the European Commission and the Member States put forward a ‘Coordinated Plan on Artificial Intel-","line_no":349}
+{"page":17,"col":1,"y":277,"x":45,"x_end":548,"height":15,"n_words":17,"text":"ligence’ - COM(2018)795 in December 2018 with the stated goal of maximizing AI investments' impact both at","line_no":350}
+{"page":17,"col":1,"y":292,"x":45,"x_end":548,"height":15,"n_words":15,"text":"European and national levels and strengthening synergies and cooperation among Member States. To this end,","line_no":351}
+{"page":17,"col":1,"y":307,"x":45,"x_end":549,"height":15,"n_words":18,"text":"Member States were strongly encouraged to develop their own national AI strategies as a first step to achieve","line_no":352}
+{"page":17,"col":1,"y":322,"x":45,"x_end":340,"height":15,"n_words":9,"text":"these aims. This strategic programme responds to this encouragement.","line_no":353}
+{"page":17,"col":1,"y":352,"x":45,"x_end":548,"height":15,"n_words":17,"text":"More recently, the EU Commission published the ‘2021 review of the Coordinated Plan on Artificial Intelligence’ with","line_no":354}
+{"page":17,"col":1,"y":367,"x":45,"x_end":549,"height":15,"n_words":16,"text":"a view to strengthen Member States’ competitive landscapes. The review reports actions taken by the European","line_no":355}
+{"page":17,"col":1,"y":382,"x":45,"x_end":549,"height":15,"n_words":16,"text":"Commission so far within the framework of the MFF 2021-2027 programming and sets concrete proposals and","line_no":356}
+{"page":17,"col":1,"y":397,"x":45,"x_end":549,"height":15,"n_words":17,"text":"recommendations for further joint actions between the EU and Member States. The plan was accompanied by signi-","line_no":357}
+{"page":17,"col":1,"y":412,"x":45,"x_end":548,"height":15,"n_words":17,"text":"ficant investments: €1.5 billion (2018-2020) and €1 billion/year (after 2020) to be allocated in the following funding","line_no":358}
+{"page":17,"col":1,"y":425,"x":45,"x_end":157,"height":15,"n_words":4,"text":"framework programmes 27 :","line_no":359}
+{"page":17,"col":1,"y":451,"x":68,"x_end":138,"height":15,"n_words":2,"text":"Horizon Europe","line_no":360}
+{"page":17,"col":1,"y":466,"x":94,"x_end":375,"height":15,"n_words":10,"text":"Aspects contributing to AI (data and cloud infrastructures for AI).","line_no":361}
+{"page":17,"col":1,"y":486,"x":94,"x_end":545,"height":15,"n_words":15,"text":"Development of AI technologies (especially in cluster 4, where the partnership AI-Big Data and Robotics","line_no":362}
+{"page":17,"col":1,"y":501,"x":94,"x_end":411,"height":15,"n_words":11,"text":"has been launched, and bottom-up approaches like EIC, MSCA, ERC etc.).","line_no":363}
+{"page":17,"col":1,"y":521,"x":94,"x_end":545,"height":15,"n_words":20,"text":"Use of AI in other clusters contributing to AI (1. Health, 3. Civil security for society, 5. Climate, energy and","line_no":364}
+{"page":17,"col":1,"y":536,"x":94,"x_end":352,"height":15,"n_words":10,"text":"mobility, 6. Food and natural resources) and in all Missions.","line_no":365}
+{"page":17,"col":1,"y":558,"x":68,"x_end":132,"height":15,"n_words":2,"text":"Digital Europe","line_no":366}
+{"page":17,"col":1,"y":573,"x":94,"x_end":187,"height":15,"n_words":3,"text":"Strategic Objective 2.","line_no":367}
+{"page":17,"col":1,"y":593,"x":94,"x_end":432,"height":15,"n_words":11,"text":"AI-related activities in SO4 (skills) and SO5 (European Digital Innovation Hub).","line_no":368}
+{"page":17,"col":1,"y":616,"x":43,"x_end":550,"height":15,"n_words":17,"text":"To support the implementation of the plan outlined above, the European Commission launched the project “AI Watch”","line_no":369}
+{"page":17,"col":1,"y":631,"x":43,"x_end":550,"height":15,"n_words":18,"text":"in 2019, with the goal of monitoring industrial, technological and research capacity, as well as national policy initiati-","line_no":370}
+{"page":17,"col":1,"y":646,"x":43,"x_end":550,"height":15,"n_words":16,"text":"ves. Furthermore, the project keeps track of updates and technological developments of AI worldwide, assesses their","line_no":371}
+{"page":17,"col":1,"y":661,"x":43,"x_end":550,"height":15,"n_words":17,"text":"impact in the economy, society and public services. Its first national strategies’ review was published in February","line_no":372}
+{"page":17,"col":1,"y":676,"x":43,"x_end":68,"height":15,"n_words":1,"text":"2020.","line_no":373}
+{"page":17,"col":1,"y":696,"x":43,"x_end":550,"height":15,"n_words":21,"text":"The last step taken by the European Commission, in April 2021, is the launch of the proposal for a European Regula-","line_no":374}
+{"page":17,"col":1,"y":707,"x":43,"x_end":550,"height":15,"n_words":20,"text":"tion on AI 28 , which aims to introduce a common regulatory and legal framework based on a well-defined risk-based","line_no":375}
+{"page":17,"col":1,"y":726,"x":43,"x_end":550,"height":15,"n_words":17,"text":"assessment of each field of application. The initiative also proposes the introduction of a European Artificial Intelli-","line_no":376}
+{"page":17,"col":1,"y":741,"x":43,"x_end":480,"height":15,"n_words":14,"text":"gence Board, which will encourage national cooperation and ensure that the regulation is respected.","line_no":377}
+{"page":17,"col":1,"y":763,"x":43,"x_end":549,"height":10,"n_words":47,"text":"27 28 European Proposal Union legislative for Commission, a regulation acts com/2021/206 Excellence of the European and final trust Parliament in artificial https and ://op.europa.eu/ intelligence of the en/publication-d Council etail/-/publicatio laying n/d3988569-043 down 4-11ea-8c1f-01a harmonised a75ed71a1 rules on artificial intelligence (artificial intelligence act) and amending certain","line_no":378}
+{"page":17,"col":1,"y":805,"x":539,"x_end":550,"height":15,"n_words":1,"text":"13","line_no":379}
+{"page":18,"col":1,"y":43,"x":43,"x_end":550,"height":15,"n_words":21,"text":"AI is therefore a key priority for the European Union. Italy aims to be aligned with this European priority and integrate","line_no":380}
+{"page":18,"col":1,"y":58,"x":43,"x_end":289,"height":15,"n_words":7,"text":"its Strategic Programme within this European approach.","line_no":381}
+{"page":18,"col":1,"y":106,"x":43,"x_end":184,"height":22,"n_words":3,"text":"2.2 Guiding Principles","line_no":382}
+{"page":18,"col":1,"y":132,"x":42,"x_end":558,"height":15,"n_words":16,"text":"This National Strategic Programme for Artificial Intelligence defines a coherent and holistic framework of initiatives to","line_no":383}
+{"page":18,"col":1,"y":147,"x":42,"x_end":485,"height":15,"n_words":16,"text":"support the development of a national AI ecosystem. Its design is inspired by five guiding principles.","line_no":384}
+{"page":18,"col":1,"y":180,"x":70,"x_end":524,"height":15,"n_words":20,"text":"Italy’s AI is a European AI. In line with the EU Coordinated Plan on Artificial Intelligence, 29 the Italian Strategic","line_no":385}
+{"page":18,"col":1,"y":196,"x":70,"x_end":524,"height":15,"n_words":14,"text":"Programme stems from the awareness that only through common and coordinated actions Europe will","line_no":386}
+{"page":18,"col":1,"y":211,"x":70,"x_end":524,"height":15,"n_words":14,"text":"be able to compete globally and work towards strategic autonomy. Therefore, this programme reflects","line_no":387}
+{"page":18,"col":1,"y":226,"x":40,"x_end":524,"height":15,"n_words":21,"text":"1 the four sets of proposals put forward by the 2021 EU Coordinated Plan on AI. First, it sets enabling condi-","line_no":388}
+{"page":18,"col":1,"y":241,"x":70,"x_end":524,"height":15,"n_words":14,"text":"tions for AI’s development and uptake by focusing on cooperation, data and computing infrastructure.","line_no":389}
+{"page":18,"col":1,"y":256,"x":70,"x_end":523,"height":15,"n_words":15,"text":"Second, it leverages on existing Italian HPC and data-management infrastructure. Third, it aims at nurtu-","line_no":390}
+{"page":18,"col":1,"y":271,"x":70,"x_end":523,"height":15,"n_words":19,"text":"ring talents and adheres to the joint effort for improving and adopting the harmonised set of rules for AI","line_no":391}
+{"page":18,"col":1,"y":286,"x":70,"x_end":485,"height":15,"n_words":15,"text":"proposed by the AI ACT. Fourth, it identifies priority sectors where to build strategic leadership.","line_no":392}
+{"page":18,"col":1,"y":314,"x":70,"x_end":524,"height":15,"n_words":18,"text":"Italy will be a global research and innovation hub of AI. 30 To guarantee future economic growth and","line_no":393}
+{"page":18,"col":1,"y":331,"x":40,"x_end":524,"height":15,"n_words":17,"text":"2 strategic autonomy, it is essential for Italy to boost its AI research and development ecosystem and","line_no":394}
+{"page":18,"col":1,"y":346,"x":70,"x_end":524,"height":15,"n_words":15,"text":"leapfrog at the forefront of AI developments. Accordingly, this strategic programme will invest in frontier","line_no":395}
+{"page":18,"col":1,"y":361,"x":70,"x_end":439,"height":15,"n_words":11,"text":"research and applications to develop AI methodologies and techniques of tomorrow.","line_no":396}
+{"page":18,"col":1,"y":390,"x":70,"x_end":524,"height":15,"n_words":14,"text":"Italy’s AI will be human-centred, trustworthy and sustainable. 31 Technologies must not promote econo-","line_no":397}
+{"page":18,"col":1,"y":406,"x":70,"x_end":523,"height":15,"n_words":18,"text":"mic growth per se, but inclusive and sustainable growth, in line with the principles contained in Article 3","line_no":398}
+{"page":18,"col":1,"y":421,"x":70,"x_end":523,"height":15,"n_words":15,"text":"of the Italian Constitution and the United Nations Sustainable Development Goals. This means that AI","line_no":399}
+{"page":18,"col":1,"y":436,"x":40,"x_end":524,"height":15,"n_words":16,"text":"3 development must be centred around economic and social inclusion, human rights as well as environ-","line_no":400}
+{"page":18,"col":1,"y":451,"x":70,"x_end":524,"height":15,"n_words":14,"text":"mental sustainability. AI must be designed and implemented in a responsible and transparent manner,","line_no":401}
+{"page":18,"col":1,"y":466,"x":70,"x_end":524,"height":15,"n_words":20,"text":"based on trust and robustness so that it can be safely adopted in every sector and be capable of respon-","line_no":402}
+{"page":18,"col":1,"y":481,"x":70,"x_end":524,"height":15,"n_words":17,"text":"ding to societal challenges. To this aim, Italy adheres to the “Ethics Guidelines for trustworthy AI- Guidance","line_no":403}
+{"page":18,"col":1,"y":496,"x":70,"x_end":394,"height":15,"n_words":12,"text":"and implementation program” defined by the High Level Expert Group on AI.","line_no":404}
+{"page":18,"col":1,"y":526,"x":70,"x_end":523,"height":15,"n_words":13,"text":"Italian companies will become leaders of AI-based research, development and innovation. The digital","line_no":405}
+{"page":18,"col":1,"y":541,"x":70,"x_end":523,"height":15,"n_words":18,"text":"transformation of our entrepreneurial ecosystem is a must, if Italy wants to keep up with the most deve-","line_no":406}
+{"page":18,"col":1,"y":556,"x":70,"x_end":524,"height":15,"n_words":14,"text":"loped and innovative nations. To that end, this programme fosters the development, implementation and","line_no":407}
+{"page":18,"col":1,"y":564,"x":40,"x_end":524,"height":15,"n_words":14,"text":"4 adoption of AI solutions. Public-private partnerships will be instrumental in finding appropriate synergies","line_no":408}
+{"page":18,"col":1,"y":586,"x":70,"x_end":523,"height":15,"n_words":14,"text":"between research bodies and enterprises with the aim of increasing Italy’s technology transfer capabili-","line_no":409}
+{"page":18,"col":1,"y":601,"x":70,"x_end":204,"height":15,"n_words":4,"text":"ties and thus competitiveness.","line_no":410}
+{"page":18,"col":1,"y":628,"x":70,"x_end":523,"height":15,"n_words":20,"text":"Italy’s public administrations will govern with AI and will govern AI. 32 The use and impact of AI in the","line_no":411}
+{"page":18,"col":1,"y":646,"x":70,"x_end":523,"height":15,"n_words":18,"text":"public sector revolves around the dual dimensions of governance ‘with and of’ AI. On the one hand, Italy’s","line_no":412}
+{"page":18,"col":1,"y":659,"x":40,"x_end":523,"height":15,"n_words":18,"text":"5 Government will improve its internal processes and policies thanks to a responsible use of data and AI","line_no":413}
+{"page":18,"col":1,"y":676,"x":70,"x_end":524,"height":15,"n_words":16,"text":"technology. On the other hand, the Government is committed to governing AI and mitigating its potential","line_no":414}
+{"page":18,"col":1,"y":691,"x":70,"x_end":433,"height":15,"n_words":13,"text":"risks, especially to safeguard human rights and ensure an ethical deployment of AI.","line_no":415}
+{"page":18,"col":1,"y":747,"x":43,"x_end":412,"height":10,"n_words":22,"text":"29 30 According European Commission, to the National 2020, Plan https:/ EU-White of /ec.europa Research Paper .eu/info/s 2021-2027 on AI ites/default/files/commission-white-paper-artificial-intelligence-feb2020_en.pd f","line_no":416}
+{"page":18,"col":1,"y":772,"x":43,"x_end":379,"height":10,"n_words":21,"text":"31 32 European European Commission, Commission, Ethics Artificial https://op.europa.eu/en/publication-detail/-/publication/d3988569-0434-11ea-8c1f-01aa75ed71a1 guidelines Intelligence https://knowledge4p for trustworthy in Public olicy.ec.eur services AI opa.eu/ai-watch/artificial-intelligence-public -services_en","line_no":417}
+{"page":18,"col":1,"y":805,"x":539,"x_end":550,"height":15,"n_words":1,"text":"14","line_no":418}
+{"page":19,"col":1,"y":39,"x":44,"x_end":550,"height":15,"n_words":21,"text":"These Guiding Principles are not separate pillars. They offer an ambitious vision of the future of AI in Italy and an","line_no":419}
+{"page":19,"col":1,"y":54,"x":44,"x_end":550,"height":15,"n_words":18,"text":"integrated approach that aims at stimulating all those factors that can contribute to the development of a favourable","line_no":420}
+{"page":19,"col":1,"y":69,"x":44,"x_end":550,"height":15,"n_words":18,"text":"ecosystem. Industrial changes will lead to societal ones and both of these, in turn, will stimulate fundamental and","line_no":421}
+{"page":19,"col":1,"y":84,"x":44,"x_end":439,"height":15,"n_words":13,"text":"challenge-driven research. The Strategic Programme is set to support all of these aspects.","line_no":422}
+{"page":19,"col":1,"y":108,"x":44,"x_end":270,"height":22,"n_words":5,"text":"2.3 Objectives and Priority Sectors","line_no":423}
+{"page":19,"col":1,"y":140,"x":44,"x_end":550,"height":15,"n_words":22,"text":"Given the challenges laid out in the prior chapter, as well as Italy’s competitive position in the field of AI, this strategic","line_no":424}
+{"page":19,"col":1,"y":155,"x":44,"x_end":516,"height":15,"n_words":16,"text":"programme lays out six objectives with a view to boosting Italy’s strengths while mitigating its weaknesses.","line_no":425}
+{"page":19,"col":1,"y":170,"x":44,"x_end":136,"height":15,"n_words":3,"text":"These objectives are:","line_no":426}
+{"page":19,"col":1,"y":198,"x":273,"x_end":320,"height":15,"n_words":1,"text":"Objectives","line_no":427}
+{"page":19,"col":1,"y":230,"x":70,"x_end":524,"height":15,"n_words":16,"text":"Objective 1. Advance frontier research in AI, both fundamental and applied, with a view to generating","line_no":428}
+{"page":19,"col":1,"y":245,"x":70,"x_end":524,"height":15,"n_words":14,"text":"impact on important priority sectors of Industry, Public sector, Society, and Environment. A multidiscipli-","line_no":429}
+{"page":19,"col":1,"y":260,"x":70,"x_end":524,"height":15,"n_words":14,"text":"nary approach must be incentivized, where research coexists with industrial and social innovation gene-","line_no":430}
+{"page":19,"col":1,"y":275,"x":70,"x_end":221,"height":15,"n_words":4,"text":"rating true innovation ecosystems.","line_no":431}
+{"page":19,"col":1,"y":307,"x":70,"x_end":524,"height":15,"n_words":15,"text":"Objective 2. Reduce AI research fragmentation by helping the AI ecosystems achieve critical mass and","line_no":432}
+{"page":19,"col":1,"y":322,"x":70,"x_end":524,"height":15,"n_words":13,"text":"by fostering network collaborations, making scientific excellence coexist with social cohesion and territo-","line_no":433}
+{"page":19,"col":1,"y":337,"x":70,"x_end":146,"height":15,"n_words":2,"text":"rial inclusiveness.","line_no":434}
+{"page":19,"col":1,"y":384,"x":70,"x_end":524,"height":15,"n_words":15,"text":"Objective 3. Develop and adopt human-centred and trustworthy AI in the public and private sector,","line_no":435}
+{"page":19,"col":1,"y":399,"x":70,"x_end":524,"height":15,"n_words":15,"text":"promoting the societal acceptability of AI solutions, their compliance to regulation of AI, while supporting","line_no":436}
+{"page":19,"col":1,"y":414,"x":70,"x_end":382,"height":15,"n_words":10,"text":"the development and design of responsible AI technology and systems.","line_no":437}
+{"page":19,"col":1,"y":461,"x":70,"x_end":524,"height":15,"n_words":14,"text":"Objective 4. Increase AI-based innovation and the development of AI technology by fostering indu-","line_no":438}
+{"page":19,"col":1,"y":476,"x":70,"x_end":524,"height":15,"n_words":15,"text":"strial investments and partnerships that drive excellent science out to the market, hence facilitating the","line_no":439}
+{"page":19,"col":1,"y":491,"x":70,"x_end":164,"height":15,"n_words":5,"text":"uptake of AI in SMBs.","line_no":440}
+{"page":19,"col":1,"y":537,"x":70,"x_end":524,"height":15,"n_words":16,"text":"Objective 5. Develop AI-driven policies and services in the public sector by boosting public sector inno-","line_no":441}
+{"page":19,"col":1,"y":552,"x":70,"x_end":523,"height":15,"n_words":15,"text":"vation, the adoption of AI solutions and the cooperation between research centres, industries, and public","line_no":442}
+{"page":19,"col":1,"y":567,"x":70,"x_end":101,"height":15,"n_words":1,"text":"bodies.","line_no":443}
+{"page":19,"col":1,"y":614,"x":70,"x_end":524,"height":15,"n_words":19,"text":"Objective 6. Create, retain and attract AI talent in Italy by promoting all levels of education in AI, crea-","line_no":444}
+{"page":19,"col":1,"y":629,"x":70,"x_end":524,"height":15,"n_words":16,"text":"ting a new generation of holistic AI researchers and innovators, making Italy an attractive AI destination","line_no":445}
+{"page":19,"col":1,"y":644,"x":70,"x_end":505,"height":15,"n_words":15,"text":"for qualified human capital from abroad, with a particular attention to diversity and gender balance.","line_no":446}
+{"page":19,"col":1,"y":687,"x":44,"x_end":550,"height":15,"n_words":17,"text":"Together with this strategy’s six objectives, Italy is committed to investing in eleven priority sectors. These sectors","line_no":447}
+{"page":19,"col":1,"y":702,"x":44,"x_end":550,"height":15,"n_words":16,"text":"include those where Italy already has a competitive advantage, such as manufacturing, culture, agri-food and health,","line_no":448}
+{"page":19,"col":1,"y":717,"x":44,"x_end":550,"height":15,"n_words":18,"text":"but also industries that are strategic to the country’s technological development, such as national security, IT and the","line_no":449}
+{"page":19,"col":1,"y":732,"x":44,"x_end":102,"height":15,"n_words":1,"text":"environment.","line_no":450}
+{"page":19,"col":1,"y":785,"x":173,"x_end":237,"height":9,"n_words":2,"text":"€ PA","line_no":451}
+{"page":19,"col":1,"y":805,"x":539,"x_end":550,"height":15,"n_words":1,"text":"15","line_no":452}
+{"page":20,"col":1,"y":805,"x":539,"x_end":550,"height":15,"n_words":1,"text":"16","line_no":453}
+{"page":21,"col":1,"y":49,"x":262,"x_end":332,"height":15,"n_words":2,"text":"Priority sectors","line_no":454}
+{"page":21,"col":1,"y":82,"x":70,"x_end":522,"height":15,"n_words":14,"text":"Industry and Manufacturing. AI will enable the Italian manufacturing sector, the second largest in","line_no":455}
+{"page":21,"col":1,"y":97,"x":70,"x_end":522,"height":15,"n_words":14,"text":"Europe and seventh largest in the world, to introduce innovative processes, products and business","line_no":456}
+{"page":21,"col":1,"y":112,"x":70,"x_end":431,"height":15,"n_words":12,"text":"models to the market while maintaining (or increasing) its global competitive edge.","line_no":457}
+{"page":21,"col":1,"y":142,"x":70,"x_end":523,"height":15,"n_words":16,"text":"Education system. As artificial intelligence is transforming every aspect of our lives we need to educate","line_no":458}
+{"page":21,"col":1,"y":157,"x":70,"x_end":522,"height":15,"n_words":15,"text":"all people to this technology through a new education and training plan to understand, reinforce,","line_no":459}
+{"page":21,"col":1,"y":172,"x":70,"x_end":522,"height":15,"n_words":17,"text":"integrate and disseminate AI technology. AI should be an important topic at all education levels. At the","line_no":460}
+{"page":21,"col":1,"y":187,"x":70,"x_end":522,"height":15,"n_words":16,"text":"same time, it can constitute a powerful instrument for a fruitful transformation of the national education","line_no":461}
+{"page":21,"col":1,"y":202,"x":70,"x_end":472,"height":15,"n_words":11,"text":"system to develop personalized learning plans while ensuring fairness and trustworthiness.","line_no":462}
+{"page":21,"col":1,"y":232,"x":70,"x_end":523,"height":15,"n_words":15,"text":"Agri-food. Through AI, Italy’s thriving agri-food sector has the potential to increase further its competiti-","line_no":463}
+{"page":21,"col":1,"y":247,"x":70,"x_end":523,"height":15,"n_words":13,"text":"ve position by developing precision agriculture, thus avoiding overproduction and waste, increasing food","line_no":464}
+{"page":21,"col":1,"y":262,"x":70,"x_end":319,"height":15,"n_words":8,"text":"safety and reducing emissions from land and agriculture.","line_no":465}
+{"page":21,"col":1,"y":292,"x":70,"x_end":523,"height":15,"n_words":13,"text":"Culture and tourism. Advanced technologies will further increase Italy’s touristic attractiveness by crea-","line_no":466}
+{"page":21,"col":1,"y":307,"x":70,"x_end":522,"height":15,"n_words":14,"text":"ting new synergies between cultural and creative industries, producers, managers and users of Italy’s","line_no":467}
+{"page":21,"col":1,"y":322,"x":70,"x_end":522,"height":15,"n_words":12,"text":"vast cultural heritage. These technologies enable, for instance, continuous monitoring and preventive","line_no":468}
+{"page":21,"col":1,"y":337,"x":70,"x_end":523,"height":15,"n_words":13,"text":"restoration of cultural heritage, monitoring and alert system for landscape heritage, customisation of","line_no":469}
+{"page":21,"col":1,"y":352,"x":70,"x_end":522,"height":15,"n_words":16,"text":"services to better meet demand, virtual tours of tourist destinations to allow for better informed choices","line_no":470}
+{"page":21,"col":1,"y":367,"x":70,"x_end":522,"height":15,"n_words":13,"text":"of travel destination, simultaneous translators for the description of places and monuments visited,","line_no":471}
+{"page":21,"col":1,"y":382,"x":70,"x_end":216,"height":15,"n_words":4,"text":"geolocalised services for tourists.","line_no":472}
+{"page":21,"col":1,"y":412,"x":70,"x_end":522,"height":15,"n_words":16,"text":"Health and wellbeing. In the field of healthcare, AI applications boost product and process innovation by","line_no":473}
+{"page":21,"col":1,"y":427,"x":70,"x_end":522,"height":15,"n_words":15,"text":"exchanging and aggregating information that is currently scattered in a multitude of public and largely","line_no":474}
+{"page":21,"col":1,"y":442,"x":70,"x_end":522,"height":15,"n_words":16,"text":"underused databases. AI applications will help meet the new needs arising from an ageing Italian popu-","line_no":475}
+{"page":21,"col":1,"y":457,"x":70,"x_end":523,"height":15,"n_words":18,"text":"lation. Moreover, they will have a significant impact on the population at risk of severe diseases such as","line_no":476}
+{"page":21,"col":1,"y":472,"x":70,"x_end":506,"height":15,"n_words":12,"text":"degenerative, oncological, and viral diseases, and increase social inclusion of disadvantaged groups.","line_no":477}
+{"page":21,"col":1,"y":487,"x":70,"x_end":523,"height":15,"n_words":16,"text":"A few application examples are medical devices and services in screening and diagnostic areas such as","line_no":478}
+{"page":21,"col":1,"y":502,"x":70,"x_end":522,"height":15,"n_words":14,"text":"omics and medical imaging, new drugs and vaccines, tracking and treating people, supporting patient","line_no":479}
+{"page":21,"col":1,"y":517,"x":70,"x_end":394,"height":15,"n_words":10,"text":"care (diagnosis and prognosis), and predictive models of healthcare needs.","line_no":480}
+{"page":21,"col":1,"y":547,"x":70,"x_end":522,"height":15,"n_words":13,"text":"Environment, infrastructures and networks. AI solutions will have a significant impact on preserving","line_no":481}
+{"page":21,"col":1,"y":562,"x":70,"x_end":523,"height":15,"n_words":13,"text":"resources, reducing emissions, better managing traffic flows and related risks, strengthening the circu-","line_no":482}
+{"page":21,"col":1,"y":577,"x":70,"x_end":522,"height":15,"n_words":16,"text":"lar economy and better preventing natural disasters. More generally, AI will be a fundamental ally in","line_no":483}
+{"page":21,"col":1,"y":592,"x":70,"x_end":522,"height":15,"n_words":15,"text":"accelerating the ecological transition, a pillar of Italy’s recovery and resilience plan and European Union’s","line_no":484}
+{"page":21,"col":1,"y":607,"x":70,"x_end":523,"height":15,"n_words":18,"text":"recovery efforts. In addition, AI may have an enabling role also in the highly strategic development of 5G","line_no":485}
+{"page":21,"col":1,"y":622,"x":70,"x_end":523,"height":15,"n_words":15,"text":"networks as it can help improve network performance as well as reduce capital expenditures associated","line_no":486}
+{"page":21,"col":1,"y":633,"x":70,"x_end":522,"height":15,"n_words":14,"text":"with its infrastructure deployment/management 33 . A few application examples are monitoring and intel-","line_no":487}
+{"page":21,"col":1,"y":652,"x":70,"x_end":523,"height":15,"n_words":13,"text":"ligent management of networks and consumption, monitoring and predictive management of the waste","line_no":488}
+{"page":21,"col":1,"y":667,"x":70,"x_end":375,"height":15,"n_words":8,"text":"cycle, situational and predictive analysis of hydrogeological instability.","line_no":489}
+{"page":21,"col":1,"y":785,"x":43,"x_end":551,"height":10,"n_words":20,"text":"33 See for instance, report by Ericsson on AI applications to 5G networks https://w ww .ericsson.com/en/network-se rvices/ai -5g-netw orks 17","line_no":490}
+{"page":22,"col":1,"y":66,"x":70,"x_end":523,"height":15,"n_words":16,"text":"Banking, Finance, and Insurance. Modern AI technologies will allow banks and insurers to improve in at","line_no":491}
+{"page":22,"col":1,"y":81,"x":70,"x_end":523,"height":15,"n_words":17,"text":"least two ways. First, they will increase the quality of services offered to customers and reduce their","line_no":492}
+{"page":22,"col":1,"y":96,"x":50,"x_end":524,"height":15,"n_words":16,"text":"€ costs through a higher level of personalisation and security of transactions. Second, AI applications will","line_no":493}
+{"page":22,"col":1,"y":111,"x":70,"x_end":523,"height":15,"n_words":13,"text":"strengthen fraud prevention systems and simplify the fulfilment of intermediary obligations through the","line_no":494}
+{"page":22,"col":1,"y":126,"x":70,"x_end":488,"height":15,"n_words":12,"text":"adoption of mechanisms for detecting suspicious behaviour and analysing data and documents.","line_no":495}
+{"page":22,"col":1,"y":156,"x":70,"x_end":523,"height":15,"n_words":14,"text":"Public Administration. In the near future, AI will optimise bureaucratic processes, offering better servi-","line_no":496}
+{"page":22,"col":1,"y":169,"x":70,"x_end":524,"height":15,"n_words":15,"text":"ces to citizens and businesses and reducing costs for better services and performance. 34 Furthermore,","line_no":497}
+{"page":22,"col":1,"y":186,"x":70,"x_end":524,"height":15,"n_words":16,"text":"with its databases and innovative tools for purchasing, investment and regulation, the PA is called upon","line_no":498}
+{"page":22,"col":1,"y":201,"x":70,"x_end":524,"height":15,"n_words":21,"text":"to play an active role in the AI revolution in the private sector for the benefit of the community (e.g. open","line_no":499}
+{"page":22,"col":1,"y":216,"x":40,"x_end":524,"height":15,"n_words":17,"text":"PA data, geolocation tools, purchase of AI products and services, funds for AI, experimentation of AI solu-","line_no":500}
+{"page":22,"col":1,"y":232,"x":70,"x_end":523,"height":15,"n_words":15,"text":"tions). The PA could benefit from AI solutions concerning flow management, virtual assistants and chat-","line_no":501}
+{"page":22,"col":1,"y":247,"x":70,"x_end":524,"height":15,"n_words":14,"text":"bots, predictive analysis of business risks and support for the examination of incentive applications,","line_no":502}
+{"page":22,"col":1,"y":262,"x":70,"x_end":524,"height":15,"n_words":17,"text":"support in the fight against tax evasion and other forms of illegality, evaluation of past policies and","line_no":503}
+{"page":22,"col":1,"y":277,"x":70,"x_end":208,"height":15,"n_words":4,"text":"impact analysis of experiments.","line_no":504}
+{"page":22,"col":1,"y":307,"x":70,"x_end":524,"height":15,"n_words":16,"text":"Smart cities, areas and communities. The COVID -19 pandemic has shown that the digital ecosystem is","line_no":505}
+{"page":22,"col":1,"y":322,"x":70,"x_end":524,"height":15,"n_words":18,"text":"essential to support all citizens, whether they live in cities or rural areas. AI will enable Italian residents,","line_no":506}
+{"page":22,"col":1,"y":337,"x":70,"x_end":523,"height":15,"n_words":16,"text":"wherever they live, to gain access to communities and services, while reducing costs. Finally, AI technolo-","line_no":507}
+{"page":22,"col":1,"y":352,"x":70,"x_end":523,"height":15,"n_words":18,"text":"gies will enable Italy to reduce traffic and limit congestion thus also contributing to reining in the effects","line_no":508}
+{"page":22,"col":1,"y":367,"x":70,"x_end":524,"height":15,"n_words":18,"text":"of one of the most polluting activities in the country. A few examples are smart parking, traffic manage-","line_no":509}
+{"page":22,"col":1,"y":382,"x":70,"x_end":523,"height":15,"n_words":12,"text":"ment and signage control, self-driving vehicle management systems, lighting management and optimi-","line_no":510}
+{"page":22,"col":1,"y":397,"x":70,"x_end":527,"height":15,"n_words":16,"text":"sation of public transport, as well as monitoring of bridges and buildings, home automation for buildings.","line_no":511}
+{"page":22,"col":1,"y":427,"x":70,"x_end":524,"height":15,"n_words":17,"text":"National Security. The importance of AI for the National Security of a country has been growing steadily","line_no":512}
+{"page":22,"col":1,"y":442,"x":70,"x_end":523,"height":15,"n_words":19,"text":"in the last five years. Hence, Italy is fully committed to investing in AI applications that ensure the securi-","line_no":513}
+{"page":22,"col":1,"y":457,"x":70,"x_end":524,"height":15,"n_words":16,"text":"ty of its citizens. This includes individual and national cybersecurity, where AI has been contributing to","line_no":514}
+{"page":22,"col":1,"y":472,"x":70,"x_end":382,"height":15,"n_words":8,"text":"the development of new-generation detection and resolution software.","line_no":515}
+{"page":22,"col":1,"y":502,"x":70,"x_end":524,"height":15,"n_words":14,"text":"Information Technologies. The success of applications of AI in the sectors described above strongly","line_no":516}
+{"page":22,"col":1,"y":517,"x":70,"x_end":524,"height":15,"n_words":18,"text":"depends on a high level of innovations in IT crucial fields impacting AI, such as Sensing, Reasoning and","line_no":517}
+{"page":22,"col":1,"y":532,"x":70,"x_end":524,"height":15,"n_words":12,"text":"Search, Natural Language Processing, Computer Vision, Human-AI interaction, and Edge Computing. The","line_no":518}
+{"page":22,"col":1,"y":543,"x":70,"x_end":523,"height":15,"n_words":20,"text":"broad field of IT 35 has a crucial role in ensuring a high level of innovation for implementing competitive AI","line_no":519}
+{"page":22,"col":1,"y":562,"x":70,"x_end":524,"height":15,"n_words":18,"text":"in all different applications. For this reason, a special effort will be devoted to supporting the birth and","line_no":520}
+{"page":22,"col":1,"y":577,"x":70,"x_end":205,"height":15,"n_words":5,"text":"growth of Italian IT companies.","line_no":521}
+{"page":22,"col":1,"y":764,"x":44,"x_end":365,"height":10,"n_words":21,"text":"34 As stated in the White Paper on Artificial Intelligence at the service of citizens published by the AI Task Force","line_no":522}
+{"page":22,"col":1,"y":778,"x":44,"x_end":550,"height":10,"n_words":43,"text":"35 With extraction, a specific as well focus as on technologies technologies for and language methods and for text the understanding, acquisition, storage from Chatbots and transmission to Robot Process of information, Automation big data, services. images, video and their processing and knowledge","line_no":523}
+{"page":22,"col":1,"y":805,"x":539,"x_end":550,"height":15,"n_words":1,"text":"18","line_no":524}
+{"page":23,"col":1,"y":751,"x":33,"x_end":216,"height":32,"n_words":3,"text":"3.Strategic Areas of","line_no":525}
+{"page":23,"col":1,"y":773,"x":51,"x_end":281,"height":32,"n_words":3,"text":"Intervention and policies","line_no":526}
+{"page":23,"col":1,"y":805,"x":542,"x_end":553,"height":15,"n_words":1,"text":"19","line_no":527}
+{"page":24,"col":1,"y":39,"x":44,"x_end":549,"height":15,"n_words":19,"text":"The six objectives laid out in the previous section define the goals of this strategic programme. The eleven priority","line_no":528}
+{"page":24,"col":1,"y":54,"x":44,"x_end":549,"height":15,"n_words":19,"text":"sectors define where Italy intends to invest the most. This section, which lays out the areas of interventions, defines","line_no":529}
+{"page":24,"col":1,"y":69,"x":44,"x_end":382,"height":15,"n_words":13,"text":"how this strategy aims to achieve the stated objectives in the priority sectors.","line_no":530}
+{"page":24,"col":1,"y":99,"x":44,"x_end":252,"height":15,"n_words":8,"text":"There are three key areas of policy intervention:","line_no":531}
+{"page":24,"col":1,"y":135,"x":123,"x_end":470,"height":18,"n_words":3,"text":"1 2 3","line_no":532}
+{"page":24,"col":1,"y":162,"x":86,"x_end":499,"height":18,"n_words":5,"text":"Talent and Skills Research Applications","line_no":533}
+{"page":24,"col":1,"y":199,"x":50,"x_end":540,"height":15,"n_words":12,"text":"Development of human resour- Research initiatives focused on Innovation initiatives, aimed at","line_no":534}
+{"page":24,"col":1,"y":214,"x":50,"x_end":541,"height":15,"n_words":13,"text":"ces with AI skills. both fundamental and challen- accelerating AI adoption in priori-","line_no":535}
+{"page":24,"col":1,"y":229,"x":223,"x_end":541,"height":15,"n_words":7,"text":"ge-driven AI. ty sectors and at strengthening","line_no":536}
+{"page":24,"col":1,"y":244,"x":51,"x_end":541,"height":15,"n_words":12,"text":"a. AI Training and Skills b. Fundamental research the AI technology production","line_no":537}
+{"page":24,"col":1,"y":259,"x":51,"x_end":444,"height":15,"n_words":12,"text":"invest holistically in AI training and invest in fundamental AI methods, ecosystem.","line_no":538}
+{"page":24,"col":1,"y":279,"x":51,"x_end":541,"height":15,"n_words":14,"text":"skills development for citizens algorithms and research on d. AI for more competitive enter-","line_no":539}
+{"page":24,"col":1,"y":294,"x":51,"x_end":423,"height":15,"n_words":8,"text":"with a view to retaining/increasing human-centred AI. prises.","line_no":540}
+{"page":24,"col":1,"y":310,"x":51,"x_end":540,"height":15,"n_words":14,"text":"technological readiness and c. Challenge-driven AI research e. AI for a more modern public","line_no":541}
+{"page":24,"col":1,"y":325,"x":51,"x_end":462,"height":15,"n_words":13,"text":"preparing the workforce for the invest in key areas relevant for the administration.","line_no":542}
+{"page":24,"col":1,"y":340,"x":51,"x_end":292,"height":15,"n_words":4,"text":"new opportunities. priority sectors.","line_no":543}
+{"page":24,"col":1,"y":420,"x":45,"x_end":550,"height":15,"n_words":18,"text":"In the following sections, this strategy will develop on these areas of intervention and describe the specific policies","line_no":544}
+{"page":24,"col":1,"y":435,"x":45,"x_end":162,"height":15,"n_words":3,"text":"the Government envisions.","line_no":545}
+{"page":24,"col":1,"y":478,"x":258,"x_end":337,"height":15,"n_words":2,"text":"Guiding principles","line_no":546}
+{"page":24,"col":1,"y":505,"x":58,"x_end":534,"height":14,"n_words":17,"text":"Italy’s AI is a Italy will be a global Italy’s AI will be Italian companies Italy’s public","line_no":547}
+{"page":24,"col":1,"y":519,"x":57,"x_end":549,"height":14,"n_words":10,"text":"European AI research and human-centred, will become leaders administrations will","line_no":548}
+{"page":24,"col":1,"y":532,"x":150,"x_end":546,"height":14,"n_words":14,"text":"innovation hub of AI trustworthy and of AI based research, govern with AI and","line_no":549}
+{"page":24,"col":1,"y":546,"x":274,"x_end":537,"height":14,"n_words":6,"text":"sustainable development and will govern AI","line_no":550}
+{"page":24,"col":1,"y":560,"x":382,"x_end":423,"height":14,"n_words":1,"text":"innovation","line_no":551}
+{"page":24,"col":1,"y":608,"x":274,"x_end":319,"height":15,"n_words":1,"text":"Objectives","line_no":552}
+{"page":24,"col":1,"y":635,"x":47,"x_end":549,"height":14,"n_words":14,"text":"Advance frontier Reduce AI Develop and adopt Increase AI-based Develop AI-driven Create, retain and","line_no":553}
+{"page":24,"col":1,"y":649,"x":58,"x_end":550,"height":14,"n_words":13,"text":"research AI research’s human-centred innovation and the policies and attract AI talent in","line_no":554}
+{"page":24,"col":1,"y":663,"x":138,"x_end":522,"height":14,"n_words":10,"text":"fragmentation and trustworthy development of AI services in the Italy","line_no":555}
+{"page":24,"col":1,"y":676,"x":250,"x_end":452,"height":14,"n_words":4,"text":"AI technology public sector","line_no":556}
+{"page":24,"col":1,"y":734,"x":202,"x_end":391,"height":15,"n_words":6,"text":"Strategic Areas of Intervention and policies","line_no":557}
+{"page":24,"col":1,"y":761,"x":168,"x_end":418,"height":14,"n_words":5,"text":"Talent and Skills Research Applications","line_no":558}
+{"page":24,"col":1,"y":805,"x":539,"x_end":550,"height":15,"n_words":1,"text":"20","line_no":559}
+{"page":25,"col":1,"y":37,"x":44,"x_end":175,"height":22,"n_words":4,"text":"3.1 Talent and skills","line_no":560}
+{"page":25,"col":1,"y":72,"x":44,"x_end":549,"height":15,"n_words":19,"text":"AI has a transformative impact on all aspects of our society, and the COVID-19 pandemic has accelerated this trend.","line_no":561}
+{"page":25,"col":1,"y":87,"x":44,"x_end":550,"height":15,"n_words":21,"text":"The 2020 World Economic Forum estimates that by 2025 85 million jobs may be displaced by a shift in the division","line_no":562}
+{"page":25,"col":1,"y":102,"x":44,"x_end":550,"height":15,"n_words":18,"text":"of labour between humans and machines, while 97 million new roles may emerge. This transition will have signifi-","line_no":563}
+{"page":25,"col":1,"y":117,"x":44,"x_end":304,"height":15,"n_words":8,"text":"cant distributional effects both across and within countries.","line_no":564}
+{"page":25,"col":1,"y":147,"x":44,"x_end":550,"height":15,"n_words":19,"text":"To mitigate the effects of such a transition (e.g., unemployment in certain segments of the population) and at the","line_no":565}
+{"page":25,"col":1,"y":162,"x":44,"x_end":550,"height":15,"n_words":19,"text":"same time ensure that Italy remains on the edge of the technological frontier, the country needs to invest holistically","line_no":566}
+{"page":25,"col":1,"y":177,"x":44,"x_end":550,"height":15,"n_words":21,"text":"in AI training and skills development for citizens. On the one hand, therefore, the country needs to invest in being at","line_no":567}
+{"page":25,"col":1,"y":192,"x":44,"x_end":550,"height":15,"n_words":16,"text":"the forefront of AI research. This means expanding and improving the PhD programmes and attracting/retaining top","line_no":568}
+{"page":25,"col":1,"y":207,"x":44,"x_end":550,"height":15,"n_words":17,"text":"researchers. On the other, Italy must ensure that the whole economy takes advantage of the productivity opportuni-","line_no":569}
+{"page":25,"col":1,"y":222,"x":44,"x_end":550,"height":15,"n_words":19,"text":"ties inherent in the diffusion of AI. Thus, it needs to strengthen the STEM component of the broader educational","line_no":570}
+{"page":25,"col":1,"y":237,"x":44,"x_end":518,"height":15,"n_words":19,"text":"system, in order to support the development of a workforce that can interact with AI and exploit its benefits.","line_no":571}
+{"page":25,"col":1,"y":806,"x":539,"x_end":550,"height":15,"n_words":1,"text":"21","line_no":572}
+{"page":26,"col":1,"y":38,"x":44,"x_end":278,"height":18,"n_words":6,"text":"A.1 Strengthening the National PhD Program","line_no":573}
+{"page":26,"col":1,"y":55,"x":44,"x_end":547,"height":15,"n_words":17,"text":"This measure aims at consolidating and expanding Italian PhD programmes overall, with the ambition of assigning an","line_no":574}
+{"page":26,"col":1,"y":70,"x":44,"x_end":142,"height":15,"n_words":4,"text":"appropriate share to AI.","line_no":575}
+{"page":26,"col":1,"y":93,"x":65,"x_end":109,"height":16,"n_words":1,"text":"Objective","line_no":576}
+{"page":26,"col":1,"y":108,"x":65,"x_end":522,"height":15,"n_words":18,"text":"To consolidate and expand PhDs to train a larger share of local students to AI and attract high-quality","line_no":577}
+{"page":26,"col":1,"y":123,"x":65,"x_end":162,"height":15,"n_words":3,"text":"students from abroad.","line_no":578}
+{"page":26,"col":1,"y":145,"x":65,"x_end":112,"height":16,"n_words":1,"text":"Initiatives","line_no":579}
+{"page":26,"col":1,"y":161,"x":76,"x_end":522,"height":15,"n_words":19,"text":"Increasing the number of PhDs. The target is set largely to make up for the loss in PhD fellowships","line_no":580}
+{"page":26,"col":1,"y":176,"x":76,"x_end":521,"height":15,"n_words":17,"text":"suffered in recent years, as an intermediate step towards a further extension in numbers in the long","line_no":581}
+{"page":26,"col":1,"y":191,"x":76,"x_end":99,"height":15,"n_words":1,"text":"term.","line_no":582}
+{"page":26,"col":1,"y":211,"x":76,"x_end":522,"height":15,"n_words":14,"text":"Establishing a dedicated PhD programme with the contribution and involvement of companies. It will","line_no":583}
+{"page":26,"col":1,"y":226,"x":76,"x_end":521,"height":15,"n_words":14,"text":"also encourage the creation of research spin-offs dedicated to industry activities and the tertiary","line_no":584}
+{"page":26,"col":1,"y":241,"x":76,"x_end":105,"height":15,"n_words":1,"text":"sector.","line_no":585}
+{"page":26,"col":1,"y":266,"x":65,"x_end":213,"height":16,"n_words":4,"text":"Possible source of investments","line_no":586}
+{"page":26,"col":1,"y":278,"x":76,"x_end":521,"height":15,"n_words":15,"text":"NRRP 36 M4C1 Investment 4.1: Extension in number and career opportunities of PhDs. 430M€ granted","line_no":587}
+{"page":26,"col":1,"y":297,"x":76,"x_end":275,"height":15,"n_words":6,"text":"on a competitive basis (bottom-up approach).","line_no":588}
+{"page":26,"col":1,"y":317,"x":76,"x_end":521,"height":15,"n_words":13,"text":"NRRP M4C2 Investment 3.3: Introduction of innovative doctorates that respond to the enterprises'","line_no":589}
+{"page":26,"col":1,"y":332,"x":76,"x_end":521,"height":15,"n_words":16,"text":"needs for innovation and promote the hiring of researchers by companies. 600M€ granted on a com-","line_no":590}
+{"page":26,"col":1,"y":347,"x":76,"x_end":235,"height":15,"n_words":4,"text":"petitive basis (bottom-up approach).","line_no":591}
+{"page":26,"col":1,"y":402,"x":44,"x_end":228,"height":18,"n_words":5,"text":"A.2 Attracting and retaining talents","line_no":592}
+{"page":26,"col":1,"y":418,"x":44,"x_end":547,"height":15,"n_words":18,"text":"The precarious careers and the slow career advances push Italian talents towards more attractive countries and, at the","line_no":593}
+{"page":26,"col":1,"y":433,"x":44,"x_end":533,"height":15,"n_words":18,"text":"same time, make Italy unattractive to foreigners. This is generating a severely negative talent balance for the country.","line_no":594}
+{"page":26,"col":1,"y":456,"x":65,"x_end":109,"height":16,"n_words":1,"text":"Objective","line_no":595}
+{"page":26,"col":1,"y":471,"x":65,"x_end":458,"height":15,"n_words":15,"text":"To retain and attract AI talents in Italy and maintain Italian competitiveness in AI research.","line_no":596}
+{"page":26,"col":1,"y":508,"x":65,"x_end":112,"height":16,"n_words":1,"text":"Initiatives","line_no":597}
+{"page":26,"col":1,"y":524,"x":76,"x_end":521,"height":15,"n_words":12,"text":"Financing research activities managed independently by young researchers, who will immediately gain","line_no":598}
+{"page":26,"col":1,"y":539,"x":76,"x_end":521,"height":15,"n_words":15,"text":"a first experience of research responsibility. The programme - strongly inspired by the Excellent Scien-","line_no":599}
+{"page":26,"col":1,"y":554,"x":76,"x_end":521,"height":15,"n_words":15,"text":"ce Pillar of the Horizon Europe programme-will aim at attracting young researchers who are benefi-","line_no":600}
+{"page":26,"col":1,"y":569,"x":76,"x_end":521,"height":15,"n_words":15,"text":"ciary of high-profile international grants such as the ERC starting grants and the Postdoctoral Fellow-","line_no":601}
+{"page":26,"col":1,"y":584,"x":76,"x_end":135,"height":15,"n_words":2,"text":"ships (MSCA).","line_no":602}
+{"page":26,"col":1,"y":604,"x":76,"x_end":522,"height":15,"n_words":15,"text":"Recruiting young AI researchers under the “Rita Levi Montalcini” programme created by the Ministry of","line_no":603}
+{"page":26,"col":1,"y":619,"x":76,"x_end":184,"height":15,"n_words":3,"text":"University and Research.","line_no":604}
+{"page":26,"col":1,"y":642,"x":65,"x_end":213,"height":16,"n_words":4,"text":"Possible source of investments","line_no":605}
+{"page":26,"col":1,"y":658,"x":75,"x_end":521,"height":15,"n_words":14,"text":"NRRP M4C2 Investment 1.2: Funding projects presented by young researchers. 600M€ granted on a","line_no":606}
+{"page":26,"col":1,"y":673,"x":75,"x_end":280,"height":15,"n_words":6,"text":"competitive basis (not specifically targeting AI).","line_no":607}
+{"page":26,"col":1,"y":693,"x":75,"x_end":521,"height":15,"n_words":20,"text":"Fondo per la scienza (L.23 luglio 2021, n. 106) 50M€ in 2021 and 150M€ from 2022 granted on a com-","line_no":608}
+{"page":26,"col":1,"y":708,"x":75,"x_end":234,"height":15,"n_words":4,"text":"petitive basis (bottom-up approach).","line_no":609}
+{"page":26,"col":1,"y":728,"x":75,"x_end":499,"height":15,"n_words":12,"text":"Rita Levi Montalcini programme 5M€/year granted on a competitive basis (bottom-up approach).","line_no":610}
+{"page":26,"col":1,"y":784,"x":43,"x_end":285,"height":10,"n_words":7,"text":"36 National https://italiadomani.gov.it/it/home.html Recovery and Resilience Plan","line_no":611}
+{"page":26,"col":1,"y":805,"x":539,"x_end":550,"height":15,"n_words":1,"text":"22","line_no":612}
+{"page":27,"col":1,"y":38,"x":44,"x_end":330,"height":18,"n_words":8,"text":"A.3 Strengthening AI skills in the Public Administration","line_no":613}
+{"page":27,"col":1,"y":54,"x":44,"x_end":547,"height":15,"n_words":22,"text":"A major weakness 37 of the Public Administration in Italy is the limited share of workers with a STEM degree, particularly in","line_no":614}
+{"page":27,"col":1,"y":70,"x":44,"x_end":482,"height":15,"n_words":18,"text":"AI and in the digital technologies required to properly handle the huge and increasing amount of PA data.","line_no":615}
+{"page":27,"col":1,"y":93,"x":65,"x_end":109,"height":16,"n_words":1,"text":"Objective","line_no":616}
+{"page":27,"col":1,"y":108,"x":65,"x_end":521,"height":15,"n_words":16,"text":"To increase the effectiveness of the Italian Public Administration and increase the share of PA workers","line_no":617}
+{"page":27,"col":1,"y":123,"x":65,"x_end":348,"height":15,"n_words":9,"text":"knowledgeable of the opportunities and risks associated with AI.","line_no":618}
+{"page":27,"col":1,"y":145,"x":64,"x_end":106,"height":16,"n_words":1,"text":"Initiative","line_no":619}
+{"page":27,"col":1,"y":161,"x":63,"x_end":490,"height":15,"n_words":15,"text":"Activating three cycles of new PhD programmes specifically designed for the needs of the general","line_no":620}
+{"page":27,"col":1,"y":176,"x":63,"x_end":518,"height":15,"n_words":15,"text":"government in cooperation with the Ministry of Public Administration and by interacting with the Scuola","line_no":621}
+{"page":27,"col":1,"y":191,"x":63,"x_end":518,"height":15,"n_words":10,"text":"Nazionale dell’Amministrazione (National School for Public Administration), an educational institution","line_no":622}
+{"page":27,"col":1,"y":206,"x":63,"x_end":201,"height":15,"n_words":3,"text":"training administrative officials.","line_no":623}
+{"page":27,"col":1,"y":229,"x":64,"x_end":207,"height":16,"n_words":4,"text":"Possible source of investment","line_no":624}
+{"page":27,"col":1,"y":245,"x":65,"x_end":517,"height":15,"n_words":15,"text":"NRRP M4C1 Investment 4.1: Extension in number and career opportunities of PhDs. 430M€ granted on","line_no":625}
+{"page":27,"col":1,"y":260,"x":65,"x_end":250,"height":15,"n_words":5,"text":"a competitive basis (bottom-up approach).","line_no":626}
+{"page":27,"col":1,"y":306,"x":44,"x_end":259,"height":18,"n_words":6,"text":"A.4 Promoting STEM courses and careers","line_no":627}
+{"page":27,"col":1,"y":323,"x":44,"x_end":547,"height":15,"n_words":20,"text":"STEM subjects constitute the basis to develop AI skills and careers. Therefore, it is important to stimulate the interest of","line_no":628}
+{"page":27,"col":1,"y":338,"x":44,"x_end":412,"height":15,"n_words":12,"text":"young generations towards STEM courses and careers, with special attention to women.","line_no":629}
+{"page":27,"col":1,"y":360,"x":65,"x_end":109,"height":16,"n_words":1,"text":"Objective","line_no":630}
+{"page":27,"col":1,"y":376,"x":65,"x_end":479,"height":15,"n_words":15,"text":"To increase the share of students studying STEM subjects, the foundations to develop AI skills.","line_no":631}
+{"page":27,"col":1,"y":412,"x":64,"x_end":106,"height":16,"n_words":1,"text":"Initiative","line_no":632}
+{"page":27,"col":1,"y":428,"x":64,"x_end":517,"height":15,"n_words":16,"text":"The measure aims to promote the integration within the curricula of all school cycles, of activities,","line_no":633}
+{"page":27,"col":1,"y":443,"x":64,"x_end":517,"height":15,"n_words":13,"text":"methodologies and contents aimed at developing STEM, digital and innovation skills, with particular","line_no":634}
+{"page":27,"col":1,"y":458,"x":64,"x_end":206,"height":15,"n_words":4,"text":"attention to equal opportunities.","line_no":635}
+{"page":27,"col":1,"y":481,"x":63,"x_end":211,"height":16,"n_words":4,"text":"Possible source of investments","line_no":636}
+{"page":27,"col":1,"y":497,"x":76,"x_end":409,"height":15,"n_words":10,"text":"NRRP M4C1 Investment 3.1: New competences and new languages (€1.1B).","line_no":637}
+{"page":27,"col":1,"y":517,"x":76,"x_end":515,"height":15,"n_words":13,"text":"NRRP M4C1 Investment 3.2: School 4.0 - Innovative schools, new classrooms and laboratories","line_no":638}
+{"page":27,"col":1,"y":532,"x":76,"x_end":110,"height":15,"n_words":1,"text":"(€2.1B).","line_no":639}
+{"page":27,"col":1,"y":577,"x":44,"x_end":251,"height":18,"n_words":7,"text":"A5. AI in ITS (“Istituti Tecnici Superiori”)","line_no":640}
+{"page":27,"col":1,"y":592,"x":44,"x_end":547,"height":15,"n_words":20,"text":"The ITS training system 38 needs to respond to the demand of the labour market for specialized technicians trained for","line_no":641}
+{"page":27,"col":1,"y":609,"x":44,"x_end":290,"height":15,"n_words":8,"text":"technological innovation in leading sectors of the economy.","line_no":642}
+{"page":27,"col":1,"y":631,"x":65,"x_end":109,"height":16,"n_words":1,"text":"Objective","line_no":643}
+{"page":27,"col":1,"y":647,"x":65,"x_end":521,"height":15,"n_words":15,"text":"To develop professionals who can adjust and customize existing AI technologies to solve problems in","line_no":644}
+{"page":27,"col":1,"y":662,"x":65,"x_end":183,"height":15,"n_words":3,"text":"various industrial contexts.","line_no":645}
+{"page":27,"col":1,"y":684,"x":65,"x_end":107,"height":16,"n_words":1,"text":"Initiative","line_no":646}
+{"page":27,"col":1,"y":699,"x":66,"x_end":525,"height":15,"n_words":16,"text":"Expansion of programming courses and inclusion of applied AI courses and internships in all ITS curricula.","line_no":647}
+{"page":27,"col":1,"y":722,"x":65,"x_end":208,"height":16,"n_words":4,"text":"Possible source of investment","line_no":648}
+{"page":27,"col":1,"y":738,"x":65,"x_end":422,"height":15,"n_words":10,"text":"NRRP M4C1 Investment 1.5: Development of tertiary technical education (€1.5B).","line_no":649}
+{"page":27,"col":1,"y":767,"x":43,"x_end":551,"height":10,"n_words":96,"text":"38 37 According France, ITSs importance sectors, are Germany with schools to in the particular the of Worldwide and Italian excellence Spain. reference training Governance with panorama to a the high innovation Indicators technological connecting and of the technology education, specialisation World Bank, training transfer that the and needs effectiveness allow employment students of small of and to policies the obtain medium-sized Italian with a higher Public industrial enterprises. technical Administration policies: diploma. the (PA) aim They ranks is to represent well support below an interventions opportunity the PA effectiveness in of productive absolute 23 in","line_no":650}
+{"page":28,"col":1,"y":37,"x":44,"x_end":133,"height":22,"n_words":2,"text":"3.2 Research","line_no":651}
+{"page":28,"col":1,"y":72,"x":44,"x_end":554,"height":15,"n_words":19,"text":"As shown in chapter 1, the Italian research ecosystem shows signs of strength, yet its fragmentation, lack of resour-","line_no":652}
+{"page":28,"col":1,"y":87,"x":44,"x_end":553,"height":15,"n_words":16,"text":"ces and low patenting rhythm impede its effectiveness. To address these challenges, this section illustrates policies","line_no":653}
+{"page":28,"col":1,"y":102,"x":44,"x_end":553,"height":15,"n_words":16,"text":"that aim to bridge the gap between foundational and applied research by fostering collaborations between academia,","line_no":654}
+{"page":28,"col":1,"y":117,"x":44,"x_end":553,"height":15,"n_words":18,"text":"industry, public bodies and society. The future of AI necessarily implies a strong synergy among public and private","line_no":655}
+{"page":28,"col":1,"y":132,"x":44,"x_end":557,"height":15,"n_words":15,"text":"research centres, industrial research and innovation centres, start-ups and SMEs, and target users’ domain expertise.","line_no":656}
+{"page":28,"col":1,"y":155,"x":44,"x_end":309,"height":15,"n_words":8,"text":"Research programme initiatives are divided into two classes:","line_no":657}
+{"page":28,"col":1,"y":175,"x":55,"x_end":407,"height":15,"n_words":11,"text":"B. Building the Italian AI research ecosystem: fundamental and applied research.","line_no":658}
+{"page":28,"col":1,"y":190,"x":55,"x_end":153,"height":15,"n_words":3,"text":"C. Horizontal aspects.","line_no":659}
+{"page":28,"col":1,"y":218,"x":44,"x_end":457,"height":18,"n_words":11,"text":"B. Building the Italian AI research ecosystem: fundamental and applied research","line_no":660}
+{"page":28,"col":1,"y":235,"x":44,"x_end":553,"height":15,"n_words":17,"text":"These initiatives have been designed to connect existing excellence and territorial activities in a single national coordi-","line_no":661}
+{"page":28,"col":1,"y":250,"x":44,"x_end":549,"height":15,"n_words":15,"text":"nation plan. They are conceived to achieve both low-TRL (Technology Readiness Level) and close-to-market results.","line_no":662}
+{"page":28,"col":1,"y":284,"x":44,"x_end":299,"height":18,"n_words":8,"text":"B.1 Building on the Italian AI research ecosystem","line_no":663}
+{"page":28,"col":1,"y":301,"x":44,"x_end":547,"height":15,"n_words":17,"text":"A structured ecosystem is necessary to define a large critical mass, strengthen synergies among smaller and larger","line_no":664}
+{"page":28,"col":1,"y":316,"x":44,"x_end":354,"height":15,"n_words":9,"text":"centres and emphasize “vertical” excellence in some foundational aspects.","line_no":665}
+{"page":28,"col":1,"y":338,"x":65,"x_end":109,"height":16,"n_words":1,"text":"Objective","line_no":666}
+{"page":28,"col":1,"y":354,"x":65,"x_end":522,"height":15,"n_words":15,"text":"To increase Italian competitiveness for grand AI challenges, in line with similar European and international","line_no":667}
+{"page":28,"col":1,"y":369,"x":65,"x_end":469,"height":15,"n_words":15,"text":"initiatives by creating a structural connection of existing and new AI research centres in Italy.","line_no":668}
+{"page":28,"col":1,"y":391,"x":65,"x_end":107,"height":16,"n_words":1,"text":"Initiative","line_no":669}
+{"page":28,"col":1,"y":406,"x":64,"x_end":489,"height":15,"n_words":13,"text":"Creating a hub & spoke architecture with territorial expertise, especially in fundamental research.","line_no":670}
+{"page":28,"col":1,"y":429,"x":65,"x_end":208,"height":17,"n_words":4,"text":"Possible source of investment","line_no":671}
+{"page":28,"col":1,"y":445,"x":65,"x_end":521,"height":16,"n_words":12,"text":"NRRP M4C2 Investment 1.3: Partnerships extended to universities, research centres, companies and","line_no":672}
+{"page":28,"col":1,"y":460,"x":65,"x_end":522,"height":16,"n_words":16,"text":"funding of basic research projects. 1.610M€ for at least 10 partnerships selected on a competitive basis.","line_no":673}
+{"page":28,"col":1,"y":476,"x":65,"x_end":521,"height":16,"n_words":17,"text":"One out of 15 partnerships targets AI research (top-down approach) while AI aspects are crucial in the","line_no":674}
+{"page":28,"col":1,"y":491,"x":65,"x_end":183,"height":16,"n_words":3,"text":"remaining 14 partnerships.","line_no":675}
+{"page":28,"col":1,"y":529,"x":44,"x_end":385,"height":18,"n_words":10,"text":"B.2 Launching the Italian AI Research Data and Software Platform","line_no":676}
+{"page":28,"col":1,"y":546,"x":46,"x_end":547,"height":15,"n_words":18,"text":"A unique platform shared by all Italian ecosystems is necessary to keep intellectual property of Italian scientific results","line_no":677}
+{"page":28,"col":1,"y":561,"x":44,"x_end":353,"height":15,"n_words":11,"text":"and provide a fast time-to-market from Italian research to Italian industry.","line_no":678}
+{"page":28,"col":1,"y":583,"x":65,"x_end":109,"height":16,"n_words":1,"text":"Objective","line_no":679}
+{"page":28,"col":1,"y":599,"x":65,"x_end":521,"height":15,"n_words":17,"text":"To generate a critical mass of open datasets and software designed at the research level, made accessible","line_no":680}
+{"page":28,"col":1,"y":612,"x":65,"x_end":522,"height":15,"n_words":18,"text":"according to the FAIR principle, 39 that could be reused, engineered and moved from prototype to market by","line_no":681}
+{"page":28,"col":1,"y":629,"x":65,"x_end":177,"height":15,"n_words":3,"text":"start-ups and companies.","line_no":682}
+{"page":28,"col":1,"y":653,"x":65,"x_end":107,"height":16,"n_words":1,"text":"Initiative","line_no":683}
+{"page":28,"col":1,"y":669,"x":65,"x_end":517,"height":15,"n_words":14,"text":"Creating a structural connection of existing and new platforms, data and computing infrastructure devo-","line_no":684}
+{"page":28,"col":1,"y":684,"x":65,"x_end":517,"height":15,"n_words":16,"text":"ted to AI, open-source libraries, specialised for the target topics of fundamental research in both specific","line_no":685}
+{"page":28,"col":1,"y":699,"x":65,"x_end":281,"height":15,"n_words":5,"text":"technologies and trustworthy, regulatory models.","line_no":686}
+{"page":28,"col":1,"y":723,"x":65,"x_end":208,"height":16,"n_words":4,"text":"Possible source of investment","line_no":687}
+{"page":28,"col":1,"y":739,"x":66,"x_end":518,"height":15,"n_words":15,"text":"NRRP M4C2 Investment 3.1: Fund for construction of an integrated system of research and innovation","line_no":688}
+{"page":28,"col":1,"y":754,"x":66,"x_end":414,"height":15,"n_words":9,"text":"infrastructures. 1.580M€ granted on a competitive basis (bottom-up approach).","line_no":689}
+{"page":28,"col":1,"y":785,"x":43,"x_end":550,"height":5,"n_words":11,"text":"39 See http s:// www .go-fa ir.org/ fair-p rincip les/ 24","line_no":690}
+{"page":29,"col":1,"y":38,"x":43,"x_end":241,"height":18,"n_words":6,"text":"B.3 Creating Italian AI Research Chairs","line_no":691}
+{"page":29,"col":1,"y":65,"x":64,"x_end":108,"height":16,"n_words":1,"text":"Objective","line_no":692}
+{"page":29,"col":1,"y":81,"x":64,"x_end":522,"height":15,"n_words":17,"text":"To reinforce existing excellence and to prevent a brain drain of Italian talents towards research centres of","line_no":693}
+{"page":29,"col":1,"y":96,"x":64,"x_end":133,"height":15,"n_words":2,"text":"other countries.","line_no":694}
+{"page":29,"col":1,"y":117,"x":64,"x_end":106,"height":16,"n_words":1,"text":"Initiative","line_no":695}
+{"page":29,"col":1,"y":133,"x":64,"x_end":521,"height":15,"n_words":14,"text":"Allocating specific funds for a single Principal Investigators (PIs), already enrolled in universities and","line_no":696}
+{"page":29,"col":1,"y":148,"x":64,"x_end":521,"height":15,"n_words":14,"text":"national research centres to promote collaboration with industries and public bodies, according to the","line_no":697}
+{"page":29,"col":1,"y":163,"x":64,"x_end":520,"height":15,"n_words":15,"text":"interests of local ecosystems. According to objective expertise, these calls could be devoted to specific","line_no":698}
+{"page":29,"col":1,"y":176,"x":64,"x_end":521,"height":15,"n_words":20,"text":"free research in foundational or applicative topics 40 proposed by a PI. 20% of the total budget may be devo-","line_no":699}
+{"page":29,"col":1,"y":193,"x":64,"x_end":241,"height":15,"n_words":7,"text":"ted to bridge gender and territorial gaps.","line_no":700}
+{"page":29,"col":1,"y":216,"x":64,"x_end":212,"height":16,"n_words":4,"text":"Possible source of investments","line_no":701}
+{"page":29,"col":1,"y":232,"x":64,"x_end":521,"height":15,"n_words":20,"text":"Fondo per la scienza (L.23 luglio 2021, n. 106) 50M€ in 2021 and 150M€ from 2022 granted on a compe-","line_no":702}
+{"page":29,"col":1,"y":247,"x":64,"x_end":212,"height":15,"n_words":4,"text":"titive basis (bottom-up approach).","line_no":703}
+{"page":29,"col":1,"y":287,"x":43,"x_end":295,"height":18,"n_words":5,"text":"B.4 Creating AI-PRIN Curiosity-Driven Initiatives","line_no":704}
+{"page":29,"col":1,"y":314,"x":64,"x_end":108,"height":16,"n_words":1,"text":"Objective","line_no":705}
+{"page":29,"col":1,"y":330,"x":64,"x_end":434,"height":15,"n_words":11,"text":"To improve research and scientific results and collaboration among research centres.","line_no":706}
+{"page":29,"col":1,"y":366,"x":64,"x_end":106,"height":16,"n_words":1,"text":"Initiative","line_no":707}
+{"page":29,"col":1,"y":382,"x":65,"x_end":521,"height":15,"n_words":13,"text":"Calls devoted to fundamental curiosity-driven AI research (in machine learning, NLP, computer Vision,","line_no":708}
+{"page":29,"col":1,"y":397,"x":65,"x_end":521,"height":15,"n_words":13,"text":"sensing, perception and action, symbolic reasoning, edge-AI, HPC-based AI) and trustworthy AI for","line_no":709}
+{"page":29,"col":1,"y":412,"x":65,"x_end":491,"height":15,"n_words":10,"text":"progressing in software development, human-machine interaction, AI regulation and explanation.","line_no":710}
+{"page":29,"col":1,"y":435,"x":64,"x_end":213,"height":16,"n_words":4,"text":"Possible source of investments","line_no":711}
+{"page":29,"col":1,"y":450,"x":64,"x_end":522,"height":15,"n_words":15,"text":"NRRP M4C2 Investment 1.1: Fund for the National Research Programme (PNR) and Research Projects of","line_no":712}
+{"page":29,"col":1,"y":465,"x":64,"x_end":500,"height":15,"n_words":12,"text":"Significant National Interest (PRIN). 1.800M€ granted on a competitive basis (bottom-up approach).","line_no":713}
+{"page":29,"col":1,"y":507,"x":43,"x_end":335,"height":18,"n_words":6,"text":"B.5 Promoting multi-disciplinary AI National Champions","line_no":714}
+{"page":29,"col":1,"y":534,"x":64,"x_end":108,"height":16,"n_words":1,"text":"Objective","line_no":715}
+{"page":29,"col":1,"y":549,"x":64,"x_end":434,"height":15,"n_words":15,"text":"To have a high impact in the world of research and increase research result adoption.","line_no":716}
+{"page":29,"col":1,"y":586,"x":64,"x_end":106,"height":16,"n_words":1,"text":"Initiative","line_no":717}
+{"page":29,"col":1,"y":602,"x":64,"x_end":522,"height":15,"n_words":14,"text":"Challenges on specific themes with measurable and competitive result evaluation. They could be related","line_no":718}
+{"page":29,"col":1,"y":614,"x":64,"x_end":521,"height":15,"n_words":19,"text":"to critical aspects of AI and linked to the defined targets of Applied Research. 41 The challenges could be","line_no":719}
+{"page":29,"col":1,"y":632,"x":64,"x_end":521,"height":15,"n_words":14,"text":"coordinated with existing infrastructures such as national HPC centres, Gaia-X nodes, public and private","line_no":720}
+{"page":29,"col":1,"y":647,"x":64,"x_end":202,"height":15,"n_words":3,"text":"research centre infrastructures.","line_no":721}
+{"page":29,"col":1,"y":670,"x":64,"x_end":213,"height":16,"n_words":4,"text":"Possible source of investments","line_no":722}
+{"page":29,"col":1,"y":686,"x":65,"x_end":521,"height":15,"n_words":13,"text":"NRRP M4C2 Investment 1.4: Strengthening research structures and supporting the creation of “national","line_no":723}
+{"page":29,"col":1,"y":701,"x":65,"x_end":521,"height":15,"n_words":16,"text":"R&D leaders” on some key enabling technologies. 1,600M€ for 5 National Centres selected on a competi-","line_no":724}
+{"page":29,"col":1,"y":716,"x":65,"x_end":521,"height":15,"n_words":18,"text":"tive basis. One out of 5 centres targets HPC (top-down approach) while AI aspects are crucial in the","line_no":725}
+{"page":29,"col":1,"y":731,"x":65,"x_end":155,"height":15,"n_words":3,"text":"remaining 4 centres.","line_no":726}
+{"page":29,"col":1,"y":754,"x":44,"x_end":550,"height":10,"n_words":113,"text":"40 41 Some interchange It private working could projects companies include con mobility COVID could Public with data) nodes be Sectors NRRP highly and near for and incentives, risky airports cultural society and economy and foundational, for challenges Space finding and data automated (e.g. renewing e.g. analysis, for sustainable technologies solutions tourist for Environment offers energy for in support minimizing with saving and AI to technologies ecological machine Justice pollution. as learning transitions defined and eventually or in applicative: NRRP), (e.g. working for initiatives new e.g. on initiatives predicting satellite for Transitions for and congestion climate aerospace 4.0, change. co-funded and images), traffic by for jams MUR health in and some (e.g. by","line_no":727}
+{"page":29,"col":1,"y":805,"x":539,"x_end":550,"height":15,"n_words":1,"text":"25","line_no":728}
+{"page":30,"col":1,"y":38,"x":43,"x_end":333,"height":18,"n_words":7,"text":"B.6 Launching Italian AI 60-40 research-innovation calls","line_no":729}
+{"page":30,"col":1,"y":65,"x":65,"x_end":109,"height":16,"n_words":1,"text":"Objective","line_no":730}
+{"page":30,"col":1,"y":81,"x":65,"x_end":521,"height":15,"n_words":15,"text":"To impact and promote public-private partnership and contribute to giving a local characterization of AI","line_no":731}
+{"page":30,"col":1,"y":96,"x":65,"x_end":338,"height":15,"n_words":11,"text":"research by allowing a regional or local support to the projects.","line_no":732}
+{"page":30,"col":1,"y":117,"x":65,"x_end":107,"height":16,"n_words":1,"text":"Initiative","line_no":733}
+{"page":30,"col":1,"y":133,"x":65,"x_end":517,"height":15,"n_words":15,"text":"Large projects on priority sectors but with free initiative proposals (similar to the National Operational","line_no":734}
+{"page":30,"col":1,"y":148,"x":65,"x_end":517,"height":15,"n_words":18,"text":"Plans (PON) but 60% for public labs; 40% for companies) aiming at passing skills from research to indu-","line_no":735}
+{"page":30,"col":1,"y":163,"x":65,"x_end":517,"height":15,"n_words":15,"text":"stries, working together, creating start-ups and “innovators”. At least 10% should be devoted to creating","line_no":736}
+{"page":30,"col":1,"y":178,"x":65,"x_end":140,"height":15,"n_words":3,"text":"new AI start-ups.","line_no":737}
+{"page":30,"col":1,"y":198,"x":65,"x_end":213,"height":16,"n_words":4,"text":"Possible source of investments","line_no":738}
+{"page":30,"col":1,"y":214,"x":66,"x_end":517,"height":15,"n_words":12,"text":"NRRP M4C2 Investment 1.5: Establishing and strengthening of \"innovation ecosystems for sustainabili-","line_no":739}
+{"page":30,"col":1,"y":229,"x":66,"x_end":518,"height":15,"n_words":17,"text":"ty\", building \"territorial leaders of R&D\". 1,300M€ for up to 12 innovation ecosystems selected on a com-","line_no":740}
+{"page":30,"col":1,"y":244,"x":66,"x_end":225,"height":15,"n_words":4,"text":"petitive basis (bottom-up approach).","line_no":741}
+{"page":30,"col":1,"y":290,"x":44,"x_end":152,"height":18,"n_words":3,"text":"C. Horizontal aspects","line_no":742}
+{"page":30,"col":1,"y":321,"x":44,"x_end":314,"height":18,"n_words":9,"text":"C.1 Funding projects for Creative AI for creative Italy","line_no":743}
+{"page":30,"col":1,"y":348,"x":65,"x_end":109,"height":16,"n_words":1,"text":"Objective","line_no":744}
+{"page":30,"col":1,"y":363,"x":65,"x_end":524,"height":15,"n_words":14,"text":"To create scientific excellence in research applications in specific sectors, such as creative manufacturing.","line_no":745}
+{"page":30,"col":1,"y":400,"x":65,"x_end":107,"height":16,"n_words":1,"text":"Initiative","line_no":746}
+{"page":30,"col":1,"y":416,"x":65,"x_end":518,"height":15,"n_words":17,"text":"Grants for pioneering research in the world for creative AI, a frontier research topic that puts together","line_no":747}
+{"page":30,"col":1,"y":431,"x":65,"x_end":501,"height":15,"n_words":13,"text":"new models of learning and reasoning, neuroscience experts and psychologists and creative people.","line_no":748}
+{"page":30,"col":1,"y":457,"x":65,"x_end":213,"height":16,"n_words":4,"text":"Possible source of investments","line_no":749}
+{"page":30,"col":1,"y":473,"x":76,"x_end":521,"height":15,"n_words":20,"text":"Fondo per la scienza (L.23 luglio 2021, n. 106) 50M€ in 2021 and 150M€ from 2022 granted on a com-","line_no":750}
+{"page":30,"col":1,"y":488,"x":76,"x_end":235,"height":15,"n_words":4,"text":"petitive basis (bottom-up approach).","line_no":751}
+{"page":30,"col":1,"y":508,"x":76,"x_end":521,"height":15,"n_words":14,"text":"NRRP M4C1 Investment 4.1: Extension in number and career opportunities of PhDs. 430M€ granted","line_no":752}
+{"page":30,"col":1,"y":523,"x":76,"x_end":275,"height":15,"n_words":6,"text":"on a competitive basis (bottom-up approach).","line_no":753}
+{"page":30,"col":1,"y":543,"x":76,"x_end":521,"height":15,"n_words":14,"text":"NRRP M4C2 Investment 1.2: Funding projects presented by young researchers. 600M€ granted on a","line_no":754}
+{"page":30,"col":1,"y":558,"x":76,"x_end":282,"height":15,"n_words":6,"text":"competitive basis (not specifically targeting AI).","line_no":755}
+{"page":30,"col":1,"y":578,"x":76,"x_end":521,"height":15,"n_words":12,"text":"NRRP M4C2 Investment 1.3: Partnerships extended to universities, research centres, companies and","line_no":756}
+{"page":30,"col":1,"y":593,"x":76,"x_end":523,"height":15,"n_words":16,"text":"funding of basic research projects. 1,610M€ for up to 10 partnerships selected on a competitive basis.","line_no":757}
+{"page":30,"col":1,"y":805,"x":539,"x_end":550,"height":15,"n_words":1,"text":"26","line_no":758}
+{"page":31,"col":1,"y":38,"x":44,"x_end":350,"height":18,"n_words":7,"text":"C.2 Promoting bilateral projects for returning professionals","line_no":759}
+{"page":31,"col":1,"y":65,"x":65,"x_end":109,"height":16,"n_words":1,"text":"Objective","line_no":760}
+{"page":31,"col":1,"y":81,"x":65,"x_end":337,"height":15,"n_words":8,"text":"To increase Italy's attractiveness to researchers and investors.","line_no":761}
+{"page":31,"col":1,"y":117,"x":65,"x_end":107,"height":16,"n_words":1,"text":"Initiative","line_no":762}
+{"page":31,"col":1,"y":133,"x":65,"x_end":518,"height":15,"n_words":16,"text":"Call for projects focused on specific topics defined by Italian priorities co-funded by another country with","line_no":763}
+{"page":31,"col":1,"y":148,"x":65,"x_end":518,"height":15,"n_words":20,"text":"at least one researcher that is coming back to Italy with the same salary they had before. A similar grant","line_no":764}
+{"page":31,"col":1,"y":163,"x":65,"x_end":205,"height":15,"n_words":7,"text":"should be given to the Italian PI.","line_no":765}
+{"page":31,"col":1,"y":187,"x":65,"x_end":213,"height":16,"n_words":4,"text":"Possible source of investments","line_no":766}
+{"page":31,"col":1,"y":203,"x":76,"x_end":521,"height":15,"n_words":20,"text":"Fondo per la scienza (L.23 luglio 2021, n. 106) 50M€ in 2021 and 150M€ from 2022 granted on a com-","line_no":767}
+{"page":31,"col":1,"y":218,"x":76,"x_end":235,"height":15,"n_words":4,"text":"petitive basis (bottom-up approach).","line_no":768}
+{"page":31,"col":1,"y":238,"x":76,"x_end":521,"height":15,"n_words":14,"text":"NRRP M4C2 Investment 1.2: Funding projects presented by young researchers. 600M€ granted on a","line_no":769}
+{"page":31,"col":1,"y":253,"x":76,"x_end":281,"height":15,"n_words":6,"text":"competitive basis (not specifically targeting AI).","line_no":770}
+{"page":31,"col":1,"y":308,"x":43,"x_end":550,"height":15,"n_words":16,"text":"These initiatives will be supported by existing Italian Infrastructures such as national HPC facilities for machine","line_no":771}
+{"page":31,"col":1,"y":323,"x":43,"x_end":550,"height":15,"n_words":16,"text":"learning training, 5G networks for data acquisition, Gaia-X national cloud for data storing and virtualizing computa-","line_no":772}
+{"page":31,"col":1,"y":338,"x":43,"x_end":549,"height":15,"n_words":16,"text":"tion, as well as all the data infrastructures developed by the research communities, particularly those established","line_no":773}
+{"page":31,"col":1,"y":353,"x":43,"x_end":165,"height":15,"n_words":5,"text":"within the ESFRI Road map.","line_no":774}
+{"page":31,"col":1,"y":805,"x":539,"x_end":550,"height":15,"n_words":1,"text":"27","line_no":775}
+{"page":32,"col":1,"y":37,"x":43,"x_end":147,"height":22,"n_words":2,"text":"3.3 Applications","line_no":776}
+{"page":32,"col":1,"y":72,"x":43,"x_end":549,"height":15,"n_words":18,"text":"As evidenced in the introductory chapters, the Italian AI ecosystem suffers from low patenting and a slow technology","line_no":777}
+{"page":32,"col":1,"y":87,"x":43,"x_end":548,"height":15,"n_words":21,"text":"transfer process. In addition, Italian firms, large and small, have so far been slow to adopt AI solutions resulting in an","line_no":778}
+{"page":32,"col":1,"y":102,"x":43,"x_end":151,"height":15,"n_words":5,"text":"AI market of limited size.","line_no":779}
+{"page":32,"col":1,"y":132,"x":43,"x_end":549,"height":15,"n_words":19,"text":"To address these challenges, this strategy proposes a set of policies aimed at broadening the breadth of AI applica-","line_no":780}
+{"page":32,"col":1,"y":147,"x":43,"x_end":549,"height":15,"n_words":21,"text":"tion in industries and society, as well as measures to foster the birth and growth of innovative AI enterprises. In addi-","line_no":781}
+{"page":32,"col":1,"y":162,"x":43,"x_end":549,"height":15,"n_words":21,"text":"tion, these policies are meant to insist on priority areas and accompany the growth of sectors that have so far shown","line_no":782}
+{"page":32,"col":1,"y":177,"x":43,"x_end":226,"height":15,"n_words":6,"text":"potential in AI development and adoption.","line_no":783}
+{"page":32,"col":1,"y":207,"x":43,"x_end":252,"height":15,"n_words":7,"text":"All initiatives share common issues and targets:","line_no":784}
+{"page":32,"col":1,"y":231,"x":67,"x_end":550,"height":15,"n_words":15,"text":"To pay particular attention to smaller companies, those operating in the most peripheral and disadvantaged","line_no":785}
+{"page":32,"col":1,"y":246,"x":67,"x_end":550,"height":15,"n_words":15,"text":"geographical or socioeconomic contexts, focusing on the priority sectors (Section 2.3) and on national strategic","line_no":786}
+{"page":32,"col":1,"y":261,"x":67,"x_end":399,"height":15,"n_words":9,"text":"sectors (Critical Infrastructures, sectors defined in “Decreto Golden Power”).","line_no":787}
+{"page":32,"col":1,"y":281,"x":67,"x_end":550,"height":15,"n_words":17,"text":"To increase the number of female AI entrepreneurs and experts, as well as attracting foreign AI-based start-ups","line_no":788}
+{"page":32,"col":1,"y":296,"x":67,"x_end":479,"height":15,"n_words":15,"text":"and practitioners with economic incentives to be applied in all of the initiatives outlined below.","line_no":789}
+{"page":32,"col":1,"y":316,"x":67,"x_end":551,"height":15,"n_words":18,"text":"To align all AI policies related to data processing, aggregation, sharing and exchange, as well as data security","line_no":790}
+{"page":32,"col":1,"y":331,"x":67,"x_end":550,"height":15,"n_words":18,"text":"with the National Strategy for Cloud and with the initiatives underway at EU level, starting with the European","line_no":791}
+{"page":32,"col":1,"y":346,"x":67,"x_end":400,"height":15,"n_words":14,"text":"Data Strategy and the recent proposal for a Data Governance Act and AI Act.","line_no":792}
+{"page":32,"col":1,"y":376,"x":44,"x_end":550,"height":15,"n_words":22,"text":"To that end, this strategy identifies two areas of intervention that we deem to be of highest impact as well as most","line_no":793}
+{"page":32,"col":1,"y":391,"x":44,"x_end":84,"height":15,"n_words":1,"text":"strategic.","line_no":794}
+{"page":32,"col":1,"y":415,"x":55,"x_end":207,"height":15,"n_words":6,"text":"D. AI for more modern enterprises.","line_no":795}
+{"page":32,"col":1,"y":430,"x":55,"x_end":256,"height":15,"n_words":8,"text":"E. AI for a more modern public administration.","line_no":796}
+{"page":32,"col":1,"y":474,"x":44,"x_end":220,"height":18,"n_words":6,"text":"D. AI for more modern enterprises","line_no":797}
+{"page":32,"col":1,"y":505,"x":44,"x_end":550,"height":15,"n_words":21,"text":"The impact of AI on businesses will be of enormous relevance and should concern all enterprises. In fact, AI implies a","line_no":798}
+{"page":32,"col":1,"y":520,"x":44,"x_end":549,"height":15,"n_words":17,"text":"real revolution in their modus operandi, from internal processes and customer relations to the development of new","line_no":799}
+{"page":32,"col":1,"y":535,"x":44,"x_end":550,"height":15,"n_words":18,"text":"AI-based products and services. In turn, AI implies that Italian corporates would need to transform their workforce as","line_no":800}
+{"page":32,"col":1,"y":550,"x":44,"x_end":550,"height":15,"n_words":18,"text":"well as processes, hiring new talent, upskilling the existing workforce and making sure such transition is carried out","line_no":801}
+{"page":32,"col":1,"y":565,"x":44,"x_end":303,"height":15,"n_words":10,"text":"with the most effective and responsible use of AI solutions.","line_no":802}
+{"page":32,"col":1,"y":595,"x":44,"x_end":215,"height":15,"n_words":6,"text":"Overall, the proposed initiatives aim at:","line_no":803}
+{"page":32,"col":1,"y":629,"x":67,"x_end":551,"height":15,"n_words":18,"text":"Supporting the hiring process of highly skilled AI personnel in private companies, so as to reinforce their 4.0","line_no":804}
+{"page":32,"col":1,"y":644,"x":67,"x_end":299,"height":15,"n_words":7,"text":"Transitions process (machinery, HW, SW and people),","line_no":805}
+{"page":32,"col":1,"y":664,"x":67,"x_end":507,"height":15,"n_words":15,"text":"Increasing the adoption of AI solutions in private companies, so as to increase their competitiveness,","line_no":806}
+{"page":32,"col":1,"y":684,"x":67,"x_end":551,"height":15,"n_words":18,"text":"Helping start-ups and spin-offs to scale up, avoid the “valley of death” and support their national and interna-","line_no":807}
+{"page":32,"col":1,"y":704,"x":67,"x_end":129,"height":15,"n_words":2,"text":"tional growth,","line_no":808}
+{"page":32,"col":1,"y":724,"x":67,"x_end":550,"height":15,"n_words":16,"text":"Establishing a regulatory context that may help the experimentation and the certification of reliable AI products","line_no":809}
+{"page":32,"col":1,"y":739,"x":67,"x_end":299,"height":15,"n_words":7,"text":"and services that have passed such experimentation.","line_no":810}
+{"page":32,"col":1,"y":805,"x":539,"x_end":550,"height":15,"n_words":1,"text":"28","line_no":811}
+{"page":33,"col":1,"y":39,"x":44,"x_end":295,"height":15,"n_words":7,"text":"Therefore, this strategy supports the following initiatives:","line_no":812}
+{"page":33,"col":1,"y":66,"x":44,"x_end":368,"height":18,"n_words":10,"text":"D.1 Making AI a pillar that supports enterprises' Transition 4.0","line_no":813}
+{"page":33,"col":1,"y":93,"x":65,"x_end":109,"height":16,"n_words":1,"text":"Objective","line_no":814}
+{"page":33,"col":1,"y":108,"x":65,"x_end":522,"height":15,"n_words":16,"text":"To stimulate the transition towards a knowledge based economy; to increase the intensity of R&D expen-","line_no":815}
+{"page":33,"col":1,"y":120,"x":65,"x_end":522,"height":15,"n_words":17,"text":"diture compared to GDP; 42 to curb the substantial and lasting loss of technical scientific talents, especially","line_no":816}
+{"page":33,"col":1,"y":138,"x":65,"x_end":522,"height":15,"n_words":15,"text":"young people; to improve the intellectual protection of AI solutions for better competitiveness of enter-","line_no":817}
+{"page":33,"col":1,"y":153,"x":65,"x_end":93,"height":15,"n_words":1,"text":"prises.","line_no":818}
+{"page":33,"col":1,"y":177,"x":65,"x_end":155,"height":16,"n_words":2,"text":"Possible Initiatives","line_no":819}
+{"page":33,"col":1,"y":191,"x":76,"x_end":520,"height":15,"n_words":17,"text":"Introduction of clear guidelines on AI experts salaries 43 which should be in line with international salary","line_no":820}
+{"page":33,"col":1,"y":208,"x":76,"x_end":132,"height":15,"n_words":1,"text":"benchmarks,","line_no":821}
+{"page":33,"col":1,"y":228,"x":76,"x_end":520,"height":15,"n_words":15,"text":"With regard to the recruiting of senior AI experts, promotion of double appointment positions through","line_no":822}
+{"page":33,"col":1,"y":243,"x":76,"x_end":238,"height":15,"n_words":6,"text":"incentives for all the parties involved,","line_no":823}
+{"page":33,"col":1,"y":263,"x":76,"x_end":401,"height":15,"n_words":12,"text":"Introduction of tax credit or vouchers for the recruitment of STEM profiles,","line_no":824}
+{"page":33,"col":1,"y":280,"x":76,"x_end":507,"height":15,"n_words":16,"text":"Updating the list of software and hardware expenses that are eligible for Transition 4.0 incentives, 44","line_no":825}
+{"page":33,"col":1,"y":303,"x":76,"x_end":520,"height":15,"n_words":13,"text":"Leveraging the existing successful initiatives that offer educational training by academic and industrial","line_no":826}
+{"page":33,"col":1,"y":318,"x":76,"x_end":520,"height":15,"n_words":15,"text":"partners, a second level Master Degree for participants and a clear path towards employment where","line_no":827}
+{"page":33,"col":1,"y":330,"x":76,"x_end":113,"height":12,"n_words":2,"text":"needed. 45","line_no":828}
+{"page":33,"col":1,"y":353,"x":64,"x_end":165,"height":16,"n_words":3,"text":"Source of Investment","line_no":829}
+{"page":33,"col":1,"y":369,"x":64,"x_end":290,"height":15,"n_words":7,"text":"NRRP M1C2 Investment 1: Transition 4.0 (€13.38B)","line_no":830}
+{"page":33,"col":1,"y":392,"x":64,"x_end":171,"height":16,"n_words":2,"text":"Recommended sectors","line_no":831}
+{"page":33,"col":1,"y":408,"x":64,"x_end":535,"height":15,"n_words":17,"text":"It is recommended to begin the implementation (Y1-Y2) through a couple of priority sectors - Industry &","line_no":832}
+{"page":33,"col":1,"y":423,"x":64,"x_end":535,"height":15,"n_words":17,"text":"manufacturing and Banking, finance & insurance - as data indicates these are the sectors where the measu-","line_no":833}
+{"page":33,"col":1,"y":438,"x":64,"x_end":535,"height":15,"n_words":16,"text":"re may have the largest impact. In addition to these sectors, National Security and Information technologies","line_no":834}
+{"page":33,"col":1,"y":453,"x":64,"x_end":395,"height":15,"n_words":12,"text":"should also be considered. From Y2-Y3, all Priority sectors should be added.","line_no":835}
+{"page":33,"col":1,"y":710,"x":44,"x_end":86,"height":10,"n_words":4,"text":"42 1.4% in 2019","line_no":836}
+{"page":33,"col":1,"y":727,"x":44,"x_end":219,"height":10,"n_words":9,"text":"43 E.g.salary guidelines of the Marie Sklodowska Curie Action","line_no":837}
+{"page":33,"col":1,"y":745,"x":44,"x_end":550,"height":10,"n_words":80,"text":"44 These GPU as: AI academic drones, computers, assets robot conferences should data arms, include storage wearable and for events. and instance devices, management, (the etc. For list etc. non is just Devices tangible explicative equipped assets: and with AI not software on exhaustive). board/edge licenses, For computing subscription tangible assets: facilities to editorial computing and/or resources digital hardware sensors, and such participation with as various HPC to based degrees high-ranked, on GPU of autonomy or international CPU units, such","line_no":838}
+{"page":33,"col":1,"y":779,"x":44,"x_end":549,"height":10,"n_words":40,"text":"45 For School instance in AI” the funded 2nd by level Regione Specializing Emilia Master’s Romagna programme with the contribution in \"Artificial of Intelligence all regional & universities. Cloud: Hands-on innovation\" offered by Politecnico di Torino or the initiative “Advanced","line_no":839}
+{"page":33,"col":1,"y":806,"x":539,"x_end":550,"height":15,"n_words":1,"text":"29","line_no":840}
+{"page":34,"col":1,"y":65,"x":43,"x_end":370,"height":18,"n_words":9,"text":"D.2 Supporting the growth of innovative spin-off and start-ups","line_no":841}
+{"page":34,"col":1,"y":92,"x":64,"x_end":112,"height":18,"n_words":1,"text":"Objective","line_no":842}
+{"page":34,"col":1,"y":108,"x":64,"x_end":521,"height":15,"n_words":19,"text":"To increase the number of AI start-ups by 30% with respect to 2021; to improve the average revenues of","line_no":843}
+{"page":34,"col":1,"y":123,"x":64,"x_end":521,"height":15,"n_words":19,"text":"AI start-ups by 50% in the domestic market and 30% in export; to improve the number of scale-ups; to","line_no":844}
+{"page":34,"col":1,"y":138,"x":64,"x_end":253,"height":15,"n_words":6,"text":"detect and support scale-ups and unicorns.","line_no":845}
+{"page":34,"col":1,"y":159,"x":64,"x_end":106,"height":16,"n_words":1,"text":"Initiative","line_no":846}
+{"page":34,"col":1,"y":175,"x":75,"x_end":519,"height":15,"n_words":10,"text":"Fostering talents as start-up founders: supporting entrepreneurship education for children/young-","line_no":847}
+{"page":34,"col":1,"y":190,"x":75,"x_end":520,"height":15,"n_words":12,"text":"sters, encouraging university students to start a business, supporting female entrepreneurs, ensuring","line_no":848}
+{"page":34,"col":1,"y":205,"x":75,"x_end":271,"height":15,"n_words":5,"text":"equal innovation opportunities, scale-up fair.","line_no":849}
+{"page":34,"col":1,"y":225,"x":75,"x_end":519,"height":15,"n_words":11,"text":"Fostering collaboration within start-up ecosystems: offering public procurement to start-ups for","line_no":850}
+{"page":34,"col":1,"y":240,"x":75,"x_end":519,"height":15,"n_words":11,"text":"purchasing goods and services, fostering open innovation, fostering spin-offs, co-creating flagship","line_no":851}
+{"page":34,"col":1,"y":255,"x":75,"x_end":440,"height":15,"n_words":11,"text":"projects to connect start-up ecosystem players, fostering tax incentives for growth.","line_no":852}
+{"page":34,"col":1,"y":278,"x":63,"x_end":164,"height":16,"n_words":3,"text":"Source of investment","line_no":853}
+{"page":34,"col":1,"y":294,"x":63,"x_end":529,"height":15,"n_words":14,"text":"CDP Venture Capital – Fondo Nazionale Innovazione: established by the Ministry of Economic Development,","line_no":854}
+{"page":34,"col":1,"y":309,"x":63,"x_end":530,"height":15,"n_words":18,"text":"has a starting budget of 1B€ and it aims at unifying and multiplying public and private resources dedicated","line_no":855}
+{"page":34,"col":1,"y":324,"x":63,"x_end":529,"height":15,"n_words":17,"text":"to the strategic topic of innovation. The Fund is a muti-fund entity, operating exclusively through the so-cal-","line_no":856}
+{"page":34,"col":1,"y":339,"x":63,"x_end":215,"height":15,"n_words":4,"text":"led venture capital methodologies.","line_no":857}
+{"page":34,"col":1,"y":356,"x":63,"x_end":171,"height":16,"n_words":2,"text":"Recommended sectors","line_no":858}
+{"page":34,"col":1,"y":372,"x":63,"x_end":521,"height":15,"n_words":12,"text":"Industry & Manufacturing, Agri Food, Health and Wellbeing, Environment, Infrastructures and networks","line_no":859}
+{"page":34,"col":1,"y":387,"x":63,"x_end":520,"height":15,"n_words":12,"text":"(specifically communication and energy utilities), Banking, Finance, and Insurance and Information tech-","line_no":860}
+{"page":34,"col":1,"y":402,"x":63,"x_end":102,"height":15,"n_words":1,"text":"nologies.","line_no":861}
+{"page":34,"col":1,"y":446,"x":43,"x_end":473,"height":18,"n_words":11,"text":"D.3 Promoting and facilitating experimentations of AI technologies going to market","line_no":862}
+{"page":34,"col":1,"y":473,"x":64,"x_end":108,"height":16,"n_words":1,"text":"Objective","line_no":863}
+{"page":34,"col":1,"y":489,"x":64,"x_end":495,"height":15,"n_words":14,"text":"To increase by 30% the AI products and services tested via authorized controlled experimentations.","line_no":864}
+{"page":34,"col":1,"y":525,"x":64,"x_end":106,"height":16,"n_words":1,"text":"Initiative","line_no":865}
+{"page":34,"col":1,"y":541,"x":64,"x_end":521,"height":15,"n_words":12,"text":"Promotion of Sperimentazione Italia, a sandbox which allows start-ups, companies, universities and","line_no":866}
+{"page":34,"col":1,"y":556,"x":64,"x_end":522,"height":15,"n_words":17,"text":"research centres to experiment with their own innovative project for a limited period of time through a","line_no":867}
+{"page":34,"col":1,"y":571,"x":64,"x_end":522,"height":15,"n_words":16,"text":"temporary exemption from the rules in force under art 36 DL 76/2020. This specific instrument facilitates","line_no":868}
+{"page":34,"col":1,"y":586,"x":64,"x_end":521,"height":15,"n_words":12,"text":"the access of corporates, spin-offs, start-ups, research bodies, universities, higher technical institutes","line_no":869}
+{"page":34,"col":1,"y":601,"x":64,"x_end":522,"height":15,"n_words":12,"text":"and technology transfer centres to authorised controlled experimentation for testing AI technologies","line_no":870}
+{"page":34,"col":1,"y":616,"x":64,"x_end":522,"height":15,"n_words":17,"text":"under real or close to real conditions with regulatory exceptions of limited duration and perimeter, prior to","line_no":871}
+{"page":34,"col":1,"y":631,"x":64,"x_end":248,"height":15,"n_words":6,"text":"their potential introduction on the market.","line_no":872}
+{"page":34,"col":1,"y":654,"x":64,"x_end":174,"height":16,"n_words":2,"text":"Recommended sectors","line_no":873}
+{"page":34,"col":1,"y":670,"x":64,"x_end":146,"height":15,"n_words":3,"text":"All Priority sectors.","line_no":874}
+{"page":34,"col":1,"y":806,"x":539,"x_end":550,"height":15,"n_words":1,"text":"30","line_no":875}
+{"page":35,"col":1,"y":38,"x":43,"x_end":318,"height":18,"n_words":7,"text":"D.4 Supporting enterprises in AI Product Certification","line_no":876}
+{"page":35,"col":1,"y":65,"x":65,"x_end":109,"height":16,"n_words":1,"text":"Objective","line_no":877}
+{"page":35,"col":1,"y":81,"x":65,"x_end":521,"height":15,"n_words":17,"text":"To increase by 30% the number of EU-certified AI products and services from enterprises in sectors where","line_no":878}
+{"page":35,"col":1,"y":96,"x":65,"x_end":197,"height":15,"n_words":4,"text":"EU certifications already exist.","line_no":879}
+{"page":35,"col":1,"y":117,"x":65,"x_end":107,"height":16,"n_words":1,"text":"Initiative","line_no":880}
+{"page":35,"col":1,"y":133,"x":65,"x_end":517,"height":15,"n_words":15,"text":"Definition of a national governance system (referring as much as possible to existing national institu-","line_no":881}
+{"page":35,"col":1,"y":148,"x":65,"x_end":517,"height":15,"n_words":17,"text":"tions and authorities in the sector) supporting the certification of AI products (with higher risk profiles, in","line_no":882}
+{"page":35,"col":1,"y":163,"x":65,"x_end":517,"height":15,"n_words":18,"text":"particular to health, safety or rights) going to the market with the definition of clear harmonised tools in","line_no":883}
+{"page":35,"col":1,"y":178,"x":65,"x_end":518,"height":15,"n_words":16,"text":"line with the new proposal for a Regulation on artificial intelligence issued by the European Commission","line_no":884}
+{"page":35,"col":1,"y":193,"x":65,"x_end":517,"height":15,"n_words":18,"text":"on 21 April 2021 (COM (2021) 206). In the health sector, a close collaboration will be warranted between","line_no":885}
+{"page":35,"col":1,"y":208,"x":65,"x_end":517,"height":15,"n_words":16,"text":"the Italian government system and technical / scientific bodies at European level, called upon to provide","line_no":886}
+{"page":35,"col":1,"y":223,"x":65,"x_end":518,"height":15,"n_words":17,"text":"detailed technical indications for the implementation of the rules, both of the future AI Regulation and of","line_no":887}
+{"page":35,"col":1,"y":238,"x":65,"x_end":517,"height":15,"n_words":16,"text":"the Medical Device Regulation, i.e. the Regulations EU 745 and 746/2017 (the first became fully appli-","line_no":888}
+{"page":35,"col":1,"y":253,"x":65,"x_end":518,"height":15,"n_words":18,"text":"cable on May 26, 2021), so that all the appropriate corrective measures are adopted. The goal is to","line_no":889}
+{"page":35,"col":1,"y":268,"x":65,"x_end":518,"height":15,"n_words":18,"text":"ensure that the two regulations are coherent and well coordinated with each other, to the benefit of the","line_no":890}
+{"page":35,"col":1,"y":283,"x":65,"x_end":193,"height":15,"n_words":5,"text":"development of the AI sector.","line_no":891}
+{"page":35,"col":1,"y":308,"x":65,"x_end":174,"height":16,"n_words":2,"text":"Recommended sectors","line_no":892}
+{"page":35,"col":1,"y":324,"x":65,"x_end":148,"height":15,"n_words":3,"text":"All Priority Sectors.","line_no":893}
+{"page":35,"col":1,"y":367,"x":44,"x_end":334,"height":18,"n_words":7,"text":"D.5 Promoting AI information campaigns for enterprises","line_no":894}
+{"page":35,"col":1,"y":394,"x":65,"x_end":109,"height":16,"n_words":1,"text":"Objective","line_no":895}
+{"page":35,"col":1,"y":409,"x":65,"x_end":489,"height":15,"n_words":13,"text":"To promote communication and awareness-raising campaigns on the benefits of AI products and","line_no":896}
+{"page":35,"col":1,"y":424,"x":65,"x_end":492,"height":15,"n_words":16,"text":"services by reaching at least 80% of trade associations, 30% of trade association members, 80% of","line_no":897}
+{"page":35,"col":1,"y":439,"x":65,"x_end":282,"height":15,"n_words":6,"text":"Competence Centres and Digital Innovation Hubs.","line_no":898}
+{"page":35,"col":1,"y":465,"x":65,"x_end":107,"height":16,"n_words":1,"text":"Initiative","line_no":899}
+{"page":35,"col":1,"y":481,"x":65,"x_end":521,"height":15,"n_words":15,"text":"Organisation of 20 communication and awareness actions on AI. The campaign will include the dissemi-","line_no":900}
+{"page":35,"col":1,"y":496,"x":65,"x_end":521,"height":15,"n_words":15,"text":"nation of the National Strategic Programme for AI to entrepreneurs and managers of interested enterpri-","line_no":901}
+{"page":35,"col":1,"y":511,"x":65,"x_end":521,"height":15,"n_words":13,"text":"ses through a coordinated action with trade associations, Competence Centres and Digital Innovation","line_no":902}
+{"page":35,"col":1,"y":526,"x":65,"x_end":521,"height":15,"n_words":17,"text":"Hubs. The campaign will also focus on the risks and obligations for marketing AI products and services","line_no":903}
+{"page":35,"col":1,"y":541,"x":65,"x_end":522,"height":15,"n_words":15,"text":"under national and European legislation, especially in the context of the upcoming European regulation on","line_no":904}
+{"page":35,"col":1,"y":556,"x":65,"x_end":76,"height":15,"n_words":1,"text":"AI.","line_no":905}
+{"page":35,"col":1,"y":581,"x":64,"x_end":165,"height":16,"n_words":3,"text":"Source of investment","line_no":906}
+{"page":35,"col":1,"y":597,"x":64,"x_end":291,"height":15,"n_words":7,"text":"NRRP M1C2 Investment 1: Transition 4.0 (€13.38B).","line_no":907}
+{"page":35,"col":1,"y":620,"x":64,"x_end":174,"height":16,"n_words":2,"text":"Recommended sectors","line_no":908}
+{"page":35,"col":1,"y":636,"x":64,"x_end":147,"height":15,"n_words":3,"text":"All Priority Sectors.","line_no":909}
+{"page":35,"col":1,"y":805,"x":539,"x_end":553,"height":15,"n_words":2,"text":"31 19","line_no":910}
+{"page":36,"col":1,"y":44,"x":42,"x_end":250,"height":15,"n_words":8,"text":"E. AI for a more modern Public Administration","line_no":911}
+{"page":36,"col":1,"y":59,"x":42,"x_end":549,"height":15,"n_words":16,"text":"The transition to new technological paradigm based on AI will strongly affect the public administration. Indeed,","line_no":912}
+{"page":36,"col":1,"y":74,"x":42,"x_end":548,"height":15,"n_words":20,"text":"thanks to AI, the Italian PA has the opportunity to embrace a modernisation process that can no longer be avoided.","line_no":913}
+{"page":36,"col":1,"y":89,"x":42,"x_end":548,"height":15,"n_words":19,"text":"The use of AI allows public administrations to adapt and customise the supply of specific services and in general","line_no":914}
+{"page":36,"col":1,"y":104,"x":42,"x_end":548,"height":15,"n_words":18,"text":"exploit the big-data generated within the PA to expand the public sector’s services and the opportunities for integra-","line_no":915}
+{"page":36,"col":1,"y":120,"x":42,"x_end":371,"height":15,"n_words":12,"text":"tion with firms (e.g., in healthcare, mobility), in line with privacy regulations.","line_no":916}
+{"page":36,"col":1,"y":149,"x":42,"x_end":548,"height":15,"n_words":21,"text":"The public administration can become a real driver of AI development, thanks to the data it produces and to its role","line_no":917}
+{"page":36,"col":1,"y":165,"x":42,"x_end":548,"height":15,"n_words":18,"text":"as a more potential purchaser of innovative goods or services. Consequently, it is essential to make existing data","line_no":918}
+{"page":36,"col":1,"y":180,"x":42,"x_end":548,"height":15,"n_words":17,"text":"usable by public administrations, in accordance with GDPR regulations, the principles of privacy by design, ethics by","line_no":919}
+{"page":36,"col":1,"y":195,"x":42,"x_end":548,"height":15,"n_words":19,"text":"design and human-centred design, and by creating forms of data aggregation (e.g. data lake). At the same time, the","line_no":920}
+{"page":36,"col":1,"y":210,"x":42,"x_end":548,"height":15,"n_words":23,"text":"availability of data is a necessary but not sufficient condition for designing a new PA. To do so, it needs to be equipped","line_no":921}
+{"page":36,"col":1,"y":225,"x":42,"x_end":239,"height":15,"n_words":6,"text":"with appropriate skills, procedures and tools.","line_no":922}
+{"page":36,"col":1,"y":255,"x":42,"x_end":482,"height":15,"n_words":20,"text":"To this end, we propose the following initiatives for the promotion of AI within the PA and for the PA:","line_no":923}
+{"page":36,"col":1,"y":286,"x":40,"x_end":387,"height":18,"n_words":11,"text":"E.1 Creating integrated datasets for Open Data and Open AI Models","line_no":924}
+{"page":36,"col":1,"y":312,"x":61,"x_end":105,"height":16,"n_words":1,"text":"Objective","line_no":925}
+{"page":36,"col":1,"y":328,"x":61,"x_end":518,"height":15,"n_words":17,"text":"To ensure common standards in terms of form, structure and granularity on Data and AI Software and","line_no":926}
+{"page":36,"col":1,"y":343,"x":61,"x_end":518,"height":15,"n_words":16,"text":"Services as well as compliance protocols with national and EU regulations. To favour the development of","line_no":927}
+{"page":36,"col":1,"y":358,"x":61,"x_end":518,"height":15,"n_words":16,"text":"advanced analysis and/or software solutions that exploit the enormous big data potential of the PA from","line_no":928}
+{"page":36,"col":1,"y":373,"x":61,"x_end":186,"height":15,"n_words":4,"text":"its interactions with citizens.","line_no":929}
+{"page":36,"col":1,"y":397,"x":61,"x_end":103,"height":16,"n_words":1,"text":"Initiative","line_no":930}
+{"page":36,"col":1,"y":413,"x":61,"x_end":521,"height":15,"n_words":16,"text":"Integrating the various PA data feeds to make them highly interoperable, open to private companies for","line_no":931}
+{"page":36,"col":1,"y":428,"x":61,"x_end":521,"height":15,"n_words":16,"text":"AI-software development but also to be used in the design and implementation phase of new algorithms,","line_no":932}
+{"page":36,"col":1,"y":443,"x":61,"x_end":521,"height":15,"n_words":17,"text":"new learning models and AI systems released by the different administrations and open to be reused, with","line_no":933}
+{"page":36,"col":1,"y":458,"x":61,"x_end":521,"height":15,"n_words":17,"text":"regard for the trustworthiness issues of national and EU regulations and in compliance with the rules for","line_no":934}
+{"page":36,"col":1,"y":473,"x":61,"x_end":521,"height":15,"n_words":17,"text":"the protection of personal data. In addition, regularly updating the guidelines for reusable Open Data for AI","line_no":935}
+{"page":36,"col":1,"y":488,"x":61,"x_end":521,"height":15,"n_words":16,"text":"models with extensively large and annotated datasets (e.g. data for smart mobility). Policies will be the","line_no":936}
+{"page":36,"col":1,"y":503,"x":61,"x_end":522,"height":15,"n_words":17,"text":"basis for Italian Participation in the Common European Data Space of the PA, envisaged by the European","line_no":937}
+{"page":36,"col":1,"y":518,"x":61,"x_end":521,"height":15,"n_words":15,"text":"Data Strategy. This will be done jointly with the implementation of already existing standards alongside","line_no":938}
+{"page":36,"col":1,"y":533,"x":61,"x_end":521,"height":15,"n_words":15,"text":"the establishment of reward mechanisms for individual PA managers based on the compliance of their","line_no":939}
+{"page":36,"col":1,"y":548,"x":61,"x_end":338,"height":15,"n_words":9,"text":"data structure and AI-based services with the indicated criteria.","line_no":940}
+{"page":36,"col":1,"y":806,"x":539,"x_end":550,"height":15,"n_words":1,"text":"32","line_no":941}
+{"page":37,"col":1,"y":37,"x":44,"x_end":433,"height":18,"n_words":13,"text":"E.2 Strengthening AI solutions in the PA and the GovTech ecosystem in Italy","line_no":942}
+{"page":37,"col":1,"y":64,"x":65,"x_end":109,"height":16,"n_words":1,"text":"Objective","line_no":943}
+{"page":37,"col":1,"y":80,"x":65,"x_end":507,"height":15,"n_words":18,"text":"To develop AI solutions matching the needs outlined in the priority actions linked to the PA and public","line_no":944}
+{"page":37,"col":1,"y":95,"x":65,"x_end":510,"height":15,"n_words":14,"text":"sectors, namely: 1) digitalisation and modernisation of public administration; 2) protection of land and","line_no":945}
+{"page":37,"col":1,"y":110,"x":65,"x_end":511,"height":15,"n_words":13,"text":"water resources; 3) road maintenance 4.0; 4) telemedicine, innovation and digitalisation of healthcare.","line_no":946}
+{"page":37,"col":1,"y":125,"x":65,"x_end":361,"height":15,"n_words":9,"text":"Support the development of an Italian GovTech start-up ecosystem.","line_no":947}
+{"page":37,"col":1,"y":148,"x":65,"x_end":107,"height":16,"n_words":1,"text":"Initiative","line_no":948}
+{"page":37,"col":1,"y":164,"x":65,"x_end":521,"height":15,"n_words":15,"text":"Introduction of periodic calls to identify and support start-ups with potential AI-based solutions to PA’s","line_no":949}
+{"page":37,"col":1,"y":179,"x":65,"x_end":522,"height":15,"n_words":12,"text":"pain points, through an accelerator-like programme that turns ideas/research projects into applicable","line_no":950}
+{"page":37,"col":1,"y":191,"x":65,"x_end":522,"height":15,"n_words":14,"text":"solutions and scalable companies. CITD 46 periodically identifies, through a technical committee of experts","line_no":951}
+{"page":37,"col":1,"y":209,"x":65,"x_end":521,"height":15,"n_words":15,"text":"supported by ministerial staff, well-defined key challenges for the PA that could also represent large","line_no":952}
+{"page":37,"col":1,"y":224,"x":65,"x_end":522,"height":15,"n_words":14,"text":"revenue opportunities for solutions suppliers (e.g. AI for simplifying and accelerating the management of","line_no":953}
+{"page":37,"col":1,"y":239,"x":65,"x_end":521,"height":15,"n_words":13,"text":"public procurement contracts and related guarantees). Challenges are published and a professionally run","line_no":954}
+{"page":37,"col":1,"y":250,"x":65,"x_end":522,"height":15,"n_words":12,"text":"accelerator partner develops acceleration programmes revolving around the challenges. MITD 47 ensures","line_no":955}
+{"page":37,"col":1,"y":269,"x":65,"x_end":521,"height":15,"n_words":13,"text":"that innovative procurement offers possibility for PA contracts after acceleration and supports start-ups","line_no":956}
+{"page":37,"col":1,"y":284,"x":65,"x_end":263,"height":15,"n_words":8,"text":"in abiding to European AI and data regulation.","line_no":957}
+{"page":37,"col":1,"y":311,"x":65,"x_end":119,"height":16,"n_words":1,"text":"Investment","line_no":958}
+{"page":37,"col":1,"y":327,"x":65,"x_end":521,"height":15,"n_words":13,"text":"MITD technical committee evaluates start-ups’ achievement of milestones and assigns prize awards for","line_no":959}
+{"page":37,"col":1,"y":342,"x":65,"x_end":521,"height":15,"n_words":14,"text":"the first three companies that achieve each milestone. Accelerator partner, in coordination with MITD","line_no":960}
+{"page":37,"col":1,"y":357,"x":65,"x_end":522,"height":15,"n_words":14,"text":"technical committee, performs first selection of start-ups and provides seed funding, mentoring, as well","line_no":961}
+{"page":37,"col":1,"y":372,"x":65,"x_end":231,"height":15,"n_words":6,"text":"as access to venture capital investors.","line_no":962}
+{"page":37,"col":1,"y":414,"x":44,"x_end":439,"height":18,"n_words":11,"text":"E.3 Creating a common Italian language resource dataset for AI development","line_no":963}
+{"page":37,"col":1,"y":440,"x":65,"x_end":109,"height":16,"n_words":1,"text":"Objective","line_no":964}
+{"page":37,"col":1,"y":456,"x":65,"x_end":522,"height":15,"n_words":14,"text":"To ensure that researchers, businesses and public administration have access to a high-quality shared","line_no":965}
+{"page":37,"col":1,"y":471,"x":65,"x_end":522,"height":15,"n_words":14,"text":"language resource (very-large datasets of Italian language documents on which AI language models can","line_no":966}
+{"page":37,"col":1,"y":486,"x":65,"x_end":522,"height":15,"n_words":16,"text":"be trained), thus increasing Italian competitiveness in the field as well as the AI-based solutions available","line_no":967}
+{"page":37,"col":1,"y":501,"x":65,"x_end":144,"height":15,"n_words":3,"text":"for Italian citizens.","line_no":968}
+{"page":37,"col":1,"y":525,"x":65,"x_end":107,"height":16,"n_words":1,"text":"Initiative","line_no":969}
+{"page":37,"col":1,"y":541,"x":65,"x_end":521,"height":15,"n_words":16,"text":"Creation of an open and shared language resource structured collection of digital datasets of Italian docu-","line_no":970}
+{"page":37,"col":1,"y":556,"x":65,"x_end":522,"height":15,"n_words":16,"text":"ments available to everyone for free through a collaboration between both public and private players. This","line_no":971}
+{"page":37,"col":1,"y":571,"x":65,"x_end":522,"height":15,"n_words":17,"text":"resource will collect text files, sound files, and terminology banks, which can be used to develop text","line_no":972}
+{"page":37,"col":1,"y":586,"x":65,"x_end":521,"height":15,"n_words":11,"text":"mining, chatbots, conversational interfaces, multilingual translation, text generation or other services","line_no":973}
+{"page":37,"col":1,"y":601,"x":65,"x_end":521,"height":15,"n_words":16,"text":"improving both public and private services. The initiative will effectively help bridge the scale gap between","line_no":974}
+{"page":37,"col":1,"y":616,"x":65,"x_end":521,"height":15,"n_words":14,"text":"aspiring Italian AI companies/services and larger international tech companies that have access to their","line_no":975}
+{"page":37,"col":1,"y":631,"x":65,"x_end":166,"height":15,"n_words":3,"text":"own private databases.","line_no":976}
+{"page":37,"col":1,"y":770,"x":45,"x_end":204,"height":10,"n_words":7,"text":"46 Inter-ministerial Committee for the Digital Transition","line_no":977}
+{"page":37,"col":1,"y":786,"x":45,"x_end":221,"height":10,"n_words":8,"text":"47 Ministry for Technological Innovation and Digital Transition","line_no":978}
+{"page":37,"col":1,"y":805,"x":539,"x_end":550,"height":15,"n_words":1,"text":"33","line_no":979}
+{"page":38,"col":1,"y":37,"x":45,"x_end":531,"height":18,"n_words":14,"text":"E.4 Creating datasets and AI/NLP based analytics for feedback and service improvement in PA","line_no":980}
+{"page":38,"col":1,"y":64,"x":66,"x_end":110,"height":16,"n_words":1,"text":"Objective","line_no":981}
+{"page":38,"col":1,"y":80,"x":66,"x_end":425,"height":15,"n_words":14,"text":"To improve the quality of in-person and digital interactions of citizens with the PA.","line_no":982}
+{"page":38,"col":1,"y":116,"x":66,"x_end":108,"height":16,"n_words":1,"text":"Initiative","line_no":983}
+{"page":38,"col":1,"y":132,"x":66,"x_end":523,"height":15,"n_words":13,"text":"Create annotated anonimised dataset of citizens-PA interactions (online activity but also feedback from","line_no":984}
+{"page":38,"col":1,"y":147,"x":66,"x_end":523,"height":15,"n_words":16,"text":"in-person interactions, e.g. from the National Institute for Social Security known as INPS) to support the","line_no":985}
+{"page":38,"col":1,"y":162,"x":66,"x_end":523,"height":15,"n_words":13,"text":"development or integration of AI tools/technology providers to develop new services of conversational","line_no":986}
+{"page":38,"col":1,"y":177,"x":66,"x_end":523,"height":15,"n_words":12,"text":"interfaces, sentiment analysis, pain-points detection and prediction and support employers to identify","line_no":987}
+{"page":38,"col":1,"y":192,"x":66,"x_end":497,"height":15,"n_words":15,"text":"possible solutions. Create specific calls for providing scalable solutions at national level for the PA.","line_no":988}
+{"page":38,"col":1,"y":232,"x":45,"x_end":523,"height":18,"n_words":13,"text":"E.5 Creating datasets and AI/Computer Vision based analytics for service improvement in PA","line_no":989}
+{"page":38,"col":1,"y":259,"x":66,"x_end":110,"height":16,"n_words":1,"text":"Objective","line_no":990}
+{"page":38,"col":1,"y":275,"x":66,"x_end":518,"height":15,"n_words":15,"text":"To support the PA in extracting knowledge from digitized visual documents, video and satellite images.","line_no":991}
+{"page":38,"col":1,"y":310,"x":66,"x_end":112,"height":18,"n_words":1,"text":"Initiative","line_no":992}
+{"page":38,"col":1,"y":327,"x":66,"x_end":523,"height":15,"n_words":15,"text":"Create a very large annotated dataset of satellite images of urban and environmental landscapes, digiti-","line_no":993}
+{"page":38,"col":1,"y":342,"x":66,"x_end":522,"height":15,"n_words":15,"text":"zed land registry images, urban and suburban video for mobility 5.0 applications, and support specific","line_no":994}
+{"page":38,"col":1,"y":357,"x":66,"x_end":522,"height":15,"n_words":17,"text":"calls to provide computer vision solutions with open source code or software licensed for PA use. Poten-","line_no":995}
+{"page":38,"col":1,"y":372,"x":66,"x_end":522,"height":15,"n_words":14,"text":"tial applications could be a) land registry categorization, anomaly identification in land registry, recogni-","line_no":996}
+{"page":38,"col":1,"y":387,"x":66,"x_end":523,"height":15,"n_words":16,"text":"tion of cadastral anomalies versus urban planning data, b) satellite images of urban and suburban areas","line_no":997}
+{"page":38,"col":1,"y":402,"x":66,"x_end":523,"height":15,"n_words":15,"text":"to support construction sectors and infrastructure monitoring, c) satellite data and urban camera video of","line_no":998}
+{"page":38,"col":1,"y":417,"x":66,"x_end":338,"height":15,"n_words":8,"text":"national roads for short-term and long-term traffic prediction.","line_no":999}
+{"page":38,"col":1,"y":461,"x":45,"x_end":292,"height":18,"n_words":5,"text":"E.6 Introducing cross-authority case processing","line_no":1000}
+{"page":38,"col":1,"y":488,"x":66,"x_end":110,"height":16,"n_words":1,"text":"Objective","line_no":1001}
+{"page":38,"col":1,"y":503,"x":66,"x_end":523,"height":15,"n_words":17,"text":"To improve the quality of service centres for citizens and simplify the problem-solving process in a more","line_no":1002}
+{"page":38,"col":1,"y":518,"x":66,"x_end":272,"height":15,"n_words":7,"text":"efficient way by reducing case processing time.","line_no":1003}
+{"page":38,"col":1,"y":541,"x":66,"x_end":108,"height":16,"n_words":1,"text":"Initiative","line_no":1004}
+{"page":38,"col":1,"y":557,"x":66,"x_end":523,"height":15,"n_words":14,"text":"Introduce AI-based technologies to automate the sorting and preparation of inquiries for processing. For","line_no":1005}
+{"page":38,"col":1,"y":572,"x":66,"x_end":523,"height":15,"n_words":12,"text":"instance, automation will involve: screening, comparison, categorisation and decision support in case","line_no":1006}
+{"page":38,"col":1,"y":587,"x":66,"x_end":523,"height":15,"n_words":10,"text":"processing; automatic comparison of textual/visual digitized documents; robotic process automation","line_no":1007}
+{"page":38,"col":1,"y":602,"x":66,"x_end":523,"height":15,"n_words":16,"text":"(RPA); supporting PA employers in standard answers. Hence, case officers will be able to concentrate on","line_no":1008}
+{"page":38,"col":1,"y":617,"x":66,"x_end":523,"height":15,"n_words":16,"text":"the most critical cases. Optimisation with case processing is relevant for various authorities, such as the","line_no":1009}
+{"page":38,"col":1,"y":632,"x":66,"x_end":332,"height":15,"n_words":8,"text":"citizen service centres and the subsidies administration area.","line_no":1010}
+{"page":38,"col":1,"y":672,"x":45,"x_end":551,"height":15,"n_words":20,"text":"All the initiatives for the applications of AI to the PA will be funded predominantly via PCM-MITD/PA 48 resources, in","line_no":1011}
+{"page":38,"col":1,"y":691,"x":45,"x_end":330,"height":15,"n_words":7,"text":"partnership with other public/private institutions where relevant.","line_no":1012}
+{"page":38,"col":1,"y":786,"x":49,"x_end":166,"height":10,"n_words":7,"text":"48 Presidency of the Council of Ministers","line_no":1013}
+{"page":38,"col":1,"y":805,"x":539,"x_end":550,"height":15,"n_words":1,"text":"34","line_no":1014}
+{"page":39,"col":1,"y":36,"x":44,"x_end":139,"height":22,"n_words":2,"text":"4. Governance","line_no":1015}
+{"page":39,"col":1,"y":71,"x":44,"x_end":553,"height":15,"n_words":16,"text":"Digital transformations involve all aspects of policy and cannot be managed by individual administrations alone. This","line_no":1016}
+{"page":39,"col":1,"y":86,"x":44,"x_end":559,"height":15,"n_words":17,"text":"implies that strategies such as this one need powerful coordination mechanisms to be monitored and made effective.","line_no":1017}
+{"page":39,"col":1,"y":116,"x":44,"x_end":553,"height":15,"n_words":15,"text":"To that end, the Ministers of University and Research, Economic Development and Technological Innovation and","line_no":1018}
+{"page":39,"col":1,"y":131,"x":44,"x_end":553,"height":15,"n_words":16,"text":"Digital Transition will create a permanent AI steering group within the Digital Transition Interministerial Committee to","line_no":1019}
+{"page":39,"col":1,"y":146,"x":44,"x_end":553,"height":15,"n_words":17,"text":"direct, monitor and evaluate the implementation of this strategy, its subsequent iterations as well as coordinate all","line_no":1020}
+{"page":39,"col":1,"y":161,"x":44,"x_end":553,"height":15,"n_words":17,"text":"policy actions on AI going forward. This implies the possibility of involving other institutional players, research and","line_no":1021}
+{"page":39,"col":1,"y":176,"x":44,"x_end":311,"height":15,"n_words":8,"text":"academic circles and representatives from the private sector.","line_no":1022}
+{"page":39,"col":1,"y":805,"x":539,"x_end":550,"height":15,"n_words":1,"text":"35","line_no":1023}

@@ -1,0 +1,574 @@
+{"page":1,"col":1,"y":114,"x":40,"x_end":449,"height":53,"n_words":3,"text":"New Zealand’s Strategy","line_no":1}
+{"page":1,"col":1,"y":156,"x":40,"x_end":477,"height":53,"n_words":3,"text":"for Artificial Intelligence:","line_no":2}
+{"page":1,"col":1,"y":199,"x":40,"x_end":434,"height":50,"n_words":3,"text":"Investing with confidence","line_no":3}
+{"page":1,"col":1,"y":292,"x":42,"x_end":342,"height":31,"n_words":4,"text":"Accelerating Private Sector AI","line_no":4}
+{"page":1,"col":1,"y":318,"x":42,"x_end":292,"height":31,"n_words":3,"text":"Adoption and Innovation","line_no":5}
+{"page":1,"col":1,"y":382,"x":42,"x_end":120,"height":22,"n_words":2,"text":"JULY 2025","line_no":6}
+{"page":2,"col":1,"y":170,"x":56,"x_end":396,"height":18,"n_words":7,"text":"Ministry of Business, Innovation and Employment (MBIE)","line_no":7}
+{"page":2,"col":1,"y":188,"x":56,"x_end":342,"height":18,"n_words":7,"text":"Hīkina Whakatutuki – Lifting to make successful","line_no":8}
+{"page":2,"col":1,"y":221,"x":56,"x_end":503,"height":17,"n_words":11,"text":"MBIE develops and delivers policy, services, advice and regulation to support","line_no":9}
+{"page":2,"col":1,"y":239,"x":56,"x_end":468,"height":17,"n_words":10,"text":"economic growth and the prosperity and wellbeing of New Zealanders.","line_no":10}
+{"page":2,"col":1,"y":275,"x":56,"x_end":157,"height":17,"n_words":2,"text":"More information","line_no":11}
+{"page":2,"col":1,"y":297,"x":56,"x_end":523,"height":14,"n_words":15,"text":"Information, examples and answers to your questions about the topics covered here can be found","line_no":12}
+{"page":2,"col":1,"y":310,"x":56,"x_end":199,"height":14,"n_words":4,"text":"on our website: mbie.govt.nz","line_no":13}
+{"page":2,"col":1,"y":339,"x":56,"x_end":116,"height":17,"n_words":1,"text":"Disclaimer","line_no":14}
+{"page":2,"col":1,"y":360,"x":56,"x_end":519,"height":14,"n_words":19,"text":"This document is a guide only. It should not be used as a substitute for legislation or legal advice.","line_no":15}
+{"page":2,"col":1,"y":374,"x":56,"x_end":501,"height":14,"n_words":15,"text":"The Ministry of Business, Innovation and Employment is not responsible for the results of any","line_no":16}
+{"page":2,"col":1,"y":388,"x":56,"x_end":483,"height":14,"n_words":16,"text":"actions taken on the basis of information in this document, or for any errors or omissions.","line_no":17}
+{"page":2,"col":1,"y":437,"x":56,"x_end":450,"height":17,"n_words":6,"text":"ISBN (online): 978-1-991316-78-3 ISBN (print): 978-1-991316-79-0","line_no":18}
+{"page":2,"col":1,"y":456,"x":56,"x_end":114,"height":17,"n_words":2,"text":"JULY 2025","line_no":19}
+{"page":2,"col":1,"y":515,"x":56,"x_end":304,"height":17,"n_words":7,"text":"Use of Artificial Intelligence in this material","line_no":20}
+{"page":2,"col":1,"y":536,"x":56,"x_end":527,"height":14,"n_words":18,"text":"MBIE has used AI to develop aspects of this Strategy in line with the Government Chief Digital Officer’s","line_no":21}
+{"page":2,"col":1,"y":550,"x":56,"x_end":529,"height":14,"n_words":15,"text":"Responsible AI Guidance for the Public Service: GenAI, including with human oversight of any generated","line_no":22}
+{"page":2,"col":1,"y":564,"x":56,"x_end":536,"height":14,"n_words":18,"text":"material. AI was used for some aspects of content ideation. MBIE is a signatory of the Algorithm Charter","line_no":23}
+{"page":2,"col":1,"y":578,"x":56,"x_end":448,"height":14,"n_words":14,"text":"for Aotearoa; a commitment to use algorithms in a fair, ethical, and transparent way.","line_no":24}
+{"page":2,"col":1,"y":697,"x":56,"x_end":122,"height":10,"n_words":2,"text":"©Crown Copyright","line_no":25}
+{"page":2,"col":1,"y":708,"x":56,"x_end":511,"height":10,"n_words":19,"text":"The material contained in this report is subject to Crown copyright protection unless otherwise indicated. The Crown copyright protected","line_no":26}
+{"page":2,"col":1,"y":719,"x":56,"x_end":523,"height":10,"n_words":23,"text":"material may be reproduced free of charge in any format or media without requiring specific permission. This is subject to the material being","line_no":27}
+{"page":2,"col":1,"y":730,"x":56,"x_end":526,"height":10,"n_words":23,"text":"reproduced accurately and not being used in a derogatory manner or in a misleading context. Where the material is being published or issued","line_no":28}
+{"page":2,"col":1,"y":741,"x":56,"x_end":530,"height":10,"n_words":20,"text":"to others, the source and copyright status should be acknowledged. The permission to reproduce Crown copyright protected material does not","line_no":29}
+{"page":2,"col":1,"y":752,"x":56,"x_end":533,"height":10,"n_words":25,"text":"extend to any material in this report that is identified as being the copyright of a third party. Authorisation to reproduce such material should be","line_no":30}
+{"page":2,"col":1,"y":763,"x":56,"x_end":179,"height":10,"n_words":5,"text":"obtained from the copyright holders.","line_no":31}
+{"page":3,"col":1,"y":99,"x":56,"x_end":155,"height":33,"n_words":1,"text":"Contents","line_no":32}
+{"page":3,"col":1,"y":162,"x":56,"x_end":538,"height":17,"n_words":3,"text":"Minister’s Foreword. ......................................................................................................2","line_no":33}
+{"page":3,"col":1,"y":197,"x":56,"x_end":537,"height":17,"n_words":5,"text":"1. Understanding AI’s Unique Characteristics..............................................................4","line_no":34}
+{"page":3,"col":1,"y":232,"x":56,"x_end":537,"height":17,"n_words":8,"text":"2. Why New Zealand Needs an AI Strategy...................................................................5","line_no":35}
+{"page":3,"col":1,"y":267,"x":56,"x_end":538,"height":17,"n_words":6,"text":"3. New Zealand’s State of Play......................................................................................6","line_no":36}
+{"page":3,"col":1,"y":302,"x":56,"x_end":537,"height":17,"n_words":7,"text":"4. Uptake Focus: New Zealand’s Strategic Approach...................................................9","line_no":37}
+{"page":3,"col":1,"y":337,"x":56,"x_end":537,"height":17,"n_words":10,"text":"5. Addressing Barriers to AI Uptake in New Zealand.................................................. 10","line_no":38}
+{"page":3,"col":1,"y":372,"x":56,"x_end":538,"height":17,"n_words":6,"text":"6. International Collaboration and Investment.......................................................... 14","line_no":39}
+{"page":3,"col":1,"y":407,"x":56,"x_end":538,"height":17,"n_words":11,"text":"7. Leveraging New Zealand’s Science, Innovation and Technology System. ........... 15","line_no":40}
+{"page":3,"col":1,"y":442,"x":56,"x_end":538,"height":17,"n_words":4,"text":"8. Conclusion. .............................................................................................................. 17","line_no":41}
+{"page":3,"col":1,"y":477,"x":56,"x_end":538,"height":17,"n_words":2,"text":"References.................................................................................................................... 19","line_no":42}
+{"page":3,"col":1,"y":790,"x":208,"x_end":538,"height":11,"n_words":10,"text":"New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 1","line_no":43}
+{"page":4,"col":1,"y":99,"x":56,"x_end":271,"height":33,"n_words":2,"text":"Minister’s Foreword","line_no":44}
+{"page":4,"col":1,"y":159,"x":56,"x_end":503,"height":17,"n_words":10,"text":"Artificial intelligence (AI) represents one of the most significant technological","line_no":45}
+{"page":4,"col":1,"y":177,"x":56,"x_end":531,"height":17,"n_words":14,"text":"opportunities of our time. For New Zealand, embracing AI is not merely an option,","line_no":46}
+{"page":4,"col":1,"y":195,"x":56,"x_end":515,"height":17,"n_words":11,"text":"it is essential for maintaining our competitiveness, attracting global talent, and","line_no":47}
+{"page":4,"col":1,"y":213,"x":56,"x_end":417,"height":17,"n_words":9,"text":"delivering the productivity gains our economy needs to thrive.","line_no":48}
+{"page":4,"col":1,"y":244,"x":56,"x_end":509,"height":14,"n_words":10,"text":"The Government’s flagship economic This strategy complements the work being","line_no":49}
+{"page":4,"col":1,"y":258,"x":56,"x_end":524,"height":14,"n_words":13,"text":"approach, Going for Growth, recognises the undertaken by Hon Judith Collins KC, Minister","line_no":50}
+{"page":4,"col":1,"y":272,"x":56,"x_end":500,"height":14,"n_words":12,"text":"transformative potential of AI. This strategy for Digitising Government, who is driving","line_no":51}
+{"page":4,"col":1,"y":286,"x":56,"x_end":490,"height":14,"n_words":12,"text":"outlines the Government’s commitment to adoption of AI within the public sector.","line_no":52}
+{"page":4,"col":1,"y":300,"x":56,"x_end":271,"height":14,"n_words":6,"text":"creating an environment where New Zealand","line_no":53}
+{"page":4,"col":1,"y":308,"x":56,"x_end":489,"height":14,"n_words":12,"text":"businesses can adopt and innovate with AI Together, these initiatives will position","line_no":54}
+{"page":4,"col":1,"y":322,"x":56,"x_end":503,"height":14,"n_words":14,"text":"technologies with confidence. We are signalling New Zealand as a leader in responsible AI","line_no":55}
+{"page":4,"col":1,"y":336,"x":56,"x_end":520,"height":14,"n_words":12,"text":"our unwavering support for private sector adoption, demonstrating effective use of this","line_no":56}
+{"page":4,"col":1,"y":350,"x":56,"x_end":535,"height":14,"n_words":13,"text":"investment in AI. The economic potential is transformative technology by a small, advanced","line_no":57}
+{"page":4,"col":1,"y":364,"x":56,"x_end":352,"height":14,"n_words":6,"text":"extraordinary; industry research suggests that economy.","line_no":58}
+{"page":4,"col":1,"y":384,"x":56,"x_end":533,"height":14,"n_words":13,"text":"adopting generative AI alone could add $76 The Government aims to encourage investment","line_no":59}
+{"page":4,"col":1,"y":398,"x":56,"x_end":491,"height":14,"n_words":15,"text":"billion to the New Zealand economy by 2038, or in AI adoption by reducing uncertainty,","line_no":60}
+{"page":4,"col":1,"y":412,"x":56,"x_end":521,"height":14,"n_words":12,"text":"over 15% of our GDP (Microsoft, 2024). removing unintended and unwanted barriers","line_no":61}
+{"page":4,"col":1,"y":429,"x":56,"x_end":488,"height":14,"n_words":15,"text":"Until now, New Zealand was the only OECD to AI in legislation, and providing clear","line_no":62}
+{"page":4,"col":1,"y":443,"x":56,"x_end":521,"height":14,"n_words":14,"text":"country that had not published an AI strategy, guidance on responsible AI innovation within","line_no":63}
+{"page":4,"col":1,"y":457,"x":56,"x_end":520,"height":14,"n_words":13,"text":"and most New Zealand organisations are still New Zealand’s existing legal framework. This","line_no":64}
+{"page":4,"col":1,"y":471,"x":56,"x_end":519,"height":14,"n_words":15,"text":"early in their exploration and adoption of AI. The strategy confirms New Zealand’s adoption of","line_no":65}
+{"page":4,"col":1,"y":485,"x":56,"x_end":529,"height":14,"n_words":16,"text":"time has come for New Zealand to get moving the OECD’s AI Principles, aligning our approach","line_no":66}
+{"page":4,"col":1,"y":499,"x":56,"x_end":521,"height":14,"n_words":13,"text":"on AI. The Government wants local businesses with international best practice and confirms","line_no":67}
+{"page":4,"col":1,"y":513,"x":56,"x_end":509,"height":14,"n_words":12,"text":"to invest with confidence in this transformative New Zealand’s commitment to innovation,","line_no":68}
+{"page":4,"col":1,"y":527,"x":56,"x_end":461,"height":14,"n_words":11,"text":"technology, and so the strategic approach we transparency, and human rights.","line_no":69}
+{"page":4,"col":1,"y":546,"x":56,"x_end":509,"height":14,"n_words":14,"text":"have taken is deliberately focused on practical My message to our business community is:","line_no":70}
+{"page":4,"col":1,"y":560,"x":56,"x_end":521,"height":14,"n_words":12,"text":"adoption rather than high-end development. invest with confidence in AI. The Government","line_no":71}
+{"page":4,"col":1,"y":577,"x":56,"x_end":524,"height":14,"n_words":16,"text":"New Zealand’s strength lies in being smart wants greater use of AI in business and stands","line_no":72}
+{"page":4,"col":1,"y":591,"x":56,"x_end":500,"height":14,"n_words":12,"text":"adopters, tailoring this powerful technology ready to support your AI journey through","line_no":73}
+{"page":4,"col":1,"y":605,"x":56,"x_end":526,"height":14,"n_words":14,"text":"to solve our unique challenges in agriculture, guidance, and policies that enable rather than","line_no":74}
+{"page":4,"col":1,"y":619,"x":56,"x_end":407,"height":14,"n_words":8,"text":"healthcare, education, and beyond. We will constrain innovation.","line_no":75}
+{"page":4,"col":1,"y":639,"x":56,"x_end":282,"height":14,"n_words":7,"text":"leverage AI to enhance our existing competitive","line_no":76}
+{"page":4,"col":1,"y":653,"x":56,"x_end":265,"height":14,"n_words":6,"text":"advantages whilst building the capability to","line_no":77}
+{"page":4,"col":1,"y":667,"x":56,"x_end":268,"height":14,"n_words":7,"text":"create niche solutions that reflect our values","line_no":78}
+{"page":4,"col":1,"y":681,"x":56,"x_end":149,"height":14,"n_words":2,"text":"and circumstances.","line_no":79}
+{"page":4,"col":1,"y":790,"x":56,"x_end":386,"height":11,"n_words":10,"text":"2 \u0007New Zealand's Strategy for Artificial Intelligence: Investing with Confidence","line_no":80}
+{"page":5,"col":1,"y":162,"x":56,"x_end":262,"height":14,"n_words":6,"text":"To our international partners: New Zealand","line_no":81}
+{"page":5,"col":1,"y":176,"x":56,"x_end":274,"height":14,"n_words":5,"text":"offers a stable, forward-thinking environment","line_no":82}
+{"page":5,"col":1,"y":190,"x":56,"x_end":257,"height":14,"n_words":7,"text":"for AI development and testing, backed by","line_no":83}
+{"page":5,"col":1,"y":204,"x":56,"x_end":252,"height":14,"n_words":6,"text":"strong governance and a commitment to","line_no":84}
+{"page":5,"col":1,"y":218,"x":56,"x_end":168,"height":14,"n_words":2,"text":"responsible innovation.","line_no":85}
+{"page":5,"col":1,"y":240,"x":56,"x_end":251,"height":14,"n_words":6,"text":"This strategy document was written with","line_no":86}
+{"page":5,"col":1,"y":254,"x":56,"x_end":241,"height":14,"n_words":6,"text":"the assistance of AI. This demonstrates","line_no":87}
+{"page":5,"col":1,"y":268,"x":56,"x_end":245,"height":14,"n_words":8,"text":"our commitment to ’walk the talk’ on AI","line_no":88}
+{"page":5,"col":1,"y":282,"x":56,"x_end":257,"height":14,"n_words":4,"text":"while maintaining appropriate safeguards","line_no":89}
+{"page":5,"col":1,"y":296,"x":56,"x_end":255,"height":14,"n_words":6,"text":"for sensitive information. This reflects our","line_no":90}
+{"page":5,"col":1,"y":310,"x":56,"x_end":287,"height":14,"n_words":6,"text":"commitment to transparent and responsible use","line_no":91}
+{"page":5,"col":1,"y":324,"x":56,"x_end":275,"height":14,"n_words":8,"text":"of AI in government. The future is AI-powered.","line_no":92}
+{"page":5,"col":1,"y":338,"x":56,"x_end":185,"height":14,"n_words":6,"text":"New Zealand is ready for it.","line_no":93}
+{"page":5,"col":1,"y":528,"x":56,"x_end":151,"height":15,"n_words":4,"text":"Hon Dr Shane Reti,","line_no":94}
+{"page":5,"col":1,"y":543,"x":56,"x_end":148,"height":14,"n_words":3,"text":"Minister of Science,","line_no":95}
+{"page":5,"col":1,"y":557,"x":56,"x_end":175,"height":14,"n_words":3,"text":"Innovation & Technology","line_no":96}
+{"page":5,"col":1,"y":790,"x":208,"x_end":538,"height":11,"n_words":10,"text":"New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 3","line_no":97}
+{"page":6,"col":1,"y":23,"x":85,"x_end":97,"height":42,"n_words":1,"text":"1","line_no":98}
+{"page":6,"col":1,"y":159,"x":56,"x_end":516,"height":33,"n_words":4,"text":"Understanding AI’s Unique Characteristics","line_no":99}
+{"page":6,"col":1,"y":220,"x":56,"x_end":481,"height":17,"n_words":10,"text":"Artificial Intelligence (AI) is reshaping the business landscape by enabling","line_no":100}
+{"page":6,"col":1,"y":238,"x":56,"x_end":482,"height":17,"n_words":10,"text":"new forms of value creation, efficiency, and innovation. Unlike traditional","line_no":101}
+{"page":6,"col":1,"y":256,"x":56,"x_end":512,"height":17,"n_words":13,"text":"software tools, AI can learn from data, adapt to new information, and generate","line_no":102}
+{"page":6,"col":1,"y":274,"x":56,"x_end":516,"height":17,"n_words":15,"text":"outputs including text, images, code, and more. This makes it not just a tool for","line_no":103}
+{"page":6,"col":1,"y":292,"x":56,"x_end":498,"height":17,"n_words":10,"text":"automation, but an adaptive resource for creativity, strategy, and execution.","line_no":104}
+{"page":6,"col":1,"y":322,"x":56,"x_end":249,"height":14,"n_words":7,"text":"Generative AI expands the scope of what","line_no":105}
+{"page":6,"col":1,"y":334,"x":56,"x_end":408,"height":14,"n_words":8,"text":"businesses can achieve. It accelerates content OECD definitions:","line_no":106}
+{"page":6,"col":1,"y":350,"x":56,"x_end":479,"height":14,"n_words":10,"text":"creation, enhances customer engagement • Artificial Intelligence refers to a","line_no":107}
+{"page":6,"col":1,"y":364,"x":56,"x_end":518,"height":14,"n_words":11,"text":"through personalisation at scale, and supports machine-based system’s ability to infer","line_no":108}
+{"page":6,"col":1,"y":378,"x":56,"x_end":508,"height":14,"n_words":13,"text":"rapid prototyping of ideas and solutions. These from inputs and generate outputs for","line_no":109}
+{"page":6,"col":1,"y":392,"x":56,"x_end":515,"height":14,"n_words":9,"text":"capabilities reduce time-to-market, lower explicit or implicit objectives. Different","line_no":110}
+{"page":6,"col":1,"y":406,"x":56,"x_end":522,"height":14,"n_words":15,"text":"operational barriers, and create new revenue types of AI systems vary in their levels of","line_no":111}
+{"page":6,"col":1,"y":420,"x":56,"x_end":470,"height":14,"n_words":4,"text":"opportunities. autonomy and adaptiveness.","line_no":112}
+{"page":6,"col":1,"y":438,"x":56,"x_end":518,"height":14,"n_words":16,"text":"More broadly, AI enables organisations to • Generative AI is a type of AI system that","line_no":113}
+{"page":6,"col":1,"y":452,"x":56,"x_end":500,"height":14,"n_words":11,"text":"operate with greater intelligence, helping can create or generate new content","line_no":114}
+{"page":6,"col":1,"y":466,"x":56,"x_end":510,"height":14,"n_words":14,"text":"them to make faster, more informed decisions, such as text, images, video and music","line_no":115}
+{"page":6,"col":1,"y":480,"x":56,"x_end":521,"height":14,"n_words":11,"text":"optimising complex systems, and uncovering based off models and patterns detected","line_no":116}
+{"page":6,"col":1,"y":494,"x":56,"x_end":425,"height":14,"n_words":9,"text":"patterns that drive strategic advantage. It in existing datasets.","line_no":117}
+{"page":6,"col":1,"y":513,"x":56,"x_end":245,"height":14,"n_words":6,"text":"enhances productivity not just by doing","line_no":118}
+{"page":6,"col":1,"y":527,"x":56,"x_end":236,"height":14,"n_words":6,"text":"more, but by enabling better insights,","line_no":119}
+{"page":6,"col":1,"y":541,"x":56,"x_end":253,"height":14,"n_words":5,"text":"better experiences, and better outcomes.","line_no":120}
+{"page":6,"col":1,"y":555,"x":56,"x_end":254,"height":14,"n_words":9,"text":"As AI continues to evolve, it is becoming a","line_no":121}
+{"page":6,"col":1,"y":569,"x":56,"x_end":277,"height":14,"n_words":5,"text":"foundational capability for businesses seeking","line_no":122}
+{"page":6,"col":1,"y":583,"x":56,"x_end":239,"height":14,"n_words":7,"text":"to lead in a digital, data-rich economy.","line_no":123}
+{"page":6,"col":1,"y":790,"x":56,"x_end":386,"height":11,"n_words":10,"text":"4 \u0007New Zealand's Strategy for Artificial Intelligence: Investing with Confidence","line_no":124}
+{"page":7,"col":1,"y":23,"x":83,"x_end":99,"height":42,"n_words":1,"text":"2","line_no":125}
+{"page":7,"col":1,"y":159,"x":56,"x_end":486,"height":33,"n_words":7,"text":"Why New Zealand Needs an AI Strategy","line_no":126}
+{"page":7,"col":1,"y":220,"x":56,"x_end":513,"height":17,"n_words":11,"text":"AI is reshaping economies, industries, and societies at an unprecedented pace.","line_no":127}
+{"page":7,"col":1,"y":252,"x":56,"x_end":536,"height":17,"n_words":16,"text":"For New Zealand, the choice is clear. Either we embrace AI or risk being left behind.","line_no":128}
+{"page":7,"col":1,"y":270,"x":56,"x_end":525,"height":17,"n_words":15,"text":"This strategy sets out why government support for AI is not just beneficial for our","line_no":129}
+{"page":7,"col":1,"y":288,"x":56,"x_end":257,"height":17,"n_words":6,"text":"nation’s prosperity – it is essential.","line_no":130}
+{"page":7,"col":1,"y":324,"x":56,"x_end":531,"height":17,"n_words":8,"text":"Government’s Role in Building Transforming Industries and Enhancing","line_no":131}
+{"page":7,"col":1,"y":340,"x":56,"x_end":377,"height":17,"n_words":2,"text":"Confidence Productivity","line_no":132}
+{"page":7,"col":1,"y":362,"x":56,"x_end":512,"height":14,"n_words":12,"text":"The Government supports AI adoption in • AI offers unprecedented opportunities to","line_no":133}
+{"page":7,"col":1,"y":376,"x":56,"x_end":523,"height":14,"n_words":12,"text":"the private sector by creating the conditions enhance productivity across New Zealand’s","line_no":134}
+{"page":7,"col":1,"y":390,"x":56,"x_end":422,"height":14,"n_words":9,"text":"necessary for investment and success from key economic sectors.","line_no":135}
+{"page":7,"col":1,"y":404,"x":56,"x_end":527,"height":14,"n_words":13,"text":"AI. This means reducing uncertainty with a • In agriculture, AI-powered precision farming","line_no":136}
+{"page":7,"col":1,"y":418,"x":56,"x_end":522,"height":14,"n_words":12,"text":"commitment to stable policy, to proactively techniques can optimise crop yields, whilst","line_no":137}
+{"page":7,"col":1,"y":432,"x":56,"x_end":534,"height":14,"n_words":11,"text":"remove unintended and unwanted barriers also helping to reduce environmental impact.","line_no":138}
+{"page":7,"col":1,"y":446,"x":56,"x_end":534,"height":14,"n_words":16,"text":"to AI use, and clear regulatory guidance for • In healthcare, AI diagnostic tools can improve","line_no":139}
+{"page":7,"col":1,"y":460,"x":56,"x_end":520,"height":14,"n_words":11,"text":"businesses to harness AI with confidence. patient outcomes and administrative tools","line_no":140}
+{"page":7,"col":1,"y":479,"x":56,"x_end":525,"height":14,"n_words":16,"text":"When businesses understand the rules of the can free up busy clinicians’ time to focus on","line_no":141}
+{"page":7,"col":1,"y":493,"x":56,"x_end":482,"height":14,"n_words":12,"text":"game and trust that government settings will patients, whilst also reducing cost.","line_no":142}
+{"page":7,"col":1,"y":510,"x":56,"x_end":532,"height":14,"n_words":15,"text":"remain stable and supportive, they are more • In education, AI tutoring systems can provide","line_no":143}
+{"page":7,"col":1,"y":524,"x":56,"x_end":522,"height":14,"n_words":13,"text":"likely to invest in AI adoption (Harris, 2025). personalised learning experiences that can","line_no":144}
+{"page":7,"col":1,"y":538,"x":317,"x_end":500,"height":14,"n_words":5,"text":"help to improve student achievement.","line_no":145}
+{"page":7,"col":1,"y":547,"x":56,"x_end":283,"height":14,"n_words":5,"text":"Government support can significantly influence","line_no":146}
+{"page":7,"col":1,"y":555,"x":56,"x_end":522,"height":14,"n_words":16,"text":"private sector AI adoption. Countries with clear • In business, AI can process vast amounts of","line_no":147}
+{"page":7,"col":1,"y":569,"x":56,"x_end":535,"height":14,"n_words":13,"text":"AI strategies and supportive policy frameworks data to generate insights that were previously","line_no":148}
+{"page":7,"col":1,"y":583,"x":56,"x_end":529,"height":14,"n_words":11,"text":"consistently outperform those with fragmented impossible; automate routine tasks that free","line_no":149}
+{"page":7,"col":1,"y":597,"x":56,"x_end":533,"height":14,"n_words":12,"text":"or restrictive approaches (Denford et al., up human workers for higher-value activities;","line_no":150}
+{"page":7,"col":1,"y":611,"x":56,"x_end":536,"height":14,"n_words":13,"text":"2023). The Government’s signal of support and create entirely new products and services","line_no":151}
+{"page":7,"col":1,"y":625,"x":56,"x_end":518,"height":14,"n_words":13,"text":"acts as a catalyst for increased social licence, that generate additional revenue streams.","line_no":152}
+{"page":7,"col":1,"y":645,"x":56,"x_end":277,"height":14,"n_words":7,"text":"encouraging not just local investment but also","line_no":153}
+{"page":7,"col":1,"y":659,"x":56,"x_end":273,"height":14,"n_words":5,"text":"attracting international capital and expertise.","line_no":154}
+{"page":7,"col":1,"y":790,"x":208,"x_end":538,"height":11,"n_words":10,"text":"New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 5","line_no":155}
+{"page":8,"col":1,"y":23,"x":84,"x_end":99,"height":42,"n_words":1,"text":"3","line_no":156}
+{"page":8,"col":1,"y":162,"x":56,"x_end":354,"height":33,"n_words":5,"text":"New Zealand’s State of Play","line_no":157}
+{"page":8,"col":1,"y":226,"x":56,"x_end":444,"height":17,"n_words":7,"text":"A Flourishing AI Ecosystem Growing Adoption Rates","line_no":158}
+{"page":8,"col":1,"y":248,"x":56,"x_end":515,"height":14,"n_words":13,"text":"New Zealand has a growing AI ecosystem, New Zealand’s AI adoption trajectory shows","line_no":159}
+{"page":8,"col":1,"y":262,"x":56,"x_end":469,"height":14,"n_words":9,"text":"with many organisations already delivering promise but requires acceleration.","line_no":160}
+{"page":8,"col":1,"y":276,"x":56,"x_end":253,"height":14,"n_words":6,"text":"innovative and world leading solutions in","line_no":161}
+{"page":8,"col":1,"y":284,"x":56,"x_end":512,"height":14,"n_words":14,"text":"both the domestic and international markets. Larger businesses are seeing the value of AI","line_no":162}
+{"page":8,"col":1,"y":298,"x":56,"x_end":528,"height":14,"n_words":14,"text":"New Zealand’s leading AI peak body, the and are investing accordingly. A 2024 Datacom","line_no":163}
+{"page":8,"col":1,"y":312,"x":56,"x_end":533,"height":14,"n_words":16,"text":"AI Forum New Zealand, has grown to over survey revealed that 67% of larger New Zealand","line_no":164}
+{"page":8,"col":1,"y":326,"x":56,"x_end":493,"height":14,"n_words":12,"text":"230 member organisations, providing a businesses now utilise some form of AI,","line_no":165}
+{"page":8,"col":1,"y":340,"x":56,"x_end":522,"height":14,"n_words":11,"text":"collaborative platform for sharing experiences, representing a substantial increase from 48%","line_no":166}
+{"page":8,"col":1,"y":354,"x":56,"x_end":530,"height":14,"n_words":11,"text":"challenges, and solutions. in 2023, suggesting New Zealand is catching up","line_no":167}
+{"page":8,"col":1,"y":368,"x":306,"x_end":422,"height":14,"n_words":3,"text":"rapidly (Datacom, 2024).","line_no":168}
+{"page":8,"col":1,"y":382,"x":56,"x_end":257,"height":14,"n_words":7,"text":"The AI Forum’s Aoteoroa AI Summit brings","line_no":169}
+{"page":8,"col":1,"y":391,"x":56,"x_end":511,"height":14,"n_words":14,"text":"together hundreds of attendees each year, However, a gap is emerging with respect to","line_no":170}
+{"page":8,"col":1,"y":405,"x":56,"x_end":531,"height":14,"n_words":11,"text":"including internationally recognised thought Small and Medium Enterprises (SMEs); a survey","line_no":171}
+{"page":8,"col":1,"y":419,"x":56,"x_end":538,"height":14,"n_words":12,"text":"leaders, researchers, policymakers, and undertaken by NZIER and Spark in 2024 revealed","line_no":172}
+{"page":8,"col":1,"y":433,"x":56,"x_end":526,"height":14,"n_words":16,"text":"innovators, to explore global best practices, that 68% of SMEs have no plans to evaluate or","line_no":173}
+{"page":8,"col":1,"y":447,"x":56,"x_end":514,"height":14,"n_words":12,"text":"facilitate knowledge sharing and showcase invest in AI technology (Spark New Zealand,","line_no":174}
+{"page":8,"col":1,"y":461,"x":56,"x_end":506,"height":14,"n_words":13,"text":"New Zealand’s extensive AI capabilities. 2024), and that the depth of AI integration","line_no":175}
+{"page":8,"col":1,"y":475,"x":306,"x_end":383,"height":14,"n_words":2,"text":"remains limited.","line_no":176}
+{"page":8,"col":1,"y":497,"x":306,"x_end":490,"height":14,"n_words":6,"text":"New Zealand’s AI uptake currently lags","line_no":177}
+{"page":8,"col":1,"y":511,"x":306,"x_end":523,"height":14,"n_words":6,"text":"comparator countries. For example, only 38%","line_no":178}
+{"page":8,"col":1,"y":525,"x":306,"x_end":528,"height":14,"n_words":8,"text":"of Australian SMEs reported that they were not","line_no":179}
+{"page":8,"col":1,"y":539,"x":306,"x_end":523,"height":14,"n_words":7,"text":"planning to adopt AI (Department of Industry,","line_no":180}
+{"page":8,"col":1,"y":553,"x":306,"x_end":514,"height":14,"n_words":6,"text":"Science and Resources, 2025). This strategy","line_no":181}
+{"page":8,"col":1,"y":567,"x":306,"x_end":507,"height":14,"n_words":9,"text":"aims to raise awareness of how AI can give","line_no":182}
+{"page":8,"col":1,"y":581,"x":306,"x_end":537,"height":14,"n_words":7,"text":"New Zealand businesses a competitive edge and","line_no":183}
+{"page":8,"col":1,"y":595,"x":306,"x_end":497,"height":14,"n_words":6,"text":"drive adoption across the private sector.","line_no":184}
+{"page":8,"col":1,"y":790,"x":56,"x_end":386,"height":11,"n_words":10,"text":"6 \u0007New Zealand's Strategy for Artificial Intelligence: Investing with Confidence","line_no":185}
+{"page":9,"col":1,"y":163,"x":56,"x_end":432,"height":26,"n_words":7,"text":"New Zealand firms are driving AI innovation","line_no":186}
+{"page":9,"col":1,"y":214,"x":56,"x_end":102,"height":17,"n_words":1,"text":"Tourism","line_no":187}
+{"page":9,"col":1,"y":237,"x":56,"x_end":515,"height":17,"n_words":12,"text":"NIWA has partnered with a commercial whale watching business in Kaikōura to","line_no":188}
+{"page":9,"col":1,"y":255,"x":56,"x_end":526,"height":17,"n_words":13,"text":"give the best possible experience for tourists. Through AI, and with the combined","line_no":189}
+{"page":9,"col":1,"y":273,"x":56,"x_end":500,"height":17,"n_words":11,"text":"power of NIWA forecasting and historical data on whale appearances, sailing","line_no":190}
+{"page":9,"col":1,"y":291,"x":56,"x_end":530,"height":17,"n_words":11,"text":"predictions can be made and communicated to customers. This technology could","line_no":191}
+{"page":9,"col":1,"y":309,"x":56,"x_end":488,"height":17,"n_words":10,"text":"be scaled up to other New Zealand weather-dependent tourism operators.","line_no":192}
+{"page":9,"col":1,"y":339,"x":56,"x_end":360,"height":14,"n_words":4,"text":"Indigenous Language Preservation: Healthcare:","line_no":193}
+{"page":9,"col":1,"y":356,"x":56,"x_end":522,"height":14,"n_words":16,"text":"• Te Hiku Media, an award-winning charitable • Toku was founded by Dr Ehsan Vaghefi and","line_no":194}
+{"page":9,"col":1,"y":370,"x":68,"x_end":526,"height":14,"n_words":14,"text":"media and technology organisation, created Dr David Squirrell in 2019. It developed AI to","line_no":195}
+{"page":9,"col":1,"y":384,"x":68,"x_end":523,"height":14,"n_words":12,"text":"an AI-powered automatic speech recognition analyse eye exam scans, which can identify","line_no":196}
+{"page":9,"col":1,"y":398,"x":68,"x_end":511,"height":14,"n_words":12,"text":"model which can transcribe te reo Māori health conditions such as cardiovascular","line_no":197}
+{"page":9,"col":1,"y":412,"x":68,"x_end":520,"height":14,"n_words":14,"text":"with 92% accuracy, to global acclaim. and kidney disease. Toku is used in clinical","line_no":198}
+{"page":9,"col":1,"y":426,"x":68,"x_end":518,"height":14,"n_words":16,"text":"Te Hiku Media uses this model to run Kaituhi, settings in New Zealand, Australia, the US,","line_no":199}
+{"page":9,"col":1,"y":440,"x":68,"x_end":372,"height":14,"n_words":8,"text":"an automatic bilingual transcription service. and the UK.","line_no":200}
+{"page":9,"col":1,"y":454,"x":68,"x_end":498,"height":14,"n_words":14,"text":"Their work has inspired other indigenous • Formus Labs, founded by Dr Ju Zhang","line_no":201}
+{"page":9,"col":1,"y":468,"x":68,"x_end":508,"height":14,"n_words":13,"text":"communities around the world to explore and Prof. Thor Besier in 2016, developed","line_no":202}
+{"page":9,"col":1,"y":482,"x":68,"x_end":516,"height":14,"n_words":14,"text":"using AI to preserve and share cultural software to make it easier for orthopaedic","line_no":203}
+{"page":9,"col":1,"y":496,"x":68,"x_end":523,"height":14,"n_words":8,"text":"knowledge. surgeons to plan for and execute successful","line_no":204}
+{"page":9,"col":1,"y":513,"x":56,"x_end":511,"height":14,"n_words":14,"text":"• KIWA Digital is a globally recognised, operations. It created the world’s first AI-","line_no":205}
+{"page":9,"col":1,"y":527,"x":68,"x_end":528,"height":14,"n_words":10,"text":"Indigenous-owned media tech company automated 3D planner for joint replacement","line_no":206}
+{"page":9,"col":1,"y":541,"x":68,"x_end":503,"height":14,"n_words":11,"text":"leveraging advanced technologies to uplift and surgeries, significantly speeding up the","line_no":207}
+{"page":9,"col":1,"y":555,"x":68,"x_end":477,"height":14,"n_words":11,"text":"support voices from cultures around the world, pre-operative process by creating","line_no":208}
+{"page":9,"col":1,"y":569,"x":68,"x_end":450,"height":14,"n_words":9,"text":"bringing diverse peoples together. Rooted in personalised surgical plans.","line_no":209}
+{"page":9,"col":1,"y":583,"x":68,"x_end":510,"height":14,"n_words":15,"text":"Māori values of trust, respect, and kaitiakitanga, • Alimetry was established in 2019 by Prof.","line_no":210}
+{"page":9,"col":1,"y":597,"x":68,"x_end":521,"height":14,"n_words":13,"text":"KIWA maintains strong collaborations with iwi Greg O’Grady and Dr Armen Gharibans and","line_no":211}
+{"page":9,"col":1,"y":611,"x":68,"x_end":516,"height":14,"n_words":12,"text":"and international Indigenous partners. KIWA’s is focussed on supporting clinicians in the","line_no":212}
+{"page":9,"col":1,"y":625,"x":68,"x_end":514,"height":14,"n_words":11,"text":"flagship “VoiceQ” AI-supported software, care of patients with gastric conditions. It","line_no":213}
+{"page":9,"col":1,"y":639,"x":68,"x_end":519,"height":14,"n_words":11,"text":"enables over 900 language codes, enhancing developed a non-invasive wearable device","line_no":214}
+{"page":9,"col":1,"y":653,"x":68,"x_end":536,"height":14,"n_words":11,"text":"media localisation for prominent projects that measures the electrical activity produced","line_no":215}
+{"page":9,"col":1,"y":667,"x":68,"x_end":504,"height":14,"n_words":17,"text":"including Netflix hits like Squid Games and by the gut. It then uses AI to isolate and","line_no":216}
+{"page":9,"col":1,"y":681,"x":68,"x_end":530,"height":14,"n_words":12,"text":"Disney’s Moana. Recognising the importance analyse this activity to deliver useful insights","line_no":217}
+{"page":9,"col":1,"y":695,"x":68,"x_end":502,"height":14,"n_words":15,"text":"of Indigenous data sovereignty, KIWA has now to clinicians to aid in the diagnosis and","line_no":218}
+{"page":9,"col":1,"y":709,"x":68,"x_end":422,"height":14,"n_words":9,"text":"launched “CultureQ”, a novel SaaS application treatment of patients.","line_no":219}
+{"page":9,"col":1,"y":723,"x":68,"x_end":277,"height":14,"n_words":6,"text":"that enables Indigenous groups to revitalise","line_no":220}
+{"page":9,"col":1,"y":737,"x":68,"x_end":236,"height":14,"n_words":6,"text":"their language and culture at scale.","line_no":221}
+{"page":9,"col":1,"y":790,"x":208,"x_end":538,"height":11,"n_words":10,"text":"New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 7","line_no":222}
+{"page":10,"col":1,"y":167,"x":56,"x_end":106,"height":17,"n_words":2,"text":"Land use","line_no":223}
+{"page":10,"col":1,"y":190,"x":56,"x_end":508,"height":17,"n_words":12,"text":"Lynker Analytics uses AI to capture building outlines across New Zealand from","line_no":224}
+{"page":10,"col":1,"y":208,"x":56,"x_end":507,"height":17,"n_words":10,"text":"publicly owned aerial imagery, supplying Land Information New Zealand with","line_no":225}
+{"page":10,"col":1,"y":226,"x":56,"x_end":507,"height":17,"n_words":13,"text":"a national database that is open and available to all. This database influences","line_no":226}
+{"page":10,"col":1,"y":244,"x":56,"x_end":506,"height":17,"n_words":10,"text":"regional and national decisions, including in the building consenting process,","line_no":227}
+{"page":10,"col":1,"y":262,"x":56,"x_end":524,"height":17,"n_words":11,"text":"monitoring building and land use changes, risk modelling and locating buildings","line_no":228}
+{"page":10,"col":1,"y":280,"x":56,"x_end":155,"height":17,"n_words":3,"text":"in an emergency.","line_no":229}
+{"page":10,"col":1,"y":310,"x":56,"x_end":508,"height":14,"n_words":8,"text":"Agriculture: • Aimer Farming provides farmers with an","line_no":230}
+{"page":10,"col":1,"y":324,"x":56,"x_end":531,"height":14,"n_words":12,"text":"• Halter, founded by Waikato entrepreneur advanced pastoral AI platform and operating","line_no":231}
+{"page":10,"col":1,"y":338,"x":68,"x_end":509,"height":14,"n_words":15,"text":"Craig Piggott, is a New Zealand based agritech system, AIMER, to help optimise on farm","line_no":232}
+{"page":10,"col":1,"y":352,"x":68,"x_end":503,"height":14,"n_words":10,"text":"company, that continues to make headlines productivity, profit, and environmental","line_no":233}
+{"page":10,"col":1,"y":366,"x":68,"x_end":526,"height":14,"n_words":12,"text":"for its innovative use of AI in transforming performance. Through a smartphone-based","line_no":234}
+{"page":10,"col":1,"y":380,"x":68,"x_end":513,"height":14,"n_words":10,"text":"livestock management. Halter has carved pasture measurement tool, AIMER Vision,","line_no":235}
+{"page":10,"col":1,"y":394,"x":68,"x_end":509,"height":14,"n_words":16,"text":"out a niche in the agricultural sector by AI is used to estimate pasture mass from","line_no":236}
+{"page":10,"col":1,"y":408,"x":68,"x_end":505,"height":14,"n_words":12,"text":"integrating AI with wearable technology 5 second videos even while offline. This","line_no":237}
+{"page":10,"col":1,"y":422,"x":68,"x_end":509,"height":14,"n_words":12,"text":"for dairy and beef farming. Halter, with the smartphone technology, combined with","line_no":238}
+{"page":10,"col":1,"y":436,"x":68,"x_end":508,"height":14,"n_words":13,"text":"conclusion of its latest capital raise, is now proprietary paddock digital twins, saves","line_no":239}
+{"page":10,"col":1,"y":450,"x":68,"x_end":508,"height":14,"n_words":11,"text":"a ’unicorn’ worth USD1bn. farmers 3-4 hours labour each week and","line_no":240}
+{"page":10,"col":1,"y":464,"x":317,"x_end":517,"height":14,"n_words":6,"text":"removes the need for expensive hardware","line_no":241}
+{"page":10,"col":1,"y":478,"x":317,"x_end":528,"height":14,"n_words":8,"text":"such as plate meters, or tow behind devices.","line_no":242}
+{"page":10,"col":1,"y":492,"x":317,"x_end":524,"height":14,"n_words":7,"text":"AIMER then analyses the farm’s overall feed","line_no":243}
+{"page":10,"col":1,"y":506,"x":317,"x_end":533,"height":14,"n_words":6,"text":"situation, and provides insights and foresight","line_no":244}
+{"page":10,"col":1,"y":520,"x":317,"x_end":510,"height":14,"n_words":6,"text":"to optimise pasture use and supplement","line_no":245}
+{"page":10,"col":1,"y":534,"x":317,"x_end":509,"height":14,"n_words":6,"text":"feeding, and auto generates grazing and","line_no":246}
+{"page":10,"col":1,"y":548,"x":317,"x_end":518,"height":14,"n_words":8,"text":"supplement plans for each mob of cattle –","line_no":247}
+{"page":10,"col":1,"y":562,"x":317,"x_end":503,"height":14,"n_words":6,"text":"something farmers had to do manually","line_no":248}
+{"page":10,"col":1,"y":576,"x":317,"x_end":508,"height":14,"n_words":5,"text":"before or via complicated spreadsheets.","line_no":249}
+{"page":10,"col":1,"y":790,"x":56,"x_end":386,"height":11,"n_words":10,"text":"8 \u0007New Zealand's Strategy for Artificial Intelligence: Investing with Confidence","line_no":250}
+{"page":11,"col":1,"y":23,"x":82,"x_end":100,"height":42,"n_words":1,"text":"4","line_no":251}
+{"page":11,"col":1,"y":162,"x":56,"x_end":474,"height":33,"n_words":5,"text":"Uptake Focus: New Zealand’s Strategic","line_no":252}
+{"page":11,"col":1,"y":190,"x":56,"x_end":162,"height":33,"n_words":1,"text":"Approach","line_no":253}
+{"page":11,"col":1,"y":250,"x":56,"x_end":509,"height":17,"n_words":10,"text":"This strategy deliberately emphasises AI adoption and application rather than","line_no":254}
+{"page":11,"col":1,"y":268,"x":56,"x_end":498,"height":17,"n_words":9,"text":"foundational AI development, reflecting both economic reality and strategic","line_no":255}
+{"page":11,"col":1,"y":286,"x":56,"x_end":283,"height":17,"n_words":5,"text":"opportunity for New Zealand’s context.","line_no":256}
+{"page":11,"col":1,"y":322,"x":56,"x_end":511,"height":14,"n_words":12,"text":"Economic Rationale for Adoption Focus We can develop expertise in AI governance,","line_no":257}
+{"page":11,"col":1,"y":336,"x":306,"x_end":510,"height":14,"n_words":7,"text":"ethics, and application that positions us as","line_no":258}
+{"page":11,"col":1,"y":344,"x":56,"x_end":501,"height":14,"n_words":12,"text":"Foundational AI model development requires thought leaders in responsible AI use. We","line_no":259}
+{"page":11,"col":1,"y":358,"x":56,"x_end":510,"height":14,"n_words":11,"text":"enormous capital investments, often hundreds can create niche applications that leverage","line_no":260}
+{"page":11,"col":1,"y":372,"x":56,"x_end":511,"height":14,"n_words":14,"text":"of millions of dollars, and access to global-scale our unique advantages such as agricultural","line_no":261}
+{"page":11,"col":1,"y":386,"x":56,"x_end":515,"height":14,"n_words":11,"text":"datasets that are predominantly controlled by expertise, and healthcare innovation, whilst","line_no":262}
+{"page":11,"col":1,"y":400,"x":56,"x_end":467,"height":14,"n_words":11,"text":"large technology companies. The economics of building on global AI foundations.","line_no":263}
+{"page":11,"col":1,"y":414,"x":56,"x_end":276,"height":14,"n_words":6,"text":"AI development exhibit strong network effects","line_no":264}
+{"page":11,"col":1,"y":428,"x":56,"x_end":468,"height":14,"n_words":10,"text":"and economies of scale that structurally favour Government’s Enabling Role","line_no":265}
+{"page":11,"col":1,"y":442,"x":56,"x_end":226,"height":14,"n_words":4,"text":"larger economies and corporations.","line_no":266}
+{"page":11,"col":1,"y":456,"x":306,"x_end":493,"height":14,"n_words":6,"text":"The Government’s role in this approach","line_no":267}
+{"page":11,"col":1,"y":464,"x":56,"x_end":500,"height":14,"n_words":12,"text":"New Zealand’s competitive advantage lies is to reduce barriers to adoption, provide","line_no":268}
+{"page":11,"col":1,"y":478,"x":56,"x_end":507,"height":14,"n_words":12,"text":"not in competing with Google, OpenAI, or clear regulatory guidance, build necessary","line_no":269}
+{"page":11,"col":1,"y":492,"x":56,"x_end":522,"height":14,"n_words":12,"text":"other foundational model developers, but in capabilities, and ensure that adoption occurs","line_no":270}
+{"page":11,"col":1,"y":506,"x":56,"x_end":364,"height":14,"n_words":6,"text":"becoming sophisticated adopters who can responsibly.","line_no":271}
+{"page":11,"col":1,"y":520,"x":56,"x_end":280,"height":14,"n_words":7,"text":"quickly identify, adapt, and deploy AI solutions","line_no":272}
+{"page":11,"col":1,"y":534,"x":56,"x_end":522,"height":14,"n_words":11,"text":"to local challenges. This approach allows Leveraging AI Science, Innovation and","line_no":273}
+{"page":11,"col":1,"y":548,"x":56,"x_end":283,"height":14,"n_words":6,"text":"New Zealand businesses to access cutting-edge","line_no":274}
+{"page":11,"col":1,"y":556,"x":56,"x_end":430,"height":14,"n_words":10,"text":"AI capabilities without bearing the full cost of Technology Strengths","line_no":275}
+{"page":11,"col":1,"y":576,"x":56,"x_end":481,"height":14,"n_words":12,"text":"development whilst focusing resources on areas An adoption focus does not preclude","line_no":276}
+{"page":11,"col":1,"y":590,"x":56,"x_end":535,"height":14,"n_words":13,"text":"where we can add unique value. New Zealand from developing AI or contributing","line_no":277}
+{"page":11,"col":1,"y":606,"x":306,"x_end":510,"height":14,"n_words":6,"text":"to global AI development through research","line_no":278}
+{"page":11,"col":1,"y":619,"x":56,"x_end":493,"height":15.5,"n_words":8,"text":"Strategic Benefits of the institutions, innovative applications, or","line_no":279}
+{"page":11,"col":1,"y":634,"x":56,"x_end":511,"height":14,"n_words":7,"text":"Adoption Approach specialised solutions. New Zealand already","line_no":280}
+{"page":11,"col":1,"y":648,"x":306,"x_end":524,"height":14,"n_words":7,"text":"has pockets of expertise, and the Government","line_no":281}
+{"page":11,"col":1,"y":656,"x":56,"x_end":523,"height":14,"n_words":13,"text":"By prioritising adoption, New Zealand is working to ensure that this expertise brings","line_no":282}
+{"page":11,"col":1,"y":670,"x":56,"x_end":457,"height":14,"n_words":10,"text":"can achieve several strategic objectives benefits for all New Zealanders.","line_no":283}
+{"page":11,"col":1,"y":684,"x":56,"x_end":254,"height":14,"n_words":5,"text":"more effectively than through attempting","line_no":284}
+{"page":11,"col":1,"y":698,"x":56,"x_end":288,"height":14,"n_words":6,"text":"foundational development. We can more rapidly","line_no":285}
+{"page":11,"col":1,"y":712,"x":56,"x_end":288,"height":14,"n_words":6,"text":"realise productivity benefits across the economy","line_no":286}
+{"page":11,"col":1,"y":726,"x":56,"x_end":263,"height":14,"n_words":7,"text":"without waiting for local AI development to","line_no":287}
+{"page":11,"col":1,"y":740,"x":56,"x_end":93,"height":14,"n_words":1,"text":"mature.","line_no":288}
+{"page":11,"col":1,"y":790,"x":208,"x_end":537,"height":11,"n_words":10,"text":"New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 9","line_no":289}
+{"page":12,"col":1,"y":23,"x":83,"x_end":99,"height":42,"n_words":1,"text":"5","line_no":290}
+{"page":12,"col":1,"y":162,"x":56,"x_end":437,"height":33,"n_words":6,"text":"Addressing Barriers to AI Uptake in","line_no":291}
+{"page":12,"col":1,"y":190,"x":56,"x_end":198,"height":33,"n_words":2,"text":"New Zealand","line_no":292}
+{"page":12,"col":1,"y":250,"x":56,"x_end":507,"height":17,"n_words":9,"text":"Understanding and overcoming the obstacles preventing broader AI adoption","line_no":293}
+{"page":12,"col":1,"y":268,"x":56,"x_end":507,"height":17,"n_words":12,"text":"is essential for unlocking the benefits that AI offers. Research and stakeholder","line_no":294}
+{"page":12,"col":1,"y":286,"x":56,"x_end":483,"height":17,"n_words":9,"text":"consultation have identified several interconnected barriers for which the","line_no":295}
+{"page":12,"col":1,"y":304,"x":56,"x_end":345,"height":17,"n_words":6,"text":"Government is delivering a coordinated response.","line_no":296}
+{"page":12,"col":1,"y":344,"x":62,"x_end":228,"height":15,"n_words":3,"text":"Barrier: Regulatory uncertainty","line_no":297}
+{"page":12,"col":1,"y":377,"x":62,"x_end":509,"height":12,"n_words":15,"text":"Some businesses perceive uncertainty about how existing laws apply to AI applications and what additional","line_no":298}
+{"page":12,"col":1,"y":390,"x":62,"x_end":523,"height":12,"n_words":14,"text":"compliance requirements may emerge. These businesses may adopt a cautious approach to AI implementation","line_no":299}
+{"page":12,"col":1,"y":403,"x":62,"x_end":198,"height":12,"n_words":4,"text":"until regulatory clarity improves.","line_no":300}
+{"page":12,"col":1,"y":432,"x":62,"x_end":329,"height":15,"n_words":7,"text":"Action: Commitment to stable and enabling policy","line_no":301}
+{"page":12,"col":1,"y":466,"x":62,"x_end":497,"height":12,"n_words":16,"text":"New Zealand is taking a light-touch and principles-based approach to AI policy. New Zealand has existing","line_no":302}
+{"page":12,"col":1,"y":479,"x":62,"x_end":511,"height":12,"n_words":12,"text":"regulatory frameworks (e.g., privacy, consumer protection, human rights) which are largely principles-based","line_no":303}
+{"page":12,"col":1,"y":492,"x":62,"x_end":525,"height":12,"n_words":17,"text":"and technology-neutral. These frameworks can be updated as and when needed to enable AI innovation, and to","line_no":304}
+{"page":12,"col":1,"y":505,"x":62,"x_end":518,"height":12,"n_words":15,"text":"address new risks and unintended interactions with legislation. This agile approach gives clarity to businesses","line_no":305}
+{"page":12,"col":1,"y":518,"x":62,"x_end":389,"height":12,"n_words":10,"text":"whilst ensuring New Zealand can respond to new technological developments.","line_no":306}
+{"page":12,"col":1,"y":536,"x":62,"x_end":489,"height":12,"n_words":17,"text":"New Zealand is a signatory to the OECD AI Principles as the foundational international framework for AI","line_no":307}
+{"page":12,"col":1,"y":549,"x":62,"x_end":498,"height":12,"n_words":13,"text":"governance. These principles, agreed by 42 countries, provide comprehensive guidance for responsible AI","line_no":308}
+{"page":12,"col":1,"y":562,"x":62,"x_end":191,"height":12,"n_words":3,"text":"development and deployment.","line_no":309}
+{"page":12,"col":1,"y":587,"x":62,"x_end":459,"height":15,"n_words":8,"text":"OECD AI Policy Recommendations OECD AI Values-based Principles","line_no":310}
+{"page":12,"col":1,"y":613,"x":62,"x_end":489,"height":12,"n_words":12,"text":"1. Investing in AI research and development 1. Inclusive growth, sustainable development","line_no":311}
+{"page":12,"col":1,"y":627,"x":62,"x_end":372,"height":12,"n_words":8,"text":"2. Fostering an inclusive AI-enabling ecosystem and well-being","line_no":312}
+{"page":12,"col":1,"y":645,"x":62,"x_end":507,"height":12,"n_words":13,"text":"3. Shaping an enabling interoperable governance 2. Human rights and democratic values, including","line_no":313}
+{"page":12,"col":1,"y":658,"x":76,"x_end":393,"height":12,"n_words":8,"text":"and policy environment for AI fairness and privacy","line_no":314}
+{"page":12,"col":1,"y":677,"x":62,"x_end":443,"height":12,"n_words":11,"text":"4. Building human capacity and preparing for 3. Transparency and explainability","line_no":315}
+{"page":12,"col":1,"y":695,"x":76,"x_end":441,"height":12,"n_words":8,"text":"labour market transformation 4. Robustness, security and safety","line_no":316}
+{"page":12,"col":1,"y":714,"x":62,"x_end":370,"height":12,"n_words":8,"text":"5. International co-operation for trustworthy AI 5. Accountability","line_no":317}
+{"page":12,"col":1,"y":732,"x":62,"x_end":476,"height":12,"n_words":14,"text":"The adoption of these principles does not require additional regulatory overlay beyond existing law.","line_no":318}
+{"page":12,"col":1,"y":745,"x":62,"x_end":456,"height":12,"n_words":14,"text":"Instead, it provides guidance for how existing legal frameworks should apply to AI applications.","line_no":319}
+{"page":12,"col":1,"y":790,"x":56,"x_end":386,"height":11,"n_words":10,"text":"10 \u0007New Zealand's Strategy for Artificial Intelligence: Investing with Confidence","line_no":320}
+{"page":13,"col":1,"y":178,"x":62,"x_end":303,"height":15,"n_words":6,"text":"Barrier: Perceived complexity, ethics, and risk","line_no":321}
+{"page":13,"col":1,"y":211,"x":62,"x_end":511,"height":12,"n_words":17,"text":"Businesses have raised concerns about AI technical complexity and perceive a need for AI expertise that they","line_no":322}
+{"page":13,"col":1,"y":224,"x":62,"x_end":518,"height":12,"n_words":16,"text":"do not currently have. Others express concerns about privacy, security, and ethical implications of AI adoption","line_no":323}
+{"page":13,"col":1,"y":237,"x":62,"x_end":502,"height":12,"n_words":11,"text":"(Datacom, 2024). Privacy concerns particularly affect businesses handling sensitive customer information,","line_no":324}
+{"page":13,"col":1,"y":250,"x":62,"x_end":523,"height":12,"n_words":16,"text":"whilst security concerns focus on both data protection and the integrity of AI-driven business processes. Ethical","line_no":325}
+{"page":13,"col":1,"y":263,"x":62,"x_end":528,"height":12,"n_words":15,"text":"considerations include ensuring AI systems do not perpetuate or amplify existing biases and maintaining human","line_no":326}
+{"page":13,"col":1,"y":276,"x":62,"x_end":185,"height":12,"n_words":4,"text":"oversight of critical decisions.","line_no":327}
+{"page":13,"col":1,"y":306,"x":62,"x_end":361,"height":15,"n_words":8,"text":"Action: Government support to demystify AI for business","line_no":328}
+{"page":13,"col":1,"y":339,"x":62,"x_end":524,"height":12,"n_words":16,"text":"As a companion document to this Strategy, the Ministry of Business, Innovation and Employment has published","line_no":329}
+{"page":13,"col":1,"y":352,"x":62,"x_end":527,"height":12,"n_words":15,"text":"Responsible AI Guidance for Businesses. This guidance provides advice for implementing AI whilst managing risks","line_no":330}
+{"page":13,"col":1,"y":365,"x":62,"x_end":520,"height":12,"n_words":14,"text":"and meeting regulatory obligations. This guidance covers a range of AI considerations, including cybersecurity,","line_no":331}
+{"page":13,"col":1,"y":378,"x":62,"x_end":531,"height":12,"n_words":17,"text":"privacy, and intellectual property that businesses can integrate into their processes and functions to get the most","line_no":332}
+{"page":13,"col":1,"y":391,"x":62,"x_end":154,"height":12,"n_words":4,"text":"out of this technology.","line_no":333}
+{"page":13,"col":1,"y":433,"x":62,"x_end":333,"height":15,"n_words":7,"text":"Barrier: Lack of understanding and perceived value","line_no":334}
+{"page":13,"col":1,"y":466,"x":62,"x_end":524,"height":12,"n_words":16,"text":"A frequently cited barrier to AI adoption is insufficient understanding of AI’s potential applications and benefits.","line_no":335}
+{"page":13,"col":1,"y":479,"x":62,"x_end":513,"height":12,"n_words":21,"text":"One survey found that while 97% of workers had heard of AI, only 34% could clearly explain what it is (Verian,","line_no":336}
+{"page":13,"col":1,"y":492,"x":62,"x_end":520,"height":12,"n_words":14,"text":"2024). This knowledge gap is particularly pronounced among SMEs, where decision-makers may understand AI","line_no":337}
+{"page":13,"col":1,"y":505,"x":62,"x_end":445,"height":12,"n_words":12,"text":"conceptually, but struggle to identify specific applications relevant to their business context.","line_no":338}
+{"page":13,"col":1,"y":524,"x":62,"x_end":485,"height":12,"n_words":14,"text":"The problem extends beyond simple awareness to questions of perceived value. Many businesses that","line_no":339}
+{"page":13,"col":1,"y":537,"x":62,"x_end":485,"height":12,"n_words":14,"text":"understand AI’s general capabilities remain uncertain about the return on investment for their specific","line_no":340}
+{"page":13,"col":1,"y":550,"x":62,"x_end":523,"height":12,"n_words":13,"text":"circumstances. This uncertainty is compounded by media coverage that often emphasises dystopian scenarios,","line_no":341}
+{"page":13,"col":1,"y":563,"x":62,"x_end":425,"height":12,"n_words":12,"text":"AI misuse, or focuses on displacement rather than augmentation of human capabilities.","line_no":342}
+{"page":13,"col":1,"y":592,"x":62,"x_end":320,"height":15,"n_words":7,"text":"Action: Publishing New Zealand’s first AI Strategy","line_no":343}
+{"page":13,"col":1,"y":625,"x":62,"x_end":513,"height":12,"n_words":15,"text":"The Government is directly addressing this barrier through the development and publication of this Strategy.","line_no":344}
+{"page":13,"col":1,"y":638,"x":62,"x_end":510,"height":12,"n_words":16,"text":"Exposure to AI builds workers’ understanding of, and capabilities with, this technology. This Strategy aims to","line_no":345}
+{"page":13,"col":1,"y":651,"x":62,"x_end":526,"height":12,"n_words":16,"text":"raise awareness and understanding of AI, to spur interest and experimentation, and ultimately lift AI capabilities","line_no":346}
+{"page":13,"col":1,"y":664,"x":62,"x_end":147,"height":12,"n_words":3,"text":"across the economy.","line_no":347}
+{"page":13,"col":1,"y":790,"x":208,"x_end":537,"height":11,"n_words":10,"text":"New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 11","line_no":348}
+{"page":14,"col":1,"y":116,"x":62,"x_end":186,"height":15,"n_words":5,"text":"Barrier: Lack of AI skills","line_no":349}
+{"page":14,"col":1,"y":149,"x":62,"x_end":497,"height":12,"n_words":18,"text":"New Zealand faces a shortage of AI expertise across several domains. The 2024 Datacom State of AI Index:","line_no":350}
+{"page":14,"col":1,"y":162,"x":62,"x_end":505,"height":12,"n_words":18,"text":"AI Attitudes in NZ survey identified skills shortage as a major barrier for respondents, with 43% of non-users","line_no":351}
+{"page":14,"col":1,"y":175,"x":62,"x_end":373,"height":12,"n_words":13,"text":"specifically citing lack of expertise as their main reason for not adopting AI.","line_no":352}
+{"page":14,"col":1,"y":194,"x":62,"x_end":510,"height":12,"n_words":16,"text":"The skills gap operates at multiple levels: technical specialists who can implement and maintain AI systems,","line_no":353}
+{"page":14,"col":1,"y":207,"x":62,"x_end":485,"height":12,"n_words":15,"text":"managers who understand how to integrate AI into business processes, executives who can develop AI","line_no":354}
+{"page":14,"col":1,"y":220,"x":62,"x_end":522,"height":12,"n_words":16,"text":"strategies aligned with business objectives, and workers who know how to use AI productively and responsibly.","line_no":355}
+{"page":14,"col":1,"y":233,"x":62,"x_end":521,"height":12,"n_words":15,"text":"New Zealand’s small population intensifies competition for AI talent with global markets, particularly given the","line_no":356}
+{"page":14,"col":1,"y":246,"x":62,"x_end":250,"height":12,"n_words":6,"text":"mobility of highly skilled technology workers.","line_no":357}
+{"page":14,"col":1,"y":275,"x":62,"x_end":219,"height":15,"n_words":4,"text":"Action: Building kiwi capacity","line_no":358}
+{"page":14,"col":1,"y":308,"x":62,"x_end":505,"height":12,"n_words":15,"text":"New Zealand’s universities are helping to build a future-ready workforce. Programmes like the University of","line_no":359}
+{"page":14,"col":1,"y":321,"x":62,"x_end":509,"height":12,"n_words":14,"text":"Auckland’s Software Engineering degree and Victoria University of Wellington’s Master of AI offer specialised","line_no":360}
+{"page":14,"col":1,"y":334,"x":62,"x_end":512,"height":12,"n_words":15,"text":"training in machine learning and AI applications. Other tertiary institutions also provide AI-related courses at","line_no":361}
+{"page":14,"col":1,"y":347,"x":62,"x_end":514,"height":12,"n_words":16,"text":"various levels. Budget 2025 allocated significant funding that will support this growth: $213 million for tuition","line_no":362}
+{"page":14,"col":1,"y":360,"x":62,"x_end":531,"height":12,"n_words":18,"text":"and training subsidies, $64 million for STEM and priority areas, and $111 million to support enrolments and Youth","line_no":363}
+{"page":14,"col":1,"y":373,"x":62,"x_end":446,"height":12,"n_words":11,"text":"Guarantee students, helping young people transition into higher-level study or employment.","line_no":364}
+{"page":14,"col":1,"y":392,"x":62,"x_end":528,"height":12,"n_words":14,"text":"Businesses and government agencies are also investing in more immediate workforce capability. Companies like","line_no":365}
+{"page":14,"col":1,"y":405,"x":62,"x_end":521,"height":12,"n_words":20,"text":"Spark NZ and Microsoft are offering training to boost AI literacy, and reports such as Datacom’s State of AI Index","line_no":366}
+{"page":14,"col":1,"y":418,"x":62,"x_end":513,"height":12,"n_words":15,"text":"help us to better understand sector-specific skills gaps. Additionally, the Ministry of Business, Innovation and","line_no":367}
+{"page":14,"col":1,"y":431,"x":62,"x_end":529,"height":12,"n_words":16,"text":"Employment is supporting Business Mentors New Zealand to upskill their Mentors, and Growth Advisors from the","line_no":368}
+{"page":14,"col":1,"y":444,"x":62,"x_end":528,"height":12,"n_words":16,"text":"Regional Business Partner Network, to help businesses get ready for AI. Together, Business Mentors New Zealand","line_no":369}
+{"page":14,"col":1,"y":457,"x":62,"x_end":500,"height":12,"n_words":14,"text":"and the Regional Business Partner Network supports over 5,000 businesses annually across New Zealand.","line_no":370}
+{"page":14,"col":1,"y":470,"x":62,"x_end":483,"height":12,"n_words":16,"text":"In the public sector, initiatives led by the Government Chief Digital Officer include AI masterclasses for","line_no":371}
+{"page":14,"col":1,"y":483,"x":62,"x_end":513,"height":12,"n_words":15,"text":"leaders and foundational courses for public servants, reflecting a strong commitment to integrating AI across","line_no":372}
+{"page":14,"col":1,"y":496,"x":62,"x_end":162,"height":12,"n_words":2,"text":"government operations.","line_no":373}
+{"page":14,"col":1,"y":790,"x":56,"x_end":386,"height":11,"n_words":10,"text":"12 \u0007New Zealand's Strategy for Artificial Intelligence: Investing with Confidence","line_no":374}
+{"page":15,"col":1,"y":122,"x":73,"x_end":139,"height":14,"n_words":3,"text":"CASE STUDY 1","line_no":375}
+{"page":15,"col":1,"y":135,"x":73,"x_end":253,"height":13,"n_words":7,"text":"Leading by example in the Public Service","line_no":376}
+{"page":15,"col":1,"y":154,"x":73,"x_end":255,"height":13,"n_words":6,"text":"Public Service Strategic Approach to AI","line_no":377}
+{"page":15,"col":1,"y":174,"x":73,"x_end":493,"height":13,"n_words":15,"text":"The Minister for Digitising Government, Hon Judith Collins KC, is updating the work programme to","line_no":378}
+{"page":15,"col":1,"y":187,"x":73,"x_end":517,"height":13,"n_words":20,"text":"advance the use of AI in the Public Service. It will seek to further build capabilities and address risks and","line_no":379}
+{"page":15,"col":1,"y":200,"x":73,"x_end":474,"height":13,"n_words":17,"text":"barriers to uptake in the Public Service, leveraging the 2025 survey on AI in the Public Service.","line_no":380}
+{"page":15,"col":1,"y":219,"x":73,"x_end":197,"height":13,"n_words":7,"text":"AI Use in in this AI strategy","line_no":381}
+{"page":15,"col":1,"y":239,"x":73,"x_end":500,"height":13,"n_words":19,"text":"MBIE officials used AI for research and drafting in the development of the AI strategy, in line with the","line_no":382}
+{"page":15,"col":1,"y":252,"x":73,"x_end":516,"height":12.5,"n_words":16,"text":"Government Chief Digital Officer’s Responsible AI Guidance for the Public Service: GenAI, in a manner that","line_no":383}
+{"page":15,"col":1,"y":265,"x":73,"x_end":516,"height":13,"n_words":16,"text":"is safe, transparent, and human-supervised. The reason for taking this approach was to leverage the ca-","line_no":384}
+{"page":15,"col":1,"y":278,"x":73,"x_end":513,"height":13,"n_words":14,"text":"pabilities of AI whilst demonstrating the Government’s commitment to practical use of this technology.","line_no":385}
+{"page":15,"col":1,"y":291,"x":73,"x_end":505,"height":13,"n_words":14,"text":"The research phase employed AI to review literature, survey findings, and consider international best","line_no":386}
+{"page":15,"col":1,"y":304,"x":73,"x_end":503,"height":13,"n_words":15,"text":"practice. During drafting, AI was used to generate ideas and to enhance readability. Human oversight","line_no":387}
+{"page":15,"col":1,"y":317,"x":73,"x_end":392,"height":13,"n_words":11,"text":"was used throughout, with reviews and validations carried out by officials.","line_no":388}
+{"page":15,"col":1,"y":376,"x":73,"x_end":139,"height":14,"n_words":3,"text":"CASE STUDY 2","line_no":389}
+{"page":15,"col":1,"y":389,"x":73,"x_end":353,"height":13,"n_words":9,"text":"New Zealand’s Approach to AI and Cultural Intellectual Property","line_no":390}
+{"page":15,"col":1,"y":408,"x":73,"x_end":516,"height":13,"n_words":16,"text":"Māori communities in New Zealand view AI with both interest and concern. While AI offers opportunities","line_no":391}
+{"page":15,"col":1,"y":421,"x":73,"x_end":498,"height":13,"n_words":18,"text":"to amplify mātauranga Māori and Māori data - both considered taonga - it also raises risks of misap-","line_no":392}
+{"page":15,"col":1,"y":434,"x":73,"x_end":511,"height":13,"n_words":16,"text":"propriation and loss of data sovereignty, especially when cultural knowledge is used to train AI models","line_no":393}
+{"page":15,"col":1,"y":447,"x":73,"x_end":498,"height":13,"n_words":16,"text":"without consent. Protecting Māori cultural IP is important not only for cultural integrity but also for","line_no":394}
+{"page":15,"col":1,"y":460,"x":73,"x_end":157,"height":13,"n_words":2,"text":"national prosperity.","line_no":395}
+{"page":15,"col":1,"y":479,"x":73,"x_end":505,"height":13,"n_words":19,"text":"To address this, Te Puni Kōkiri is exploring ways to support the appropriate use of cultural IP and pre-","line_no":396}
+{"page":15,"col":1,"y":492,"x":73,"x_end":509,"height":13,"n_words":13,"text":"vent commercial misappropriation. The Centre for Data Ethics and Innovation has published guidance","line_no":397}
+{"page":15,"col":1,"y":505,"x":73,"x_end":209,"height":13,"n_words":6,"text":"regarding the use of Māori data.","line_no":398}
+{"page":15,"col":1,"y":524,"x":73,"x_end":517,"height":13,"n_words":15,"text":"In parallel, public submissions to Manatū Taonga’s 2024 Amplify strategy highlighted the need to protect","line_no":399}
+{"page":15,"col":1,"y":537,"x":73,"x_end":519,"height":13,"n_words":15,"text":"New Zealand’s creative and cultural sectors from AI-related threats such as data scraping, bias reinforce-","line_no":400}
+{"page":15,"col":1,"y":550,"x":73,"x_end":507,"height":13,"n_words":15,"text":"ment, and violations of data sovereignty. These concerns are shaping how New Zealand navigates AI’s","line_no":401}
+{"page":15,"col":1,"y":563,"x":73,"x_end":517,"height":13,"n_words":14,"text":"impact on intellectual property. Norms on AI and intellectual property are being formed internationally,","line_no":402}
+{"page":15,"col":1,"y":576,"x":73,"x_end":519,"height":13,"n_words":15,"text":"informed by litigation and ongoing discussions in global fora. New Zealand will actively monitor interna-","line_no":403}
+{"page":15,"col":1,"y":589,"x":73,"x_end":220,"height":13,"n_words":5,"text":"tional developments in this space.","line_no":404}
+{"page":15,"col":1,"y":790,"x":208,"x_end":537,"height":11,"n_words":10,"text":"New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 13","line_no":405}
+{"page":16,"col":1,"y":23,"x":83,"x_end":100,"height":42,"n_words":1,"text":"6","line_no":406}
+{"page":16,"col":1,"y":162,"x":56,"x_end":525,"height":33,"n_words":4,"text":"International Collaboration and Investment","line_no":407}
+{"page":16,"col":1,"y":222,"x":56,"x_end":499,"height":17,"n_words":14,"text":"New Zealand will continue to engage in the most important global fora on AI","line_no":408}
+{"page":16,"col":1,"y":240,"x":56,"x_end":524,"height":17,"n_words":11,"text":"governance to influence the responsible development of AI, working closely with","line_no":409}
+{"page":16,"col":1,"y":258,"x":56,"x_end":509,"height":17,"n_words":7,"text":"partner governments, international organisations, industry, standards bodies,","line_no":410}
+{"page":16,"col":1,"y":276,"x":56,"x_end":532,"height":17,"n_words":12,"text":"and academic institutions. Consistent with the OECD AI Principles, New Zealand is","line_no":411}
+{"page":16,"col":1,"y":294,"x":56,"x_end":526,"height":17,"n_words":9,"text":"committed to promoting innovative and trustworthy AI, reaffirming international","line_no":412}
+{"page":16,"col":1,"y":312,"x":56,"x_end":475,"height":17,"n_words":12,"text":"law, human rights, and democratic values, and ensuring it takes a multi-","line_no":413}
+{"page":16,"col":1,"y":330,"x":56,"x_end":337,"height":17,"n_words":6,"text":"stakeholder approach to international AI efforts.","line_no":414}
+{"page":16,"col":1,"y":360,"x":56,"x_end":417,"height":14,"n_words":9,"text":"New Zealand will focus on international These changes include:","line_no":415}
+{"page":16,"col":1,"y":374,"x":56,"x_end":501,"height":14,"n_words":12,"text":"initiatives that align with national interests • Establishing Invest New Zealand, the","line_no":416}
+{"page":16,"col":1,"y":388,"x":56,"x_end":521,"height":14,"n_words":13,"text":"and are likely to have a real-world impact by Government’s one-stop-shop and problem","line_no":417}
+{"page":16,"col":1,"y":402,"x":56,"x_end":538,"height":14,"n_words":12,"text":"improving lives, growing economies, improving solver for investors. This entity will proactively","line_no":418}
+{"page":16,"col":1,"y":416,"x":56,"x_end":529,"height":14,"n_words":10,"text":"global security, or protecting people from identify high-impact opportunities including","line_no":419}
+{"page":16,"col":1,"y":430,"x":56,"x_end":505,"height":14,"n_words":15,"text":"harmful or negligent AI use. The Government in AI, cut through red tape, and connect","line_no":420}
+{"page":16,"col":1,"y":444,"x":56,"x_end":516,"height":14,"n_words":13,"text":"actively pursues international partnerships that investors to drive growth. It is tasked with","line_no":421}
+{"page":16,"col":1,"y":458,"x":56,"x_end":510,"height":14,"n_words":12,"text":"enhance New Zealand’s AI capabilities whilst attracting FDI to drive economic growth,","line_no":422}
+{"page":16,"col":1,"y":472,"x":56,"x_end":496,"height":14,"n_words":9,"text":"attracting investment and expertise: create high-paying jobs, and enhance","line_no":423}
+{"page":16,"col":1,"y":489,"x":56,"x_end":502,"height":14.5,"n_words":10,"text":"• Singapore-New Zealand AI for Healthy New Zealand’s global competitiveness.","line_no":424}
+{"page":16,"col":1,"y":503,"x":68,"x_end":517,"height":15,"n_words":12,"text":"Ageing Initiative: This $12 million joint • Reforming the Overseas Investment Act","line_no":425}
+{"page":16,"col":1,"y":517,"x":68,"x_end":536,"height":14,"n_words":12,"text":"research programme demonstrates how 2005 to speed up decisions and provide more","line_no":426}
+{"page":16,"col":1,"y":531,"x":68,"x_end":512,"height":14,"n_words":9,"text":"international collaboration can address confidence to investors, while protecting","line_no":427}
+{"page":16,"col":1,"y":545,"x":68,"x_end":476,"height":14,"n_words":9,"text":"shared challenges whilst building local New Zealand’s national interests.","line_no":428}
+{"page":16,"col":1,"y":559,"x":68,"x_end":519,"height":14,"n_words":14,"text":"capabilities. The initiative focuses on AI • Changing the Active Investor Plus Visa to","line_no":429}
+{"page":16,"col":1,"y":573,"x":68,"x_end":519,"height":14,"n_words":12,"text":"solutions for neurological and mental health provide a pathway for experienced, skilled","line_no":430}
+{"page":16,"col":1,"y":587,"x":68,"x_end":494,"height":14,"n_words":10,"text":"conditions in aging populations. investors to help grow New Zealand’s","line_no":431}
+{"page":16,"col":1,"y":604,"x":56,"x_end":528,"height":14,"n_words":13,"text":"• Digital Nations Network: New Zealand economy. The changes, which took effect on","line_no":432}
+{"page":16,"col":1,"y":618,"x":68,"x_end":520,"height":14,"n_words":16,"text":"will chair the 2027 Digital Nations meeting, 1 April 2025, are designed to make this visa","line_no":433}
+{"page":16,"col":1,"y":632,"x":68,"x_end":530,"height":14,"n_words":12,"text":"which provides an opportunity to showcase more attractive by simplifying the categories","line_no":434}
+{"page":16,"col":1,"y":646,"x":68,"x_end":503,"height":14,"n_words":13,"text":"AI leadership whilst learning from the world’s and expanding the scope of acceptable","line_no":435}
+{"page":16,"col":1,"y":660,"x":68,"x_end":378,"height":14,"n_words":5,"text":"most digitally advanced countries. investments.","line_no":436}
+{"page":16,"col":1,"y":682,"x":56,"x_end":534,"height":14,"n_words":9,"text":"Enhancing international connectedness Together, these initiatives position New Zealand","line_no":437}
+{"page":16,"col":1,"y":696,"x":56,"x_end":520,"height":14,"n_words":12,"text":"for AI investment and innovation as an attractive destination for AI investment","line_no":438}
+{"page":16,"col":1,"y":713,"x":56,"x_end":533,"height":14,"n_words":14,"text":"As part of its focus on economic growth and whilst ensuring that international collaboration","line_no":439}
+{"page":16,"col":1,"y":727,"x":56,"x_end":511,"height":14,"n_words":10,"text":"development, the Government has recently contributes to domestic capability building","line_no":440}
+{"page":16,"col":1,"y":741,"x":56,"x_end":465,"height":14,"n_words":10,"text":"announced changes to attract more Foreign rather than creating dependency.","line_no":441}
+{"page":16,"col":1,"y":755,"x":56,"x_end":169,"height":14,"n_words":3,"text":"Direct Investment (FDI).","line_no":442}
+{"page":16,"col":1,"y":790,"x":56,"x_end":386,"height":11,"n_words":10,"text":"14 \u0007New Zealand's Strategy for Artificial Intelligence: Investing with Confidence","line_no":443}
+{"page":17,"col":1,"y":23,"x":83,"x_end":99,"height":42,"n_words":1,"text":"7","line_no":444}
+{"page":17,"col":1,"y":162,"x":56,"x_end":431,"height":33,"n_words":4,"text":"Leveraging New Zealand’s Science,","line_no":445}
+{"page":17,"col":1,"y":190,"x":56,"x_end":431,"height":33,"n_words":4,"text":"Innovation and Technology System","line_no":446}
+{"page":17,"col":1,"y":250,"x":56,"x_end":466,"height":17,"n_words":14,"text":"As well as focussing on adoption of AI in the public and private sectors,","line_no":447}
+{"page":17,"col":1,"y":268,"x":56,"x_end":533,"height":17,"n_words":13,"text":"New Zealand will lean into its strengths in the Science, Innovation and Technology","line_no":448}
+{"page":17,"col":1,"y":286,"x":56,"x_end":516,"height":17,"n_words":12,"text":"(SI&T) system with respect to AI development. New Zealand has a longstanding","line_no":449}
+{"page":17,"col":1,"y":304,"x":56,"x_end":499,"height":17,"n_words":14,"text":"track record in this area; in 1996 the University of Waikato released WEKA, an","line_no":450}
+{"page":17,"col":1,"y":322,"x":56,"x_end":491,"height":17,"n_words":13,"text":"open-source tool for machine learning and data mining. WEKA is still in use","line_no":451}
+{"page":17,"col":1,"y":340,"x":56,"x_end":513,"height":17,"n_words":13,"text":"today, despite being one of the oldest available machine learning systems. It is","line_no":452}
+{"page":17,"col":1,"y":358,"x":56,"x_end":408,"height":17,"n_words":8,"text":"referenced in over 25,000 research and science publications.","line_no":453}
+{"page":17,"col":1,"y":394,"x":56,"x_end":514,"height":14,"n_words":12,"text":"Changes to the Science, Innovation This investment into advanced tech aims to","line_no":454}
+{"page":17,"col":1,"y":408,"x":56,"x_end":509,"height":14,"n_words":9,"text":"and Technology System boost high-tech exports and generate high","line_no":455}
+{"page":17,"col":1,"y":422,"x":306,"x_end":526,"height":14,"n_words":7,"text":"value jobs. The Government has already taken","line_no":456}
+{"page":17,"col":1,"y":432,"x":56,"x_end":510,"height":14,"n_words":16,"text":"The Government is focussed on creating a the first step with a $71m investment into a","line_no":457}
+{"page":17,"col":1,"y":446,"x":56,"x_end":513,"height":14,"n_words":12,"text":"more dynamic SI&T system that can respond new advanced technology science platform","line_no":458}
+{"page":17,"col":1,"y":460,"x":56,"x_end":533,"height":14,"n_words":13,"text":"to priorities, keep pace with technological hosted by the Robinson Research Institute. This","line_no":459}
+{"page":17,"col":1,"y":474,"x":56,"x_end":531,"height":14,"n_words":14,"text":"advances, and help grow the economy. In platform aims to grow New Zealand’s high-tech","line_no":460}
+{"page":17,"col":1,"y":488,"x":56,"x_end":531,"height":14,"n_words":12,"text":"January 2025, it announced the most significant exports based on cryogenics, superconductors,","line_no":461}
+{"page":17,"col":1,"y":502,"x":56,"x_end":470,"height":14,"n_words":13,"text":"reset of New Zealand’s SI&T system in more than magnets and processed materials.","line_no":462}
+{"page":17,"col":1,"y":516,"x":56,"x_end":98,"height":14,"n_words":2,"text":"30 years.","line_no":463}
+{"page":17,"col":1,"y":529,"x":306,"x_end":525,"height":14,"n_words":7,"text":"The Government has also announced plans to","line_no":464}
+{"page":17,"col":1,"y":538,"x":56,"x_end":535,"height":14,"n_words":14,"text":"As part of reshaping New Zealand’s Crown introduce a national policy for the management","line_no":465}
+{"page":17,"col":1,"y":552,"x":56,"x_end":521,"height":14,"n_words":15,"text":"Research Institutes, a new advanced technology of IP in universities and PROs, which will help","line_no":466}
+{"page":17,"col":1,"y":566,"x":56,"x_end":534,"height":14,"n_words":13,"text":"public research organisation (PRO) will be bring new technologies, including AI, to market.","line_no":467}
+{"page":17,"col":1,"y":580,"x":56,"x_end":257,"height":14,"n_words":6,"text":"created to deliver research, capability and","line_no":468}
+{"page":17,"col":1,"y":594,"x":56,"x_end":238,"height":14,"n_words":5,"text":"commercial outreach, including on AI.","line_no":469}
+{"page":17,"col":1,"y":790,"x":208,"x_end":537,"height":11,"n_words":10,"text":"New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 15","line_no":470}
+{"page":18,"col":1,"y":223,"x":56,"x_end":439,"height":17,"n_words":9,"text":"Putting investments to work in science, innovation and technology","line_no":471}
+{"page":18,"col":1,"y":245,"x":56,"x_end":535,"height":14,"n_words":12,"text":"Each year, $1.2b of government funding is • Strengthening international collaborations to","line_no":472}
+{"page":18,"col":1,"y":259,"x":56,"x_end":537,"height":14,"n_words":13,"text":"invested in the SI&T system. The Government is benefit New Zealand’s economy, environment","line_no":473}
+{"page":18,"col":1,"y":273,"x":56,"x_end":532,"height":14,"n_words":14,"text":"considering how to optimise these investments and society, via the Catalyst Fund, which sets","line_no":474}
+{"page":18,"col":1,"y":287,"x":56,"x_end":530,"height":14,"n_words":19,"text":"to deliver greater value for all New Zealanders. A AI as one of six research priority areas for the","line_no":475}
+{"page":18,"col":1,"y":301,"x":56,"x_end":403,"height":14,"n_words":8,"text":"range of mechanisms will provide opportunities 2024-2028 period.","line_no":476}
+{"page":18,"col":1,"y":315,"x":56,"x_end":475,"height":14,"n_words":12,"text":"for researchers to develop and apply AI, • Supporting businesses and other","line_no":477}
+{"page":18,"col":1,"y":329,"x":56,"x_end":500,"height":14,"n_words":12,"text":"addressing priorities set by the Prime Minister’s organisations to innovate, through the","line_no":478}
+{"page":18,"col":1,"y":343,"x":56,"x_end":513,"height":14,"n_words":10,"text":"new Science Innovation and Technology Research and Development Tax Incentive","line_no":479}
+{"page":18,"col":1,"y":357,"x":56,"x_end":513,"height":14,"n_words":12,"text":"Advisory Council, including: (RDTI), which offers a tax credit of 15% on","line_no":480}
+{"page":18,"col":1,"y":374,"x":56,"x_end":499,"height":14,"n_words":12,"text":"• Supporting research to enable New Zealand’s eligible expenditure. Already, the total","line_no":481}
+{"page":18,"col":1,"y":388,"x":68,"x_end":526,"height":14,"n_words":14,"text":"scientists to explore novel use cases for AI estimated spend of AI-related projects since","line_no":482}
+{"page":18,"col":1,"y":402,"x":68,"x_end":535,"height":14,"n_words":14,"text":"technologies applied to priority research such 2019, based on approved RDTI projects, sits at","line_no":483}
+{"page":18,"col":1,"y":416,"x":68,"x_end":349,"height":14,"n_words":7,"text":"as biomedical sciences, quantum physics and $611m.","line_no":484}
+{"page":18,"col":1,"y":435,"x":68,"x_end":275,"height":14,"n_words":5,"text":"environmental monitoring, via the Marsden","line_no":485}
+{"page":18,"col":1,"y":449,"x":68,"x_end":252,"height":14,"n_words":7,"text":"Fund – New Zealand’s premier fund for","line_no":486}
+{"page":18,"col":1,"y":463,"x":68,"x_end":171,"height":14,"n_words":2,"text":"investigator research.","line_no":487}
+{"page":18,"col":1,"y":790,"x":56,"x_end":386,"height":11,"n_words":10,"text":"16 \u0007New Zealand's Strategy for Artificial Intelligence: Investing with Confidence","line_no":488}
+{"page":19,"col":1,"y":23,"x":83,"x_end":100,"height":42,"n_words":1,"text":"8","line_no":489}
+{"page":19,"col":1,"y":162,"x":56,"x_end":176,"height":33,"n_words":1,"text":"Conclusion","line_no":490}
+{"page":19,"col":1,"y":222,"x":56,"x_end":531,"height":17,"n_words":14,"text":"New Zealand stands at a pivotal moment in the global AI revolution. The evidence","line_no":491}
+{"page":19,"col":1,"y":240,"x":56,"x_end":504,"height":17,"n_words":11,"text":"is becoming clear: countries that embrace AI proactively will enjoy significant","line_no":492}
+{"page":19,"col":1,"y":258,"x":56,"x_end":471,"height":17,"n_words":10,"text":"competitive advantages while those that hesitate risk being left behind.","line_no":493}
+{"page":19,"col":1,"y":288,"x":56,"x_end":522,"height":14,"n_words":14,"text":"This strategy positions New Zealand to capture Our goal is an environment where businesses","line_no":494}
+{"page":19,"col":1,"y":302,"x":56,"x_end":525,"height":14,"n_words":13,"text":"the extraordinary opportunities that AI can invest in AI with confidence. Our adoption","line_no":495}
+{"page":19,"col":1,"y":316,"x":56,"x_end":502,"height":14,"n_words":13,"text":"presents while managing risks responsibly and of OECD AI Principles provides the ethical","line_no":496}
+{"page":19,"col":1,"y":330,"x":56,"x_end":498,"height":14,"n_words":9,"text":"maintaining our commitment to human-centred framework for responsible development","line_no":497}
+{"page":19,"col":1,"y":344,"x":56,"x_end":487,"height":14,"n_words":7,"text":"values. that aligns with other OECD countries.","line_no":498}
+{"page":19,"col":1,"y":358,"x":306,"x_end":490,"height":14,"n_words":5,"text":"Our commitment to update legislation","line_no":499}
+{"page":19,"col":1,"y":367,"x":56,"x_end":502,"height":14,"n_words":12,"text":"The Government’s comprehensive support for and regulatory tools where new risks and","line_no":500}
+{"page":19,"col":1,"y":381,"x":56,"x_end":500,"height":14,"n_words":14,"text":"AI adoption is more than a policy preference unintended interactions with AI arise will","line_no":501}
+{"page":19,"col":1,"y":395,"x":56,"x_end":529,"height":14,"n_words":17,"text":"– it is an economic necessity. The cost of ensure New Zealand law keeps pace with rapid","line_no":502}
+{"page":19,"col":1,"y":409,"x":56,"x_end":446,"height":14,"n_words":8,"text":"inaction may exceed the investment required technological advancements.","line_no":503}
+{"page":19,"col":1,"y":423,"x":56,"x_end":244,"height":14,"n_words":6,"text":"for effective AI adoption. Our approach,","line_no":504}
+{"page":19,"col":1,"y":437,"x":56,"x_end":504,"height":14,"n_words":14,"text":"which focuses on practical uptake rather than The Government aims to lead by example","line_no":505}
+{"page":19,"col":1,"y":451,"x":56,"x_end":515,"height":14,"n_words":12,"text":"foundational model development, leverages by using AI to improve public services whilst","line_no":506}
+{"page":19,"col":1,"y":465,"x":56,"x_end":493,"height":14,"n_words":8,"text":"New Zealand’s strengths while acknowledging demonstrating responsible governance","line_no":507}
+{"page":19,"col":1,"y":479,"x":56,"x_end":522,"height":14,"n_words":14,"text":"where economies of scale may give larger practices that the private sector can emulate.","line_no":508}
+{"page":19,"col":1,"y":493,"x":56,"x_end":492,"height":14,"n_words":10,"text":"countries an advantage in specialisation. Our investment in education, research,","line_no":509}
+{"page":19,"col":1,"y":507,"x":306,"x_end":509,"height":14,"n_words":5,"text":"and international partnerships provide the","line_no":510}
+{"page":19,"col":1,"y":515,"x":56,"x_end":527,"height":14,"n_words":14,"text":"In this document, we have identified the foundation for AI adoption in coming decades.","line_no":511}
+{"page":19,"col":1,"y":529,"x":56,"x_end":275,"height":14,"n_words":8,"text":"barriers that are preventing AI adoption in the","line_no":512}
+{"page":19,"col":1,"y":543,"x":56,"x_end":514,"height":14,"n_words":17,"text":"private sector and have committed to reduce or This strategy is the beginning not the end of","line_no":513}
+{"page":19,"col":1,"y":557,"x":56,"x_end":510,"height":14,"n_words":12,"text":"remove those barriers where the government New Zealand’s AI journey. Success requires","line_no":514}
+{"page":19,"col":1,"y":571,"x":56,"x_end":517,"height":14,"n_words":13,"text":"has influence. Our goal is to remove barriers government, businesses, academia and civil","line_no":515}
+{"page":19,"col":1,"y":585,"x":56,"x_end":507,"height":14,"n_words":13,"text":"to AI adoption wherever possible. Ultimately, society to work together. We encourage all","line_no":516}
+{"page":19,"col":1,"y":599,"x":56,"x_end":511,"height":14,"n_words":15,"text":"however, it is up to businesses, not government, stakeholders to engage actively with this AI","line_no":517}
+{"page":19,"col":1,"y":613,"x":56,"x_end":512,"height":14,"n_words":17,"text":"to see the opportunity that AI presents for them strategy, get involved in AI events and build","line_no":518}
+{"page":19,"col":1,"y":627,"x":56,"x_end":495,"height":14,"n_words":10,"text":"and to invest accordingly. and contribute expertise and to identify","line_no":519}
+{"page":19,"col":1,"y":641,"x":306,"x_end":487,"height":14,"n_words":6,"text":"opportunities. This will help foster the","line_no":520}
+{"page":19,"col":1,"y":655,"x":306,"x_end":533,"height":14,"n_words":7,"text":"innovation and dissemination of new ideas that","line_no":521}
+{"page":19,"col":1,"y":669,"x":306,"x_end":513,"height":14,"n_words":9,"text":"will put New Zealand at the forefront of this","line_no":522}
+{"page":19,"col":1,"y":683,"x":306,"x_end":424,"height":14,"n_words":3,"text":"exciting new technology.","line_no":523}
+{"page":19,"col":1,"y":790,"x":208,"x_end":537,"height":11,"n_words":10,"text":"New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 17","line_no":524}
+{"page":20,"col":1,"y":105,"x":56,"x_end":259,"height":14,"n_words":6,"text":"To businesses considering AI adoption: the","line_no":525}
+{"page":20,"col":1,"y":119,"x":56,"x_end":256,"height":14,"n_words":6,"text":"Government stands ready to support your","line_no":526}
+{"page":20,"col":1,"y":133,"x":56,"x_end":264,"height":14,"n_words":6,"text":"journey through guidance and stable policy","line_no":527}
+{"page":20,"col":1,"y":147,"x":56,"x_end":288,"height":14,"n_words":6,"text":"settings that reward innovation. To international","line_no":528}
+{"page":20,"col":1,"y":161,"x":56,"x_end":272,"height":14,"n_words":6,"text":"investors: New Zealand offers a sophisticated","line_no":529}
+{"page":20,"col":1,"y":175,"x":56,"x_end":260,"height":14,"n_words":5,"text":"market, skilled workforce, and governance","line_no":530}
+{"page":20,"col":1,"y":189,"x":56,"x_end":283,"height":14,"n_words":9,"text":"framework that makes it an ideal location for AI","line_no":531}
+{"page":20,"col":1,"y":203,"x":56,"x_end":281,"height":14,"n_words":6,"text":"deployment and development. To our research","line_no":532}
+{"page":20,"col":1,"y":217,"x":56,"x_end":255,"height":14,"n_words":6,"text":"community: your work on AI applications,","line_no":533}
+{"page":20,"col":1,"y":231,"x":56,"x_end":275,"height":14,"n_words":6,"text":"ethics, and governance contributes directly to","line_no":534}
+{"page":20,"col":1,"y":245,"x":56,"x_end":259,"height":14,"n_words":5,"text":"national prosperity and global knowledge.","line_no":535}
+{"page":20,"col":1,"y":267,"x":56,"x_end":280,"height":14,"n_words":8,"text":"The future is AI-powered. New Zealand is ready","line_no":536}
+{"page":20,"col":1,"y":281,"x":56,"x_end":251,"height":14,"n_words":8,"text":"to lead in showing how a small advanced","line_no":537}
+{"page":20,"col":1,"y":295,"x":56,"x_end":234,"height":14,"n_words":4,"text":"economy can harness transformative","line_no":538}
+{"page":20,"col":1,"y":309,"x":56,"x_end":256,"height":14,"n_words":7,"text":"technologies for the benefit of all citizens.","line_no":539}
+{"page":20,"col":1,"y":323,"x":56,"x_end":264,"height":14,"n_words":8,"text":"Together, we will build an AI ecosystem that","line_no":540}
+{"page":20,"col":1,"y":337,"x":56,"x_end":266,"height":14,"n_words":6,"text":"reflects New Zealand’s values, leverages our","line_no":541}
+{"page":20,"col":1,"y":351,"x":56,"x_end":278,"height":14,"n_words":6,"text":"unique advantages, and delivers prosperity for","line_no":542}
+{"page":20,"col":1,"y":365,"x":56,"x_end":157,"height":14,"n_words":3,"text":"generations to come.","line_no":543}
+{"page":20,"col":1,"y":388,"x":56,"x_end":288,"height":15,"n_words":8,"text":"Our commitment is clear: New Zealand will be","line_no":544}
+{"page":20,"col":1,"y":402,"x":56,"x_end":280,"height":15,"n_words":6,"text":"a confident, capable, and responsible player","line_no":545}
+{"page":20,"col":1,"y":416,"x":56,"x_end":182,"height":15,"n_words":5,"text":"in the global AI economy.","line_no":546}
+{"page":20,"col":1,"y":790,"x":56,"x_end":386,"height":11,"n_words":10,"text":"18 \u0007New Zealand's Strategy for Artificial Intelligence: Investing with Confidence","line_no":547}
+{"page":21,"col":1,"y":99,"x":56,"x_end":176,"height":33,"n_words":1,"text":"References","line_no":548}
+{"page":21,"col":1,"y":158,"x":56,"x_end":516,"height":14,"n_words":16,"text":"Datacom. (2024). State of AI Index: AI attitudes in Harris, L. (2025, June 4). Regulating artificial","line_no":549}
+{"page":21,"col":1,"y":172,"x":56,"x_end":525,"height":14,"n_words":9,"text":"New Zealand 2024. https://datacom.com/nz/en/ intelligence: U.S. and international approaches","line_no":550}
+{"page":21,"col":1,"y":186,"x":56,"x_end":515,"height":14,"n_words":7,"text":"solutions/experience/insights/state-of-ai-index- and considerations for Congress (CRS Report","line_no":551}
+{"page":21,"col":1,"y":200,"x":56,"x_end":522,"height":14,"n_words":6,"text":"ai-attitudes. No. R48555). Congressional Research Service.","line_no":552}
+{"page":21,"col":1,"y":214,"x":306,"x_end":500,"height":14,"n_words":1,"text":"https://www.congress.gov/crs_external_","line_no":553}
+{"page":21,"col":1,"y":222,"x":56,"x_end":488,"height":14,"n_words":10,"text":"Denford, J. S., Dawson, G. S., & Desouza, K. products/R/PDF/R48555/R48555.2.pdf","line_no":554}
+{"page":21,"col":1,"y":236,"x":56,"x_end":261,"height":14,"n_words":8,"text":"C. (2023, December 13). A cluster analysis of","line_no":555}
+{"page":21,"col":1,"y":250,"x":56,"x_end":497,"height":14,"n_words":10,"text":"national AI strategies. Brookings. https://www. Microsoft. (2024, August). New Zealand’s","line_no":556}
+{"page":21,"col":1,"y":264,"x":56,"x_end":522,"height":14,"n_words":5,"text":"brookings.edu/articles/a-cluster-analysis-of- generative AI opportunity. https://msftstories.","line_no":557}
+{"page":21,"col":1,"y":278,"x":56,"x_end":531,"height":14,"n_words":2,"text":"national-ai-strategies/. thesourcemediaassets.com/sites/433/2024/08/","line_no":558}
+{"page":21,"col":1,"y":292,"x":306,"x_end":524,"height":14,"n_words":1,"text":"New-Zealands-Generative-AI-Opportunity.pdf","line_no":559}
+{"page":21,"col":1,"y":301,"x":56,"x_end":285,"height":14,"n_words":6,"text":"Department of Industry, Science and Resources.","line_no":560}
+{"page":21,"col":1,"y":315,"x":56,"x_end":530,"height":14,"n_words":14,"text":"(2025, June 4). AI Adoption Tracker. https:// Spark New Zealand. (2024, September 18). 68%","line_no":561}
+{"page":21,"col":1,"y":329,"x":56,"x_end":527,"height":14,"n_words":8,"text":"www.industry.gov.au/publications/ai-adoption- of New Zealand’s small and medium businesses","line_no":562}
+{"page":21,"col":1,"y":343,"x":56,"x_end":527,"height":14,"n_words":9,"text":"tracker. have no plans to adopt AI. Scoop. https://www.","line_no":563}
+{"page":21,"col":1,"y":357,"x":306,"x_end":536,"height":14,"n_words":1,"text":"scoop.co.nz/stories/BU2409/S00285/68-of-new-","line_no":564}
+{"page":21,"col":1,"y":365,"x":56,"x_end":530,"height":14,"n_words":8,"text":"Google. (2025, January 22). AI adoption in zealands-small-and-medium-businesses-have-","line_no":565}
+{"page":21,"col":1,"y":379,"x":56,"x_end":431,"height":14,"n_words":8,"text":"Australia: New survey reveals increased use & no-plans-to-adopt-ai.htm.","line_no":566}
+{"page":21,"col":1,"y":393,"x":56,"x_end":259,"height":14,"n_words":4,"text":"belief in potential. https://blog.google/intl/","line_no":567}
+{"page":21,"col":1,"y":407,"x":56,"x_end":538,"height":14,"n_words":11,"text":"en-au/company-news/ai-adoption-in-australia- Verian. (2024). Future of jobs report – Stage 2: The","line_no":568}
+{"page":21,"col":1,"y":421,"x":56,"x_end":528,"height":14,"n_words":7,"text":"new-survey-reveals-increased-use-belief-in- worker survey. Ministry of Business, Innovation","line_no":569}
+{"page":21,"col":1,"y":435,"x":56,"x_end":523,"height":14,"n_words":4,"text":"potential/. and Employment. https://www.mbie.govt.nz/","line_no":570}
+{"page":21,"col":1,"y":449,"x":306,"x_end":537,"height":14,"n_words":1,"text":"assets/future-of-jobs-report-stage-2-the-worker-","line_no":571}
+{"page":21,"col":1,"y":463,"x":306,"x_end":419,"height":14,"n_words":1,"text":"survey-2024-verian.pdf.","line_no":572}
+{"page":21,"col":1,"y":790,"x":208,"x_end":538,"height":11,"n_words":10,"text":"New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 19","line_no":573}
+{"page":22,"col":1,"y":780,"x":278,"x_end":315,"height":11,"n_words":2,"text":"AOG 11770","line_no":574}

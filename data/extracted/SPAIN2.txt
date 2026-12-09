@@ -1,0 +1,2504 @@
+<<<PAGE 1>>>
+2024 Artificial Intelligence Strategy
+1
+
+<<<PAGE 2>>>
+Table of contents
+6
+Introduction
+10
+PILLAR 1: Reinforcing the key levers to develop AI
+Lever 1: Boost Investment in Supercomputing ........................................................................ 12
+Initiative 1.1. Boost supercomputing in AI ............................................................................... 14
+Initiative 1.2. Supercomputing services for industry ............................................................ 16
+Initiative 1.3. Build up the Spanish Supercomputing Network (RES)................................ 16
+Lever 2: Generate Storage Capacities with Sustainability .................................................... 18
+Initiative 2.1. Sustainable data processing centres ............................................................... 19
+Initiative 2.2. Planning and management in the installation of DPCs .............................. 20
+Initiative 2.3. Sustainable AI seal and ecosystem ................................................................... 20
+Lever 3: Generate Models and corpora for public infrastructure in language models ....
+..................................................................................................................................................................... 22
+Initiative 3.1. Development of high-quality corpora ............................................................. 27
+Initiative 3.2. Development of foundation models in Spanish and co-official languages
+..................................................................................................................................................................... 28
+Initiative 3.3. Generate specialised or task-specific language models ............................ 29
+Initiative 3.4. Infrastructure and processes for language model assessment ................ 30
+Lever 4: Fostering talent in AI ......................................................................................................... 31
+Initiative 4.1. Institutionalisation and reinforcement of ongoing AI projects ................ 31
+Initiative 4.2. Promoting AI skills .................................................................................................. 34
+2
+
+<<<PAGE 3>>>
+PILLAR 2: Facilitating the expansion of AI in the public and 36
+private sector, fostering innovation and cybersecurity
+Lever 5: Boost AI in the Public Sector .............................................................................................. 38
+Initiative 5.1. Use case incubator for the AGE ........................................................................... 43
+Initiative 5.2. Common services based on AI models in the AGE .........................................44
+Initiative 5.3. AGE common data governance ............................................................................45
+Lever 6: Help with the Expansion of AI in the Private Sector, Particularly in Small and
+Medium-Sized Enterprises ................................................................................................................. 46
+Initiative 6.1. Incorporate AI into SME processes ..................................................................... 47
+Initiative 6.2. Develop the AI entrepreneurial ecosystem ..................................................... 47
+Initiative 6.3. Specific-purpose model training secure infrastructure ............................... 48
+Lever 7: Developing a Cybersecurity Framework ..................................................................... 50
+Initiative 7.1. Draft a cybersecurity law ........................................................................................ 51
+Initiative 7.2. Build up the corporate cybersecurity ecosystem with AI ............................. 51
+PILLAR 3: Develop transparent, responsible 52
+and humanistic AI
+Lever 8: Develop the AESIA’s functions ....................................................................................... 54
+Initiative 8.1. Creation of an AI intelligence Think & Do Tank .............................................. 58
+Initiative 8.2. Oversight of responsible and innovative deployment ................................. 60
+Initiative 8.3. The AESIA as an international reference in artificial intelligence............... 61
+62
+Monitoring of the strategy and governance model
+List of terms and acronyms................................................................................................................... 66
+List of illustrations.................................................................................................................................... 67
+List of tables ............................................................................................................................................... 67
+List of figures..............................................................................................................................................67
+3
+
+<<<PAGE 4>>>
+Prologue
+Foreword to the 2024
+Artificial Intelligence Strategy
+Artificial Intelligence (AI) represents one of the most The process of developing this 2024 Artificial
+momentous revolutions of recent times, given that Intelligence Strategy has revolved around the
+its characteristics endow it with the capacity to conviction that a country’s success in tackling a digital
+address the most complex challenges of today’s transformation of this scale depends essentially on
+world. This technological revolution, whose pace of the continuous interaction between technological
+development and expansion has been accelerating progress, the economic dimension, social demands
+considerably over the last few years, seems likely and regulatory changes. This strategy does not only
+to be the catalyst for major economic and social emerge from detailed analyses and reflections on the
+transformations. From an economic perspective, the transformative potential of AI but is also nurtured by
+new possibilities it generates turn it into the potential multiple interactions with the multiple actors that
+driver of a remarkable increase in productivity and are participating in this transformation process, from
+growth, with an effect extending across a broad the sphere of scientific research through to practical
+range of economic sectors. In addition to these innovation and effective implementation, involving
+impacts, AI also has the capacity to influence a both regulatory bodies and experts in the different
+wide array of areas that go beyond the purely domains in society. It is therefore all about accepting
+technological or economic into the realm of human and assimilating the true multidimensional nature
+behaviour and relationships. Therefore, along with of AI, not as an external force that “impacts” on
+its obvious benefits, AI inevitably poses challenges society or needs to be “humanised” by adding ethical
+and uncertainties about its uses and its implications components to it, but as an element intimately
+in all spheres of the economy, society and people’s intertwined with the other aspects, all feeding into
+lives, comparable only to what happened in the each other and evolving in parallel.
+great industrial revolutions throughout history.
+One of the main conclusions reached is that the
+Faced with this dynamic reality with a transformation deployment of AI requires a permanent, ongoing
+now underway, this 2024 Artificial Intelligence public-private partnership as well as a broad, solid
+Strategy aims to accelerate, facilitate, accompany social consensus on the design of decision-making
+and promote the development and expansion of AI processes. The challenge of a world in which
+in our country, in response to the speed at which decisions will be made not only by people but also
+that transformation is taking place. To achieve that by machines must be met by determining the space
+goal, it is essential to build on existing strengths, and corresponding to each one and the possibilities for
+leverage them through a suite of initiatives backed by collaboration between the two. The success of the
+a government that is firmly committed to the digital actions included in this Strategy is bound up with its
+transition. These measures are designed not only capacity to promote an inclusive and collective social
+to capitalise on the benefits of AI, but also to drive debate with broad participation. For it to be a real
+progress towards transparent, ethical, accountable transformation of our country, in addition to being
+and humanistic AI. This approach takes on particular digital it also must be inclusive and socially fair.
+relevance given the commitment to ensuring that
+this transition is carried out with respect for human
+rights, the promotion of technological security, social
+and economic inclusion, and in compliance with the
+European regulation on Artificial Intelligence that
+was agreed during the Spanish Presidency of the
+Council of the EU in the second semester of 2023.
+4
+
+<<<PAGE 5>>>
+Within this framework, the initiatives proposed in Lastly, the launch of the AESIA is a fundamental
+this 2024 Artificial Intelligence Strategy have been anchor of this strategy. The supervisory agency was
+articulated around three key pillars. created with the aim of encouraging and supporting
+the new technological developments to take place
+Firstly, the Strategy identifies the need to strengthen in a way that maximises their effectiveness, their
+the necessary levers to respond to and accompany positive and shared social impact, the safeguarding
+the increase in demand for AI that is already of rights and total transparency. The AESIA will be
+occurring in Spain. These levers essentially mean the beacon going forward, with its mandate to
+boosting supercomputing, a field in which we are observe the evolution of AI and to analyse trends and
+in an excellent starting position, as well as data perspectives in order to prepare for its challenges. It
+processing capabilities, sets of algorithms, data and will be responsible for building a dialogue between
+models, and, unquestionably, human capital. While the scientific community, industry and civil society,
+all these aspects are of utmost importance, one of establishing a common ground where the concerns
+the key new elements is the Spanish government’s and aspirations of each sector can be reconciled.
+firm strategic commitment to a foundation language Furthermore, its functions will also include the
+model in Spanish and the co-official languages: the validation of models and the setting of conditions
+ALIA model. The ALIA family of models, based on for their assessment, generating good practices,
+the reach and scope of our languages − spoken principles and recommendations to guide their
+by 600 million people in the world today − aims to development and evolution in a sustainable and
+facilitate the development of advanced services ethical manner.
+and products in language technologies, offering an
+infrastructure of models characterised by maximum We are indeed facing a great challenge. We want
+transparency and openness, under the supervision this 2024 Artificial Intelligence Strategy to contribute
+and certification of the new Spanish Agency for the to our country’s ambitious and bold response in
+Supervision of Artificial Intelligence (AESIA), which is the process of developing and expanding artificial
+the first supervisory agency of its kind to be set up intelligence. We want its uses and applications to
+in Europe. maximise social and economic wellbeing, ensuring
+inclusion, equity and social justice in this digital
+Secondly, the Strategy aims to ensure that citizens transformation, while preserving civil rights and
+will reap the benefits of these technologies. To this democratic values. And we want this transformation
+end, it incorporates different initiatives to promote to be the outcome of a broad and solid social
+the use of AI both in the public sector, which will act consensus, as the cornerstone and guarantee of its
+as a catalyst, an example and a driver in this process, success.
+and in the private sector, with special emphasis on
+small and medium-sized enterprises, as well as in
+innovation and entrepreneurship.
+JOSÉ LUIS ESCRIVÁ
+Minister for Digital Transformation
+and the Civil Service
+5
+
+<<<PAGE 6>>>
+Introduction
+6
+
+<<<PAGE 7>>>
+Introduction
+In the space of a few short years, artificial
+intelligence has become the pivotal force
+in a technological revolution bringing in to
+sharp focus how growth and potential for
+transformation in economic relations and
+behavioural habits will have an enormous impact
+on our lives through data mining and analysis of
+huge amounts of information and a significant
+degree of autonomy in its processing. The
+capacity and extensive reach of this technology
+is turning it into an instrument whose coverage
+extends across a broad spectrum of sectors,
+multiplying as a result its penetration and
+positive impact on the productivity of the global
+economy.
+Because of the capacity it has to accelerate
+growth, make a cross-sector impact and increase
+competitiveness, there is increasing empirical
+evidence today that AI is a lever for technical,
+economic, and social transformation. AI has
+become a catalyst for a suite of technological
+changes that were already present in the
+economy, but which are now further enhanced
+and interconnected, thus unlocking their full
+potential. These changes range from the internet
+to digital connectivity − especially through
+5G − or to data management capabilities.
+Essentially, AI’s strength is underpinned by
+recent advances in supercomputing and the
+availability and processing of huge amounts
+of data, as well as its integration into multiple
+production processes and services. In recent
+years, the incipient development of increasingly
+sophisticated, intelligent technologies based
+on a type of AI with generative capabilities has
+been quite remarkable.
+Given this opportunity AI brings as a lever for
+economic transformation, the Spanish government
+has decided to reinforce and accelerate its National
+Strategy on Artificial Intelligence (ENIA), first
+published in 2020 to deliver on the commitment
+to Milestone 249 in the country’s Recovery,
+Transformation and Resilience Plan (PRTR), and
+whose roll-out has been funded mainly under
+the Plan. This reinforcement aims to reap the
+benefits of the impact of AI on the economy and
+to capture the positive elements of this ongoing
+transformation. To achieve that goal, certain
+aspects of the Strategy have been reorganised and
+the pace of some of the processes already underway
+is to be accelerated, although the reference
+framework approved at the time still stands. All of
+this will help Spain to deliver on the commitments
+embedded in the PRTR, continuing the successful
+track of the measures already deployed over the
+last few years which are strengthened further with
+this new Strategy.
+This need to reinforce and accelerate the AI
+Strategy stems from the realisation that AI
+technologies have evolved at lightning speed
+over recent years. Since the publication of the
+first ENIA, there has been a remarkable step-
+change in compute capacity and the evolution
+of increasingly powerful intelligent technologies
+supported by large foundation models is on
+the immediate horizon. All of that means it is
+necessary, on the one hand, to react to this
+rapidly changing environment and, on the
+other hand, to enhance the initiatives already
+underway by identifying synergies between the
+various ongoing projects and so ensure their
+sustainability and impact over time.
+7
+
+<<<PAGE 8>>>
+Introduction
+It is becoming increasingly clear that the
+opportunities provided by advances in AI are
+changing the way in which new products and
+services are generated. In this respect, the
+commitment to large language models, which
+will constitute powerful infrastructures on which
+multiple applications can be developed, is crucial.
+That is why Spain is determined to drive the
+development of its own Large Language Model
+(LLM) in Spanish and the country’s co-official
+languages: the ALIA model. This model would
+then become a fundamental infrastructure for
+the development of useful applications for the
+country’s productive sector. These actions all
+form part of the National Language Technology
+Plan defined in the ENIA.
+To continue to make steady progress in
+harnessing the benefits of this technological
+revolution, new supercomputing capacities will
+also be required sooner rather than later and
+further development of the right professional
+profiles to meet the growing demand for AI.
+In parallel, this technology has already prompted
+an extensive debate on the challenges and
+risks of AI, which has crystallised in the need to
+promote its appropriate and responsible use in
+order to strike a balance between the economic
+benefits derived from its deployment and respect
+for the fundamental rights of citizens. Europe is
+at the forefront of this debate having recently
+approved a regulatory framework in the EU
+on the use of AI that will provide coverage for
+the progress to be made in this area. Through
+the Spanish Agency for the Supervision of AI
+(AESIA), our country aspires to lead the field in
+the use of responsible, safe and ethical AI, with
+action principles built on a platform of broad
+social consensus.
+In this context, this Artificial Intelligence Strategy
+has been structured around the three pillars
+described below.
+The first pillar is the need to equip the country
+with the necessary capabilities to cope with a
+growing demand for AI products and services.
+Given the already visible acceleration in demand,
+our country must get ready now to be prepared
+for it by investing in the levers that will ensure
+8
+there will be no constraints for the expansion of
+AI across sectors and so maximise its benefits in
+terms of productivity, innovation and economic
+growth. Four areas have been identified in
+which capacity-building is needed to address
+this challenge: (i) supercomputing, (ii) cloud
+infrastructures, (iii) the corpora and models
+that make up the basic infrastructure for the
+development of AI, and (iv) talent. With these
+four levers of technological development as a
+platform there will be room for the adequate
+design of public policies that can make it more
+likely Spain will be able to successfully tackle the
+challenge of capitalising on the benefits of the
+expansion of AI.
+The second pillar is to drive the adoption of
+AI, with a particular focus on its application
+to the public sector and small and medium-
+sized enterprises (SMEs), as it is the segment
+of companies most in need of support to
+internalise this transformation. The public sector
+must be a driver of AI adoption too, not only
+because it will improve the delivery of public
+services to citizens, but also because it will act
+as a catalyst and an example to be followed for
+developments in the private sector.
+There are two other aspects of particular
+relevance here. One is the stimulus AI brings to
+entrepreneurship, given that AI has a significant
+intrinsic innovation component, which for
+companies at an early stage of development
+requires venture-capital financing options where
+public-private collaboration is essential. This
+is vital to be able to position our country as a
+frontrunner in such a disruptive and innovative
+field as AI. The second aspect is the prerequisite
+for technological transformation − especially
+in areas such as this − to go hand and hand
+with higher standards of cybersecurity, which
+will generate sufficient trust and certainty for
+our companies and the public. That will need
+investment. Cybersecurity is a strategic intrinsic
+element that must be embedded into any
+technological advances.mation, especially in
+areas such as this one, to go hand in hand with
+enhanced cybersecurity levels, trusted and relied
+on by companies and citizens, and which will be
+achieved by making the necessary investments.
+Cybersecurity is a key strategic component that
+must be intrinsic to technological advances.
+
+<<<PAGE 9>>>
+Estrategia reforzada de inteligencia artificial
+Finally, the third fundamental pillar has to do
+with the need to achieve a broad consensus
+on the uses of AI. The use of AI triggers
+debates that need to be resolved decisively by
+defining the level of autonomy, transparency
+and trustworthiness required throughout the
+process of development, implementation and
+use of these intelligent technologies. Ultimately
+what this means is that the limits in decision-
+making processes and the way people interact
+with AI developments have to be clearly drawn
+with the backing of a broad social consensus.
+Trustworthiness and transparency in the use of
+AI are essential factors for it to be more widely
+used and expanded.
+If users and citizens are to trust AI its benefits
+will need to be properly identified as well as
+recognition of its risks and mitigating factors.
+This entails the need to draw up a governance
+framework that ensures maximum transparency
+and trustworthiness and guarantees compliance
+with the harmonised standards on artificial
+intelligence set out in the EU’s AI Act. That
+Regulation aims to protect fundamental
+rights, the safety and health of citizens and
+environmental sustainability in AI developments
+in the European Union, while driving responsible
+innovation and deployment of AI. The AESIA,
+Spain’s new supervisory agency set up in August
+2023, will be a key player in leading the debate
+on this matter; it will define best practices in
+the use of AI and guarantee assessment of
+the models being developed and so build that
+relationship of trust.
+7 9
+
+<<<PAGE 10>>>
+Pillar 1
+Pillar 1:
+Reinforcing the key
+levers to develop AI
+10
+
+<<<PAGE 11>>>
+11
+
+<<<PAGE 12>>>
+Pillar 1
+Strengthening the necessary mechanisms to facilitate
+the expansion of AI across the economy
+Lever 1: Boost Investment in Supercomputing
+Spain has a long tradition in supercomputing and which coordinated all the largest European
+the considerable investments it has been making in supercomputers, including MareNostrum. It has
+this field for many years now have placed the country also played a key role in the recent EU commitment
+in a relatively advantageous position already. One made to further these technologies; in 2017, it
+important milestone on this path was the creation was one of the first seven EU Member States to
+in 2004 of the Barcelona Supercomputing Centre sign the Rome declaration, in which they pledged
+– Centro Nacional de Supercomputación (BSC- to drive development of these infrastructures.
+CNS), with the acquisition and installation of the
+first MareNostrum. Subsequently, in 2007, the That declaration gave rise to the creation in 2019
+Spanish Supercomputing Network (RES) 1 was set of the European High Performance Computing
+up. This distributed infrastructure provides access Joint Undertaking (EuroHPC JU) 3 . Its ambitious
+to supercomputing resources for the scientific initial objective was to draw up a new European
+community and centres its operations around map of large supercomputing infrastructures that
+the MareNostrum supercomputer, together with could compete on the global stage. From the
+13 other nodes distributed throughout Spain. outset, Spain supported the placement of one of
+Its purpose is to offer the supercomputing, data these supercomputers in our country and in late
+management and AI resources and services that 2023 the new MareNostrum 5 4 was inaugurated.
+are required for the development of innovative This significant upgrade of the previous version of
+and best-in-class scientific and technological MareNostrum now ranks as one of the top three
+projects, through competitive calls based on the supercomputers operating in Europe today, with
+scientific excellence of the projects submitted 2 . a much greater capacity than all the others, as
+shown in Table 2 below. It stands out because
+Spain has always played a major role in this of the diversity of its architecture with a good
+highly competitive environment in Europe. It was balance between CPU and GPU, as well as its
+a founding partner in 2009 of the Partnership large storage capacity, which is essential for the
+for Advanced Computing in Europe, PRACE, development of AI.
+1 https://www.res.es/en
+2 Both BSC and RES are chaired by the MICIU (Ministry of Science, Innovation and Universities).
+3 Euro HPC JU. See https://eurohpc-ju.europa.eu/index_en
+4 https://spanish-presidency.consilium.europa.eu/en/events/inauguration-marenostrum-5-supercomputer/
+Table 1. European supercomputers according to the 62nd TOP 500 report (November 2023). 5
+Name Country petaFLOPS CPU GPU capacity Storage Top Ranking World 500 Green500 Ranking World
+Lumi Finland 539 AMD 64 cores EPYC AMD Instinct 117 5 7
+Leonardo Italy 314 Sapphire Intel Ice-lake Rapids 13824 Da Vinci GPU 105 6 18
+Marenostrum 5 Spain 312 Rapids Intel Greece Sapphire and NVIDIA NVIDIA and Bridge Intel Hopper Rialto (248+402 650 tape) 8 6
+Meluxina Luxembourg 18 AMD EPYC NVIDIA A100 Ampere 20 71 27
+Karolina Czequia 13 Over CPU 100.000 cores NVIDIA Tensor A100 Core More than 1 113 25
+Discoverer Bulgaria 6 AMD EPYC 7H12 No GPU 2 166 216
+Vega Slovenia 10 AMD EPYC 7H13 NVIDIA A100 24 198 253
+12 Deucalion Portugal 10 (BRAZO)AMD EPYC A64FX (x86) NVIDIA Ampere (430TB+10,6PB) 11.03 specifi Not ed specifi Not ed
+
+<<<PAGE 13>>>
+At a global level, the governments of major countries are currently investing huge amounts of public
+money to ensure that their scientific community and industry have access to world-class computational
+resources to further innovation in AI. This investment is taking place in an environment of continuous
+capacity upgrades of these large computers, as shown in Figure 1, which tracks the evolution on a
+logarithmic axis of the capacity of the world’s most powerful supercomputer over the last 30 years,
+according to the Linpack Benchmark 6 .
+5 https://www.top500.org/lists/top500/2023/11/
+6 www.top500.org/project/linpack
+Illustration 1. Development of supercomputing between 1993-2023
+10 exaFLOPS 1,2 exaFLOPS
+1 exaFLOPS
+100 petaFLOPS
+10 petaFLOPS
+1 petaFLOPS
+100 teraFLOPS
+10 teraFLOPS
+1 teraFLOPS
+100 gigaFLOPS
+10 gigaFLOPS 59,7 gigaFLOPS
+1 gigaFLOPS
+100 megaFLOPS
+1990 1995 2000 2005 2010 2015 2020 2025
+Source: top500 list (www.top500.org)
+This trend has been reinforced by the latest generations of Graphics Processing Units (GPUs), which
+have become essential to the progress and efficient development of artificial intelligence. With
+their parallel architecture, GPUs have the ability to handle the computationally intensive operations
+required by deep learning algorithms, enabling huge volumes of data to be analysed and processed
+with unprecedented speed and efficiency. By integrating supercomputers equipped with advanced
+GPUs, researchers can experiment with more sophisticated AI models, opening up new avenues to
+the creation of AI applications previously thought impossible.
+In parallel to maintaining best-in-class computing power, the second challenge for the country is to
+promote the presence of technology developed in Spain in these infrastructures. The Secretary of State
+for Telecommunications and Digital Infrastructures has been driving this ambition through funding
+for the Zettascale Project 7 for RISC-V-based prototypes. The goal is to promote the development of
+designs of advanced chips or microprocessors, which will be incorporated into the new generation of
+European supercomputers following the open-source hardware paradigm.
+To ensure Spain can maintain its leading position in Europe, this Strategy includes a series of initiatives
+designed to boost Spanish supercomputing and place it at the service of the productive sector. The
+initiatives are organised under the following four headings.
+7 https://www.bsc.es/es/research-and-development/projects/laboratorio-zettaescala-desarrollo-de-un-laboratorio-de-las (in Spanish)
+13
+
+<<<PAGE 14>>>
+Pillar 1
+Initiative 1.1.
+Boost supercompunting in AI
+14
+
+<<<PAGE 15>>>
+Although Spain is already well-positioned leverage on Europe’s advanced supercomputing
+in supercomputing − especially after the infrastructure and robust research ecosystem
+commissioning of MareNostrum 5 − its capacity and overcome weaknesses such as its reliance on
+is to be further reinforced with another AI systems from non-European companies and
+upgrade scheduled in only a few months. The the fragmentation of initiatives in the EU. It will
+intention is to acquire a new specialised AI focus on increasing the AI-oriented capabilities
+cluster, for an expected investment of between of existing European supercomputers, while
+€55-90 million. It is due to be operational by creating AI Factories around the institutions
+2025 and will incorporate the latest GPU hosting these large supercomputers.
+technologies to complement the diversity of
+architectures with which it has been designed. This new instrument will be used to deploy
+This upgrade will increase MareNostrum 5’s dedicated AI supercomputing infrastructures
+processing capacity by almost 50%, i.e. to more for the ecosystem created around scientific
+than 450 petaflops per second, with the latest research and start-ups. This strategic approach
+accelerator technology available on the market aims not only to strengthen European
+and with the necessary upgrades in auxiliary competitiveness and innovation in AI, but also
+infrastructures for a supercomputer of this to ensure sovereignty by improving control over
+type, certain to be ranked among the top 10 in data and safety and guaranteeing trustworthy
+the world. AI models. With an estimated investment in
+the range of €400-500 million from the Digital
+In early 2024, the European Commission Europe Programme, this significant drive
+announced a new regulation to strengthen the towards AI autonomy reflects the urgency for
+EuroHPC JU 8 , highlighting the crucial role of AI swift action to put Europe at the forefront of
+and foundation models in the advancement of AI technology globally. Spain strongly supports
+technology and society. Prompted by the rapid the initiative and this Strategy will reinforce the
+evolution of AI, this measure seeks to integrate National Supercomputing Centre’s bid to be
+AI with supercomputing to contribute to a one of Europe’s first AI Factories through the
+more innovative, sustainable and competitive upgrade of MareNostrum 5.
+economy. This regulatory impetus endeavours to
+8 https://digital-strategy.ec.europa.eu/en/policies/high-performance-computing-joint-undertaking
+Table 2. Evolution of the capacities of Spain’s most powerful computer: MareNostrum
+Name Installation Year Processing capacity capacity Storage Ranking Top 500 Architecture (in Capex M€)
+(in Pflops/s) (in Pbytes)
+MN 1 2004 0.042 0.128 4 CPU 12
+MN 2 2006 0.094 0.390 5 CPU 13
+MN 3 2012 1.10 2 36 CPU 18
+13 CPU
+MN 4 2017-19 13.90 14.5 34
+411 GPU
+MN 5 2023-24 312 s 650 19 CPU 151
+15
+
+<<<PAGE 16>>>
+Initiative 1.2.
+Supercomputing services for industry
+The enormous efforts Spain has made in and its forthcoming upgrade in 2025). The
+supercomputing have so far been focused on specific actions that will be put in place to
+supporting research. That support has made make this access possible and efficient, and
+it possible to guarantee the competitiveness which will mobilise around €10 million, are
+of our R&D ecosystem internationally through described in Lever 6 of this document. They
+access to the best High Performance Computing include a platform in a secure pre-commercial
+(HPC) technology available at any given time. environment for companies to develop their use
+The next step is to open up these infrastructures cases, investment in the infrastructures necessary
+to our industry too, to help companies gain in for these developments, support teams for
+competitiveness thanks to the massive use of the planned industry hubs, and a network of
+these technologies. This new priority requires a accelerators throughout Spain for language
+change in the service paradigm applied so far, technologies start-ups.
+including the implementation of protected data
+spaces, ad hoc services for companies, etc. Expected results include increased take-up of
+HPC and AI technologies, the development
+The overarching goal of this second initiative of new AI-based products and services, cross-
+is therefore to significantly increase the use of sector collaboration fostering the transfer of
+high-capacity computing resources and AI by knowledge and innovative ideas, advances
+Spanish industry on the back of the new EuroHPC in applied research in strategic areas and the
+JU regulation 9 , which will allow companies to creation of skilled jobs.
+access up to 20% of the capacities of the large
+European supercomputers (including both the
+current MareNostrum 5, already in operation,
+9 Euro HPC JU. See https://eurohpc-ju.europa.eu/index_
+Initiative 1.3.
+Build up the Spanish Supercomputing Network (RES)
+Currently the Spanish Supercomputing Network (RES), created in 2007, is an alliance of 14 organisations 10
+offering advanced services in supercomputing, data management and AI to the national research
+community. As Spain’s National HPC Competence Centre recognised by EuroHPC JU, the RES plays
+an essential role in facilitating access to critical compute resources for the advancement of research
+and technological development. Governance of the Spanish Supercomputing Network is articulated
+through an agreement signed by all its members in which the RES Board, chaired by the Ministry
+of Science, Innovation and Universities (MICIU) and coordinated by the BSC, is the highest decision-
+making body.
+The RES has a strategic plan ending in 2024. Looking ahead to its renewal, it will be essential to
+strengthen the network as a national scientific-technological infrastructure for AI-related services
+under a new strategic plan and including funding for all its nodes and their specialisation. This would
+take advantage of the network’s geographical distribution and share-out of responsibilities between
+nodes. Furthermore, efforts will be made to expand the network by adding supercomputing nodes in
+the Autonomous Communities where there are none as yet.
+16 10 https://www.res.es/en/res-sites
+
+<<<PAGE 17>>>
+Figure 1. Spanish Supercomputing Network (RES).
+To achieve these goals, an ambitious investment plan has already been launched with an overall
+funding envelope of €67.4 million under the aegis of Spain’s Recovery and Resilience Plan. In addition,
+the intention is to take steps to strengthen governance of the RES and to fund a further €5 million
+of new investment in the BSC-CNS to diversify and enhance the offering of supercomputing and AI
+services. The end result would be for RES to be acknowledged as the platform for supercomputing,
+AI or language technology activities. In addition, a funding proposal will be envisaged to sustainably
+support business services and the deployment of key capabilities in technologies such as language
+technologies in line with Lever 6 (especially with the proximity deployment plan initiative, to make
+support teams available to businesses to provide guidance on the use of AI services).
+The expected results of these actions include increased capacity to support advanced research and
+innovation projects in critical areas, thus facilitating access on the part of industry and academia to
+world-class compute resources. The outcome will be increased competitiveness for Spain on the global
+scientific and technological stage, the promotion of cross-sector collaboration and the reinforcement
+of Spain’s position as a frontrunner in the use and development of advanced supercomputing and
+artificial intelligence technologies.
+17
+
+<<<PAGE 18>>>
+Lever 2: Generate storage capacities with sustainability
+The rise of AI is driving demand for data development 11 . In parallel, it is essential to take
+centres and cloud-based solutions. The training advantage of the opportunities created by AI
+and inference of AI models require large to ensure that its development is sustainable
+storage and compute processing capacity, and orderly.
+resulting in a significant increase in demand
+for data processing centres (DPCs) and cloud Although investments in data centres certainly
+infrastructure. According to estimates from generate a positive economic impact, they must
+leading companies in the industry, between be made in an orderly and strategic sequence.
+7-10% of their computing infrastructure is The design of a package of measures that will
+currently dedicated to AI applications, with encourage energy efficiency in the deployment
+usage split between 3-4.5% for training, and of AI solutions and the optimisation of available
+4-4.5% for AI inference. resources for all productive sectors would be a
+necessary step in this process. It will maximise
+Against this backdrop, the opportunity has the positive impact of AI on the economic and
+arisen for our country to reap the economic social fabric of the country overall, as well as
+benefits of AI in a sustainable manner and fuel innovation and growth in different areas.
+anticipate the challenges it brings with it. Three specific initiatives are proposed so that
+Planning and managing the growth in data Spain can become a state-of-the-art country in
+centres, together with the implementation of the efficient use of compute infrastructures and
+energy efficiency measures in the deployment the development of sustainable AI.
+of AI-based solutions, are key to preventing
+the saturation of data storage resources
+from becoming an obstacle to technological
+11 Schwartz, R., Dodge, J.. Smith,N.A., y. Etzioni, O.(2020): .”Green AI”. Commun. ACM 63, 12 (December 2020), 54–63. https://doi.org/10.1145/3381831
+18
+
+<<<PAGE 19>>>
+Initiative 2.1.
+Sustainable data processing centres
+Spain is a reference country in the development of data processing centres (DPCs) thanks to its
+unique advantages: a strategic geographical location, a favourable climate and a leading position
+in renewable energies.
+In this context, a regulatory framework will be developed to foster the sustainable installation of
+DPCs.
+In Europe, some countries – Ireland is a good example 12 - are producing guidelines for the
+development of sustainable DPCs. The EU Commission has also developed the European Code of
+Conduct for Data Centres through the Joint Research Centre (JRC).
+The Spanish government, through the Secretary of State for Telecommunications and Digital
+Infrastructure and the Secretary of State for Energy, is working on the transposition of the
+Energy Efficiency Directive (EU) 2023/1791 and its delegated act. The directive lays down certain
+requirements for data centres. Data centres of at least 500 kW are required to collect and publish
+relevant data for their energy performance, renewable energy usage, water footprint and demand.
+In addition, DPCs exceeding 1 MW are expected to implement waste heat recovery strategies. The
+total estimated cumulative capacity for the data centre sector up to 2030 is 2500 MW.
+Through this new legislation, as well as the register of data centres in Spain, the information required
+to measure the energy efficiency and usage of data centres throughout the country will become
+available, making it possible to devise strategies and best practice models going forward.
+12 Baringa, (2022) “Green Data: A vision for sustainable data centres in Ireland,” p. 62, https://www.ibec.ie/-/media/documents/connect-and-learn/industries/
+technology-and-telecoms/cloud-infrastructure-ireland/baringa-green-data---full-report.pdf
+19
+
+<<<PAGE 20>>>
+Initiative 2.2.
+Planning and management in the installation of DPCs
+The aim is to turn Spain into the benchmark for •Complete the register of DPCs and IXPs: The
+the development of sustainable and efficient data development of a register of DPCs and IXPs
+centres by promoting a regulatory framework and (Internet exchange points) located in Spain will be
+encouraging investment to install data processing completed in line with the provisions of the General
+centres (DPC) in Spain. Led by the Ministry for Telecommunications Law 11/2022, of 28 June.
+Digital Transformation and the Civil Service through
+the Secretary of State for Telecommunications and This framework will enable the Ministry to:
+Digital Infrastructure and the Secretary of State for
+Energy, this framework has the following primary •Organise the implementation of future DPCs:
+objectives: A strategy will be developed to take full advantage
+of the territory and its resources to guarantee even
+•Incentivise the installation of sustainable data centres: distribution of the economic impact and leave
+A seal or certification will be created to ensure that nobody behind.
+new data centres are sustainable, energy-efficient,
+use renewable energies, minimise their water •Foster sustainability and efficiency: The creation of
+footprint and apply responsible waste management. environmentally-friendly, circular and energy- and
+The latter would entail reducing waste generation by water-efficient DPCs will be promoted.
+extending its useful life and reuse and, whenever that
+is no longer possible, by managing it in accordance •Boost economic activity: Economic activity will
+with waste regulations, especially those applicable to be boosted in the area surrounding the DPCs,
+waste electrical and electronic equipment (WEEE). generating jobs and business opportunities.
+•Encourage investment in key infrastructures:The The regulatory framework and investment promotion
+implementation of investments in connectivity measures driven by the government will attract
+infrastructures, energy and any other areas necessary national and international companies in the sector and
+for new DPC installation projects will be coordinated. so contribute to economic growth and job creation.
+•Speed up administrative procedures: DPCs that
+obtain the seal will benefit from fast-track processing
+of administrative formalities through a single service
+point and will have access to a repository of relevant
+information.
+Initiative 2.3.
+Sustainable AI seal and ecosystem
+The future European AI Regulation sets out the obligation cycles and reduce the environmental footprint of this
+to document the energy consumption of general-purpose type of models.
+artificial intelligence (GPAI) models in both training and
+inference phases, in an attempt to reduce the use of Spain seeks to establish Europe-wide standards by
+resources needed to develop them. In fact, the OECD defining a framework for companies to obtain a voluntary
+identifies the definition of measurement standards as quality certification in different levels of achievement
+one of the primary requirements for the development of in AI sustainability Spain is seeking to establish pan-
+sustainability policies in the use of AI. European standards in this area through the definition
+of a voluntary seal of quality scheme corresponding to
+In the same vein, therefore, the idea would be to different levels of maturity with respect to sustainable AI
+supplement the existing sustainability metrics for data (in the sense of standard metrics for energy usage in AI
+centres (such as Power Usage Effectiveness [PUE], model training and inference, by creating self-assessment
+Water Usage Effectiveness [WUE], carbon emissions, tools such as those developed by the University of
+combined energy models used in the DPC, etc.) with the Cambridge (Lannelongue et al., 2021) 13 ).
+development of standards that can help to cut training
+20 13 org/10.1002/advs.202100707 Lannelongue, L., Grealey, J. and Inouye, M. (2021): “Green Algorithms: Quantifying the Carbon Footprint of Computation”. Adv. Sci., 8, 2100707. https://doi.
+
+<<<PAGE 21>>>
+In addition, if Spain is to develop a state-of-the- Moreover, a “Green AI Challenges” competition
+art AI ecosystem to accelerate the transition will be organised as an opportunity to build
+to a green economy, it will need to build up a up talent and the entrepreneurial ecosystem
+network of excellence in sustainable AI that through sustainable AI. Split into three categories
+will bring together leading scientific institutions (researchers, start-ups/scale-ups and established
+in the country as well as other actors from civil businesses), the competition will set challenges
+society and the business sector using the projects in the form of questions to be resolved on
+already being funded by the ENIA as a platform. how to minimise the use of resources in AI
+This network will help to connect up the research implementation. The competitive format aims to
+lines of the participating organisations, as well develop talent and produce embryo products and
+as facilitate public-private collaboration for the services that can generate market opportunities
+development of sustainable AI, and turn Spain in the field of sustainable AI.
+into a reference in this field as a result.
+Figure 2. Sustainable AI
+Sustainable AI projects
+The ENIA has already financed 18 energy projects ENERGY
+for a total funding envelope of approximately €25
+million. In addition, some 25 environmental and Cutting-edge projects are currently being
+rural areas projects (including the agri-food sector, developed to apply AI to the entire lifecycle of the
+protection of terrestrial and marine biodiversity) electricity sector. Starting with renewable energy
+have been funded to the tune of €69 million. production, AI can help with site optimisation for
+solar panels and wind turbines and with their
+Examples of projects under the heading of AI preventive maintenance. Transmission grids, on
+applied to the environment and rural areas include the other hand, are highly distributed, and AI is
+water resource optimisation in irrigation and used in decisions to improve their operation and
+industrial water usage, improving the traceability the integration of new nodes.
+of the agri-food chain, agricultural production and
+forestry optimisation, and the conservation of Responsible energy usage is crucial. Through
+terrestrial and marine biodiversity. predictive algorithms, AI provides more intelligent
+management of energy resources, giving early
+In this way, AI contributes to more informed warning of peaks in demand. Lastly, AI helps in
+decision-making, so helping us to conserve the decision-making for enabling markets.
+environment, prevent natural disasters and use
+natural resources responsibly. Other initiatives are also being rolled out to
+disseminate and recruit talent for professional
+roles related to AI applied to the energy sector,
+as well as to carry out technology prospecting
+activities, including proofs of concept, data
+catalogue generation and the development of
+demonstrators.
+21
+
+<<<PAGE 22>>>
+Lever 3: Generate models and corpora for
+public infrastructure in language models
+Language is one of the most powerful tools as LEIA 14 at Spain’s Royal Academy of Language
+created by human intelligence and the most (RAE), which aims to guarantee the correct use
+common and versatile way of transmitting and of Spanish by AI models; the creation of the
+accessing information. We use language to Language Valley 15 in La Rioja region; the creation
+encode, store, transmit and share messages. of an observatory to monitor and measure
+Supported by massive documentary sources the difference between English and Spanish
+in our languages, Language Technologies in the take-up of language technologies; the
+(LTs) are arguably the most innovative and development of terminologies in the TeresIA
+expanding field of AI today. project (CSIC) 16 ; the creation of an Access Point
+for language resources; or the origin of the
+The most advanced language models are Ilenia network 17 through the development of
+typically large and very expensive to train. Their resources for co-official languages. This network
+ability to impact economies is remarkable, but is a good launchpad for a more ambitious
+their development requires abundant funding, plan and, led by the BSC-CNS, is articulated
+compute capacities and sufficient data. That around the Alicante Digital Intelligence Centre
+is the reason why most models are designed (CENID), the Basque Language Technology
+around the English language or are multilingual Centre (HiTZ), and the Singular Research
+models in which under-resourced languages Centre in Intelligent Technologies (CiTIUS)
+are generally under-represented. at the University of Santiago de Compostela.
+All these initiatives have also been developed
+Spain is fortunate to have an extraordinary within the framework of the New Language
+asset for the development of this new language Economy PERTE (Recovery, Transformation
+economy: the Spanish language, with almost and Resilience Plan Strategic Project). However,
+600 million Spanish speakers worldwide. language technologies are constantly evolving,
+It also has the added advantage of four as shown by the growing impact of generative
+other co-official languages: Catalan, Basque, AI models.
+Valencian and Galician. The development and
+deployment of a foundation language model Now that the development of foundation
+and of specialised or small language models, models is picking up pace, Spain has an
+and then the process of making them available opportunity to build up the infrastructures it
+to the economy and society, represent a major needs to foster AI through a family of language
+challenge that will require cooperation and models developed under transparency and
+collaboration between the different players in trustworthiness criteria, with a larger share
+the ecosystem. of Spanish and the co-official languages, so
+making them different from the English-
+Spain was already a pioneer in the development centred dominant models. This is one of the
+of a Plan to Promote Language Technologies primary strategic objectives of this plan. The
+back in 2015. This initial work was subsequently language model is called ALIA.
+reinforced through the ENIA with projects such
+14 https://www.rae.es/leia-lengua-espanola-e-inteligencia-artificial (source in Spanish only)
+15 https://web.larioja.org/landing/plan-transformacion/lengua.html (source in Spanish only)
+22 16 17 https://pti-esciencia.csic.es/project/teresia-portal-de-acceso-a-terminologias-en-espana-y-servicios-de-inteligencia-artificial/ https://proyectoilenia.es/red-ilenia/ (source in Spanish only)
+
+<<<PAGE 23>>>
+23
+
+<<<PAGE 24>>>
+Figure 3. Evolution of language models.
+The rise of artifi cial intelligence
+Illustration 2. Growth of Large Language Models (LLMs)
+Size = nº of parameters Open-access
+Amazon-owned Anthropic Apple Chinese Google Meta / Facebook Microsoft OpenAI Other
+BOTS BlenderBot1
+PLATO-XL ChatGBard* BingChat*
+billion parameters Ernie Bot 3.5 GPT-5*
+Wu Dao 2.0
+GPT-4*
+Inflection-2.5 Llama-3*
+Ernie 4.0
+Gemini Pro 1.5
+Olympus*
+Claude 3
+PanGU-Sigma
+Minerva PaLM2
+Grok
+PaLM Mistral-Large
+530B
+Gopher Exaone Sense Chat Falcon 180B
+PanGU-Alpha
+175 Billion Ernie 3.0 Titan Tongyi Qianwen
+BLOOM
+Jurassic-1 OPT-IML 175B
+WebGPT
+GPT-3 GLM-130B Claude 2.1
+LaMDA FLAN Fuyu-heavy
+Galactica IDEFICS
+Qwen 1.5
+xlarge Chinchilla Claude LLAMableLM LlaMa2 Mistral-small G3PO
+Falcon LLM
+GPT-NeoX Alexa TM
+mGPT Dolly 2.0 Orca 2 MM1
+GPT-2 Codex
+GPT-J Alpaca Sail-7B MGIE
+BERT T5 Megatron-11B WeLM GPT Neo Atlas
+pre-2020 2020 21 22 23 2024 TBC
+Source: LifeArchitect.ai / Information is Beautiful (updated in March 2024)
+Over the last few years, LLMs have evolved signifi cantly, both in terms of new models as well as model size. Until
+relatively recently, there were only a handful of models, with fewer than 100 billion parameters. Now, however,
+more and more LLMs are being developed and their size and complexity have increased. The reasons for that
+growth include better data availability, the development of new algorithms and increased computing power, all
+of which enable the creation of larger, more effi cient, and more eff ective models. As language models grow in
+sizeand scope, so do their capabilities.
+24
+
+<<<PAGE 25>>>
+At national level, with a view to driving the development of the complex language model infrastructure
+that will be needed for the inclusion of Spanish and co-official languages in future AI applications, a
+number of different technical and organisational measures will be put in place in the phased sequence
+shown in the illustration below. The diagram describes the system and process for the generation of
+a foundation model in Spanish and co-official languages (i.e. entities, roles and relationships). This
+approach guarantees that the primary work on the data and models follows a structured pathway right
+through to the adoption of the models by the public-private sector and citizens.
+Illustration 3. Phases in the development and launch of language models.
+1.Development phase 2. distribution Transformation phase and Use / consumption phase
+Deployment
+(Raw curation, Corpus data, (textual, translators,...) Models voice, cookbooks) alignment, (SLM, design Application companies oriented Companies Citizens
+instructions,...)
+Evaluation Public sector
+Computing
+MareNostrum5. Supercomputing Spanish Network (RES) Safe environment On-premises or cloud-based AI systems
+Transparency, oversight, certification, accountability (AESIA)
+The primary phase includes the collection and generation of quality data and the development of a
+family of pre-trained models using supercomputing resources. During this phase, fine-tuning data,
+instruction data and model evaluation data are also prepared. This process must be followed for
+each of the co-official languages to ensure the best performance of the models in each one. The
+intellectual property rights of the protected works and services used to obtain the training data must
+be respected throughout.
+The next step is to tailor the general-purpose language modelling infrastructure to the needs of
+each particular use case and environment. In this “secure environment”, halfway between R&D&I
+and technology transfer, model inference, fine-tuning, model evaluation, etc. can be performed for
+innovation-related activities. More details can be found in the section on Lever 6. Lastly, in the case of
+public administrations, the services and products that have been developed in the previous phase can
+be used and integrated directly into their environments. In this phase, “sector nodes” will facilitate
+cross-organisation collaboration, bringing together diverse partners from industry, the public sector
+and academia, to optimise their use and data-sharing in a given domain.
+25
+
+<<<PAGE 26>>>
+This initiative is, furthermore, proof of Spain’s commitment to collaborative technological development,
+both nationally and internationally. In Spain, the aim is to follow the same approach taken in the
+ILENIA initiative and to coordinate this Strategy with the projects promoted by the Autonomous
+Communities with a co-official language. These projects are essential to strengthen the country’s
+linguistic diversity and develop multilingual applications that benefit all the languages of Spain. In
+Europe, Spain’s participation in the European language technology infrastructure programme ALT-
+EDIC 18 is a strategic commitment to the pan-European advancement of language technologies. This
+alliance, focusing on the development of LLMs, seeks to improve European competitiveness and
+uphold its cultural and linguistic diversity, as do other essential infrastructures for language models like
+EuroHPC 19 or Clarín 20 .
+This series of alliances and the synergies between them are crucial for Spain’s own National AI Strategy
+not only to advance technological development, but also to achieve a significant and sustainable impact.
+A governance model has been drawn up for the implementation of the actions included in this lever,
+which make up the National Language Technologies Plan, and as included in CID 251 of Component
+16 Reform 1, the National Artificial Intelligence Strategy, in which a number of institutions will be
+participating. This governance framework is regulated through an agreement signed by the following
+fifteen members:
+• The Secretary of State for Digitalisation and • The Academies of the Basque, Galician and
+Artificial Intelligence (SEDIA), which leads on the Valencian languages, as well as the Institut d’Estudis
+content and coordination of this plan, given its Catalans, as collaborating partners in the training
+remit on the promotion and regulation of digital of models in co-official languages and guarantors
+services and the digital economy and society; of the linguistic correctness of those models.
+dialogue with business, industry and academia;
+greater digitalisation of the public sector; and • The Ministry of Culture, whose remit includes
+interministerial coordination and cooperation in intellectual property, archives and libraries, and
+this area. also covers the National Library of Spain, which
+holds the largest corpus of documents in both
+• The BSC-CNS, with the benefit of its advanced Spanish and co-official languages.
+compute capacity, will be the technical coordination
+hub for the plan. It will also be responsible for • The La Rioja Regional Government’s National
+developing a family of foundation language models Centre of Spanish, which will be one of the
+for Spanish and the co-official languages, as well as partners participating in the development of
+for coordinating the creation of relevant corpora language models, boosting knowledge transfer
+and the evaluation of those models. and collaboration between academic and cultural
+institutions and research centres.
+• The AESIA, which will be responsible for
+generating best practices in those models and for • The centres participating in the ILENIA project,
+ensuring their transparency, trustworthiness and namely the HiTZ research centre - Basque Language
+openness by validating and monitoring them. Technology Centre, the Instituto da Lingua Galega
+(ILG) in collaboration with the Centro Singular de
+• The Cervantes Institute, as the institution with a Investigación en Tecnoloxías Intelixentes (CITIUS)
+mandate to promote Spanish culture internationally and the Digital Intelligence Centre (CENID),
+and as a primary certification body for Spanish together with the Centre for Advanced Studies in
+language proficiency worldwide. ICTs (CEATIC), represented by their universities.
+These centres will collaborate in the construction
+• The Spanish Royal Academy, which will ensure of databank models, the design of methodologies
+the linguistic correctness of the models as well as and tools, and in the dissemination of the models.
+coordinate and centralise pan-Hispanic projects
+working closely with the other academies.
+18 https://digital-strategy.ec.europa.eu/es/policies/edic
+19 https://eurohpc-ju.europa.eu
+26 20 https://www.clarin.eu
+
+<<<PAGE 27>>>
+Initiative 3.1.
+Development of high-quality corpora
+The crucial factor to moved ahead on the and sector-specific), sources of interest will
+training of language models in this proposal be identified on the basis of two criteria: the
+is the quantity and quality of the available size of the data (minimum four trillion words)
+data. Thanks in part to the work done in the and their usability (licences for their use).
+framework of the previous National Language The data collection and processing tasks also
+Technologies Plan, a massive multilingual corpus include compliance with the transparency
+(36 European languages) with a total of 10 trillion and traceability requirements imposed by the
+tokens is now available. In addition, material is European AI Regulation on general-purpose
+available with more than 40 annotated corpora models. Approximately €3.5 million will be
+for model fine-tuning and evaluation. Datasets earmarked for this initiative 22 .
+and instructions have also been created in
+several languages for model alignment. Once the data have been obtained, tasks such as
+the generation of instructions will be performed
+All of this together adds up to the largest existing in order to make smooth use of generative model
+world database of linguistic data in Spanish and the demands, data annotation for adaptation of
+co-official languages, thus guaranteeing the much discriminative models and for generative model
+higher standards of the models in our languages, evaluation tasks. Evaluation datasets in Spanish
+as stated in the report published on the status of and co-official languages will also need to be
+corpora by the Cervantes Institute in 2023 21 . developed, especially for generative models
+(including instruct and aligned models) capable
+To improve the automatic collection and of evaluating the performance of models and
+processing of data from new sources (general comparing them against each other.
+21 Instituto Cervantes. (2023): Informe del estado actual de los corpus en español, lenguas cooficiales y variantes del español. Instituto Cervantes.
+https://cervantes.org/es/sobre-nosotros/publicaciones/informe-estado-actual-corpus-espanol-lenguas-cooficiales-variantes
+22 This figure does not include the licensing fee for the use of copyrighted works.
+27
+
+<<<PAGE 28>>>
+Initiative 3.2.
+Development of foundation models
+in Spanish and co-official languages
+In Spain there is already an array of published open- on systems such as RoBERTa 30 ), (iii) speech
+source small language models with permissive synthesis and speech recognition models, and (iv)
+licences. However, as the aim is to develop machine translation models between Spanish, co-
+foundation models (also known as large language official languages and other relevant languages
+models or LLMs) that might create traction for the on the basis of the number of speakers they have
+further development of language models in Spain, or their commercial and cultural links.
+the idea would be to create larger models, of up to
+at least 70 billion parameters, a size that is deemed As part of the process of developing the
+to have the capacity to obtain efficient results. foundation models, innovations for models
+will be incorporated through the use of non-
+The intention is to generate 7 billion, 22 billion, transformer-based architectures or through the
+40 billion and 70 billion parameter models and generation and use of synthetic data. Moreover,
+even 175 billion with the upgraded version of work will be done to continuously improve the
+MareNostrum 5. The share or proportion of models by incorporating new data, and to carry
+Spanish and the co-official languages will be out continuous evaluations of their performance
+substantially increased in these models thanks to and bias or toxicity criteria, supported by existing
+the data generated in the previous initiative, thus model assessment frameworks.
+avoiding bias and improving the quality of their
+applications compared to the current models on In concrete terms, the plan is to develop an initial
+the market. Whereas the percentage of Spanish baseline family of multilingual models in the third
+in large models is usually under 5%, in this case it quarter of 2024, trained on raw data with very
+is expected to exceed 20%. large datasets. These models will be capable of
+making minimal assumptions about the text
+The results of the models currently available − structure they are completing at the generative
+trained mainly in English − show considerable level. Subsequently, in Q4 2024, the same models
+room for improvement and do not reflect the will be developed as instruct models, i.e. trained
+culture and traditions of our language, nor do with question answering and with the ability to
+they reflect the nuances of its different variants. accept answers following a given instruction.
+These biases limit their use in many applied fields.
+Hence the need to develop the ALIA project, During 2025, “Iberian” model families, i.e.
+which will generate a family of language models. models focusing only on Spanish, Portuguese and
+The first version of the first model will be available Spain’s co-official languages, will be developed
+in the summer of 2024. in parallel, as well as the second generation of
+the multilingual models developed in 2024. These
+The family of language models whose development new models may have as many as 175 billion
+is to be supported would cover a wide range parameters once the MareNostrum 5 upgrade
+of models, from (i) generative AI models (such is running. So-called discriminative models, i.e.
+as MarIA 23 , Aguila 24 , Flor 25 or Latxa 26 , some of models specialised in a particular domain, will also
+which would be trained from scratch and others be developed. Applications to sectors such as the
+through continual pre-training mechanisms based biomedical or legal fields are envisaged for 2024
+on open-source models such as BLOOM 27 , Falcon 28 and will be expanded in 2025.
+or LLama 29 ), (ii) task-oriented discriminative AI
+models (usually in one or two languages, based
+23 https://://datos.gob.es/en/blog/maria-first-artificial-intelligence-spanish-language
+24 https://huggingface.co/projecte-aina/aguila-7b
+25 https://huggingface.co/projecte-aina/FLOR-760M
+26 https://github.com/hitz-zentroa/latxa
+27 https://huggingface.co/bigscience/bloom
+28 https://falconllm.tii.ae/
+28 29 30 https://llama.meta.com/ https://huggingface.co/FacebookAI/roberta-base
+
+<<<PAGE 29>>>
+In all cases, licences will be adapted to the transparency, as assessed by the AESIA. Current
+type of data used for training. Thus, whenever models have limited transparency standards
+possible, the models will be distributed with when compared against the requirements of
+a permissive licence, allowing companies to the European AI regulation.
+use them commercially. At any rate, the aim
+is to make these resources available in public ALIA’s objective is to generate ethical and
+repositories such as HuggingFace, GitHub or trustworthy AI standards, with open-source
+Zenodo, in line with the highest standards of and transparent models, guaranteeing the
+openness and transparency as always. protection of fundamental rights, the protection
+of intellectual property rights and the protection
+That means evaluation datasets will need to of personal data, and developing a framework
+be developed, especially for generative models of best practices in this field. In this way, the
+(including instruct and aligned models), capable information that will be made public will contain
+of assessing the performance of models and everything that can be known about the model,
+comparing them against each other. One of the from the composition of the corpora to the
+most salient elements of this family of models training carried out, the structure of the models
+is that it will comply with high standards of and the resources used for it.
+Initiative 3.3.
+Generate specialised or task-specific language models
+Building on the development of the foundation The specialised models to be developed will be
+models covered in the previous initiative, the available by the end of 2024 and will boost the
+development of specialised models (known as modernisation of the public administrations,
+small language models or SLMs) is a lever to as described in Lever 5, with approximately
+generate a robust and diverse national business €3 million allocated for their development. In
+ecosystem in this field. It would then be able addition, they will support the private sector
+to promote value-added services based on through access to quality, cross-cutting resources
+language-supported technological resources that facilitate compliance with AI regulations in
+and foster a sustained gain in competitiveness Europe, making the production of applications
+for businesses at home and abroad. and language tools cheaper and enabling new
+quality and added-value business models, as
+These models are an efficient complement to detailed in Lever 6. Along the same lines, more
+LLMs because of their ability to perform specific multimodality will be promoted following
+tasks in given domains with lower compute the principal international trends, with the
+resource demands. Their small size makes them progressive incorporation of voice, images,
+better suited to limited infrastructures and mobile scientific data, etc.
+devices, thus facilitating broader and more
+democratic access to AI technology. Specialised
+models are trained on smaller datasets, resulting
+in less costly and more technically feasible
+implementation. Advantages include better
+explainability, ease of deployment and task-
+specific efficiency. The adoption of specialised
+models represents a step in the right direction
+towards inclusion and equal opportunities in the
+technology ecosystem, in alignment with the
+goal of making access to advanced AI models
+more democratic.
+29
+
+<<<PAGE 30>>>
+Initiative 3.4.
+Infrastructure and processes for
+language model assessment
+Model assessment and benchmarking are also The technical operational dimension will require
+critical technological activities here. Spanish and the the incorporation of robust assessment strategies
+co-official languages do not currently have sufficient ranging from model performance − considering
+evaluation datasets and lag far behind English. model size, accuracy and environmental impact −
+to benchmarking against sector-specific reference
+Evaluation datasets therefore will need to be models and those specialising in the assessment
+developed − especially for generative models of other models. This benchmarking will not
+(including instruct and aligned models) − and only focus on compute capacity, but also on
+they will have to be capable of assessing the the efficiency and green footprint of AI 31 . Given
+performance of models and comparing them the changing nature of data, models and the
+against each other. Approximately €1.5 million use of language technologies, these assessment
+will be invested in this action line. processes will have an embedded expiry date;
+they will require periodic updates to adapt to
+Up to now, the assessment of models and new developments and emerging standards,
+datasets has basically been done through manual thus ensuring the validity and relevance of
+processes that have gradually become more the AI systems. In technological terms, this
+automated. A model assessment framework and infrastructure will share the same capabilities
+an ethical evaluation dataset to detect bias and as Lever 6’s initiative 3 on specific-purpose and
+toxicity are now available. Nevertheless, when secure commercial model training infrastructure.
+the AI Act comes into force and is applicable, the
+work on assessment and automation frameworks
+should be taken further and the frameworks
+made available to the Spanish Agency for the
+Supervision of Artificial Intelligence (AESIA) as
+the national accreditation and oversight body for
+the responsible deployment of language models.
+30 31 OECD OECD Publishing, (2022), “Measuring Paris, https://doi.org/10.1787/7babf571-en the environmental impacts of artificial intelligence compute and applications: The AI footprint”, OECD Digital Economy Papers, No. 341,
+
+<<<PAGE 31>>>
+Line of Action 4
+Lever 4: Foster talent in AI
+The development, attraction and retention of talent in AI is an essential part of this Strategy. Given the
+significant correlation between technological transformation and a country’s talent, the action plan must
+be ramped up in this area. This can be done by creating new measures to develop talent as well as by
+strengthening the measures that have been put in place in recent years and intensified further with the
+Recovery, Transformation and Resilience Plan.
+The promotion of talent and scientific research has been one of the main areas targeted in this drive so
+that Spain can become a powerhouse in research, talent attraction and retention, with an emphasis on
+transferring the outputs of research to business and industry. These promotion initiatives fall within the remit
+of the Ministry of Science, Innovation and Universities, as the ministry responsible for training in this field.
+Initiative 4.1.
+Institutionalisation and reinforcement
+of ongoing AI projects
+Over the last three years, many major initiatives • The Territorial Networks of Technological
+have been launched with the aim of positioning Specialisation (RETECH) 34 , a regional investment
+Spain as a powerhouse in the field of research, programme for digitalisation, run with the
+talent attraction and retention, and boosting support of the Autonomous Regions to promote
+the transfer of research results to business and cross-region and specialisation-oriented projects;
+industry. Actions taken include the creation of
+university-industry Chairs in AI to promote public- • In addition, the Quantum Technologies
+private collaboration in diverse applied AI fields National Strategy is being finalised and the
+and the design of programmes to retain scientific Green Algorithms National Programme is under
+talent through AI research consolidation grants. development 35 .
+Excellence networks have also been built up
+around interdisciplinary AI research projects in Through initiatives like the ones described above,
+strategic areas, and an extensive programme the aim is to ramp up the transfer of research
+of training grants have been made available to results to industry, hand in hand with a firm
+encourage the development of talent in AI and commitment to encourage talent and upgrade
+cybersecurity. supercomputing capacities and so consolidate
+Spain’s position in the international artificial
+The investments made over this period include a intelligence ecosystem.
+series of initiatives amounting to a total envelope
+of €600 million: To achieve that aim, areas of specialisation in AI
+will be created and integrated to unlock synergies
+• The Artificial Intelligence Value Chain between projects and make them sustainable over
+programmes 32 designed to integrate AI into time. The ERDF programme will provide additional
+companies’ value chains; funding to take these initiatives further, with €300
+million available to extend the initiatives beyond
+• The R&D&I Missions in Artificial Intelligence 33 , the end date of the PRTR funds.
+which aim to develop strategic projects in health,
+agriculture and energy through AI;
+32 https://espanadigital.gob.es/en/measure/integration-ai-value-chains
+33 https://espanadigital.gob.es/en/lines-action/ai-rd-missions-program
+34 https://espanadigital.gob.es/en/measure/retech-territorial-networks-technological-specialization
+35 https://espanadigital.gob.es/lineas-de-actuacion/programa-nacional-de-algoritmos-verdes (in Spanish)
+31
+
+<<<PAGE 32>>>
+Table 3. Breakdown of budget implementation on AI (April 2024)
+Programmes
+Investment Project description
+implemented
+to date
+AI R&D&I missions 50 M€ Resolve major national challenges through 5 projects in cooperation between 78
+entities in health, agriculture and energy and other fields.
+Interdisciplinary AI 32 M€ Cooperative research projects through interdisciplinary groups applying AI in
+networks 36 strategic and cutting-edge areas.
+Chairs in AI 37 25.8 M€ Funding of 23 university Chairs led by research centres and universities to do
+and Cybersecurity research and training on the application of artificial intelligence to specific subjects
+in sectors such as health, energy, regulation, data and the environment.
+Spain Talent Hub 18 M€ Training and consolidation of AI researchers with a targeted investment of
+€10 million for a facility to attract and retain AI research talent through the
+development of research projects.
+Quantum Spain 38 22 M€ Development of a solid quantum computing infrastructure in Spain, with the
+first quantum computer in southern Europe.
+Language technology 23.85 M€ 7 development projects included in the National Plan on Language Technologies
+to drive development in the co-official languages, the creation of an observatory
+to measure the use of Spanish in language technologies, the Spanish Language in
+AI (LEIA) project, the Language Valley (La Rioja), the development of terminologies
+(TeresIA), and the development of language models. All of these activities fall
+under the aegis of the New Language Economy PERTE.
+Value chains 105 M€ Projects on AI application in daily business activities, €10 million investment in
+217 projects, 69% of funding received by SMEs.
+Green algorithms 39 3.24 M€ A project that promotes Green by Design artificial intelligence through four
+strategic pillars: boosting energy efficiency in the development of AI models, use
+of efficient infrastructures and services, integration of green AI and blockchain in
+business and industry, and revitalisation of the Spanish market through green AI.
+Ethics and Regulations 40 3.3 M€ On ethical and responsible artificial intelligence, work is underway to achieve
+a broader understanding of the European AI Regulation through guidelines to
+facilitate ethical AI, aligned with the European framework, the definition of an
+AI supervisory agency and the implementation of the European Declaration on
+Digital Rights and Principles.
+RETECH and Public 317 M€ Territorial Networks of Technological Specialisation (RETECH) aimed at digital
+Procurement of transformation and specialisation, ensuring coordination, collaboration and
+Innovation complementarity in AI. INCIBE’s Public Procurement of Innovation is included here.
+TOTAL 600M€
+32
+
+<<<PAGE 33>>>
+Table 4. Breakdown of budget implementation on AI by sector (April 2024)
+Programmes
+Investment Project description
+implemented
+to date
+Supercomputing 7.9 M€ 10 projects in the Value Chains Initiative for business management and operations in the
+capabilities cloud, as well as the development of software adapted to specific business activities, massive
+material and data processing cloud-based solutions for companies, or the development of
+new functionalities in algorithms already in operation. Projects included in the Spain Talent
+Hub initiative are added.
+Cybersecurity
+78.6 M€ 20 cybersecurity-related projects specialising in biometrics and digital identity, Machine
+Learning, Deep Learning, Blockchain and neural networks, with diverse applications such as
+digital identity solutions, human identification, forensic identification or advanced detection
+of money laundering for agencies and national authorities.
+Cloud, Big Data 84 M€ 90 projects for the development of mass data storage environments (cloud technology),
+and SW cloud computing technologies, for the generation of cloud computing services.
+Quantum 24.5 M€ 18 quantum technologies projects in universities and research centres, as well as the
+Barcelona Supercomputing Centre - National Supercomputing Centre Consortium (BSC-CNS),
+and the Supercomputing Centres in Galicia and Castilla y León regions, for the generation of
+the first quantum computing ecosystem and the creation of the first quantum computing
+infrastructure in Spain, exploring the applications of this new computational paradigm.
+Energy 26 M€ 18 projects designed to improve the energy efficiency of AI itself in the supercomputing
+machines it requires (Green Tech), e.g. developments to improve energy efficiency in wind
+and solar energy production, urban mobility, industrial plant consumption, etc.
+Industry and cities 125.4 M€ 80 projects in the RETECH Value Chains Programme and RETECH Collaborates programme,
+both of which are run in the Autonomous Communities, together with university research
+projects applied to communications, the aeronautical industry, architecture, engineering and
+construction, self-drive vehicles, logistics, transport and security, and other fields.
+Intelligence, culture
+and regulation 72.7 M€ 38 projects applied to multiple fields such as the music and video game industries, but also to
+legal settings, to generate automated decision-making systems for the justice administration,
+management of historical heritage, entrepreneurship in the rural environment, the data
+economy, demographics and ethics.
+Environment and 69 M€ 25 projects dedicated to protecting the economic activities that sustain our rural environment,
+rural environment such as the agri-food, livestock and forestry sectors, as well as protecting biodiversity and the
+terrestrial and marine environments.
+Health 63.7 M€ 106 projects for the development of AI health-related applications, both in terms of the
+management of health infrastructures and medical consultation and care services, as well as
+for medical and scientific research, clinical diagnosis, medical treatment, and forecasting of
+medical and health contingencies, among others.
+Public Sector
+13.4 M€ 24 AI initiatives applied to public administrations as part of the Digital Competences for
+Citizenship, AI Strategy in Public Administrations, AI and Democracy Chair, RETECH Missions
+projects, in Castilla y Leon, Galicia and Aragon Autonomous Communities, as well as the
+Language Knowledge Heritage Network.
+technology 34.8 M€ 36 initiatives integrated in major projects such as the ILENIA network and the PNTL (National
+Language Technologies Plan) for the generation of corpora and the development of natural
+language processing and machine translation in Spanish and co-official languages. The
+initiatives also encompass the development of LTs for the generation of multiple applications.
+600M€
+TOTAL
+33
+
+<<<PAGE 34>>>
+Initiative 4.2.
+Promoting AI skills
+In addition, training in AI skills is being promoted through various initiatives. Training grants for training
+in AI and digital enabling technologies will be available as part of a €120 million package launched in
+April 2024, on top of the €30 million in specific AI projects to be implemented shortly.
+Continued, guaranteed investment in AI development and specialised training is essential to avoid it
+becoming a constraining factor. This training should encompass several aspects. On the one hand, scien-
+tific and academic aspects, through the promotion of PhD programmes and research grants. This would
+include not only infrastructure subjects (data, computing, etc.) and language areas, but also everything
+related to the adoption of AI (e.g. business schools, engineering schools, philosophy and ethics in the use
+of technology, etc.) and the adequate transfer of AI research outcomes to market products.
+Table 5. Breakdown of budget investment on AI capacity-building activities (April 2024)
+Talent & Capacity-
+building in AI Investment Project description
+programmes (in M€)
+Research grants 120 Programmes to attract and retain research talent under Investment
+programme for AI 4 of Component 19 devoted to funding digitalisation projects with
+and digital enabling technologies such as AI, mass processing, high-performance cloud
+technologies computing, cybersecurity, biotech, robotics, quantum technologies,
+biometrics and digital identity, etc.
+Specific training in AI 30 Training in artificial intelligence under Investment 4 of Component
+19 devoted to improving skills for digital professionals.
+Excellent AI Call 10 Development of a programme to implement high TRL (6-8) R&D&I
+for projects projects to foster the transfer of results of applied research in AI
+to commercial products by public research centres of recognised
+excellence.
+TOTAL (€M) 160
+34
+
+<<<PAGE 35>>>
+On the other hand, skills training needs to be developing digital teaching skills. Programmes
+applicable to the world of business too, to such as Código Escuela 4.0 (2023-2026),
+start-ups and big companies, SMEs and industry designed to improve teacher and student skills
+associations, to know what the technology in computational thinking, programming,
+capacities and constraints are, as well as the robotics and AI and developed by the Ministry of
+business use strategies and integration of AI into Education, Vocational Training and Sport and the
+value creation (tasks, jobs, production systems, Autonomous Communities, is just one example.
+etc.) These measures complement steps already The ethical aspects of the use and development
+taken in Spain to reform education and vocational of AI are of course also taught in these education
+training and will create further momentum for programmes.
+the development of training in technologies in
+Spain. Lastly, the public administration is at a crucial
+juncture when it must get ready to respond
+In recent years, several universities in Spain have effectively to the changing demands of society.
+created new courses (graduate and master’s The provision of quality public services is essential
+degrees) specialising in AI. Figures for the 2022- to meet the needs of citizens and guarantee their
+23 academic year show that 15 public universities wellbeing. However, to achieve that goal, the
+in Spain now run graduate degree courses in public administration must have a highly qualified
+both Artificial Intelligence and Data Science and and committed workforce, capable of anticipating
+Engineering. There is a wider range of Master’s emerging demands and adapting to a constantly
+courses available given that the subjects offered changing environment. The generational shift
+at this level can be more specialised. For the 2022- in staffing that public administrations in Spain
+23 academic year, 20 Master’s degrees were on will have to deal with in the coming years is an
+offer (in generic AI subjects or specialising in ideal opportunity to update their technical and
+Business Intelligence, Visualisation, Computational professional skills. Those skills will be required for
+Intelligence). In addition to these courses in public a smooth handover as younger generations join
+universities, another 5 graduate or Bachelor the civil service equipped with the knowledge and
+degrees and 5 Master’s degrees are offered in the skills to service the needs of the administration
+same subjects in private universities. and the public in the 21st century.
+There have also been new developments in Fortunately, Spain already has a legislative
+vocational training in Spain. In 2021, several platform on which to lay the foundations for the
+specialisation courses were created within the transformation of its civil service: RDL 6/2023 36 .
+category of vocational training in Computer The new model will be built on the provisions of
+Science and Communications so students can now this recent Royal Decree Law whose provisions
+study subjects such as Artificial Intelligence, Data include predictive personnel management and
+Management or Cybersecurity. Specifically, the greater management autonomy, the attraction
+current list of vocational training courses on offer and retention of junior and senior talent,
+in Spain includes modules specialising in Artificial competency-based human resources and more
+Intelligence and Big Data, Cybersecurity in IT attractive professional careers.
+environments and Development of Video Games
+and Virtual Reality. The implementation of this model will improve the
+entry, in-service performance and end-of-career
+These data show us how the use of artificial of public employees and work in parallel to meet
+intelligence is becoming especially relevant in the the commitments of the Framework Agreement
+field of education today, with a commitment to for a 21st Century Administration. The overall
+embed AI in the syllabus through the curricular aim of this framework for action is to modernise
+development of computational thinking and the the public administration and acknowledge the
+digital skills for students, as well as through the contribution of public employees to economic
+continued professional development of teachers growth and social wellbeing.
+with training and support programmes on
+36 https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758 (in Spanish only) 35
+
+<<<PAGE 36>>>
+Pillar 2
+Pillar 2:
+Facilitating the expansion
+of AI in the public and private
+sectors, fostering innovation
+and cybersecurity
+36
+
+<<<PAGE 37>>>
+37
+
+<<<PAGE 38>>>
+A future driven by the responsible adoption of AI
+in the public and private sectors
+Lever 5: Boost AI in the public sector
+Digitalisation and AI represent an opportunity to in Spain is one of the essential building blocks
+bring government closer to citizens and bridge in the project to develop an open, modern
+the gaps in access to the public administration Administration in which the General Secretariat
+by providing quality public services and ensuring for Digital Administration (SGAD) must be
+people can choose how they communicate with the driving force behind this transformation.
+it. In parallel, greater use of AI in the public The SGAD’s role is to optimise capacities and
+sector can provide public employees with the investment in technological assets to generate
+ideal tools to support them in the provision of inclusive public services and so harness all the
+quality public services of the standard expected benefits of generative AI, while guaranteeing
+in a mature welfare state and advanced data protection and information security.
+democracy. The development and promotion
+of AI in the State General Administration (AGE)
+Figure 4. Evolution of public services
+Quality public services and economic growth.
+• There is an empirically proven correlation between the quality standard of public services and
+economic growth.
+• Spain lies in an intermediate position when the correlation
+is made by countries.
+• The incorporation of AI will help to move Spain into the positions held by the top-ranked Nordic
+countries, with Denmark in fi rst place.
+Illustration 4. Correlation between the quality of public services and economic growth
+50 R 2 =0,8
+Finland Denmark
+95 Netherlands
+90 Estonia United Kingdom Austria Sweden
+Germany
+Lithuania Belgium
+85
+Portugal Spain
+80 Latvia Czechia France
+Index Malta
+75 Slovenia Cyprus
+Government Slovakia Italy
+70
+Poland
+Romania
+65 Hungary
+of Quality 60 Bulgaria Croatia Greece
+55
+5,0 9,6 9,8 10,0 10,2 10,4 10,6 10,8 11,0 11,2
+Per capita income (per capita GDP)
+38 Source: Compiled Government by the authors, Institute based of Gothenburg on Eurostat University and Quality 2022.. of
+
+<<<PAGE 39>>>
+Citizens now demand better response times
+and more customised public services; they also
+have greater expectations about the role of the
+Administration in the digital era. It is therefore
+essential to take steps to turn the public sector
+into a technologically mature sector, supported
+by AI and the analysis of large volumes of data,
+as it endeavours to meet these challenges.
+The Administration can use AI as a tool to
+improve decision-making in the development of
+public policies. It can also harness its potential
+as a key input to improve the efficiency of daily
+tasks in numerous administrative processes
+as well as for other purposes, such as more
+accurate detection of social problems, better
+predictions about the effect of public policies,
+process automation or enhanced delivery of
+public services thanks to the introduction of
+personalised services. The use of generative
+AI can bring significant potential productivity
+gains for the public sector in this domain and
+complement existing AI capabilities that are
+already being developed in it.
+39
+
+<<<PAGE 40>>>
+Figure 5. Benchmarking of digital public services
+Spain is in a good starting position in e-government
+and digital public services in the EU.
+Spain is already in a reasonable position: statistics show that it is above
+the EU average (State of the Digital Decade Report 2023) in indicators
+such as:
+• No. of internet users using e-government services, 84% vs. 74%.
+• Digital public services for citizens, 86% compared with 77%.
+• Access to electronic medical records, 83% vs. 72%.
+• 73.8% have used the internet, telephone or tablet to make enquiries
+with the Administration in the last 12 months (XIV CIS Study on the
+Quality of Public Services).
+Illustration 5: Digital public services for citizens.
+100 98.9 98.7 97.0 96.9 95.8
+95.0
+90.9 90.2
+90 89.2 88.1 85.0 84.0 81.1 81.0 81.6 81.1 81.0 80.8 80.5 78.5
+80 77.0 76.1
+74.2
+68.7
+70
+62.6
+60 55.1
+50
+40
+31,7
+30
+21,6
+20
+10
+0
+D en m ar k Cy pr us Fi nl N an et d he r la nd s Sw ed en Es to Lu ni xe a m bo ur g Fr an ce Ir el an d Be lg iu m Cz ec hi a SP AI N Li th ua ni a M al ta Sl ov ak ia Sl ov en ia H un ga ry Po rt ug al G re ec e Au st ri a La tv ia EU Ita ly AV ER AG E Cr oa tia Po la n G d er m an y Bu lg ar ia Ro m an ia
+Source: European Commission. Digital Decade 2023. Data from 2022.
+40
+
+<<<PAGE 41>>>
+Figure 6. AI adoption in the public administrations
+Examples of AI adoption by public administrations
+in other European countries for daily tasks
+EUROPEAN CASE STUDIES
+Poste Italiane Use of generative AI to produce a significant change in customer
+experience through a new Knowledge Management Model.
+Paris City Hall Simplification of access to social benefits with generative AI through
+a chatbot that interacts with the user to check the person satisfies
+eligibility criteria.
+Heidelberg City Hall Citizen assistance through AI Lumi, which uses publicly available
+information in to provide a response tailored to each one of the
+concerns raised by citizens.
+Islandic Government Creation of resources (involving collaboration with OpenAI and the
+use of GPT-4 technology) for the preservation of native languages.
+Lidingö City Hall (Sweden) Mentor för hemtjänsten-Mentor for at-home care and homes for the
+elderly, enabling carers to obtain answers to any questions arising
+at work about the people they are looking after.
+Government of Finland Group of virtual assistants for AI providing a much smoother
+and unified service for entrepreneurs interested in taking their
+businesses to Finland.
+Education Ministry Implementation of decision-making algorithms that analysed
+(Poland) different factors to match children with schools.
+Employment Service Jobseeker profile maker algorithm programme to make the
+(Austria) advisory service more efficient and more effective.
+Sources: Compiled by the authors from the report “Public sector and healthcare organizations in the Nordics are using
+conversational AI to improve quality of file for citizens” by boots.ai. 2024; the report “Automating Society: Taking Stock of
+Automated Decision-Making in the EU” by Open Society Foundations. 2019; and the article “Auditing Risk Prediction of
+Long-Term Unemployment”, Seidelin, C & al. 2022.
+41
+
+<<<PAGE 42>>>
+Spain stands in a fairly good comparative position when it comes to the take-up of AI in the public
+administrations. According to recent studies, it ranks sixth among the EU countries with the highest
+rate of implementation of algorithms in the public sector. Some examples of projects driven by the
+AGE − all centralising the introduction of AI in public administrations − are: (i) the GovTechLab project,
+focused on bringing innovative business solutions closer to the administration and vice versa; (ii) basic
+linguistic services in co-official and mainstream languages for use in all public administrations; and (iii)
+the incorporation of AI to improve efficiency and remove administrative bottlenecks, through the
+development of use cases with virtual assistants, anti-fraud or cybersecurity measures. The underlying
+idea with this lever is to promote the implementation of new actions that will turn the public sector
+into a role model for AI solutions innovation and applicability. They would also harness the public
+sector’s capacity for traction as a driving force to create new services and solutions that will enable
+the build-up of a private sector ecosystem around AI in Spanish industry.
+The roll-out of the initiative to incorporate a foundation model in Spanish and co-official languages
+into the work done by public administrations will be crucial, insofar as it will increase the capacity,
+effectiveness and efficiency of public agencies as service providers and reduce the overall
+administrative burden on staff.
+In addition, the creation of specialised small language models, derived from the foundation model
+and adapted to different administrative divisions in the public sector (health, territorial, justice,
+environment, taxation...), will more effectively support the provision of public services by better
+tailoring them to specific domains or tasks. These models will also meet the highest standards of
+transparency and will be reviewed by the AESIA.
+42
+
+<<<PAGE 43>>>
+Initiative 5.1.
+Use case incubator for the AGE
+The implementation of use cases in Spain’s • The development of use cases will be carried
+State General Administration derived from the out by private sector and research organisations.
+foundation model developed will be driven by This will contribute to the growth of the AI
+the creation of an innovation lab to centralise AI entrepreneurial ecosystem defined in Lever
+pilot cases, and the development of innovative 6. It will be implemented through the SGAD’s
+solutions for state public sector agencies GovTech initiative and will aim to create
+through the GovTech project run by the General specialised models by fine-tuning the original
+Secretariat for Digital Administration (SGAD), foundation model. It will evolve into an
+with a budget of €21 million. This approach integrated public sector data space that will
+will make it possible to harness synergies in the serve not only to develop generative AI models,
+development of models and, above all, embed but also to evaluate public policies and move
+a learning process generating capacities and towards open government.
+expertise for their development. This centralised
+governance scheme for the selection of use cases • The AESIA will be responsible for the
+in the AGE consists of the following elements: compliance review of these models by
+developing an outline of best practices in model
+• AGE entities will send their use case proposals development and deployment. Nonetheless,
+to the Ministry for Digital Transformation it will take into account the provisions of the
+through the SGAD. AI use cases will be selected European Regulation on Artificial Intelligence
+and prioritised. Additionally, a guide will and the regulations associated with different
+be prepared with information on previous specific (or high-risk) sectors and work in
+examples and centralised services available to coordination with all the other agencies. These
+develop AI impact plans and services related to models will be the first models to form part of
+AI system experimentation. the regulatory sandbox, which will enable the
+development of implementation guides for
+• These selected use cases will be shared with models, which will also serve as a reference for
+the ICT Strategy Committee on a regular basis. the private sector.
+The use cases − in a very dynamic environment
+− will have new demands over time and the
+results of the use cases and possible synergies
+between the different cases will be monitored.
+Figure 7. Governance of AGE use cases.
+1. 4.
+use to Proposals cases the of Digital Ministry of for PPAA Prioritization of use 2. cases Development of use 3. cases (for assessment AI Compliance systems) high-risk
+Transformation and AI quality
+stamp
+Ongoing centralized Report submitted Initially based on the Carried out
+process to the ICT Strategy GovTech project by AESIA
+Committee
+Subsequent development The models will be integrated
+in a specific, newly created into the AI sandbox to
+environment, equipped with produce handbooks on
+specialized human capital application of the EU Artificial
+Intelligence Act
+43
+
+<<<PAGE 44>>>
+Initiative 5.2.
+Common services based
+on AI models in the AGE
+It is important for all systems produced from the
+public sector incubator to be made available to
+the entire public administration on the SGAD’s
+common services platform through SLAs enabling
+the service provision. In that way, the experience
+and technology can be reused by other agencies
+for similar purposes or some of the cases can
+be scaled up to a common AGE AI system. To
+facilitate this, the SGAD will create a centralised
+tech services node for all of the other AGE entities.
+For the adoption and use of AI models across the
+board in the public sector, the models must be
+included in the catalogue of products offered by
+the SGAD to encourage their reuse.
+One example that can be scaled up for the
+whole administration is the creation of a
+knowledge base on all the competencies in the
+administration that can be used by civil servants
+in their public-facing tasks. This will require the
+pooling of public sector information, including
+current legislation, repositories of queries and
+FAQ, and regular training of AI systems as and
+when data and citizens’ concerns and interests
+change.
+This knowledge base will be a platform on
+which services could be built, e.g. a common
+service for the creation of chatbots that can
+be trained to provide specific web-based and
+telephone services. One obvious example is the
+060 helpline, i.e. an intelligent voice assistant
+based on generative AI, including age and
+sentiment recognition. This virtual assistant will
+be able to generate personalised content such
+as documents on demand, and translate the
+information requested by the caller into plain
+language.
+44
+
+<<<PAGE 45>>>
+Initiative 5.3.
+AGE common data
+governance
+To develop specialised language models that
+will enable the development of applications
+for deployment in the public sector, a common
+governance model will be set up for all the data
+and documentary corpora in the AGE while
+guaranteeing the safety and security, quality,
+interoperability and reuse standards of all data.
+The current regulatory architecture underpinning
+the processing and exchange of information in
+the context of the AGE is articulated through
+a distributed and complex legal framework,
+encompassing very heterogenous and wide-
+ranging European and national regulations.
+Instead, a more holistic legislative approach must
+be taken to regulation through the development
+of a data governance model. This regulatory
+impetus for effective data governance in the AGE
+will include the general design of a data-oriented
+organisational structure, with the new Directorate
+General for Data under the Secretary of State for
+Digitalisation and Artificial Intelligence as the
+cornerstone and enabler.
+Data governance will ensure the anonymisation
+and privacy of information, as well as due
+compliance with the specific regulations applicable
+to each case, throughout the entire data lifecycle.
+It will also ensure that data is used responsibly,
+linked to use cases, and in compliance with the
+ethical and regulatory standards set. The quality,
+interoperability and reuse standards will be those
+applicable to each specific sector within the AGE.
+All the necessary elements for the effective
+development of data governance will have to
+be defined and put in place, including, inter alia,
+building up the AGE’s Data Platform, generating
+departmental metadata catalogues, mapping
+data exchanges, enhancing interoperability,
+quality assurance, the incorporation of ethical
+principles and the protection of privacy and
+security. In essence, the effective development of
+data governance in the AGE will facilitate the roll-
+out of better quality and more useful AI initiatives,
+as well as being a central element in other areas
+such as public policy evaluation.
+The AGE data space has datasets that can be
+used for model training. These datasets need
+to be sector-specific to provide solutions to the
+specific use cases of each organisation. Likewise,
+in a unified environment it is also possible to
+develop AI-based solutions. The tools provided
+enable solutions ranging from data preparation,
+the integration of different data sources, model
+training and Machine Learning-based operations,
+through to the visualisation and monitoring of
+the models developed.
+45
+
+<<<PAGE 46>>>
+Lever 6: Help with the Expansion of AI in
+the Private Sector, Particularly in Small
+and Medium-Sized Enterprises
+The expansion of the use of AI requires AI and expert knowledge are increasingly
+more encouragement and incentives for its being incorporated into the generation
+adoption by the business sector, essentially of strategic decision-making, as well as
+by SMEs and the self-employed, as they are generative AI solutions. It is also necessary to
+the two segments that usually experience do more to further the development of an
+more difficulties to integrate AI. A greater entrepreneurial and innovation ecosystem in
+uptake of AI would capitalise on productivity the business sector. There is a role here too
+gains in all sectors and generate new business for the public sector, as a facilitator for the
+opportunities through value-added services integration of this technology in companies
+where AI provides that competitive edge. and as a stimulus for business innovation
+Emerging technologies such as synthetic within a framework of trustworthy and
+data generation or the combination of responsible AI use.
+Figure 8. Growth in the use of AI. 37
+Illustration 6. How the use of AI has evolved.
+50 .........................................................................................
+AI adoption in companies.
+41.2
+• The adoption of artificial intelligence by companies has
+made remarkable progress in the last two years. 40 ..........................................................................................
+• 11.8% of Spanish companies with ten or more employees 33.1
+use AI technologies.
+• Four out of ten large companies use
+some form of AI (41.2%). 30 ..........................................................................................
+• In medium-sized companies, the percentage is 20%.
+20 .......................................................................................... 20
+Total
+10 to 49 13.6
+Total micro-enterprises
+10 .........................................................................................
+50 to 249 8.3 9.4 11.8
+Over 249 6.7
+4.6
+3.5
+0 ............................................................................................
+2021 2022
+37 ONTSI (2023): “ Uso de inteligencia artificial y big data Source: Instituto Nacional de Estadística / ONTSI
+46 en las empresas españolas”. (Report in Spanish only)
+
+<<<PAGE 47>>>
+Initiative 6.1.
+Incorporate AI into SME processes
+The aim of this initiative is to speed up the pace processes related to operational and production
+of incorporation of AI solutions and products in aspects in the beneficiary companies).
+SMEs and provide options for them to turn to
+for advice on how to adopt them. A number of The Kit Consulting initiative consists of a new
+different measures are scheduled with a budget service offered to SMEs to obtain external
+envelope of some €350 million for the second expert advice on the adoption of AI. It will be
+half of 2024. The roll-out of the Kit Consulting implemented following the digital kit model,
+initiative with a budget allocation of €300 million through digital advisers who have signed up to
+and a potential impact on 15,000 companies is the scheme. This new service will be launched
+also a key part of this package of measures. in May 2024 and is envisaged as a pre-adoption
+phase for companies before they start using AI
+The measures include (i) the incorporation of products.
+AI products into the Digital Kit for customer
+management available to companies (focused The Acelera pyme platform with its nationwide
+on CRM digitalisation and optimisation of AI- network of offices supporting the digital
+enabled process optimisation); (ii) data analysis transformation of SMEs, self-employed workers
+and visualisation (focused on AI-based data and entrepreneurs can also be used as a channel
+mining to improve decision-making or business to make these products and services available to
+intelligence) and (iii) process management (so the end users.
+that AI is used to digitalise and automate business
+Initiative 6.2.
+Develop the AI entrepreneurial ecosystem
+The aim of this initiative is to facilitate access to The facility has a direct line for direct equity
+financing for Spanish companies − start-ups and investments in companies developing innovative
+scale-ups − developing new AI solutions. The technologies and also an indirect line of transfer
+funding will come from the Next Tech Fund which of funds to existing investment vehicles that invest
+has a total investment potential of €4 billion, of mainly in scale-ups with a strong technological
+which 10% (€400 million) will be allocated to component. The objective is to boost the growth
+companies developing AI projects. of Spanish companies through the development
+of high-impact digital projects; to promote
+digital entrepreneurship and digital enabling
+technologies; and to consolidate the development
+of highly innovative technology-based companies
+(scale-ups). It is also envisaged that the facility will
+extend its coverage to seed capital projects, as
+well as prioritise AI-related initiatives.
+47
+
+<<<PAGE 48>>>
+Initiative 6.3. Specific-
+purpose model training
+secure infrastructure
+Based on the foundation model in Spanish and
+co-official languages, smaller specialised models
+will be developed with applications focused
+on market needs. ERDF funding amounting to
+€300 million will be used as in Lever 4. The aim
+of this initiative is to leverage on the foundation
+model so that Spain’s businesses can develop
+new products and services by creating specific
+and specialised models for given sectors or
+activities. The ultimate goal is to have a positive
+impact on key sectors such as health, climate
+change and the connectivity industry, by making
+Spanish companies more competitive abroad
+and fostering more public-private collaboration
+in research and the application of cutting-edge
+technologies.
+The training of these specialised models must
+be carried out in a controlled environment
+for companies. Data security needs to be
+guaranteed with no access to the model training
+data for competitors, and ease of access to the
+services and resources needed to train and
+download the model, with the availability of
+tools to ensure its quality and trustworthiness.
+The platform described in “Initiative 3.4.
+Infrastructure and processes language model
+assessment” will enable all of this. The following
+projects and products will be developed on the
+basis of that infrastructure.
+48
+
+<<<PAGE 49>>>
+1. A proximity deployment plan: With the
+creation of a platform in a pre-commercial secure
+environment for companies to carry out proofs
+of concept (PoC) testing that require activities
+such as model inference, fine-tuning, evaluation
+or alignment of models, etc. This platform
+will benefit from advisory support teams for
+companies and start-ups through the ILENIA or
+RES network points, which will be in charge of
+managing access to the “secure language model
+training environment”, providing guidance on
+the use of these services and acting as a regional
+meeting point for the business ecosystem. This
+environment will be available to the research
+community and academia as well as to the
+innovation and start-ups sector. Moreover, a
+“Language Data Space” will be created as the
+main access point to guarantee the availability and
+access to all the data, models and tools necessary
+for the development of language models and
+applications.
+2. A catalogue of business services for innovation:
+Sector nodes will facilitate collaboration between
+organisations, bringing together diverse partners
+from industry, the public sector and academia to
+optimise the use of language models in a given
+field. On the basis of ambitious projects designed to
+create traction, collaboration will be encouraged
+by bringing together a variety of partners from
+industry, the public sector and academia. Initially,
+the creation of nodes for (1) GovTech, (2)
+Health/Biomedicine, (3) Education, (4) Legal/
+Finance and (5) Communication is envisaged. The
+development of task- and sector- specific models
+that can be shared and the creation of new data
+corpora (both for pre-training and for instruction
+and evaluation) that can jointly benefit the sector
+can be promoted. Lastly, the most widely-used
+providers of large cloud services will be involved
+to ensure the compatibility and availability of
+language models in familiar environments for
+start-ups and other companies.
+3. Build up a language model start-ups programme:
+The aim is to support the development and
+consolidation of the national ecosystem of
+language model start-ups by putting in place
+mechanisms and enhanced instruments for faster
+access to early-stage funding. On the one hand,
+a fast-track programme specialising in language
+models will be set up to facilitate the growth
+of start-ups with the capacity to attract private
+investment and scale up at European level and
+in Latin America and the Caribbean. To this
+end, collaboration will be sought with one or
+more private sector entities with experience in
+managing acceleration programmes in relation
+to: (i) offering specialised services for start-
+ups (support for creation, entrepreneurship,
+specialised business mentoring, legal and financial
+advice, etc.) and (ii) management and enhanced
+use of spaces. This initiative is also linked to the use
+of the Next Tech fund to drive start-ups that use
+language models, prioritising early-stage public
+co-investment to help them grow faster. The aim
+of this whole battery of activities is to generate
+a robust entrepreneurial ecosystem around
+language models that guarantees adoption and
+innovation at national level and the capacity for
+international expansion.
+49
+
+<<<PAGE 50>>>
+Lever 7: Develop a Cybersecurity Framework
+Countries all over the world are increasingly that reinforcing cybersecurity is crucial for
+focusing on cybersecurity as an inherent part of the strategic sovereignty of nations and to
+digitalisation, especially now, with the explosion guarantee the digital transition.
+in technological transformations such as AI.
+Cybersecurity is a pivotal aspect of strategic AI has a significant impact on cybersecurity,
+sovereignty and indispensable to build the trust spanning several areas from the standpoint of
+and security that must go hand in hand with the prevention through to incident response. On the
+technological transformation of the economy. one hand, it is true that advances in AI challenge
+cybersecurity, but at the same time AI gives us
+Key economic sectors are extremely dependent the tools to enhance threat prevention and
+on highly interconnected networks and advanced detection through predictive models.
+information systems, hence the relevance of
+ensuring maximum levels of security in critical Spain is already well-positioned in terms of
+infrastructures and essential services in both cybersecurity; it is the third-ranked European
+the public and private sector. Strengthening country after the United Kingdom and Estonia
+cybersecurity is necessary to foster trust, in the global cybersecurity index (GCI) evaluated
+innovation, connectivity and digitalisation while by the United Nations. It will build on this current
+at the same time protecting citizens’ rights position by strengthening cybersecurity further
+and privacy. What that means in practice is within the framework of the development of
+that cybersecurity is an intrinsic component AI, leveraging the opportunities offered by the
+of digitalisation itself and of the development technology itself through the proposed lines of
+of new technologies (most notably AI), and action described below.
+50
+
+<<<PAGE 51>>>
+Initiative 7.1.
+Draft a cybersecurity law
+In the context of the European legal framework on Coordination between the different public and private
+security as well as the National Security Framework in actors within this framework is essential to ensure an
+Spain, the new cybersecurity law is a government initiative effective, unified response to any cybersecurity incidents.
+to pass legislation that sets out a clear and comprehensive
+framework for the development of national cybersecurity This framework also articulates the different measures
+leading to enhanced protection of information systems, needed to improve the national cybersecurity lifecycle.
+networks and data in Spain. An overarching piece of They include specific measures defined for prevention
+legislation encompassing all elements of cybersecurity, and protection when it comes to security risks and the
+from training and investment to strengthen security detection of cyber incidents and how to respond to them.
+through to improved incident response capacity is The importance of early detection and effective response
+needed to address the growing challenges of the digital to the growing number of cybersecurity incidents is
+world in today’s different scenarios. underscored in the proposal. This approach will give
+rise to the development of the necessary supervisory
+This initiative proposes a national cybersecurity governance mechanisms to promote the continuous monitoring
+framework establishing the set of policies, processes, and assessment of risks and the effectiveness of the
+organisational structures and oversight mechanisms designated security measures.
+needed to implement adequate security controls.
+Initiative 7.2.
+Build up the corporate cybersecurity
+ecosystem with AI
+Building up the national corporate ecosystem for Intelligence applied to cybersecurity and strategic
+the development of cybersecurity with AI is an cybersecurity projects in Spain. This initiative
+essential step for heightened cybersecurity and will be implemented through a collaboration
+protection of the country’s digital assets. A suite agreement between INCIBE and public and
+of actions to be implemented under this initiative private universities. The purpose of these projects
+is proposed to foster innovation, collaboration is to take advantage of the opportunities offered
+and adoption of AI technologies in the field of by cybersecurity through measures that promote
+cybersecurity. For initiatives specifically linked cybersecurity as a driver of innovation and
+to the combination of artificial intelligence economic, social, inclusive and sustainable growth,
+and cybersecurity, INCIBE has made available as well as strengthening competitiveness through
+approximately €12 million in investment. In R&D activities related to cybersecurity, including
+addition, INCIBE has allocated another €48 million artificial intelligence. Finally, another action
+to cybersecurity and AI programmes in its fourth dimension in the context of AI promoted through
+Innovative Public Procurement programme, as the INCIBE worthy of note is the innovative
+described in Lever 4. public procurement strategic initiative, which is
+all about using AI as an integrated technology in
+Some of the key actions framed by the Recovery, the development of cybersecurity R&D solutions
+Transformation and Resilience Plan and to address different challenges.
+contributing to digital transformation include
+the INCIBE’s public invitations to collaborate in
+the promotion of university Chairs in Artificial
+51
+
+<<<PAGE 52>>>
+Pillar 3
+Pillar 3:
+Develop transparent,
+responsible and
+humanistic AI
+52
+
+<<<PAGE 53>>>
+53
+
+<<<PAGE 54>>>
+Pillar 3
+Lever 8: Develop the AESIA’s functions
+A beacon of knowledge and co-creation of
+governance of AI ensuring the progress of our
+society and the competitiveness of our economy.
+As a transformative force in technology, In this context, the new Spanish Agency
+society and the economy, AI entails a global for the Supervision of Artificial Intelligence
+revolution permeating all of society and (AESIA), headquartered in A Coruña,
+poses significant regulatory, ethical and has been mandated with ensuring the
+social challenges. But it also presents us deployment in Spain of safe, responsible
+with a unique opportunity to improve our and ethical artificial intelligence systems.
+lives and build a better future. The scope of its remit cuts across both the
+development of foundation models and
+This has prompted a global debate in which the pull effect or traction they can exert
+every country is endeavouring to find ways through their application to small language
+to leverage the benefits associated with AI models, as well as their implementation
+and to generate trust in AI on the part of and deployment both in the public sector
+citizens, while trying to mitigate its risks at and in industrial applications and in the
+the same time. Unquestionably, the most cybersecurity sector 38 .
+important step in this direction has been
+the international consensus in international The rapid evolution of algorithms and the
+meetings and organisations such as the relative or absolute impact they can have
+OECD, UNESCO, the G20 and the United on people’s lives − even when they do not
+Nations, on the need to develop and directly affect fundamental rights − can
+implement responsible, ethical and safe AI. lead to unfair situations, widen socio-
+economic and other gaps, or even solidify
+Responsible AI implies the development further the increasingly evident digital
+and implementation of intelligent systems divide that exists today. An urgent, in-depth
+that adhere to sound normative principles, and comprehensive debate is therefore
+safeguarding human rights, equality, privacy needed with the full participation of society
+and non-discrimination. Security also plays to resolve these structural challenges posed
+a crucial role, ensuring that AI systems not by AI in order to draw up clear limits and
+only function properly but are also protected transparent co-governance that can guide
+against potential threats and vulnerabilities. society in the use and enjoyment of this
+Ethics, on the other hand, establish the moral technology. The AESIA will be responsible
+principles that should guide the design and for spearheading this debate and reaching
+responsible use of AI, thus ensuring that its consensus on the limits of algorithmic
+applications benefit society as a whole. decision-making.
+54 38 Regulation Taking into (EU) account on the the characterisation exclusions referred of national to in Article security 2(3) critical of the products. competent
+
+<<<PAGE 55>>>
+The debate on AI governance needs to
+be framed in the concrete context of the
+specific realities of each productive and
+social sector given that the application of
+this technology presents us with unique
+challenges and opportunities that call for
+a careful, contextualised approach. From
+agriculture through to education, it is vital we
+develop flexible but robust frameworks for
+action, implementation and dissemination
+that foster innovation while safeguarding
+fundamental rights and values, ensuring
+transparency and enabling the development
+of a society with more equality.
+The Spanish government has formed part of
+this international consensus from the outset,
+not only with the publication of the Charter
+of Digital Rights, but also with its leadership
+during the time Spain held the Presidency
+of the Council of the EU. It views the issue
+as one of the cornerstones and cross-cutting
+pillars underpinning this AI Strategy, with a
+new orientation to turn Spain into a country
+with a competitive economy and an efficient
+and citizen-centric public sector thanks to
+responsible, ethical and safe AI.
+Following on from the work carried out during
+the Spanish Presidency, the EU is urging its
+Member States to put in place adequate
+structures to enable the implementation,
+surveillance and market oversight of high-
+risk AI systems. Passing laws and approving
+regulations is not enough to ensure that our
+economy and society reap the full benefits
+of this technology while citizens, businesses,
+public administrations and other actors are
+empowered to enforce their digital rights,
+to use AI, and to understand their ability to
+mitigate its potential risks.
+55
+
+<<<PAGE 56>>>
+Pillar 3
+Illustration 7. AI Regulation. Classification of AI
+systems according to risk
+AI systems with
+unacceptable levels of risk
+AI systems for the following are prohibited:
+• Cognitive and behavioural manipulation
+• Exploitation of persons’ vulnerabilities
+• Biometric categorization to infer sensitive
+data (sexual orientation, beliefs, etc)
+• Social scoring or classification
+• Non-selective extraction of facial images
+from the Internet to build or expand facial
+recognition databases
+• Detection of emotional states in the
+workplace or educational institutions
+• Some cases of predictive police
+surveillance of persons
+E.g.
+social scoring
+56
+High-risk AI systems
+AI systems that can lead to risks of harm
+to health and safety or adverse impact on
+fundamental rights, in areas such as those
+used in:
+• Recruitment, promotion and evaluation
+of performance of workers
+• Evaluation of creditworthiness and
+eligibility for public assistance
+• Biometric identification (except mere
+identification of end users and prohibited
+practices)
+• Management and operation of critical
+infrastructure, as defined in Directive (EU)
+2022/2557
+• Other products that are already
+regulated by harmonized EU rules (medical
+devices, lifts, self-driving vehicles, etc)
+E.g.
+automatic promotion of employees
+
+<<<PAGE 57>>>
+AI systems with specific
+transparency obligations
+• Interaction with humans
+• Creation or manipulation of content
+(‘deep fakes’)
+• Migration controls: reveal that content has been
+generated by AI
+Transparency obligations for GPAI models
+• Provide technical documentation for the model
+• Supply documentation to providers of AI systems
+that form part of the model
+• Respect intellectual property rights and
+publish a detailed summary of the data used to
+train the model
+E.g.
+chatbots
+Low or minimal risk AI systems
+Allowed without restrictions
+E.g.
+predictive maintenance
+Although the European AI Regulation
+addresses certain limits for high-risk AI
+systems, a broader discussion bringing
+in the whole of society is vital so as to
+encompass uses that are not part of this
+regulatory framework, as well as their
+transparency and quality. The AESIA
+therefore needs to focus on defining
+high standards of transparency and
+trustworthiness for AI models and systems
+through evaluation and review processes.
+57
+
+<<<PAGE 58>>>
+Pillar 3
+Initiative 8.1. Creation of an AI
+intelligence Think & Do Tank
+The AESIA will become the key institution
+generating intelligence on AI in Spain and To perform the role assigned to it in Spain, the
+will be called upon to prompt a debate on AESIA will follow the example of other think
+the governance of this technology so that our tanks on AI around the world: the Centre for
+society can move towards a consensus on the Data Ethics and Innovation in the UK; the
+part of all social and economic stakeholders Stanford HAI or the AI Now Institute, both in the
+and we can establish the limits of AI’s use and USA; or the Future of Humanity Institute at the
+deployment. The AESIA has been set up with a University of Oxford. These role models will also
+clear mandate to inform and educate on AI. This inspire and guide the AESIA’s actions and their
+mandate includes knowledge creation, training conclusions can feed into the national debate.
+and dissemination in relation to the nature of
+ethical, responsible and safe AI. The objective is In addition, the AESIA will also help to build
+to highlight its potential and opportunities for up more and better knowledge about frontier
+socio-economic development, innovation and AI, i.e. AI’s current and future capabilities that
+the transformation of the production model, but may be extremely powerful, ethically troubling
+also the challenges, risks and uncertainties posed or socially harmful. This will require continuous
+by its adoption and the future direction taken by oversight of research developments, as well as
+this technology. the implementation of safety measures, the
+creation of standards and monitoring systems,
+This remit is one of the key building blocks for and collaboration with the UK and US AI Safety
+the work of the AESIA going forward as it strives Institutes.
+to become the Think & Do Tank of reference in
+Spain with a capacity to conduct analyses of the To successfully generate a national debate
+trends, perspectives, innovative and differential in Spain − one of the tasks it has been set
+elements that may exist in the market. It will also − the AEISIA will draw up an annual work
+be asked to contribute its vision and experience plan scheduling different sector-specific and
+as inputs in the debates and public policies led by specialised discussion fora organised by key AI
+public bodies and other stakeholders in society. topics, such as the labour market, AI’s impact
+In essence, the AESIA will be a beacon guiding on the education system or on medicine, or
+the development and deployment of AI in Spain. even the updating of current legislation on
+intellectual property rights or competition law. It
+will collaborate with the leading bodies in these
+areas to do so.
+58
+
+<<<PAGE 59>>>
+Sector-specific and horizontal reports on
+conclusions or guides will be published
+following the discussions held to prompt in-
+depth analyses of trends and challenges, social,
+economic, ethical and legal impacts, and the
+opportunities for innovation, economic growth
+and competitiveness.
+The reports and guides will be regularly updated
+with new developments and will inform future
+discussions in different government ministries,
+Autonomous Communities or other bodies,
+associations or entities by providing an overview
+of how AI is being developed and applied in
+various sectors. This will open the door to a more
+informed dialogue between decision-makers,
+technology experts and the general public.
+The discussions will involve scientists, subject
+experts, technology specialists, philosophers,
+policy-makers and society as a whole, so that
+decisions on the future of AI are made in an
+informed and open manner, prioritising human
+wellbeing, responsible progress and global
+safety.
+In addition, the AESIA will take a forward-
+looking approach so as to identify best practices
+and the emerging risks in AI development,
+including those arising from the combination
+of different technologies with AI, as well as
+areas where regulation and policies may need
+to be adapted to address new challenges and
+opportunities. This foresight will also help
+companies and organisations keep in step with
+the latest trends in AI while promoting the
+application of ethical, responsibility and safety
+principles in the development of products and
+services.
+In conclusion, the AESIA will be responsible for
+constructing a wide-ranging debate in a process
+engaging the whole of society and encompassing
+all production sectors in Spain. That process will
+lay the foundations for the definition of a clear
+framework on AI governance, building on what
+has been achieved so far with the AI Regulation
+and drawing clear boundaries between what
+can be assigned to machines and what has to be
+reserved for humans. As a result, the AESIA will
+eventually become the leading think tank on this
+cutting-edge technology, i.e. the “Intelligence
+on Artificial Intelligence”.
+59
+
+<<<PAGE 60>>>
+Pillar 3
+Initiative 8.2.
+Oversight of responsible and
+innovative deployment of IA
+With the creation of the AESIA, Spain has
+become the first EU country to have an
+institution of this kind − in anticipation of the
+entry into force of the European Regulation
+on Artificial Intelligence − to ensure that the
+development and application of AI is responsible
+and beneficial to society as a whole.
+The Agency should therefore develop the
+capacity for oversight of high-risk AI systems
+to ensure compliance, and more specifically
+supervision, and wherever appropriate,
+sanctions, as required by the European
+regulation.
+As part of its supervisory remit, the AESIA will
+be the market surveillance authority and single
+point of contact in Spain responsible for the
+conformity assessment of high-risk AI systems,
+as well as for coordination, synergies and
+compliance with EU legislation by all industry-
+specific market surveillance authorities whose
+systems and procedures will be impacted and
+require updating.
+AESIA will actively collaborate in the setting of
+high standards for the assessment of AI systems
+at both European and national level in the
+corresponding standardisation bodies, taking
+into account the demands of SMEs and start-
+ups. It will also actively contribute to the creation
+of codes of conduct and best practices to be
+negotiated at national and European level. This
+will be useful in furthering compliance with the
+transparency obligations of both non-high risk
+AI systems and general-purpose AI models. The
+Codes will be used to promote transparent,
+open and trustworthy models. In particular, the
+AESIA will ensure that the foundation models in
+Spanish and the co-official languages described
+in Lever 3 of this plan meet the highest standards
+of transparency and reliability.
+60
+The AESIA will also be responsible for implementing
+innovation promotion measures such as regulatory
+sandboxes to support responsible innovation
+− especially in SMEs and start-ups − or the
+approval and supervision of real-world testing
+plans for high-risk AI systems. The scope of
+this competence will also involve the AESIA
+supporting the development and use of AI
+systems of all kinds, collaborating in initiatives
+led by other public sector entities, as well as
+fostering public-private collaboration in AI.
+In its pursuit of the development and
+deployment of responsible, safe and ethical AI,
+the AESIA will propose processes to demonstrate
+the quality, transparency and safety of those AI
+systems that are not deemed high-risk systems
+under the EU Regulation. Those processes may
+also be extended to providers of general-
+purpose or foundation AI models. In addition,
+the AESIA will be responsible for validating the
+transparency and reliability of all AI systems
+that are developed on the basis of the LLM
+referred to in Pillar 1 of this strategy document,
+as well as specialised small models to be used by
+public sector bodies.
+Lastly, in line with the provisions of Royal Decree
+729/2023, the AESIA’s mandate will also cover
+the promotion of responsible, sustainable and
+trustworthy use of AI, a task that includes setting
+up an advisory mechanism to analyse and verify
+the development and safe and trustworthy
+implementation of AI-based technologies.
+
+<<<PAGE 61>>>
+Initiative 8.3.
+The AESIA as an international
+reference in artificial intelligence
+Thanks to the work it will do to build knowledge The AESIA will have a special focus on Latin
+and consensus and its competences for oversight America, to make its knowledge on AI and
+and implementation of current legislation on assets, such as the LLM available to that region
+AI, the AESIA will become an international within the framework of the European Union-
+reference institution. It will contribute to the Latin America and the Caribbean (EU-LAC)
+different international and European discussions Digital Alliance and through bilateral relations
+and thinking processes on AI governance or on with the leading countries in AI in that part of
+future collaboration options, public policies and the world.
+international relations in the field of AI.
+In addition, AESIA will take forward Spain’s
+The AESIA will also represent Spain on the AI commitment to achieving regulatory convergence
+Committee that will lead EU coordination on AI of AI policy and regulation, building on the Madrid
+supervision with the support of the European Declaration announced at the 4th Assembly of
+Commission through its AI Office. As the Spanish the European Artificial Intelligence Alliance in
+representative, the AESIA will not only report November 2023.
+on its supervisory and innovation promotion
+functions, but will also contribute to the
+definition of codes of best practices for general-
+purpose AI models, the production of standards
+and implementing acts for the Regulation,
+such as the definition of the characteristics
+of regulatory sandboxes, or the exchange of
+information and alerts on the oversight work
+done in the different EU Member States.
+The AESIA will also participate on behalf of
+Spain in international meetings to back the
+consensus on AI governance, e.g. within the
+United Nations, supporting the work of the
+UN High-Level Panel on AI. It will advocate the
+production of guidelines for the implementation
+of the Ethical AI Principles in the G20 so that
+Spain can successfully position a responsible
+standard on AI implementation, supporting
+the Brazilian Presidency in its annual priorities
+and also future presidencies and contributing
+its knowledge and experience in the revision
+of the Recommendation on the OECD’s ethical
+Principles on AI, as well as their subsequent
+implementation.
+61
+
+<<<PAGE 62>>>
+Monitoring of the strategy and governance model
+Monitoring of the strategy
+and governance model
+This Strategy, which incorporates specific milestones and
+objectives for the next two years as shown in Table 6, will be
+coordinated by the Secretary of State for Digitalisation and
+Artificial Intelligence. Given the rapid pace of development of
+AI and the need to move forward swiftly with the different
+strategic lines of action, the Strategy will be monitored in
+different dimensions with the institutions involved in each one.
+One the one hand, to monitor the deployment of the public
+infrastructure of language models, as explained in Lever 3 of
+Pillar 1, a collaboration agreement will be signed with the entities
+mentioned in that section under which a monitoring committee
+will be set up to steer the different stages of deployment of the
+family of ALIA models.
+On the other hand, given the cross-cutting nature of artificial
+intelligence, and especially of the 2024 Artificial Intelligence
+Strategy, all government ministries will have to play a part in its
+implementation and be informed of the progress made.
+The Interministerial Commission for the coordination and
+monitoring of measures to drive connectivity and digitalisation
+of the economy and society within the scope of the State General
+Administration has been set up recently for that purpose.
+Chaired by the Secretary of State for Digitalisation and Artificial
+Intelligence, this commission will report on and monitor the
+different phases of the measures making up the Strategy.
+Lastly, as indicated in Lever 5, the State General Administration
+cannot remain on the sidelines of today’s AI revolution; it
+needs to embed AI technology into its day-to-day operations.
+Therefore, to detect, select and deploy use cases in which there
+are clear benefits for better public services, and to make the
+administration more efficient and effective, the ICT Strategy
+Commission (the highest-level ICT governance body in the
+State General Administration with representation from all
+government ministries) will meet every six months.
+The format for collaboration with the Autonomous Communities
+will be the Sectoral Conference for Digital Transformation. An
+annual status report on the 2024 Artificial Intelligence Strategy
+will be submitted to the Council of Ministers.
+62
+
+<<<PAGE 63>>>
+63
+
+<<<PAGE 64>>>
+Table 6. 2024 Artificial Intelligence Strategy: Milestones and Timelines
+Initiatives Milestone Target date Funds
+2024-2025
+Lever 1: Boost investment
+in supercomputing
+1.1 Boost supercomputing in AI MareNostrum 5 upgrade to + 450 End of 2025 55–90 M€
+Pflops of capacity (C 16 PRTR)
+1.2. Supercomputing services Make 20% of supercomputing
+for industry capacity available for industrial use End of 2025
+1.3. Build up the Spanish Strengthen governance and
+Supercomputing Network network resources End of 2024 5 M€
+(C 16 PRTR)
+Lever 2: Generate storage capacities
+with sustainability
+2.1. Sustainable data processing centres Transposition of the Energy End of 2024
+Efficiency Directive and a national
+strategy
+2.2. Planning and management in the Development of a framework for the End of 2024
+installation of DPCs management and planning of data
+processing centres
+2.3. Sustainable AI seal and ecosystem Design an industry quality End of 2025
+accreditation in sustainable AI
+Leverage 3: Generate models and corpora for
+public infrastructure in language models.
+3.1. Development of Build the largest data repository (4 End of 2025 3.4 M€
+high-quality corpora billion words minimum) for model (C 16 PRTR)
+training in Spanish and co-official
+languages
+3.2. Development of foundation Availability of a family of foundation First model in 2.2 M€
+models in Spanish and co-official models in Spanish and co-official summer 2024 (C 16 PRTR)
+languages languages
+3.3. Generate specialised or task-specific First models in specific sectors End of 2024 3 M€
+language models (C 16 PRTR)
+3.4. Infrastructure and processes for Design of publicly available public End of 2025 1.5 M€
+language model evaluation platform for model evaluation (C 16 PRTR)
+Lever 4: Foster
+talent in AI
+4.1. Institutionalisation and Create a network of AI End of 2025 300 M€* (ERDF funds)
+reinforcement of ongoing AI initiatives in different sectors shared with line 6.3
+projects
+4.2. Promoting AI skills Development of a grants End of 2025 150 M€
+programme to foster AI talent (C 19 PRTR)
+Excellent AI Call 10 M€
+(C 16 PRTR)
+64
+
+<<<PAGE 65>>>
+Initiatives Milestone
+Lever 5: Boost AI in the public sector
+5.1. Use case incubator for the AGE Creation of an AI innovation lab
+to develop solutions
+5.2. Common services based on AI Creation of a hub for centralized
+models in the AGE AI technology services
+5.3. AGE data common governance Development of a common
+data governance model
+Lever 6: Help the expansion of AI in the
+private sector, particularly in SMEs
+6.1. Incorporate AI into SME processes Programmes for boosting and
+adopting AI in SMEs
+6.2. Develop the AI Next Tech investments
+entrepreneurial ecosystem focused on AI
+6.3. Specific-purpose model Design of a comprehensive
+training secure infrastructure programme of support, services and
+incentives for start-ups in language
+models
+Lever 7: Develop a
+cybersecurity framework
+7.1. Draft a cybersecurity law Adoption of the law
+7.2. Build up the corporate Investments in strengthening
+cybersecurity ecosystem with AI corporate cybersecurity
+Lever 8: Develop the
+AESIA’s functions
+8.1. Creation of an AI intelligence AESIA operational
+think & do tank
+8.2. Oversight of responsible and
+innovative deployment of AI
+8.3. The AESIA as an international
+reference in artificial intelligence
+Target date Funds
+2024-2025
+Fin de 2024 21 M€
+(C 13 PRTR)
+Fin de 2025
+Fin de 2025
+End of 2024 350 M€ digital kit + 300 M€
+consulting kit
+(C 13 PRTR, maximum)
+Mid- 2026 400 M€
+(Next Tech fund)
+End of 2025 10 M€
+(C 16 PRTR)
+and 300 M€*
+(ERDF funds, shared with
+line 4.1.)
+End of 2024
+End of 2025
+End of 2024
+End of 2024
+End of 2024
+65
+
+<<<PAGE 66>>>
+List of terms and acronyms
+AESIA Spanish Agency for the Supervision of Artificial Intelligence
+(Agencia Española de Supervisión de la Inteligencia Artificial)
+AGE State General Administration (Administración General del Estado)
+AI Artificial intelligence
+AI Act European Regulation on Artificial Intelligence
+AI Office EU Artificial Intelligence Office
+ALT-EDIC Alliance for Language Technologies-European Digital Infrastructure Consortia
+ANECA National Quality Evaluation and Accreditation Agency
+(Agencia Nacional de Evaluación de la Calidad y Acreditación)
+BI Business intelligence
+BSC-CNS Barcelona Supercomputing Centre – Centro Nacional de Supercomputación
+CPU Central processing unit
+CSIC Higher Council for Scientific Research (Consejo Superior de Investigaciones Científicas)
+DPC Data Processing Centre
+ENIA National Strategy on Artificial Intelligence (Estrategia Nacional de Inteligencia Artificial)
+ES Spain
+EU European Union
+EU-LAC European Union-Latin America and Caribbean
+EuroHPC JU European High-Performance Computing Joint Undertaking
+GPAI General-purpose artificial intelligence
+GPU Graphics processing unit
+HPC High-performance computing
+ICT Information and communication technologies
+INCIBE National Cybersecurity Institute (Instituto Nacional de Ciberseguridad)
+IEA International Energy Agency
+JRC Joint Research Centre
+LLM Large language model
+LT Language technology
+OECD Organisation for Economic Cooperation and Development
+PA Public Administration
+PERTE Strategic Project for Economic Recovery and Transformation
+(Proyecto Estratégico para la Recuperación y Transformación Económica)
+PNTL Language Technologies National Plan (Plan Nacional de Tecnologías del Lenguaje)
+PRACE Partnership for Advanced Computing in Europe
+PRTR Recovery, Transformation and Resilience Plan (Plan de Recuperación, Transformación y Resiliencia)
+PUE Power Usage Effectiveness
+R&D&I Research, development and innovation
+RAE Spanish Royal Academy (Real Academia Española)
+RDL Royal Decree-Law (Real Decreto-Ley)
+RES Spanish Supercomputing Network (Red Española de Supercomputación)
+RETECH Territorial Networks of Technological Specialisation (Redes Territoriales de Especialización Tecnológica)
+SLM Small language model
+SMEs Small and Medium-sized enterprises
+UNESCO United Nations Educational, Scientific and Cultural Organization
+WUE Water Usage Effectiveness
+66
+
+<<<PAGE 67>>>
+List of illustrations
+Illustration 1.Development of supercomputing between 1993-2023.............................................................13
+Illustration 2. Growth of Large Language Models (LLMs) ...............................................................................24
+Illustration 3.Phases in the development and deployment of language models......................................... 25
+Illustration 4.Correlation between the quality of public services and economic growth.............................38
+Illustration 5.Digital public services for citizens............................................................................................40
+Illustration 6. How the use of AI has evolved..............................................................................................46
+List of tables
+Table 1. European supercomputers according to the 62nd TOP 500 report (November 2023).......................12
+Table 2. Evolution of the capacities of Spain’s most powerful computer: MareNostrum............................. 15
+Table 3. Breakdown of budget implementation on AI (April 2024)................................................................ 32
+Table 4. Breakdown of budget implementation on AI by sector (April 2024) .............................................33
+Table 5. Breakdown of budget investment on AI capacity-building activities (April 2024) ................................ 34
+List of figures
+Figure 1. Spanish Supercomputing Network (RES)...................................................................................17
+Figure 3. Evolution of language models .................................................................................................. 24
+Figure 4. Evolution of public services ...................................................................................................... 38
+Figure 5. Benchmarking of digital public services ...................................................................................... 40
+Figure 6. AI adoption in the public administrations ..................................................................................... 41
+Figure 7. Governance of AGE use cases...................................................................................................41
+Figure 8. Growth in the use of AI ...............................................................................................................46
+67
+

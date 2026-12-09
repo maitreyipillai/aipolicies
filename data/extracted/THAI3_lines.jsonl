@@ -1,0 +1,343 @@
+{"page":1,"col":1,"y":241,"x":80,"x_end":887,"height":48,"n_words":7,"text":"Thailand National AI Strategy and Action Plan","line_no":1}
+{"page":1,"col":1,"y":290,"x":368,"x_end":598,"height":48,"n_words":3,"text":"(2022 – 2027)","line_no":2}
+{"page":2,"col":1,"y":27,"x":404,"x_end":558,"height":59,"n_words":1,"text":"Outline","line_no":3}
+{"page":2,"col":1,"y":94,"x":389,"x_end":579,"height":35.5,"n_words":2,"text":"❖ Background","line_no":4}
+{"page":2,"col":1,"y":142,"x":389,"x_end":756,"height":37,"n_words":5,"text":"❖ AI Landscape in Thailand","line_no":5}
+{"page":2,"col":1,"y":191,"x":389,"x_end":822,"height":37,"n_words":6,"text":"❖ NAIS & Thailand AI Ecosystem","line_no":6}
+{"page":2,"col":1,"y":239,"x":389,"x_end":625,"height":37,"n_words":4,"text":"❖ 1 Year Progress","line_no":7}
+{"page":2,"col":1,"y":287,"x":389,"x_end":566,"height":37,"n_words":3,"text":"❖ Next Steps","line_no":8}
+{"page":2,"col":1,"y":516,"x":946,"x_end":952,"height":16,"n_words":1,"text":"2","line_no":9}
+{"page":3,"col":1,"y":20,"x":74,"x_end":257,"height":43,"n_words":1,"text":"Background","line_no":10}
+{"page":3,"col":1,"y":81,"x":138,"x_end":534,"height":29,"n_words":7,"text":"The growth of the global AI economy","line_no":11}
+{"page":3,"col":1,"y":128,"x":140,"x_end":484,"height":24,"n_words":9,"text":"In the year 2030, the global AI market is","line_no":12}
+{"page":3,"col":1,"y":149,"x":140,"x_end":521,"height":24,"n_words":9,"text":"estimated to reach $2 trillion, which is a 20-","line_no":13}
+{"page":3,"col":1,"y":171,"x":140,"x_end":414,"height":24,"n_words":6,"text":"fold increase from the year 2021.","line_no":14}
+{"page":3,"col":1,"y":192,"x":140,"x_end":431,"height":24,"n_words":7,"text":"(Equivalent to 4 times the GDP of","line_no":15}
+{"page":3,"col":1,"y":214,"x":140,"x_end":366,"height":24,"n_words":5,"text":"Thailand in the year 2021)","line_no":16}
+{"page":3,"col":1,"y":248,"x":471,"x_end":488,"height":37,"n_words":1,"text":"ก","line_no":17}
+{"page":3,"col":1,"y":265,"x":140,"x_end":456,"height":21,"n_words":6,"text":"AI Trend: Chatbots, Image Generating AI","line_no":18}
+{"page":3,"col":1,"y":298,"x":140,"x_end":313,"height":21,"n_words":3,"text":"และ Mobile applications","line_no":19}
+{"page":3,"col":1,"y":483,"x":42,"x_end":529,"height":18,"n_words":4,"text":"Source: Statista 2023 (https://www.statista.com/statistics/1365145/artificial-","line_no":20}
+{"page":3,"col":1,"y":500,"x":42,"x_end":210,"height":18,"n_words":1,"text":"intelligence-market-size/)","line_no":21}
+{"page":3,"col":2,"y":82,"x":561,"x_end":708,"height":27,"n_words":4,"text":"❖ 26 July 2022","line_no":22}
+{"page":3,"col":2,"y":107,"x":588,"x_end":907,"height":24,"n_words":5,"text":"Thailand NAIS received approval from","line_no":23}
+{"page":3,"col":2,"y":129,"x":590,"x_end":651,"height":24,"n_words":1,"text":"cabinet","line_no":24}
+{"page":3,"col":2,"y":177,"x":561,"x_end":726,"height":27,"n_words":4,"text":"❖ 17 August 2022","line_no":25}
+{"page":3,"col":2,"y":203,"x":584,"x_end":872,"height":24,"n_words":5,"text":"Appointment order of “National AI","line_no":26}
+{"page":3,"col":2,"y":225,"x":584,"x_end":907,"height":24,"n_words":5,"text":"committee” (the driving committee for","line_no":27}
+{"page":3,"col":2,"y":246,"x":584,"x_end":682,"height":24,"n_words":2,"text":"AI Strategy)","line_no":28}
+{"page":3,"col":2,"y":521,"x":944,"x_end":950,"height":16,"n_words":1,"text":"3","line_no":29}
+{"page":4,"col":1,"y":18,"x":69,"x_end":399,"height":37,"n_words":2,"text":"Governance Mechanisms","line_no":30}
+{"page":4,"col":1,"y":521,"x":943,"x_end":949,"height":16,"n_words":1,"text":"4","line_no":31}
+{"page":5,"col":1,"y":453,"x":499,"x_end":938,"height":48,"n_words":4,"text":"AI Landscape in Thailand","line_no":32}
+{"page":6,"col":1,"y":20,"x":74,"x_end":797,"height":43,"n_words":8,"text":"AI Adoption Trends in Thailand: The Year 2023","line_no":33}
+{"page":6,"col":1,"y":83,"x":130,"x_end":861,"height":35,"n_words":8,"text":"Proportion of AI Adoption Purposes of applying AI","line_no":34}
+{"page":6,"col":1,"y":162,"x":635,"x_end":828,"height":14,"n_words":6,"text":"To increase the production or service","line_no":35}
+{"page":6,"col":1,"y":175,"x":656,"x_end":807,"height":14,"n_words":4,"text":"efficiency of the organization","line_no":36}
+{"page":6,"col":1,"y":202,"x":325,"x_end":643,"height":15,"n_words":8,"text":"Used by 86 organizations To apply for management","line_no":37}
+{"page":6,"col":1,"y":219,"x":517,"x_end":636,"height":14,"n_words":3,"text":"within the organization","line_no":38}
+{"page":6,"col":1,"y":244,"x":471,"x_end":925,"height":14,"n_words":7,"text":"ก To increase organization income for the","line_no":39}
+{"page":6,"col":1,"y":280,"x":327,"x_end":509,"height":16,"n_words":5,"text":"Planned to use 320 organization","line_no":40}
+{"page":6,"col":1,"y":358,"x":327,"x_end":911,"height":24,"n_words":10,"text":"Still no demand & additional Reasons for non-users of AI","line_no":41}
+{"page":6,"col":1,"y":376,"x":327,"x_end":469,"height":16,"n_words":5,"text":"support is needed for 159","line_no":42}
+{"page":6,"col":1,"y":390,"x":327,"x_end":833,"height":27,"n_words":5,"text":"organization ❖ Under studying 50.4%","line_no":43}
+{"page":6,"col":1,"y":409,"x":40,"x_end":812,"height":18,"n_words":16,"text":"Survey (Survey results sent to from 3,529 565 organizations) Thai organizations ❖ Not a priority 19.3%","line_no":44}
+{"page":6,"col":1,"y":440,"x":604,"x_end":825,"height":27,"n_words":4,"text":"❖ Under resource 18.5%","line_no":45}
+{"page":6,"col":1,"y":521,"x":943,"x_end":950,"height":16,"n_words":1,"text":"6","line_no":46}
+{"page":7,"col":1,"y":25,"x":61,"x_end":735,"height":37,"n_words":6,"text":"Government AI Readiness Index: Thailand's Status","line_no":47}
+{"page":7,"col":1,"y":69,"x":30,"x_end":399,"height":21,"n_words":7,"text":"Government AI Readiness Index aims to provide","line_no":48}
+{"page":7,"col":1,"y":89,"x":30,"x_end":380,"height":21,"n_words":7,"text":"valuable insights for effective & responsible AI","line_no":49}
+{"page":7,"col":1,"y":99,"x":30,"x_end":930,"height":14,"n_words":15,"text":"integration into public services. Year Global Position Overall Score Government Technology Sector Infrastructure Data &","line_no":50}
+{"page":7,"col":1,"y":128,"x":114,"x_end":910,"height":13,"n_words":17,"text":"2019 2020 2021 2022 2023 2023 (from 37 193) (44.94) 63.03 (45.65) 77.21 (34.08) 41.33 (55.10) 70.55","line_no":51}
+{"page":7,"col":1,"y":159,"x":38,"x_end":908,"height":13,"n_words":14,"text":"Ranking 56 60 59 31 37 2022 (from 31 181) 64.63 76.77 38.70 78.42","line_no":52}
+{"page":7,"col":1,"y":191,"x":445,"x_end":905,"height":13,"n_words":8,"text":"2021 (from 59 160) 52.63 45.45 41.22 71.21","line_no":53}
+{"page":7,"col":1,"y":222,"x":443,"x_end":907,"height":13,"n_words":8,"text":"2020 (from 60 172) 48.16 38.70 40.76 65.01","line_no":54}
+{"page":7,"col":1,"y":244,"x":273,"x_end":341,"height":18,"n_words":2,"text":"After NAIS","line_no":55}
+{"page":7,"col":1,"y":259,"x":273,"x_end":935,"height":18,"n_words":13,"text":"began. Thailand Government AI Readiness Index 2023 Thailand Income Country) (an Upper Middle","line_no":56}
+{"page":7,"col":1,"y":292,"x":630,"x_end":911,"height":12,"n_words":4,"text":"Vision High Income Country","line_no":57}
+{"page":7,"col":1,"y":311,"x":617,"x_end":631,"height":12,"n_words":1,"text":"100","line_no":58}
+{"page":7,"col":1,"y":322,"x":513,"x_end":776,"height":12,"n_words":6,"text":"Data Representative 80 Governance & Ethics","line_no":59}
+{"page":7,"col":1,"y":341,"x":621,"x_end":632,"height":12,"n_words":1,"text":"60","line_no":60}
+{"page":7,"col":1,"y":357,"x":494,"x_end":785,"height":12,"n_words":5,"text":"Data Availability 40 Digital Capacity","line_no":61}
+{"page":7,"col":1,"y":372,"x":621,"x_end":631,"height":12,"n_words":1,"text":"20","line_no":62}
+{"page":7,"col":1,"y":385,"x":38,"x_end":631,"height":17,"n_words":12,"text":"• Overall: Technology Sector has the lowest score; Data & Infrastructure 0","line_no":63}
+{"page":7,"col":1,"y":401,"x":53,"x_end":230,"height":17,"n_words":5,"text":"shows a reduction from 2022.","line_no":64}
+{"page":7,"col":1,"y":410,"x":38,"x_end":768,"height":17,"n_words":11,"text":"• Income: Compared to High-Income Countries, Thailand remains below Infrastructure Adaptabilty","line_no":65}
+{"page":7,"col":1,"y":432,"x":53,"x_end":447,"height":17,"n_words":9,"text":"average level in Human Capital, Data Representation, Maturity, &","line_no":66}
+{"page":7,"col":1,"y":448,"x":53,"x_end":724,"height":12,"n_words":4,"text":"Adaptability. Human Capital Maturity","line_no":67}
+{"page":7,"col":1,"y":463,"x":38,"x_end":685,"height":17,"n_words":21,"text":"• Regional: level in Human Among Capital 17 East and Asia Data countries, Representation. Thailand is still below average Innvoation Capacity","line_no":68}
+{"page":7,"col":1,"y":506,"x":40,"x_end":514,"height":16,"n_words":12,"text":"Source: Oxford Insights, International Research Centre, 2019, 2020, 2021, 2022 & 2023","line_no":69}
+{"page":7,"col":1,"y":521,"x":944,"x_end":949,"height":16,"n_words":1,"text":"7","line_no":70}
+{"page":8,"col":1,"y":20,"x":74,"x_end":317,"height":43,"n_words":2,"text":"Real Challenges","line_no":71}
+{"page":8,"col":1,"y":97,"x":31,"x_end":757,"height":32,"n_words":7,"text":"• Limited number of • No data","line_no":72}
+{"page":8,"col":1,"y":127,"x":45,"x_end":848,"height":32,"n_words":13,"text":"experienced resources human Resource Human Data • • Not Data enough fragmented data","line_no":73}
+{"page":8,"col":1,"y":188,"x":389,"x_end":853,"height":32,"n_words":5,"text":"1 2 • Data inaccessible","line_no":74}
+{"page":8,"col":1,"y":248,"x":471,"x_end":488,"height":37,"n_words":1,"text":"ก","line_no":75}
+{"page":8,"col":1,"y":316,"x":384,"x_end":403,"height":48,"n_words":1,"text":"3","line_no":76}
+{"page":8,"col":1,"y":340,"x":24,"x_end":601,"height":32,"n_words":7,"text":"• Small inhouse-development number of Business Belief","line_no":77}
+{"page":8,"col":1,"y":398,"x":37,"x_end":156,"height":32,"n_words":1,"text":"businesses","line_no":78}
+{"page":8,"col":1,"y":521,"x":943,"x_end":950,"height":16,"n_words":1,"text":"8","line_no":79}
+{"page":9,"col":1,"y":453,"x":414,"x_end":938,"height":48,"n_words":5,"text":"NAIS & Thailand AI Ecosystem","line_no":80}
+{"page":10,"col":1,"y":20,"x":74,"x_end":342,"height":43,"n_words":3,"text":"NAIS: 5 strategies","line_no":81}
+{"page":10,"col":1,"y":204,"x":94,"x_end":327,"height":21,"n_words":4,"text":"Thailand National AI Strategy","line_no":82}
+{"page":10,"col":1,"y":248,"x":29,"x_end":488,"height":34.5,"n_words":2,"text":"Vision ก","line_no":83}
+{"page":10,"col":1,"y":292,"x":29,"x_end":243,"height":24,"n_words":4,"text":"Thailand has an effective","line_no":84}
+{"page":10,"col":1,"y":313,"x":29,"x_end":240,"height":24,"n_words":4,"text":"ecosystem to promote AI","line_no":85}
+{"page":10,"col":1,"y":335,"x":29,"x_end":298,"height":24,"n_words":4,"text":"development and application to","line_no":86}
+{"page":10,"col":1,"y":357,"x":29,"x_end":327,"height":24,"n_words":5,"text":"enhance the economy and quality","line_no":87}
+{"page":10,"col":1,"y":378,"x":29,"x_end":192,"height":24,"n_words":4,"text":"of life within 2027.","line_no":88}
+{"page":10,"col":1,"y":521,"x":940,"x_end":952,"height":16,"n_words":1,"text":"10","line_no":89}
+{"page":11,"col":1,"y":19,"x":74,"x_end":686,"height":43,"n_words":15,"text":"NAIS: 5 ยุท ธศาสตร์ Fill Up ใ นแผนปฏิบัติ the Thailand การด้าน AI AI Ecosystem ของไทย","line_no":90}
+{"page":11,"col":1,"y":64,"x":82,"x_end":600,"height":32,"n_words":6,"text":"เพื่ AI อสร้างระบบนิเวศของการประยุกต์ใช้และพั Ecosystem ฒนา AI","line_no":91}
+{"page":11,"col":1,"y":95,"x":731,"x_end":930,"height":17.5,"n_words":4,"text":"STR 1 Having regulation","line_no":92}
+{"page":11,"col":1,"y":106,"x":385,"x_end":891,"height":21,"n_words":7,"text":"Supporters & Regulators AI Ethics, Law support","line_no":93}
+{"page":11,"col":1,"y":125,"x":715,"x_end":774,"height":13,"n_words":2,"text":"& Regulation","line_no":94}
+{"page":11,"col":1,"y":185,"x":207,"x_end":770,"height":27,"n_words":4,"text":"Suppliers AI Integrators Users","line_no":95}
+{"page":11,"col":1,"y":228,"x":64,"x_end":614,"height":14,"n_words":7,"text":"30,000 STR 3 STR 4 STR 5","line_no":96}
+{"page":11,"col":1,"y":244,"x":45,"x_end":658,"height":18,"n_words":16,"text":"workforce 6 years in AI Manpower 100 AI innovative RDI AI 600 Application AI AI adopted","line_no":97}
+{"page":11,"col":1,"y":289,"x":340,"x_end":651,"height":18,"n_words":3,"text":"prototypes ready organizations","line_no":98}
+{"page":11,"col":1,"y":306,"x":354,"x_end":443,"height":18,"n_words":3,"text":"for scaling in","line_no":99}
+{"page":11,"col":1,"y":323,"x":374,"x_end":424,"height":18,"n_words":2,"text":"6 years","line_no":100}
+{"page":11,"col":1,"y":333,"x":464,"x_end":725,"height":16,"n_words":4,"text":"AI Business Gov Sector","line_no":101}
+{"page":11,"col":1,"y":384,"x":787,"x_end":824,"height":16,"n_words":1,"text":"People","line_no":102}
+{"page":11,"col":1,"y":407,"x":161,"x_end":190,"height":14,"n_words":2,"text":"STR 2","line_no":103}
+{"page":11,"col":1,"y":423,"x":171,"x_end":181,"height":14,"n_words":1,"text":"AI","line_no":104}
+{"page":11,"col":1,"y":436,"x":142,"x_end":210,"height":14,"n_words":1,"text":"Infrastructure","line_no":105}
+{"page":11,"col":1,"y":455,"x":139,"x_end":729,"height":16,"n_words":7,"text":"+10% per year Digital Business Private Sector","line_no":106}
+{"page":11,"col":1,"y":521,"x":942,"x_end":950,"height":16,"n_words":1,"text":"11","line_no":107}
+{"page":12,"col":1,"y":20,"x":74,"x_end":426,"height":43,"n_words":4,"text":"NAIS: 10 Target Sectors","line_no":108}
+{"page":12,"col":1,"y":76,"x":195,"x_end":813,"height":21,"n_words":14,"text":"o o Government Government administration services o o Smart Industry manufacturing assessment and testbed","line_no":109}
+{"page":12,"col":1,"y":140,"x":158,"x_end":905,"height":18,"n_words":20,"text":"o o Credit CRM scoring Trade & Govern ment Manufact uring Energy & o o Energy Environmental management geospatial analytics","line_no":110}
+{"page":12,"col":1,"y":205,"x":341,"x_end":602,"height":18,"n_words":2,"text":"Finance Environment","line_no":111}
+{"page":12,"col":1,"y":219,"x":82,"x_end":793,"height":19.5,"n_words":20,"text":"o Intelligent transportation Logistics & Sectors 10 เป้าหมาย 10 ก สาขา Medical & o o AI Chronic in self-care disease","line_no":112}
+{"page":12,"col":1,"y":273,"x":82,"x_end":804,"height":19.5,"n_words":8,"text":"o Transport map Transport Healthcare o Medical assistant","line_no":113}
+{"page":12,"col":1,"y":324,"x":337,"x_end":576,"height":18,"n_words":3,"text":"Safety & Agricu","line_no":114}
+{"page":12,"col":1,"y":341,"x":88,"x_end":738,"height":18,"n_words":11,"text":"o Public surveillance platform Security lture Food & o Digital farm","line_no":115}
+{"page":12,"col":1,"y":368,"x":88,"x_end":745,"height":21,"n_words":9,"text":"o Crime response system Tourism Educa o Food quality","line_no":116}
+{"page":12,"col":1,"y":389,"x":88,"x_end":504,"height":19.5,"n_words":4,"text":"o Cyber security tion","line_no":117}
+{"page":12,"col":1,"y":440,"x":197,"x_end":626,"height":21,"n_words":8,"text":"o Smart guidance and planning o Smart education","line_no":118}
+{"page":12,"col":1,"y":459,"x":197,"x_end":697,"height":21,"n_words":8,"text":"o Tourism service quality o Geography of educational","line_no":119}
+{"page":12,"col":1,"y":477,"x":197,"x_end":603,"height":21,"n_words":5,"text":"o Smart tourism area opportunities","line_no":120}
+{"page":12,"col":1,"y":521,"x":941,"x_end":951,"height":16,"n_words":1,"text":"12","line_no":121}
+{"page":13,"col":1,"y":453,"x":675,"x_end":938,"height":48,"n_words":3,"text":"1 year Progress","line_no":122}
+{"page":14,"col":1,"y":20,"x":74,"x_end":593,"height":43,"n_words":7,"text":"STR1 : AI Ethics, Law & Regulation","line_no":123}
+{"page":14,"col":1,"y":74,"x":36,"x_end":949,"height":29,"n_words":12,"text":"1) Thailand AI Ethics Guideline 2) Opening of AI Governance Center (AIGC)","line_no":124}
+{"page":14,"col":1,"y":101,"x":44,"x_end":911,"height":20.5,"n_words":12,"text":"By Office of the National Digital By Electronic Transactions Development Agency (ETDA)","line_no":125}
+{"page":14,"col":1,"y":127,"x":44,"x_end":196,"height":20,"n_words":3,"text":"Economy and Society","line_no":126}
+{"page":14,"col":1,"y":145,"x":44,"x_end":128,"height":20,"n_words":1,"text":"Commission","line_no":127}
+{"page":14,"col":1,"y":163,"x":44,"x_end":277,"height":20,"n_words":3,"text":"(ONDE), Chulalongkorn University","line_no":128}
+{"page":14,"col":1,"y":181,"x":44,"x_end":216,"height":20,"n_words":3,"text":"& Thammasat University","line_no":129}
+{"page":14,"col":1,"y":217,"x":44,"x_end":266,"height":20,"n_words":5,"text":"Developed the first Thailand AI","line_no":130}
+{"page":14,"col":1,"y":235,"x":44,"x_end":231,"height":20,"n_words":4,"text":"Ethics Guideline to inform","line_no":131}
+{"page":14,"col":1,"y":248,"x":44,"x_end":488,"height":20,"n_words":4,"text":"researchers, developers, service ก","line_no":132}
+{"page":14,"col":1,"y":271,"x":44,"x_end":909,"height":21,"n_words":13,"text":"providers, and AI users about the AI Governance Center (AIGC) by Electronic Transactions","line_no":133}
+{"page":14,"col":1,"y":289,"x":44,"x_end":908,"height":21,"n_words":12,"text":"operating procedures and usage Development Agency (ETDA) launched in Nov 2022 will","line_no":134}
+{"page":14,"col":1,"y":307,"x":44,"x_end":686,"height":21,"n_words":12,"text":"rights for AI services. AI Awareness serve as a central hub for","line_no":135}
+{"page":14,"col":1,"y":335,"x":494,"x_end":584,"height":24,"n_words":2,"text":"4 Missions","line_no":136}
+{"page":14,"col":1,"y":360,"x":276,"x_end":796,"height":20,"n_words":9,"text":"• Developed a self-paced • Developing AI Governance frameworks","line_no":137}
+{"page":14,"col":1,"y":378,"x":283,"x_end":835,"height":21,"n_words":8,"text":"ethics course. • Providing consultancy in AI implementation","line_no":138}
+{"page":14,"col":1,"y":401,"x":276,"x_end":916,"height":20.5,"n_words":12,"text":"• Individuals from all over • Cultivating and disseminating knowledge and research","line_no":139}
+{"page":14,"col":1,"y":420,"x":283,"x_end":578,"height":20,"n_words":4,"text":"the country have outcomes","line_no":140}
+{"page":14,"col":1,"y":438,"x":283,"x_end":857,"height":21,"n_words":12,"text":"completed the training • Building a network of experts both locally and","line_no":141}
+{"page":14,"col":1,"y":456,"x":283,"x_end":619,"height":20,"n_words":5,"text":"(4,112 in the theoretical internationally.","line_no":142}
+{"page":14,"col":1,"y":474,"x":283,"x_end":679,"height":20,"n_words":12,"text":"part practical (online) part.\" & 1,229 in the 3) Drafted AI Law","line_no":143}
+{"page":14,"col":1,"y":521,"x":941,"x_end":952,"height":16,"n_words":1,"text":"14","line_no":144}
+{"page":15,"col":1,"y":20,"x":74,"x_end":532,"height":43,"n_words":5,"text":"STR2 : AI Infrastructure HPC","line_no":145}
+{"page":15,"col":1,"y":101,"x":34,"x_end":396,"height":27,"n_words":6,"text":"LANTA HPC at National Science and","line_no":146}
+{"page":15,"col":1,"y":130,"x":34,"x_end":315,"height":27,"n_words":3,"text":"Development Agency (NSTDA)","line_no":147}
+{"page":15,"col":1,"y":154,"x":34,"x_end":357,"height":27,"n_words":6,"text":"completely installed by the end of","line_no":148}
+{"page":15,"col":1,"y":178,"x":34,"x_end":378,"height":27,"n_words":7,"text":"2022, LANTA HPC ranks 70 th globally","line_no":149}
+{"page":15,"col":1,"y":202,"x":34,"x_end":405,"height":27,"n_words":9,"text":"and 1 st in ASEAN for its high computing","line_no":150}
+{"page":15,"col":1,"y":226,"x":34,"x_end":149,"height":27,"n_words":1,"text":"performance","line_no":151}
+{"page":15,"col":1,"y":248,"x":471,"x_end":488,"height":37,"n_words":1,"text":"ก","line_no":152}
+{"page":15,"col":1,"y":295,"x":356,"x_end":486,"height":27,"n_words":2,"text":"Pilot Projects","line_no":153}
+{"page":15,"col":1,"y":346,"x":89,"x_end":263,"height":27,"n_words":4,"text":"Ready to serve for","line_no":154}
+{"page":15,"col":1,"y":370,"x":97,"x_end":255,"height":27,"n_words":2,"text":"reducing country","line_no":155}
+{"page":15,"col":1,"y":394,"x":66,"x_end":285,"height":27,"n_words":3,"text":"expenses in large-scale","line_no":156}
+{"page":15,"col":1,"y":418,"x":127,"x_end":225,"height":27,"n_words":1,"text":"computing","line_no":157}
+{"page":15,"col":1,"y":465,"x":347,"x_end":867,"height":21,"n_words":6,"text":"PM2.5 prediction Thai large language modeling","line_no":158}
+{"page":15,"col":1,"y":485,"x":347,"x_end":759,"height":21,"n_words":5,"text":"Pollution ControlDepartment VISTEC / AIEAT","line_no":159}
+{"page":15,"col":1,"y":521,"x":941,"x_end":951,"height":16,"n_words":1,"text":"15","line_no":160}
+{"page":16,"col":1,"y":20,"x":74,"x_end":904,"height":43,"n_words":8,"text":"STR2 : AI Infrastructure National AI Service Platform","line_no":161}
+{"page":16,"col":1,"y":248,"x":471,"x_end":488,"height":37,"n_words":1,"text":"ก","line_no":162}
+{"page":16,"col":1,"y":334,"x":601,"x_end":873,"height":21,"n_words":7,"text":"• Resource on GDCC: CPU 240 Core,","line_no":163}
+{"page":16,"col":1,"y":354,"x":619,"x_end":819,"height":21,"n_words":6,"text":"Mem 296 GB, HDD 1,550 GB","line_no":164}
+{"page":16,"col":1,"y":373,"x":601,"x_end":859,"height":21,"n_words":7,"text":"• AI service playgrounds for all AI","line_no":165}
+{"page":16,"col":1,"y":392,"x":619,"x_end":699,"height":21,"n_words":1,"text":"developers","line_no":166}
+{"page":16,"col":1,"y":411,"x":601,"x_end":884,"height":21,"n_words":6,"text":"• 60+ fundamental AI services being","line_no":167}
+{"page":16,"col":1,"y":430,"x":619,"x_end":913,"height":21,"n_words":6,"text":"publicly available on GDCC within 2023","line_no":168}
+{"page":16,"col":1,"y":450,"x":601,"x_end":937,"height":21,"n_words":6,"text":"• Requested for use: 800,000 times/month","line_no":169}
+{"page":16,"col":1,"y":469,"x":601,"x_end":921,"height":21,"n_words":6,"text":"• Popular services such as speech-to-text,","line_no":170}
+{"page":16,"col":1,"y":488,"x":619,"x_end":713,"height":21,"n_words":2,"text":"Chatbot, etc.,","line_no":171}
+{"page":16,"col":1,"y":521,"x":941,"x_end":952,"height":16,"n_words":1,"text":"16","line_no":172}
+{"page":17,"col":1,"y":20,"x":74,"x_end":590,"height":43,"n_words":5,"text":"STR3 : AI Workforce Development","line_no":173}
+{"page":17,"col":1,"y":83,"x":23,"x_end":680,"height":29,"n_words":8,"text":"Overview of the National AI Workforce Development Program","line_no":174}
+{"page":17,"col":1,"y":172,"x":288,"x_end":505,"height":21,"n_words":5,"text":"Level 3 1,000 AI Profession","line_no":175}
+{"page":17,"col":1,"y":191,"x":288,"x_end":605,"height":21,"n_words":6,"text":"Researchers and developers on deep AI","line_no":176}
+{"page":17,"col":1,"y":204,"x":121,"x_end":593,"height":21,"n_words":7,"text":"Level 3 technology, algorithm, or core engines","line_no":177}
+{"page":17,"col":1,"y":224,"x":738,"x_end":784,"height":26,"n_words":2,"text":"AI @","line_no":178}
+{"page":17,"col":1,"y":248,"x":292,"x_end":901,"height":21,"n_words":9,"text":"Level 2 9,000 AI Engineers ก University AI @","line_no":179}
+{"page":17,"col":1,"y":270,"x":121,"x_end":918,"height":21,"n_words":15,"text":"Level 2 Developers applications, platforms on or AI service tools, Research Community & Learning Lifelong","line_no":180}
+{"page":17,"col":1,"y":330,"x":122,"x_end":926,"height":21,"n_words":18,"text":"Level 1 Level Users 1 of 20,000 available AI AI Beginners tools or AI @ School Universities Non-degree","line_no":181}
+{"page":17,"col":1,"y":363,"x":291,"x_end":922,"height":21,"n_words":4,"text":"services Primary, Workers &","line_no":182}
+{"page":17,"col":1,"y":382,"x":593,"x_end":930,"height":20,"n_words":3,"text":"Secondary & Entrepreneurs","line_no":183}
+{"page":17,"col":1,"y":402,"x":113,"x_end":679,"height":21,"n_words":12,"text":"Level 0 Level People 0: with AI Literacy AI Literacy Vocational Schools","line_no":184}
+{"page":17,"col":1,"y":461,"x":30,"x_end":514,"height":16,"n_words":13,"text":"Note: AI Workforce Development aligns with the plan proposed to the National AI","line_no":185}
+{"page":17,"col":1,"y":472,"x":30,"x_end":862,"height":16,"n_words":16,"text":"Committee. The committee has approved in principle a budget framework of 1,000 million National Credit Bank","line_no":186}
+{"page":17,"col":1,"y":490,"x":30,"x_end":559,"height":16,"n_words":15,"text":"baht (approximately 300 million baht x 3 years) to support all levels, for consideration to","line_no":187}
+{"page":17,"col":1,"y":504,"x":30,"x_end":439,"height":16,"n_words":10,"text":"be presented to the National Science, Research and Innovation Fund.","line_no":188}
+{"page":17,"col":1,"y":521,"x":942,"x_end":952,"height":16,"n_words":1,"text":"17","line_no":189}
+{"page":18,"col":1,"y":20,"x":74,"x_end":789,"height":43,"n_words":7,"text":"STR4 : AI Research, Development & Innovation","line_no":190}
+{"page":18,"col":1,"y":67,"x":168,"x_end":834,"height":37,"n_words":7,"text":"Thai People Map and Analytics Platform (TPMAP)","line_no":191}
+{"page":18,"col":1,"y":113,"x":208,"x_end":336,"height":23,"n_words":2,"text":"Driving poverty","line_no":192}
+{"page":18,"col":1,"y":134,"x":208,"x_end":337,"height":23,"n_words":2,"text":"eradication and","line_no":193}
+{"page":18,"col":1,"y":154,"x":72,"x_end":401,"height":23,"n_words":6,"text":"Data Sources developing people of all","line_no":194}
+{"page":18,"col":1,"y":174,"x":208,"x_end":405,"height":23,"n_words":4,"text":"ages based on empirical","line_no":195}
+{"page":18,"col":1,"y":191,"x":87,"x_end":400,"height":23,"n_words":6,"text":"Community data - AI introduced for","line_no":196}
+{"page":18,"col":1,"y":206,"x":87,"x_end":409,"height":23,"n_words":6,"text":"Development Department more precise targeting of","line_no":197}
+{"page":18,"col":1,"y":236,"x":208,"x_end":385,"height":23,"n_words":2,"text":"poverty/fragile people","line_no":198}
+{"page":18,"col":1,"y":248,"x":471,"x_end":488,"height":37,"n_words":1,"text":"ก","line_no":199}
+{"page":18,"col":1,"y":264,"x":80,"x_end":355,"height":16,"n_words":4,"text":"Ministry of Finance Outcomes","line_no":200}
+{"page":18,"col":1,"y":299,"x":222,"x_end":391,"height":20,"n_words":3,"text":"Government agencies in","line_no":201}
+{"page":18,"col":1,"y":317,"x":87,"x_end":400,"height":20,"n_words":6,"text":"Department of 76 provinces use poverty","line_no":202}
+{"page":18,"col":1,"y":333,"x":87,"x_end":353,"height":20,"n_words":3,"text":"Local alleviation support","line_no":203}
+{"page":18,"col":1,"y":348,"x":87,"x_end":375,"height":20,"n_words":4,"text":"Administration systems through local","line_no":204}
+{"page":18,"col":1,"y":364,"x":83,"x_end":280,"height":16,"n_words":6,"text":"Ministry Development of Social and projects.","line_no":205}
+{"page":18,"col":1,"y":392,"x":88,"x_end":370,"height":20,"n_words":6,"text":"Human Security Main data of Poverty","line_no":206}
+{"page":18,"col":1,"y":419,"x":222,"x_end":406,"height":20,"n_words":4,"text":"Eradication and Life Cycle","line_no":207}
+{"page":18,"col":1,"y":437,"x":222,"x_end":372,"height":20,"n_words":2,"text":"Development (PELCD)","line_no":208}
+{"page":18,"col":1,"y":493,"x":259,"x_end":684,"height":21,"n_words":7,"text":"By National Economic and Social Development Council","line_no":209}
+{"page":18,"col":1,"y":521,"x":941,"x_end":952,"height":16,"n_words":1,"text":"18","line_no":210}
+{"page":19,"col":1,"y":20,"x":74,"x_end":789,"height":43,"n_words":7,"text":"STR4 : AI Research, Development & Innovation","line_no":211}
+{"page":19,"col":1,"y":71,"x":277,"x_end":724,"height":37,"n_words":5,"text":"Medical AI Data Sharing Platform","line_no":212}
+{"page":19,"col":1,"y":127,"x":809,"x_end":888,"height":21,"n_words":1,"text":"Outcomes","line_no":213}
+{"page":19,"col":1,"y":163,"x":787,"x_end":867,"height":21,"n_words":2,"text":"Medical AI","line_no":214}
+{"page":19,"col":1,"y":183,"x":787,"x_end":875,"height":21,"n_words":1,"text":"Consortium","line_no":215}
+{"page":19,"col":1,"y":218,"x":787,"x_end":889,"height":21,"n_words":1,"text":"Standardized","line_no":216}
+{"page":19,"col":1,"y":238,"x":471,"x_end":890,"height":21,"n_words":5,"text":"ก medical Chest X-ray data:","line_no":217}
+{"page":19,"col":1,"y":276,"x":787,"x_end":900,"height":21,"n_words":2,"text":"images, retinal","line_no":218}
+{"page":19,"col":1,"y":295,"x":787,"x_end":860,"height":21,"n_words":2,"text":"images &","line_no":219}
+{"page":19,"col":1,"y":314,"x":787,"x_end":887,"height":21,"n_words":1,"text":"Mammogram","line_no":220}
+{"page":19,"col":1,"y":334,"x":787,"x_end":887,"height":21,"n_words":2,"text":"totaling over","line_no":221}
+{"page":19,"col":1,"y":353,"x":787,"x_end":865,"height":21,"n_words":1,"text":"1,000,000","line_no":222}
+{"page":19,"col":1,"y":372,"x":787,"x_end":844,"height":21,"n_words":1,"text":"images.","line_no":223}
+{"page":19,"col":1,"y":500,"x":90,"x_end":853,"height":21,"n_words":13,"text":"By Department of Medical Services, Faculty of Medicine: Ramathibodi Hospital, NSTDA & PMU-B","line_no":224}
+{"page":19,"col":1,"y":521,"x":941,"x_end":952,"height":16,"n_words":1,"text":"19","line_no":225}
+{"page":20,"col":1,"y":22,"x":81,"x_end":888,"height":35,"n_words":10,"text":"Outputs and significant outcomes of NAIS between 2022 to 2023","line_no":226}
+{"page":20,"col":1,"y":63,"x":503,"x_end":849,"height":37,"n_words":3,"text":"Thailand's Government AI","line_no":227}
+{"page":20,"col":1,"y":84,"x":207,"x_end":362,"height":27,"n_words":2,"text":"Human capacity","line_no":228}
+{"page":20,"col":1,"y":100,"x":207,"x_end":877,"height":27,"n_words":9,"text":"development in AI through Readiness Index of Thailand has","line_no":229}
+{"page":20,"col":1,"y":132,"x":207,"x_end":919,"height":27,"n_words":15,"text":"various projects & curriculum risen to the 31 st position in 2023, up from its","line_no":230}
+{"page":20,"col":1,"y":156,"x":207,"x_end":807,"height":27,"n_words":12,"text":"frameworks 83,721 participants (all levels) previous ranking of 59 th in 2022.","line_no":231}
+{"page":20,"col":1,"y":243,"x":208,"x_end":468,"height":27,"n_words":3,"text":"Research and development","line_no":232}
+{"page":20,"col":1,"y":267,"x":208,"x_end":475,"height":27,"n_words":6,"text":"projects in AI funded by the","line_no":233}
+{"page":20,"col":1,"y":291,"x":208,"x_end":294,"height":27,"n_words":2,"text":"R&D fund","line_no":234}
+{"page":20,"col":1,"y":311,"x":207,"x_end":412,"height":27,"n_words":3,"text":"1,290 million baht","line_no":235}
+{"page":20,"col":1,"y":389,"x":214,"x_end":453,"height":27,"n_words":4,"text":"Startup invests more due","line_no":236}
+{"page":20,"col":1,"y":413,"x":214,"x_end":455,"height":27,"n_words":3,"text":"to government promotion","line_no":237}
+{"page":20,"col":1,"y":434,"x":215,"x_end":349,"height":35,"n_words":2,"text":"639 ล้านบาท","line_no":238}
+{"page":20,"col":1,"y":487,"x":495,"x_end":931,"height":16,"n_words":13,"text":"Note: Oxford insights survey 160 & 181 countries in 2022 & 2023, respectively.","line_no":239}
+{"page":20,"col":1,"y":521,"x":940,"x_end":954,"height":16,"n_words":1,"text":"20","line_no":240}
+{"page":21,"col":1,"y":22,"x":78,"x_end":841,"height":43,"n_words":5,"text":"Collaborative organization driving Thailand NAIS","line_no":241}
+{"page":21,"col":1,"y":102,"x":122,"x_end":193,"height":24,"n_words":1,"text":"Ministry","line_no":242}
+{"page":21,"col":1,"y":231,"x":59,"x_end":245,"height":24,"n_words":2,"text":"Government agencies","line_no":243}
+{"page":21,"col":1,"y":370,"x":70,"x_end":269,"height":24,"n_words":2,"text":"Educational institution","line_no":244}
+{"page":21,"col":1,"y":453,"x":70,"x_end":303,"height":24,"n_words":1,"text":"Association/Confederation","line_no":245}
+{"page":21,"col":1,"y":475,"x":70,"x_end":176,"height":24,"n_words":1,"text":"/Foundation","line_no":246}
+{"page":21,"col":1,"y":521,"x":941,"x_end":951,"height":16,"n_words":1,"text":"21","line_no":247}
+{"page":22,"col":1,"y":3,"x":435,"x_end":895,"height":42,"n_words":4,"text":"Performance and key results","line_no":248}
+{"page":22,"col":1,"y":41,"x":495,"x_end":834,"height":42,"n_words":4,"text":"between 2022 - 2023","line_no":249}
+{"page":22,"col":1,"y":517,"x":945,"x_end":957,"height":16,"n_words":1,"text":"22","line_no":250}
+{"page":23,"col":1,"y":453,"x":753,"x_end":937,"height":48,"n_words":2,"text":"Next Steps","line_no":251}
+{"page":24,"col":1,"y":20,"x":74,"x_end":856,"height":43,"n_words":7,"text":"AI technology development focusing on 10 sectors","line_no":252}
+{"page":24,"col":1,"y":76,"x":195,"x_end":813,"height":21,"n_words":14,"text":"o o Government Government administration services o o Smart Industry manufacturing assessment and testbed","line_no":253}
+{"page":24,"col":1,"y":140,"x":158,"x_end":905,"height":18,"n_words":20,"text":"o o Credit CRM scoring Trade & Govern ment Manufact uring Energy & o o Energy Environmental management geospatial analytics","line_no":254}
+{"page":24,"col":1,"y":205,"x":341,"x_end":602,"height":18,"n_words":2,"text":"Finance Environment","line_no":255}
+{"page":24,"col":1,"y":219,"x":82,"x_end":793,"height":19.5,"n_words":20,"text":"o Intelligent transportation Logistics & Sectors 10 เป้าหมาย 10 ก สาขา Medical & o o AI Chronic in self-care disease","line_no":256}
+{"page":24,"col":1,"y":273,"x":82,"x_end":804,"height":19.5,"n_words":8,"text":"o Transport map Transport Healthcare o Medical assistant","line_no":257}
+{"page":24,"col":1,"y":324,"x":337,"x_end":576,"height":18,"n_words":3,"text":"Safety & Agricu","line_no":258}
+{"page":24,"col":1,"y":341,"x":88,"x_end":738,"height":18,"n_words":11,"text":"o Public surveillance platform Security lture Food & o Digital farm","line_no":259}
+{"page":24,"col":1,"y":368,"x":88,"x_end":745,"height":21,"n_words":9,"text":"o Crime response system Tourism Educa o Food quality","line_no":260}
+{"page":24,"col":1,"y":389,"x":88,"x_end":504,"height":19.5,"n_words":4,"text":"o Cyber security tion","line_no":261}
+{"page":24,"col":1,"y":440,"x":197,"x_end":626,"height":21,"n_words":8,"text":"o Smart guidance and planning o Smart education","line_no":262}
+{"page":24,"col":1,"y":459,"x":197,"x_end":697,"height":21,"n_words":8,"text":"o Tourism service quality o Geography of educational","line_no":263}
+{"page":24,"col":1,"y":477,"x":197,"x_end":603,"height":21,"n_words":5,"text":"o Smart tourism area opportunities","line_no":264}
+{"page":24,"col":1,"y":521,"x":940,"x_end":952,"height":16,"n_words":1,"text":"24","line_no":265}
+{"page":25,"col":1,"y":22,"x":78,"x_end":484,"height":43,"n_words":3,"text":"Current operational status","line_no":266}
+{"page":25,"col":1,"y":84,"x":87,"x_end":591,"height":27,"n_words":4,"text":"S1 S2 S3 S4","line_no":267}
+{"page":25,"col":1,"y":118,"x":32,"x_end":635,"height":21,"n_words":20,"text":"• AI clinic Governance (AIGC) • AI platform service on • Subcommittee Workforce AI • Medical Sharing Platform AI Data","line_no":268}
+{"page":25,"col":1,"y":157,"x":32,"x_end":657,"height":21,"n_words":18,"text":"• Thailand Ethics Guideline AI • the Super GDCC • Development Approved AI • TPMAP: poverty/fragile targeting of","line_no":269}
+{"page":25,"col":1,"y":195,"x":32,"x_end":559,"height":21,"n_words":6,"text":"• AI Awareness Computer workforce peopl","line_no":270}
+{"page":25,"col":1,"y":214,"x":32,"x_end":660,"height":21,"n_words":15,"text":"• Thailand Guidelines AI 1.0 development proposal (drafted) project on • Travel Tourism Link: Information","line_no":271}
+{"page":25,"col":1,"y":253,"x":32,"x_end":571,"height":21,"n_words":11,"text":"• (2022) AI Governance • AI Standard July 17, 2023 System","line_no":272}
+{"page":25,"col":1,"y":288,"x":39,"x_end":600,"height":21,"n_words":10,"text":"Guideline for and Testing • AI workforce • Thai Large","line_no":273}
+{"page":25,"col":1,"y":307,"x":39,"x_end":642,"height":21,"n_words":7,"text":"Executives (2023) Center development: 5 Language Model","line_no":274}
+{"page":25,"col":1,"y":326,"x":32,"x_end":639,"height":21,"n_words":7,"text":"• Regulatory (Biometric projects • Fraud Detection","line_no":275}
+{"page":25,"col":1,"y":345,"x":39,"x_end":654,"height":20.5,"n_words":10,"text":"framework for identification) 1. AI Sandbox Degree • AI-based Machine","line_no":276}
+{"page":25,"col":1,"y":366,"x":39,"x_end":655,"height":21,"n_words":10,"text":"the Use of AI/ML 2. AI Degree Vision in Industry","line_no":277}
+{"page":25,"col":1,"y":384,"x":39,"x_end":601,"height":21,"n_words":14,"text":"in market the capital (2023) 3. Non-Degree (general public) • AI Prediction for Crop","line_no":278}
+{"page":25,"col":1,"y":420,"x":32,"x_end":490,"height":20.5,"n_words":12,"text":"• • AI (2023) AI User Governance Guideline 4. Non-Degree personnel) (State","line_no":279}
+{"page":25,"col":1,"y":456,"x":40,"x_end":452,"height":20.5,"n_words":6,"text":"Center (AIGC Plus) 5. Connector to","line_no":280}
+{"page":25,"col":1,"y":474,"x":33,"x_end":467,"height":20,"n_words":5,"text":"• AI Literacy National Credit","line_no":281}
+{"page":25,"col":1,"y":492,"x":363,"x_end":397,"height":20,"n_words":1,"text":"Bank","line_no":282}
+{"page":25,"col":2,"y":84,"x":729,"x_end":910,"height":20.5,"n_words":2,"text":"S5 International","line_no":283}
+{"page":25,"col":2,"y":99,"x":813,"x_end":940,"height":14,"n_words":1,"text":"Visibility/Collaboration","line_no":284}
+{"page":25,"col":2,"y":122,"x":683,"x_end":935,"height":21,"n_words":11,"text":"• Innovation & Promotion Startup • • OECD ASEAN Digital (MDES)","line_no":285}
+{"page":25,"col":2,"y":185,"x":839,"x_end":903,"height":21,"n_words":2,"text":"& ASEAN","line_no":286}
+{"page":25,"col":2,"y":203,"x":683,"x_end":934,"height":21,"n_words":5,"text":"• AI Co- COSTI (MHESI)","line_no":287}
+{"page":25,"col":2,"y":222,"x":705,"x_end":895,"height":21,"n_words":3,"text":"creation • UNESCO","line_no":288}
+{"page":25,"col":2,"y":241,"x":705,"x_end":928,"height":21,"n_words":4,"text":"space • Hiroshima AI","line_no":289}
+{"page":25,"col":2,"y":262,"x":839,"x_end":891,"height":21,"n_words":1,"text":"Process","line_no":290}
+{"page":25,"col":2,"y":330,"x":708,"x_end":817,"height":22.5,"n_words":2,"text":"S Strategy","line_no":291}
+{"page":25,"col":2,"y":369,"x":761,"x_end":910,"height":18,"n_words":4,"text":"Phase I/ continue from","line_no":292}
+{"page":25,"col":2,"y":386,"x":761,"x_end":807,"height":18,"n_words":2,"text":"Phase I","line_no":293}
+{"page":25,"col":2,"y":423,"x":761,"x_end":832,"height":18,"n_words":2,"text":"In progress","line_no":294}
+{"page":25,"col":2,"y":521,"x":940,"x_end":952,"height":16,"n_words":1,"text":"25","line_no":295}
+{"page":26,"col":1,"y":18,"x":69,"x_end":828,"height":37,"n_words":9,"text":"Thailand NAIS Flagship projects, Phases 2 (Project Set 1)","line_no":296}
+{"page":26,"col":1,"y":71,"x":71,"x_end":901,"height":37,"n_words":9,"text":"Key challenges according to the strategies and target sectors","line_no":297}
+{"page":26,"col":1,"y":114,"x":33,"x_end":825,"height":37,"n_words":6,"text":"1 2 3 4 5 6","line_no":298}
+{"page":26,"col":1,"y":133,"x":39,"x_end":63,"height":32,"n_words":1,"text":"01","line_no":299}
+{"page":26,"col":1,"y":167,"x":27,"x_end":927,"height":21,"n_words":11,"text":"Tourism Trade & Finance Ethics & Research & Safety & Manufacturing","line_no":300}
+{"page":26,"col":1,"y":187,"x":27,"x_end":881,"height":22.5,"n_words":8,"text":"Travel อุตสาหกรรม Link Strengthening Regulation Development Security AI-based","line_no":301}
+{"page":26,"col":1,"y":205,"x":27,"x_end":937,"height":24,"n_words":12,"text":"Enhance ท่องเที่ย Thailand's ว Fraud AI Governance Thai LLM Biometric Machine Vision","line_no":302}
+{"page":26,"col":1,"y":226,"x":27,"x_end":934,"height":21,"n_words":58,"text":"Tourism A Data Services Tourist การรวมข้อมูลเพื่ ส่ Central งเสริมการท่ Linkage Potential: Map: Hub องเที and for อ ่ยว Detection Ecosystem with Data AI Lab AOC Center Plus) center application ethical Operational for (AIGC AI with Creating Generative model the language Thai supporting a AI Verification evaluation personal from data biometric identity of and Image manufacturing industry analysis in","line_no":303}
+{"page":26,"col":1,"y":328,"x":336,"x_end":476,"height":21,"n_words":2,"text":"considerations, the","line_no":304}
+{"page":26,"col":1,"y":347,"x":336,"x_end":456,"height":21,"n_words":2,"text":"center elevating","line_no":305}
+{"page":26,"col":1,"y":367,"x":336,"x_end":410,"height":21,"n_words":2,"text":"from AIGC","line_no":306}
+{"page":26,"col":1,"y":410,"x":42,"x_end":103,"height":21,"n_words":1,"text":"ขาดความ","line_no":307}
+{"page":26,"col":1,"y":429,"x":42,"x_end":113,"height":21,"n_words":1,"text":"ร่วมมือของ","line_no":308}
+{"page":26,"col":1,"y":448,"x":42,"x_end":104,"height":21,"n_words":1,"text":"หน่วยงาน","line_no":309}
+{"page":26,"col":1,"y":467,"x":42,"x_end":127,"height":21,"n_words":1,"text":"เจ้าของข้อมูล","line_no":310}
+{"page":26,"col":1,"y":521,"x":940,"x_end":953,"height":16,"n_words":1,"text":"26","line_no":311}
+{"page":27,"col":1,"y":18,"x":69,"x_end":875,"height":37,"n_words":8,"text":"Thailand's AI Collaborations on the World Stage (Examples)","line_no":312}
+{"page":27,"col":1,"y":83,"x":83,"x_end":889,"height":24,"n_words":5,"text":"OECD UNESCO Hiroshima AI Process","line_no":313}
+{"page":27,"col":1,"y":104,"x":83,"x_end":839,"height":24,"n_words":9,"text":"Thailand joining the Thailand preparing to adopt Thailand joining","line_no":314}
+{"page":27,"col":1,"y":126,"x":83,"x_end":884,"height":24,"n_words":10,"text":"Working Party on AI UNESCO Readiness Assessment Hiroshima AI Process","line_no":315}
+{"page":27,"col":1,"y":147,"x":83,"x_end":905,"height":24,"n_words":12,"text":"Governance (AIGO) and in Methodology (RAM) on AI Friends Group to study","line_no":316}
+{"page":27,"col":1,"y":169,"x":83,"x_end":884,"height":24,"n_words":13,"text":"the process of adhering Ethics, and to be the host Hiroshima AI Process","line_no":317}
+{"page":27,"col":1,"y":190,"x":83,"x_end":896,"height":24,"n_words":9,"text":"OECD Recommendation country for the Global Forum Comprehensive Policy","line_no":318}
+{"page":27,"col":1,"y":212,"x":83,"x_end":798,"height":24,"n_words":9,"text":"on AI on the Ethics of AI 2025 Framework","line_no":319}
+{"page":27,"col":1,"y":521,"x":941,"x_end":953,"height":16,"n_words":1,"text":"27","line_no":320}
+{"page":28,"col":1,"y":259,"x":55,"x_end":468,"height":43,"n_words":1,"text":"เชื่อมระบบนิเวศปัญญาประดิษฐ์","line_no":321}
+{"page":28,"col":1,"y":298,"x":100,"x_end":468,"height":43,"n_words":1,"text":"ยกระดับคุณภาพชีวิตคนไทย","line_no":322}
+{"page":28,"col":1,"y":348,"x":56,"x_end":471,"height":27,"n_words":7,"text":"Integrate AI ecosystem for Thai better living","line_no":323}
+{"page":28,"col":1,"y":392,"x":46,"x_end":537,"height":29,"n_words":9,"text":"▶ 176 GPU nodes with 704 NVIDIA A100 GPUs","line_no":324}
+{"page":28,"col":1,"y":420,"x":46,"x_end":487,"height":29,"n_words":7,"text":"▶ 160 CPU nodes with 20,480 CPU-cores","line_no":325}
+{"page":28,"col":1,"y":448,"x":46,"x_end":532,"height":29,"n_words":7,"text":"▶ 10 PB of high-performance parallel storage","line_no":326}
+{"page":28,"col":2,"y":105,"x":567,"x_end":920,"height":23,"n_words":10,"text":"Rank 70 th (Nov 2022) Rank 24 th (Nov 2022)","line_no":327}
+{"page":28,"col":2,"y":133,"x":567,"x_end":917,"height":23,"n_words":10,"text":"Rank 79 th (Jun 2023) Rank 28 th (Jun 2023)","line_no":328}
+{"page":28,"col":2,"y":179,"x":589,"x_end":887,"height":26,"n_words":2,"text":"การใช้งานคอมพิ วเตอร์สมรรถนะสูง","line_no":329}
+{"page":28,"col":2,"y":203,"x":660,"x_end":816,"height":26,"n_words":3,"text":"เพื่ อพั ฒนาประเทศ","line_no":330}
+{"page":28,"col":2,"y":249,"x":575,"x_end":898,"height":22,"n_words":4,"text":"▶ ใช้ประมวลผลข้อมูลจีโนมสายพั นธุ์ COVID-","line_no":331}
+{"page":28,"col":2,"y":270,"x":598,"x_end":731,"height":22,"n_words":3,"text":"19 ที่ระบาดปี 2563","line_no":332}
+{"page":28,"col":2,"y":290,"x":575,"x_end":836,"height":22,"n_words":6,"text":"▶ ร่วมกับ คพ. คาดการณ์ PM2.5 ใน","line_no":333}
+{"page":28,"col":2,"y":311,"x":598,"x_end":769,"height":22,"n_words":3,"text":"ภาคเหนือ ตั้งแต่ปี 2563","line_no":334}
+{"page":28,"col":2,"y":331,"x":575,"x_end":879,"height":22,"n_words":5,"text":"▶ สนับสนุนการพั ฒนา Large Language","line_no":335}
+{"page":28,"col":2,"y":352,"x":598,"x_end":888,"height":22,"n_words":6,"text":"Models ส าหรับภาษาไทย ให้ 5 หน่วยงาน","line_no":336}
+{"page":28,"col":2,"y":372,"x":575,"x_end":892,"height":22.5,"n_words":4,"text":"▶ เป็นโครงสร้างพื้ นฐานเพื่ อการวิจัยแนวหน้า","line_no":337}
+{"page":28,"col":2,"y":392,"x":598,"x_end":886,"height":22,"n_words":4,"text":"เช่น วัสดุศาสตร์ ชีวสารสนเทศ วิศวกรรม","line_no":338}
+{"page":28,"col":2,"y":413,"x":598,"x_end":807,"height":22,"n_words":2,"text":"ออกแบบ การพยากรณ์อากาศ","line_no":339}
+{"page":28,"col":2,"y":433,"x":598,"x_end":727,"height":21.5,"n_words":4,"text":"▪ มี 200 โครงการ","line_no":340}
+{"page":28,"col":2,"y":454,"x":598,"x_end":875,"height":22,"n_words":7,"text":"▪ มีผู้ใช้ 450 ราย จาก 54 หน่วยงานทั่ว","line_no":341}
+{"page":28,"col":2,"y":474,"x":611,"x_end":663,"height":22,"n_words":1,"text":"ประเทศ","line_no":342}
+{"page":28,"col":2,"y":517,"x":944,"x_end":957,"height":16,"n_words":1,"text":"28","line_no":343}

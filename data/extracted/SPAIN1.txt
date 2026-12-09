@@ -1,0 +1,51 @@
+<<<PAGE 1>>>
+THE ARTIFICIAL INTELLIGENCE
+OBJETIVES
+STRATEGY 2024
+1 2 3
+To equip the
+Promoted by the Ministry for Digital Transformation and Public country with the Boosting the Reach a broad
+Administration, it establishes a framework to accelerate the necessary capacities adoption of AI, social consensus
+development and expansion of artificial intelligence (AI) in Spain. to cope with a especially in the on the uses of AI,
+growing demand public sector and ensuring reliability
+for IA products and SMEs. and transparency.
+HOW CAN THIS BE ACHIEVED? services.
+To achieve these objectives, a series of levers have
+been articulated around three axes:
+AXIS 1: Strengthening the key levers for AI development
+Level Boosting supercomputing 1: investment in Level Generate under 2: sustainable storage capacities conditions Level Generate for language a public 3: models models infrastructure and corpora of Level Fostering 4: talent in AI
+1. Increased capacity to analyse and process 1. Transposition of the Energy Efficiency 1. Development of a secure and controlled 1. Networking of AI initiatives in different
+large amounts of data, improving control and Directive and national strategy, including access corpus through the construction of sectors to exploit synergies.
+sovereignty. 2. Implementation of protected data spaces. publication 2. Promoting of data a regulatory to measure and efficiency. investment the million ges largest for words) model data training. in repository Spanish and (more co-official than 4,000 langua- 2. digital Deployment enabling technologies, of training grants together in AI with and
+3. Europe’s Ensure large that supercomputers 20% of the capacities are available of for promotion 3. Design framework. of standards with European 2. Spanish Development and co-official of foundational languages, avoiding models in bias support AI call). for specific projects (AI Excellent
+use by large companies. coverage (sustainable AI quality label). and improving quality.
+4. Strengthening the governance and 3. Boosting the generation and use of
+resources of the Spanish Supercomputing synthetic data.
+Network in supercomputing, (RES), to promote data management advanced services and AI. 4. Extension of specialised language models
+(small language models or SLMs).
+5. Development of evaluation ALIA project, which
+datasets, considering ethical will generate a family of
+evaluation. language models
+
+<<<PAGE 2>>>
+AXIS 2: Facilitating the expansion of AI in the public and private sector, fostering innovation and cybersecurity
+Level Boosting 5: AI in the public sector Level Assist private medium-sized 6: the sector, Expansion enterprises particularly of AI in in the small and Level Developing Cybersecurity 7: a Comprehensive Framework
+1. Implementation of an AI innovation laboratory for the 1. Launch of programmes to boost and adopt AI in SMEs, 1. Drafting of a cybersecurity law.
+development 2. Creation of of use a centralised cases for the AI technology General State service Administration. node, incorporating 2. Development AI products of the AI into entrepreneurial the Digital Kit. ecosystem 2. through Boosting investment. the business ecosystem of cyber security with AI
+including a knowledge bank on administration competencies. through investments Next Tech.
+3. Development of a common data and corpus governance 3. Promoting secure training infrastructures for
+model to ensure standards of data security, quality, interoperabi- specific-purpose business models, including a comprehensive
+lity and re-use. programme of support, services and promotion of language
+4. Promotion of the AGE Data Platform, the generation of the models for start-ups.
+metadata catalogues of the departments or the map of data Creation of a “Language Data Space” to ensure the availability
+exchanges, among others. and access to all data, models and tools necessary for the
+development of language and application models.
+AXIS 3: Developing transparent, accountable and humanistic AI You can access the full strategy here
+This Strategy will be implemented over the next two
+years and will be coordinated by the Secretary of
+Level Develop 8: the functions of the AESIA (Spanish Agency for the State for Digitalisation and Artificial Intelligence.
+Supervision of Artificial Intelligence)
+1. Creation of an AI Intelligence Think & Do Tank.
+2. Oversight of responsible and innovative AI deployment, boosting AESIA’s monitoring and sanctioning capacity.
+3. Promotion of AESIA’s role as an international benchmark.
+

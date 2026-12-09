@@ -1,0 +1,105 @@
+<<<PAGE 1>>>
+BLUEPRINT FOR GREECE’S AI
+TRANSFORMATION
+Key takeaway points
+
+<<<PAGE 2>>>
+01
+Guiding Principles
+
+<<<PAGE 3>>>
+Guiding Principles
+The AI field is far from set in stone; its capabilities are versatile and continuously evolving
+Respect for
+human dignity
+Oversight
+Participation and
+and Transparency
+Pluralism
+Intl multilateral
+cooperation
+
+<<<PAGE 4>>>
+02
+Flagship Initiatives
+
+<<<PAGE 5>>>
+Become a model nation in data collection and governance, AI readiness, and AI strategy
+Proposed initiatives include creating
+governmental units to:
+• Catalog and harmonize public sector
+data.
+• Identify high-value data opportunities.
+• Implement transparent and ethical
+data governance policies.
+• Build AI-ready infrastructure and
+foster a supportive culture.
+• Establish AI experimentation spaces
+and prioritize strategic AI efforts.
+
+<<<PAGE 6>>>
+Establish a world-class AI research and education institute
+Develop a central AI education platform supporting teaching and learning, virtual collaboration, and hosting AI competitions
+
+<<<PAGE 7>>>
+Foster the development of AI ecosystems around data, computation, and opportunities for investment, training,
+and mentoring
+Cutting-edge AI models and applications are primarily driven by
+ecosystems that engage human talent, corporations, research
+institutions and investors
+• Existing Greek Potential: Greece has foundational elements for
+an AI ecosystem, which can be expanded through strategic
+partnerships
+• AI Factory Proposal: Compete for a European AI Factory, an AI
+startup accelerator to foster innovation, collaboration, and
+private sector diffusion of AI capabilities
+• Ecosystem Benefits: Leverage resources like subsidized
+computing from the upcoming Daedalus HPC facility, pooled
+data access, regulatory sandboxes, and desirable infrastructure
+to attract talent, investment, and foster cutting-edge projects in
+key AI areas
+
+<<<PAGE 8>>>
+Develop the Greek language and culture data space
+• Bias in AI Models: Current AI models reflect cultural and
+linguistic biases from dominant online sources, leading to
+inaccuracies and perpetuating biases
+• Limited Greek Representation: These models perform poorly
+with Greek language and culture, reflecting non-Greek norms
+and knowledge
+• Need for Greek-Specific Models: Developing Greek-focused
+AI models using curated data can improve accuracy, preserve
+culture, and enhance interactions
+
+<<<PAGE 9>>>
+Launch a global AI ethics forum and a global AI observatory for the democratic process
+• Educational Role: Enhance AI literacy through courses, lectures, publications, and podcasts
+• Convening Role: Serve as a hub for an annual global summit on AI ethics and policy
+• Monitoring Role: Assess the global impact of AI technologies on democratic processes
+
+<<<PAGE 10>>>
+The 3 + 2 As
+A rtificial
+A ugmented AI IA
+A utomated
+
+<<<PAGE 11>>>
+What’s next
+In the next 10 years, we are likely to see the emergence of Artificial General Intelligence (AGI)
+Misplaced Priorities: The tech industry's focus on AGI and automation undervalues human talent and promotes
+tools that replace rather than complement human workers. However, we don’t need AGI for every purpose. It
+should be viewed as a tool to enhance human potential, not replace it.
+Underinvestment in Humans: Successful integration of AI requires significant investment in training and education
+to help workers coexist with AI tools and leverage them effectively. We need extensive reskilling efforts to unlock
+AI’s potential. Our goal is to empower Greek citizens with the knowledge and confidence to embrace AI, rather
+than fear it.
+Business Model Challenges: Dominant tech companies prioritize profit-driven models like advertising and
+automation over developing AI tools that empower workers.
+A Better Path: In Greece, achieving this “anti-all purpose AGI” requires a multidisciplinary, human-centered
+approach
+This requires regulatory changes, new business models, and a shift in societal narratives to focus on human
+empowerment and complementary AI applications.
+
+<<<PAGE 12>>>
+Thank you!
+

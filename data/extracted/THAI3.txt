@@ -1,0 +1,399 @@
+<<<PAGE 1>>>
+Thailand National AI Strategy and Action Plan
+(2022 – 2027)
+
+<<<PAGE 2>>>
+Outline
+❖ Background
+❖ AI Landscape in Thailand
+❖ NAIS & Thailand AI Ecosystem
+❖ 1 Year Progress
+❖ Next Steps
+2
+
+<<<PAGE 3>>>
+Background
+The growth of the global AI economy
+In the year 2030, the global AI market is
+estimated to reach $2 trillion, which is a 20-
+fold increase from the year 2021.
+(Equivalent to 4 times the GDP of
+Thailand in the year 2021)
+ก
+AI Trend: Chatbots, Image Generating AI
+และ Mobile applications
+Source: Statista 2023 (https://www.statista.com/statistics/1365145/artificial-
+intelligence-market-size/)
+❖ 26 July 2022
+Thailand NAIS received approval from
+cabinet
+❖ 17 August 2022
+Appointment order of “National AI
+committee” (the driving committee for
+AI Strategy)
+3
+
+<<<PAGE 4>>>
+Governance Mechanisms
+4
+
+<<<PAGE 5>>>
+AI Landscape in Thailand
+
+<<<PAGE 6>>>
+AI Adoption Trends in Thailand: The Year 2023
+Proportion of AI Adoption Purposes of applying AI
+To increase the production or service
+efficiency of the organization
+Used by 86 organizations To apply for management
+within the organization
+ก To increase organization income for the
+Planned to use 320 organization
+Still no demand & additional Reasons for non-users of AI
+support is needed for 159
+organization ❖ Under studying 50.4%
+Survey (Survey results sent to from 3,529 565 organizations) Thai organizations ❖ Not a priority 19.3%
+❖ Under resource 18.5%
+6
+
+<<<PAGE 7>>>
+Government AI Readiness Index: Thailand's Status
+Government AI Readiness Index aims to provide
+valuable insights for effective & responsible AI
+integration into public services. Year Global Position Overall Score Government Technology Sector Infrastructure Data &
+2019 2020 2021 2022 2023 2023 (from 37 193) (44.94) 63.03 (45.65) 77.21 (34.08) 41.33 (55.10) 70.55
+Ranking 56 60 59 31 37 2022 (from 31 181) 64.63 76.77 38.70 78.42
+2021 (from 59 160) 52.63 45.45 41.22 71.21
+2020 (from 60 172) 48.16 38.70 40.76 65.01
+After NAIS
+began. Thailand Government AI Readiness Index 2023 Thailand Income Country) (an Upper Middle
+Vision High Income Country
+100
+Data Representative 80 Governance & Ethics
+60
+Data Availability 40 Digital Capacity
+20
+• Overall: Technology Sector has the lowest score; Data & Infrastructure 0
+shows a reduction from 2022.
+• Income: Compared to High-Income Countries, Thailand remains below Infrastructure Adaptabilty
+average level in Human Capital, Data Representation, Maturity, &
+Adaptability. Human Capital Maturity
+• Regional: level in Human Among Capital 17 East and Asia Data countries, Representation. Thailand is still below average Innvoation Capacity
+Source: Oxford Insights, International Research Centre, 2019, 2020, 2021, 2022 & 2023
+7
+
+<<<PAGE 8>>>
+Real Challenges
+• Limited number of • No data
+experienced resources human Resource Human Data • • Not Data enough fragmented data
+1 2 • Data inaccessible
+ก
+3
+• Small inhouse-development number of Business Belief
+businesses
+8
+
+<<<PAGE 9>>>
+NAIS & Thailand AI Ecosystem
+
+<<<PAGE 10>>>
+NAIS: 5 strategies
+Thailand National AI Strategy
+Vision ก
+Thailand has an effective
+ecosystem to promote AI
+development and application to
+enhance the economy and quality
+of life within 2027.
+10
+
+<<<PAGE 11>>>
+NAIS: 5 ยุท ธศาสตร์ Fill Up ใ นแผนปฏิบัติ the Thailand การด้าน AI AI Ecosystem ของไทย
+เพื่ AI อสร้างระบบนิเวศของการประยุกต์ใช้และพั Ecosystem ฒนา AI
+STR 1 Having regulation
+Supporters & Regulators AI Ethics, Law support
+& Regulation
+Suppliers AI Integrators Users
+30,000 STR 3 STR 4 STR 5
+workforce 6 years in AI Manpower 100 AI innovative RDI AI 600 Application AI AI adopted
+prototypes ready organizations
+for scaling in
+6 years
+AI Business Gov Sector
+People
+STR 2
+AI
+Infrastructure
++10% per year Digital Business Private Sector
+11
+
+<<<PAGE 12>>>
+NAIS: 10 Target Sectors
+o o Government Government administration services o o Smart Industry manufacturing assessment and testbed
+o o Credit CRM scoring Trade & Govern ment Manufact uring Energy & o o Energy Environmental management geospatial analytics
+Finance Environment
+o Intelligent transportation Logistics & Sectors 10 เป้าหมาย 10 ก สาขา Medical & o o AI Chronic in self-care disease
+o Transport map Transport Healthcare o Medical assistant
+Safety & Agricu
+o Public surveillance platform Security lture Food & o Digital farm
+o Crime response system Tourism Educa o Food quality
+o Cyber security tion
+o Smart guidance and planning o Smart education
+o Tourism service quality o Geography of educational
+o Smart tourism area opportunities
+12
+
+<<<PAGE 13>>>
+1 year Progress
+
+<<<PAGE 14>>>
+STR1 : AI Ethics, Law & Regulation
+1) Thailand AI Ethics Guideline 2) Opening of AI Governance Center (AIGC)
+By Office of the National Digital By Electronic Transactions Development Agency (ETDA)
+Economy and Society
+Commission
+(ONDE), Chulalongkorn University
+& Thammasat University
+Developed the first Thailand AI
+Ethics Guideline to inform
+researchers, developers, service ก
+providers, and AI users about the AI Governance Center (AIGC) by Electronic Transactions
+operating procedures and usage Development Agency (ETDA) launched in Nov 2022 will
+rights for AI services. AI Awareness serve as a central hub for
+4 Missions
+• Developed a self-paced • Developing AI Governance frameworks
+ethics course. • Providing consultancy in AI implementation
+• Individuals from all over • Cultivating and disseminating knowledge and research
+the country have outcomes
+completed the training • Building a network of experts both locally and
+(4,112 in the theoretical internationally.
+part practical (online) part." & 1,229 in the 3) Drafted AI Law
+14
+
+<<<PAGE 15>>>
+STR2 : AI Infrastructure HPC
+LANTA HPC at National Science and
+Development Agency (NSTDA)
+completely installed by the end of
+2022, LANTA HPC ranks 70 th globally
+and 1 st in ASEAN for its high computing
+performance
+ก
+Pilot Projects
+Ready to serve for
+reducing country
+expenses in large-scale
+computing
+PM2.5 prediction Thai large language modeling
+Pollution ControlDepartment VISTEC / AIEAT
+15
+
+<<<PAGE 16>>>
+STR2 : AI Infrastructure National AI Service Platform
+ก
+• Resource on GDCC: CPU 240 Core,
+Mem 296 GB, HDD 1,550 GB
+• AI service playgrounds for all AI
+developers
+• 60+ fundamental AI services being
+publicly available on GDCC within 2023
+• Requested for use: 800,000 times/month
+• Popular services such as speech-to-text,
+Chatbot, etc.,
+16
+
+<<<PAGE 17>>>
+STR3 : AI Workforce Development
+Overview of the National AI Workforce Development Program
+Level 3 1,000 AI Profession
+Researchers and developers on deep AI
+Level 3 technology, algorithm, or core engines
+AI @
+Level 2 9,000 AI Engineers ก University AI @
+Level 2 Developers applications, platforms on or AI service tools, Research Community & Learning Lifelong
+Level 1 Level Users 1 of 20,000 available AI AI Beginners tools or AI @ School Universities Non-degree
+services Primary, Workers &
+Secondary & Entrepreneurs
+Level 0 Level People 0: with AI Literacy AI Literacy Vocational Schools
+Note: AI Workforce Development aligns with the plan proposed to the National AI
+Committee. The committee has approved in principle a budget framework of 1,000 million National Credit Bank
+baht (approximately 300 million baht x 3 years) to support all levels, for consideration to
+be presented to the National Science, Research and Innovation Fund.
+17
+
+<<<PAGE 18>>>
+STR4 : AI Research, Development & Innovation
+Thai People Map and Analytics Platform (TPMAP)
+Driving poverty
+eradication and
+Data Sources developing people of all
+ages based on empirical
+Community data - AI introduced for
+Development Department more precise targeting of
+poverty/fragile people
+ก
+Ministry of Finance Outcomes
+Government agencies in
+Department of 76 provinces use poverty
+Local alleviation support
+Administration systems through local
+Ministry Development of Social and projects.
+Human Security Main data of Poverty
+Eradication and Life Cycle
+Development (PELCD)
+By National Economic and Social Development Council
+18
+
+<<<PAGE 19>>>
+STR4 : AI Research, Development & Innovation
+Medical AI Data Sharing Platform
+Outcomes
+Medical AI
+Consortium
+Standardized
+ก medical Chest X-ray data:
+images, retinal
+images &
+Mammogram
+totaling over
+1,000,000
+images.
+By Department of Medical Services, Faculty of Medicine: Ramathibodi Hospital, NSTDA & PMU-B
+19
+
+<<<PAGE 20>>>
+Outputs and significant outcomes of NAIS between 2022 to 2023
+Thailand's Government AI
+Human capacity
+development in AI through Readiness Index of Thailand has
+various projects & curriculum risen to the 31 st position in 2023, up from its
+frameworks 83,721 participants (all levels) previous ranking of 59 th in 2022.
+Research and development
+projects in AI funded by the
+R&D fund
+1,290 million baht
+Startup invests more due
+to government promotion
+639 ล้านบาท
+Note: Oxford insights survey 160 & 181 countries in 2022 & 2023, respectively.
+20
+
+<<<PAGE 21>>>
+Collaborative organization driving Thailand NAIS
+Ministry
+Government agencies
+Educational institution
+Association/Confederation
+/Foundation
+21
+
+<<<PAGE 22>>>
+Performance and key results
+between 2022 - 2023
+22
+
+<<<PAGE 23>>>
+Next Steps
+
+<<<PAGE 24>>>
+AI technology development focusing on 10 sectors
+o o Government Government administration services o o Smart Industry manufacturing assessment and testbed
+o o Credit CRM scoring Trade & Govern ment Manufact uring Energy & o o Energy Environmental management geospatial analytics
+Finance Environment
+o Intelligent transportation Logistics & Sectors 10 เป้าหมาย 10 ก สาขา Medical & o o AI Chronic in self-care disease
+o Transport map Transport Healthcare o Medical assistant
+Safety & Agricu
+o Public surveillance platform Security lture Food & o Digital farm
+o Crime response system Tourism Educa o Food quality
+o Cyber security tion
+o Smart guidance and planning o Smart education
+o Tourism service quality o Geography of educational
+o Smart tourism area opportunities
+24
+
+<<<PAGE 25>>>
+Current operational status
+S1 S2 S3 S4
+• AI clinic Governance (AIGC) • AI platform service on • Subcommittee Workforce AI • Medical Sharing Platform AI Data
+• Thailand Ethics Guideline AI • the Super GDCC • Development Approved AI • TPMAP: poverty/fragile targeting of
+• AI Awareness Computer workforce peopl
+• Thailand Guidelines AI 1.0 development proposal (drafted) project on • Travel Tourism Link: Information
+• (2022) AI Governance • AI Standard July 17, 2023 System
+Guideline for and Testing • AI workforce • Thai Large
+Executives (2023) Center development: 5 Language Model
+• Regulatory (Biometric projects • Fraud Detection
+framework for identification) 1. AI Sandbox Degree • AI-based Machine
+the Use of AI/ML 2. AI Degree Vision in Industry
+in market the capital (2023) 3. Non-Degree (general public) • AI Prediction for Crop
+• • AI (2023) AI User Governance Guideline 4. Non-Degree personnel) (State
+Center (AIGC Plus) 5. Connector to
+• AI Literacy National Credit
+Bank
+S5 International
+Visibility/Collaboration
+• Innovation & Promotion Startup • • OECD ASEAN Digital (MDES)
+& ASEAN
+• AI Co- COSTI (MHESI)
+creation • UNESCO
+space • Hiroshima AI
+Process
+S Strategy
+Phase I/ continue from
+Phase I
+In progress
+25
+
+<<<PAGE 26>>>
+Thailand NAIS Flagship projects, Phases 2 (Project Set 1)
+Key challenges according to the strategies and target sectors
+1 2 3 4 5 6
+01
+Tourism Trade & Finance Ethics & Research & Safety & Manufacturing
+Travel อุตสาหกรรม Link Strengthening Regulation Development Security AI-based
+Enhance ท่องเที่ย Thailand's ว Fraud AI Governance Thai LLM Biometric Machine Vision
+Tourism A Data Services Tourist การรวมข้อมูลเพื่ ส่ Central งเสริมการท่ Linkage Potential: Map: Hub องเที and for อ ่ยว Detection Ecosystem with Data AI Lab AOC Center Plus) center application ethical Operational for (AIGC AI with Creating Generative model the language Thai supporting a AI Verification evaluation personal from data biometric identity of and Image manufacturing industry analysis in
+considerations, the
+center elevating
+from AIGC
+ขาดความ
+ร่วมมือของ
+หน่วยงาน
+เจ้าของข้อมูล
+26
+
+<<<PAGE 27>>>
+Thailand's AI Collaborations on the World Stage (Examples)
+OECD UNESCO Hiroshima AI Process
+Thailand joining the Thailand preparing to adopt Thailand joining
+Working Party on AI UNESCO Readiness Assessment Hiroshima AI Process
+Governance (AIGO) and in Methodology (RAM) on AI Friends Group to study
+the process of adhering Ethics, and to be the host Hiroshima AI Process
+OECD Recommendation country for the Global Forum Comprehensive Policy
+on AI on the Ethics of AI 2025 Framework
+27
+
+<<<PAGE 28>>>
+เชื่อมระบบนิเวศปัญญาประดิษฐ์
+ยกระดับคุณภาพชีวิตคนไทย
+Integrate AI ecosystem for Thai better living
+▶ 176 GPU nodes with 704 NVIDIA A100 GPUs
+▶ 160 CPU nodes with 20,480 CPU-cores
+▶ 10 PB of high-performance parallel storage
+Rank 70 th (Nov 2022) Rank 24 th (Nov 2022)
+Rank 79 th (Jun 2023) Rank 28 th (Jun 2023)
+การใช้งานคอมพิ วเตอร์สมรรถนะสูง
+เพื่ อพั ฒนาประเทศ
+▶ ใช้ประมวลผลข้อมูลจีโนมสายพั นธุ์ COVID-
+19 ที่ระบาดปี 2563
+▶ ร่วมกับ คพ. คาดการณ์ PM2.5 ใน
+ภาคเหนือ ตั้งแต่ปี 2563
+▶ สนับสนุนการพั ฒนา Large Language
+Models ส าหรับภาษาไทย ให้ 5 หน่วยงาน
+▶ เป็นโครงสร้างพื้ นฐานเพื่ อการวิจัยแนวหน้า
+เช่น วัสดุศาสตร์ ชีวสารสนเทศ วิศวกรรม
+ออกแบบ การพยากรณ์อากาศ
+▪ มี 200 โครงการ
+▪ มีผู้ใช้ 450 ราย จาก 54 หน่วยงานทั่ว
+ประเทศ
+28
+

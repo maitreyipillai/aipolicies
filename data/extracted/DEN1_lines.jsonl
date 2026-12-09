@@ -1,0 +1,733 @@
+{"page":1,"col":1,"y":95,"x":39,"x_end":294,"height":65,"n_words":1,"text":"Strategic","line_no":1}
+{"page":1,"col":1,"y":155,"x":39,"x_end":307,"height":65,"n_words":1,"text":"Approach","line_no":2}
+{"page":1,"col":1,"y":215,"x":39,"x_end":344,"height":65,"n_words":2,"text":"to Artificial","line_no":3}
+{"page":1,"col":1,"y":275,"x":39,"x_end":376,"height":65,"n_words":1,"text":"Intelligence","line_no":4}
+{"page":1,"col":1,"y":348,"x":39,"x_end":357,"height":27,"n_words":5,"text":"A more robust foundation for","line_no":5}
+{"page":1,"col":1,"y":374,"x":39,"x_end":365,"height":27,"n_words":3,"text":"the responsible development","line_no":6}
+{"page":1,"col":1,"y":400,"x":39,"x_end":315,"height":27,"n_words":6,"text":"and use of AI in Denmark","line_no":7}
+{"page":1,"col":1,"y":688,"x":11,"x_end":23,"height":51,"n_words":1,"text":"AI-generated","line_no":8}
+{"page":1,"col":1,"y":742,"x":11,"x_end":23,"height":21,"n_words":1,"text":"cover","line_no":9}
+{"page":1,"col":1,"y":766,"x":11,"x_end":551,"height":16,"n_words":3,"text":"photo DECEMBER 2024","line_no":10}
+{"page":2,"col":1,"y":638,"x":28,"x_end":215,"height":12,"n_words":8,"text":"Enquiries about the publication can be made to:","line_no":11}
+{"page":2,"col":1,"y":662,"x":28,"x_end":143,"height":12,"n_words":5,"text":"The Ministry of Digital Affairs","line_no":12}
+{"page":2,"col":1,"y":674,"x":28,"x_end":86,"height":12,"n_words":2,"text":"Stormgade 2-6","line_no":13}
+{"page":2,"col":1,"y":686,"x":28,"x_end":123,"height":12,"n_words":3,"text":"DK-1470 Copenhagen K","line_no":14}
+{"page":2,"col":1,"y":698,"x":28,"x_end":110,"height":12,"n_words":6,"text":"Tel. +45 72 28 24 00","line_no":15}
+{"page":2,"col":1,"y":710,"x":28,"x_end":187,"height":12,"n_words":4,"text":"ISBN 97887-85325-06-8 (digital version)","line_no":16}
+{"page":2,"col":1,"y":734,"x":28,"x_end":104,"height":12,"n_words":2,"text":"Design: BGRAPHIC","line_no":17}
+{"page":2,"col":1,"y":758,"x":28,"x_end":180,"height":12,"n_words":6,"text":"The publication can be downloaded on","line_no":18}
+{"page":2,"col":1,"y":770,"x":28,"x_end":179,"height":12,"n_words":6,"text":"the Ministry of Digital Affairs’ website:","line_no":19}
+{"page":2,"col":1,"y":782,"x":28,"x_end":89,"height":12,"n_words":1,"text":"www.digmin.dk","line_no":20}
+{"page":3,"col":1,"y":25,"x":42,"x_end":566,"height":10,"n_words":6,"text":"STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE 3","line_no":21}
+{"page":3,"col":1,"y":82,"x":42,"x_end":201,"height":46,"n_words":1,"text":"Content","line_no":22}
+{"page":3,"col":1,"y":280,"x":149,"x_end":565,"height":12,"n_words":2,"text":"Foreword 5","line_no":23}
+{"page":3,"col":1,"y":285,"x":190,"x_end":545,"height":6,"n_words":145,"text":". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .","line_no":24}
+{"page":3,"col":1,"y":308,"x":149,"x_end":565,"height":12,"n_words":6,"text":"What is Artificial Intelligence (AI)? 6","line_no":25}
+{"page":3,"col":1,"y":313,"x":286,"x_end":545,"height":6,"n_words":106,"text":". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .","line_no":26}
+{"page":3,"col":1,"y":336,"x":149,"x_end":565,"height":12,"n_words":5,"text":"Danish vision for AI 8","line_no":27}
+{"page":3,"col":1,"y":341,"x":229,"x_end":545,"height":6,"n_words":129,"text":". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .","line_no":28}
+{"page":3,"col":1,"y":364,"x":149,"x_end":565,"height":12,"n_words":12,"text":"Four new initiatives to help pave the way for responsible AI 10","line_no":29}
+{"page":3,"col":1,"y":369,"x":387,"x_end":545,"height":6,"n_words":65,"text":". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .","line_no":30}
+{"page":3,"col":1,"y":381,"x":149,"x_end":565,"height":12,"n_words":14,"text":"1 The Digital Taskforce on Artificial Intelligence shall make the public sector world-leading 11","line_no":31}
+{"page":3,"col":1,"y":385,"x":505,"x_end":545,"height":6,"n_words":17,"text":". . . . . . . . . . . . . . . . .","line_no":32}
+{"page":3,"col":1,"y":398,"x":149,"x_end":565,"height":12,"n_words":8,"text":"2 Centre for Artificial Intelligence in Society 12","line_no":33}
+{"page":3,"col":1,"y":402,"x":323,"x_end":545,"height":6,"n_words":91,"text":". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .","line_no":34}
+{"page":3,"col":1,"y":416,"x":149,"x_end":565,"height":12,"n_words":10,"text":"3 Secure platform for developing transparent Danish language models 13","line_no":35}
+{"page":3,"col":1,"y":420,"x":426,"x_end":545,"height":6,"n_words":49,"text":". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .","line_no":36}
+{"page":3,"col":1,"y":434,"x":149,"x_end":565,"height":12,"n_words":9,"text":"4 Danish text data must be freely accessible 14","line_no":37}
+{"page":3,"col":1,"y":438,"x":325,"x_end":545,"height":6,"n_words":90,"text":". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .","line_no":38}
+{"page":3,"col":1,"y":463,"x":149,"x_end":565,"height":12,"n_words":14,"text":"Danish digital strengths – a solid starting point for using and developing AI 15","line_no":39}
+{"page":3,"col":1,"y":467,"x":448,"x_end":545,"height":6,"n_words":40,"text":". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .","line_no":40}
+{"page":3,"col":1,"y":491,"x":149,"x_end":565,"height":12,"n_words":11,"text":"Danes have a balanced and optimistic view of AI usage 18","line_no":41}
+{"page":3,"col":1,"y":495,"x":369,"x_end":545,"height":6,"n_words":72,"text":". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .","line_no":42}
+{"page":3,"col":1,"y":519,"x":149,"x_end":565,"height":12,"n_words":8,"text":"A responsible framework for AI in Denmark 20","line_no":43}
+{"page":3,"col":1,"y":523,"x":325,"x_end":545,"height":6,"n_words":90,"text":". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .","line_no":44}
+{"page":3,"col":1,"y":547,"x":149,"x_end":565,"height":12,"n_words":8,"text":"Denmark and AI in an International Perspective 25","line_no":45}
+{"page":3,"col":1,"y":551,"x":340,"x_end":545,"height":6,"n_words":84,"text":". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .","line_no":46}
+{"page":5,"col":1,"y":25,"x":42,"x_end":231,"height":10,"n_words":5,"text":"STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE","line_no":47}
+{"page":5,"col":1,"y":82,"x":42,"x_end":229,"height":46,"n_words":1,"text":"Foreword","line_no":48}
+{"page":5,"col":1,"y":224,"x":149,"x_end":319,"height":12,"n_words":9,"text":"AI opens up a world of possibilities. We can","line_no":49}
+{"page":5,"col":1,"y":236,"x":149,"x_end":340,"height":12,"n_words":7,"text":"organise ourselves smarter. We can minimise the","line_no":50}
+{"page":5,"col":1,"y":248,"x":149,"x_end":334,"height":12,"n_words":8,"text":"amount of administrative work. We can use the","line_no":51}
+{"page":5,"col":1,"y":260,"x":149,"x_end":328,"height":12,"n_words":8,"text":"effort to improve welfare and have more time","line_no":52}
+{"page":5,"col":1,"y":272,"x":149,"x_end":332,"height":12,"n_words":9,"text":"in the healthcare sector to get more quality for","line_no":53}
+{"page":5,"col":1,"y":284,"x":149,"x_end":276,"height":12,"n_words":7,"text":"our money in all parts of society.","line_no":54}
+{"page":5,"col":1,"y":308,"x":149,"x_end":318,"height":12,"n_words":9,"text":"However, if we are to capitalise on the new","line_no":55}
+{"page":5,"col":1,"y":320,"x":149,"x_end":328,"height":12,"n_words":7,"text":"opportunities, we need to act responsibly and","line_no":56}
+{"page":5,"col":1,"y":332,"x":149,"x_end":310,"height":12,"n_words":9,"text":"in time. The welfare of the future and the","line_no":57}
+{"page":5,"col":1,"y":344,"x":149,"x_end":328,"height":12,"n_words":6,"text":"competitiveness of our companies depend on","line_no":58}
+{"page":5,"col":1,"y":356,"x":149,"x_end":337,"height":12,"n_words":7,"text":"whether we in Denmark and Europe understand","line_no":59}
+{"page":5,"col":1,"y":368,"x":149,"x_end":336,"height":12,"n_words":9,"text":"how to utilise them. Our flexibility and ability to","line_no":60}
+{"page":5,"col":1,"y":380,"x":149,"x_end":328,"height":12,"n_words":9,"text":"develop and use AI will be a clear competitive","line_no":61}
+{"page":5,"col":1,"y":392,"x":149,"x_end":336,"height":12,"n_words":6,"text":"advantage for Danish and European companies.","line_no":62}
+{"page":5,"col":1,"y":404,"x":149,"x_end":316,"height":12,"n_words":9,"text":"If others are faster, we need to be smarter.","line_no":63}
+{"page":5,"col":1,"y":416,"x":149,"x_end":333,"height":12,"n_words":9,"text":"The pace of development is rapid, and we have","line_no":64}
+{"page":5,"col":1,"y":428,"x":149,"x_end":318,"height":12,"n_words":9,"text":"a mutual obligation not to fall behind in the","line_no":65}
+{"page":5,"col":1,"y":440,"x":149,"x_end":219,"height":12,"n_words":2,"text":"international race.","line_no":66}
+{"page":5,"col":1,"y":464,"x":149,"x_end":330,"height":12,"n_words":8,"text":"Denmark is well-placed to use and develop AI.","line_no":67}
+{"page":5,"col":1,"y":476,"x":149,"x_end":337,"height":12,"n_words":8,"text":"Denmark is one of the most digitalised societies","line_no":68}
+{"page":5,"col":1,"y":488,"x":149,"x_end":338,"height":12,"n_words":10,"text":"in the world, and our companies are far ahead in","line_no":69}
+{"page":5,"col":1,"y":500,"x":149,"x_end":340,"height":12,"n_words":7,"text":"AI compared to other European countries. Danes","line_no":70}
+{"page":5,"col":1,"y":512,"x":149,"x_end":314,"height":12,"n_words":8,"text":"are generally positive when it comes to AI.","line_no":71}
+{"page":5,"col":1,"y":524,"x":149,"x_end":325,"height":12,"n_words":9,"text":"We need to hold on to these advantages and","line_no":72}
+{"page":5,"col":1,"y":536,"x":149,"x_end":222,"height":12,"n_words":3,"text":"capitalise on them.","line_no":73}
+{"page":5,"col":1,"y":560,"x":149,"x_end":333,"height":12,"n_words":9,"text":"AI does not come without risks, and, of course,","line_no":74}
+{"page":5,"col":1,"y":572,"x":149,"x_end":343,"height":12,"n_words":8,"text":"we must deal with them responsibly. However, as","line_no":75}
+{"page":5,"col":1,"y":584,"x":149,"x_end":341,"height":12,"n_words":9,"text":"a society, we should worry more about doing too","line_no":76}
+{"page":5,"col":1,"y":596,"x":149,"x_end":344,"height":12,"n_words":11,"text":"little than too much. We must not miss out on the","line_no":77}
+{"page":5,"col":1,"y":608,"x":149,"x_end":333,"height":12,"n_words":8,"text":"potential and benefits of the technology that is","line_no":78}
+{"page":5,"col":1,"y":620,"x":149,"x_end":330,"height":12,"n_words":11,"text":"right in front of us, which is why we are taking","line_no":79}
+{"page":5,"col":1,"y":632,"x":149,"x_end":326,"height":12,"n_words":7,"text":"an ambitious step with this strategic initiative","line_no":80}
+{"page":5,"col":1,"y":644,"x":149,"x_end":332,"height":12,"n_words":10,"text":"– a step to accelerate the use of responsible AI","line_no":81}
+{"page":5,"col":1,"y":656,"x":149,"x_end":197,"height":12,"n_words":2,"text":"in Denmark.","line_no":82}
+{"page":5,"col":1,"y":680,"x":149,"x_end":338,"height":12,"n_words":7,"text":"The government’s clear vision is that developing","line_no":83}
+{"page":5,"col":1,"y":692,"x":149,"x_end":326,"height":12,"n_words":7,"text":"and using AI should always be citizen-centric.","line_no":84}
+{"page":5,"col":1,"y":704,"x":149,"x_end":337,"height":12,"n_words":6,"text":"Danish companies must be globally competitive,","line_no":85}
+{"page":5,"col":1,"y":716,"x":149,"x_end":343,"height":12,"n_words":10,"text":"and Denmark should be a world leader in using AI","line_no":86}
+{"page":5,"col":1,"y":728,"x":149,"x_end":226,"height":12,"n_words":4,"text":"in the public sector.","line_no":87}
+{"page":5,"col":2,"y":25,"x":562,"x_end":566,"height":10,"n_words":1,"text":"5","line_no":88}
+{"page":5,"col":2,"y":224,"x":363,"x_end":565,"height":12,"n_words":7,"text":"Specifically, we want to accelerate development by:","line_no":89}
+{"page":5,"col":2,"y":248,"x":363,"x_end":563,"height":12,"n_words":7,"text":"– The Digital Artificial Intelligence Taskforce rolling","line_no":90}
+{"page":5,"col":2,"y":260,"x":372,"x_end":552,"height":12,"n_words":10,"text":"out AI solutions in the public sector on a large","line_no":91}
+{"page":5,"col":2,"y":272,"x":372,"x_end":393,"height":12,"n_words":1,"text":"scale.","line_no":92}
+{"page":5,"col":2,"y":290,"x":363,"x_end":540,"height":12,"n_words":8,"text":"– A new research-based centre for advice on","line_no":93}
+{"page":5,"col":2,"y":302,"x":372,"x_end":551,"height":12,"n_words":10,"text":"the responsible use of AI so that we can bring","line_no":94}
+{"page":5,"col":2,"y":314,"x":372,"x_end":526,"height":12,"n_words":7,"text":"important knowledge about AI to life in","line_no":95}
+{"page":5,"col":2,"y":326,"x":372,"x_end":486,"height":12,"n_words":3,"text":"governments and businesses.","line_no":96}
+{"page":5,"col":2,"y":344,"x":363,"x_end":548,"height":12,"n_words":8,"text":"– To accelerate the development of secure and","line_no":97}
+{"page":5,"col":2,"y":356,"x":372,"x_end":525,"height":12,"n_words":5,"text":"transparent Danish language models to","line_no":98}
+{"page":5,"col":2,"y":368,"x":372,"x_end":539,"height":12,"n_words":7,"text":"strengthen the foundation for the work on","line_no":99}
+{"page":5,"col":2,"y":380,"x":372,"x_end":498,"height":12,"n_words":5,"text":"AI in companies and authorities.","line_no":100}
+{"page":5,"col":2,"y":398,"x":363,"x_end":551,"height":12,"n_words":9,"text":"– To make Danish data available open source so","line_no":101}
+{"page":5,"col":2,"y":410,"x":372,"x_end":564,"height":12,"n_words":8,"text":"we can have many more high-quality AI solutions","line_no":102}
+{"page":5,"col":2,"y":422,"x":372,"x_end":451,"height":12,"n_words":4,"text":"that work in Danish.","line_no":103}
+{"page":5,"col":2,"y":446,"x":363,"x_end":556,"height":12,"n_words":8,"text":"The new initiatives in this strategic endeavour do","line_no":104}
+{"page":5,"col":2,"y":458,"x":363,"x_end":557,"height":12,"n_words":10,"text":"not stand alone. As you will read on the following","line_no":105}
+{"page":5,"col":2,"y":470,"x":363,"x_end":551,"height":12,"n_words":10,"text":"pages, they should be seen in the context of the","line_no":106}
+{"page":5,"col":2,"y":482,"x":363,"x_end":545,"height":12,"n_words":9,"text":"many other initiatives already in place or in the","line_no":107}
+{"page":5,"col":2,"y":494,"x":363,"x_end":563,"height":12,"n_words":7,"text":"pipeline and in collaboration with leading countries","line_no":108}
+{"page":5,"col":2,"y":506,"x":363,"x_end":557,"height":12,"n_words":9,"text":"and the EU. However, the new initiatives will help","line_no":109}
+{"page":5,"col":2,"y":518,"x":363,"x_end":555,"height":12,"n_words":7,"text":"pave the way for more straightforward utilisation","line_no":110}
+{"page":5,"col":2,"y":530,"x":363,"x_end":440,"height":12,"n_words":4,"text":"of AI across society.","line_no":111}
+{"page":5,"col":2,"y":554,"x":363,"x_end":530,"height":12,"n_words":7,"text":"This is the government’s ambition with the","line_no":112}
+{"page":5,"col":2,"y":566,"x":363,"x_end":543,"height":12,"n_words":6,"text":"Strategic Approach to Artificial Intelligence. In","line_no":113}
+{"page":5,"col":2,"y":578,"x":363,"x_end":542,"height":12,"n_words":9,"text":"the grand scheme of things, we have only just","line_no":114}
+{"page":5,"col":2,"y":590,"x":363,"x_end":551,"height":12,"n_words":7,"text":"begun developing AI. However, we are mutually","line_no":115}
+{"page":5,"col":2,"y":602,"x":363,"x_end":536,"height":12,"n_words":9,"text":"committed to getting off to a good start and","line_no":116}
+{"page":5,"col":2,"y":614,"x":363,"x_end":482,"height":12,"n_words":4,"text":"seizing the new opportunities.","line_no":117}
+{"page":5,"col":2,"y":638,"x":363,"x_end":430,"height":12,"n_words":2,"text":"The Government","line_no":118}
+{"page":6,"col":1,"y":25,"x":28,"x_end":552,"height":10,"n_words":6,"text":"6 STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE","line_no":119}
+{"page":6,"col":1,"y":82,"x":160,"x_end":420,"height":37,"n_words":3,"text":"What is Artificial","line_no":120}
+{"page":6,"col":1,"y":114,"x":155,"x_end":424,"height":37,"n_words":2,"text":"Intelligence (AI)?","line_no":121}
+{"page":6,"col":1,"y":198,"x":120,"x_end":460,"height":13,"n_words":10,"text":"AI is a technology that can perform tasks traditionally requiring","line_no":122}
+{"page":6,"col":1,"y":214,"x":116,"x_end":464,"height":13,"n_words":9,"text":"human intelligence. Tasks such as reacting to speech, qualifying","line_no":123}
+{"page":6,"col":1,"y":230,"x":136,"x_end":443,"height":13,"n_words":6,"text":"decisions, translating between languages or recognising","line_no":124}
+{"page":6,"col":1,"y":246,"x":210,"x_end":369,"height":13,"n_words":4,"text":"patterns in complex contexts.","line_no":125}
+{"page":6,"col":1,"y":275,"x":224,"x_end":355,"height":13,"n_words":4,"text":"What is generative AI?","line_no":126}
+{"page":6,"col":1,"y":297,"x":118,"x_end":461,"height":13,"n_words":9,"text":"Generative AI is artificial intelligence that can generate different","line_no":127}
+{"page":6,"col":1,"y":313,"x":128,"x_end":452,"height":13,"n_words":11,"text":"types of content, such as text, images or sound, by learning","line_no":128}
+{"page":6,"col":1,"y":329,"x":121,"x_end":458,"height":13,"n_words":10,"text":"from large amounts of data. Examples of this include chatbots","line_no":129}
+{"page":6,"col":1,"y":345,"x":200,"x_end":379,"height":13,"n_words":3,"text":"and image-generation programs.","line_no":130}
+{"page":6,"col":1,"y":378,"x":229,"x_end":350,"height":13,"n_words":4,"text":"Examples of using AI","line_no":131}
+{"page":6,"col":1,"y":400,"x":201,"x_end":379,"height":13,"n_words":7,"text":"Today, AI is used in many places.","line_no":132}
+{"page":6,"col":1,"y":416,"x":200,"x_end":380,"height":13,"n_words":5,"text":"Some examples are listed below:","line_no":133}
+{"page":6,"col":1,"y":701,"x":81,"x_end":501,"height":13,"n_words":8,"text":"Precise routes in map apps Minimise capacity waste","line_no":134}
+{"page":6,"col":1,"y":721,"x":75,"x_end":548,"height":12,"n_words":19,"text":"AI can help you find your way. Map apps on AI can predict traffic patterns. For example, predicting traffic","line_no":135}
+{"page":6,"col":1,"y":733,"x":73,"x_end":534,"height":12,"n_words":14,"text":"smartphones can calculate the fastest routes patterns in ferry operations can help minimise wasted","line_no":136}
+{"page":6,"col":1,"y":745,"x":79,"x_end":543,"height":12,"n_words":15,"text":"and arrival times very accurately and take capacity. Specifically, a loading algorithm can use historical","line_no":137}
+{"page":6,"col":1,"y":757,"x":105,"x_end":545,"height":12,"n_words":13,"text":"traffic patterns into account. data to calculate more accurate vehicle numbers and arrival","line_no":138}
+{"page":6,"col":1,"y":769,"x":378,"x_end":480,"height":12,"n_words":4,"text":"times for ferry departures.","line_no":139}
+{"page":7,"col":1,"y":25,"x":42,"x_end":566,"height":10,"n_words":6,"text":"STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE 7","line_no":140}
+{"page":7,"col":1,"y":323,"x":215,"x_end":393,"height":13,"n_words":4,"text":"Predict wind turbine servicing","line_no":141}
+{"page":7,"col":1,"y":342,"x":193,"x_end":415,"height":12,"n_words":10,"text":"Companies in the energy industry use AI to predict when","line_no":142}
+{"page":7,"col":1,"y":354,"x":187,"x_end":421,"height":12,"n_words":8,"text":"components such as wind turbines need servicing, reducing","line_no":143}
+{"page":7,"col":1,"y":366,"x":234,"x_end":374,"height":12,"n_words":4,"text":"downtime and improving efficiency.","line_no":144}
+{"page":7,"col":1,"y":701,"x":236,"x_end":372,"height":13,"n_words":3,"text":"Assessing X-ray images","line_no":145}
+{"page":7,"col":1,"y":721,"x":189,"x_end":419,"height":12,"n_words":9,"text":"Aalborg University Hospital uses AI to assess X-ray images.","line_no":146}
+{"page":7,"col":1,"y":733,"x":183,"x_end":425,"height":12,"n_words":11,"text":"With up to 98% certainty, it can be determined whether there","line_no":147}
+{"page":7,"col":1,"y":745,"x":183,"x_end":425,"height":12,"n_words":10,"text":"is a fracture, which reduces both waiting time and complaints.","line_no":148}
+{"page":8,"col":1,"y":25,"x":28,"x_end":552,"height":10,"n_words":6,"text":"8 STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE","line_no":149}
+{"page":8,"col":1,"y":82,"x":28,"x_end":322,"height":37,"n_words":4,"text":"Danish vision for AI","line_no":150}
+{"page":8,"col":1,"y":224,"x":135,"x_end":547,"height":12,"n_words":17,"text":"In Denmark, we have a solid starting point for use the technology to improve both public welfare","line_no":151}
+{"page":8,"col":1,"y":236,"x":135,"x_end":527,"height":12,"n_words":16,"text":"working with developing and using AI, and we must and our competitiveness in a global economy.","line_no":152}
+{"page":8,"col":1,"y":248,"x":135,"x_end":520,"height":12,"n_words":18,"text":"prioritise this effort if we are to continue to have This must be done with respect for citizens’","line_no":153}
+{"page":8,"col":1,"y":260,"x":135,"x_end":498,"height":12,"n_words":10,"text":"a world-class digital welfare society. fundamental rights and Danish values.","line_no":154}
+{"page":8,"col":1,"y":284,"x":135,"x_end":538,"height":12,"n_words":21,"text":"It’s not only relevant to focus on what we can do In this light, having a shared vision that can pave","line_no":155}
+{"page":8,"col":1,"y":296,"x":135,"x_end":543,"height":12,"n_words":18,"text":"with technology. It’s also pertinent to focus on the way by creating a solid foundation and a clear","line_no":156}
+{"page":8,"col":1,"y":308,"x":135,"x_end":541,"height":12,"n_words":16,"text":"what we want from technology. Therefore, it is direction for developing and using AI in Denmark","line_no":157}
+{"page":8,"col":1,"y":320,"x":135,"x_end":394,"height":12,"n_words":11,"text":"essential to ensure that we, in Denmark, utilise the is essential.","line_no":158}
+{"page":8,"col":1,"y":332,"x":135,"x_end":336,"height":12,"n_words":10,"text":"potential of AI in the best possible way and actively","line_no":159}
+{"page":9,"col":1,"y":25,"x":42,"x_end":566,"height":10,"n_words":6,"text":"STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE 9","line_no":160}
+{"page":9,"col":1,"y":85,"x":149,"x_end":351,"height":25,"n_words":4,"text":"Danish vision for AI","line_no":161}
+{"page":9,"col":1,"y":109,"x":149,"x_end":428,"height":25,"n_words":4,"text":"– three guiding principles","line_no":162}
+{"page":9,"col":1,"y":226,"x":149,"x_end":525,"height":13,"n_words":11,"text":"Denmark must lead the way when it comes to responsible utilisation","line_no":163}
+{"page":9,"col":1,"y":242,"x":149,"x_end":550,"height":13,"n_words":11,"text":"of the opportunities offered by AI – especially regarding delivering better","line_no":164}
+{"page":9,"col":1,"y":258,"x":149,"x_end":524,"height":13,"n_words":12,"text":"welfare, a more efficient public sector, freeing up time for core tasks","line_no":165}
+{"page":9,"col":1,"y":274,"x":149,"x_end":524,"height":13,"n_words":12,"text":"and driving growth. With an eye on the fundamental rights of Danes,","line_no":166}
+{"page":9,"col":1,"y":290,"x":149,"x_end":539,"height":13,"n_words":10,"text":"we must ensure that citizens, the research community, businesses and","line_no":167}
+{"page":9,"col":1,"y":306,"x":149,"x_end":453,"height":13,"n_words":10,"text":"the welfare society can get the most out of technology.","line_no":168}
+{"page":9,"col":1,"y":338,"x":149,"x_end":511,"height":13,"n_words":11,"text":"The government wants using and developing AI in Denmark to be","line_no":169}
+{"page":9,"col":1,"y":354,"x":149,"x_end":412,"height":13,"n_words":6,"text":"organised according to three guiding principles:","line_no":170}
+{"page":9,"col":1,"y":431,"x":83,"x_end":448,"height":13,"n_words":10,"text":"1 Developing and using AI must be centred on citizens’","line_no":171}
+{"page":9,"col":1,"y":448,"x":149,"x_end":475,"height":13,"n_words":8,"text":"fundamental rights and in accordance with Danish values.","line_no":172}
+{"page":9,"col":1,"y":509,"x":149,"x_end":507,"height":13,"n_words":8,"text":"Danish companies must be globally competitive and, therefore,","line_no":173}
+{"page":9,"col":1,"y":525,"x":82,"x_end":499,"height":13,"n_words":12,"text":"2 have the best opportunities –including in the EU – to develop,","line_no":174}
+{"page":9,"col":1,"y":541,"x":149,"x_end":482,"height":13,"n_words":10,"text":"apply and sell solutions and business models based on the","line_no":175}
+{"page":9,"col":1,"y":557,"x":149,"x_end":269,"height":13,"n_words":4,"text":"responsible use of AI.","line_no":176}
+{"page":9,"col":1,"y":619,"x":149,"x_end":508,"height":13,"n_words":11,"text":"Denmark must be world-leading in using AI in the public sector.","line_no":177}
+{"page":9,"col":1,"y":635,"x":82,"x_end":507,"height":13,"n_words":12,"text":"3 AI is a crucial tool for freeing up labour, reducing administration","line_no":178}
+{"page":9,"col":1,"y":651,"x":149,"x_end":488,"height":13,"n_words":10,"text":"and increasing quality in the public sector to benefit citizens","line_no":179}
+{"page":9,"col":1,"y":667,"x":149,"x_end":239,"height":13,"n_words":2,"text":"and businesses.","line_no":180}
+{"page":10,"col":1,"y":25,"x":28,"x_end":552,"height":10,"n_words":6,"text":"10 STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE","line_no":181}
+{"page":10,"col":1,"y":82,"x":28,"x_end":333,"height":37,"n_words":3,"text":"Four new initiatives","line_no":182}
+{"page":10,"col":1,"y":114,"x":28,"x_end":404,"height":37,"n_words":6,"text":"to help pave the way for","line_no":183}
+{"page":10,"col":1,"y":146,"x":28,"x_end":251,"height":37,"n_words":2,"text":"responsible AI","line_no":184}
+{"page":10,"col":1,"y":224,"x":135,"x_end":537,"height":12,"n_words":16,"text":"Four new initiatives are being launched, all of sector and ensure advice on the responsible use","line_no":185}
+{"page":10,"col":1,"y":236,"x":135,"x_end":535,"height":12,"n_words":16,"text":"which strengthen the foundation and pave the way of AI for companies and authorities from skilled","line_no":186}
+{"page":10,"col":1,"y":248,"x":135,"x_end":550,"height":12,"n_words":13,"text":"for intensifying the use, spread and development researchers at Danish universities. The government","line_no":187}
+{"page":10,"col":1,"y":260,"x":135,"x_end":528,"height":12,"n_words":13,"text":"of responsible AI in Denmark. will also develop a secure platform for Danish","line_no":188}
+{"page":10,"col":1,"y":272,"x":349,"x_end":533,"height":12,"n_words":7,"text":"language models and release good Danish data","line_no":189}
+{"page":10,"col":1,"y":284,"x":135,"x_end":411,"height":12,"n_words":12,"text":"The development of AI is fast-paced and today on a large scale.","line_no":190}
+{"page":10,"col":1,"y":296,"x":135,"x_end":309,"height":12,"n_words":8,"text":"driven by large international tech giants. It is","line_no":191}
+{"page":10,"col":1,"y":308,"x":135,"x_end":527,"height":12,"n_words":14,"text":"important that Denmark and Europe stand stronger The Agreement on an ambitious and responsible","line_no":192}
+{"page":10,"col":1,"y":320,"x":135,"x_end":529,"height":12,"n_words":16,"text":"in this development and that we set a safe and strategy for Denmark’s digital development from","line_no":193}
+{"page":10,"col":1,"y":332,"x":135,"x_end":532,"height":12,"n_words":12,"text":"responsible direction. So that Danish companies February 2024 allocated a financial framework","line_no":194}
+{"page":10,"col":1,"y":344,"x":135,"x_end":539,"height":12,"n_words":16,"text":"can streamline and develop new products, of DKK 62.5 million in 2024-2027 for AI to fund","line_no":195}
+{"page":10,"col":1,"y":356,"x":135,"x_end":545,"height":12,"n_words":15,"text":"authorities can offer better services, and society Initiatives 2, 3 and 4. Furthermore, the agreement","line_no":196}
+{"page":10,"col":1,"y":368,"x":135,"x_end":515,"height":12,"n_words":15,"text":"can solve new and complex challenges in the on the research reserve for 2025 allocates","line_no":197}
+{"page":10,"col":1,"y":380,"x":135,"x_end":524,"height":12,"n_words":10,"text":"future. DKK 40 million to Initiatives 2 and 3. Finally,","line_no":198}
+{"page":10,"col":1,"y":392,"x":349,"x_end":519,"height":12,"n_words":9,"text":"DKK 30.6 million has been set aside for the","line_no":199}
+{"page":10,"col":1,"y":404,"x":135,"x_end":520,"height":12,"n_words":14,"text":"Therefore, the four new initiatives focus on areas Digital Taskforce for Artificial Intelligence in","line_no":200}
+{"page":10,"col":1,"y":416,"x":135,"x_end":395,"height":12,"n_words":9,"text":"central to developing and using AI. The government 2025-2027.","line_no":201}
+{"page":10,"col":1,"y":428,"x":135,"x_end":315,"height":12,"n_words":8,"text":"will roll out AI solutions throughout the public","line_no":202}
+{"page":10,"col":1,"y":499,"x":69,"x_end":475,"height":18,"n_words":7,"text":"1 The Digital Taskforce on Artificial Intelligence","line_no":203}
+{"page":10,"col":1,"y":519,"x":135,"x_end":458,"height":18,"n_words":6,"text":"shall make the public sector world-leading","line_no":204}
+{"page":10,"col":1,"y":578,"x":68,"x_end":369,"height":18,"n_words":5,"text":"2 Centre for Artificial Intelligence","line_no":205}
+{"page":10,"col":1,"y":598,"x":135,"x_end":208,"height":18,"n_words":2,"text":"in Society","line_no":206}
+{"page":10,"col":1,"y":658,"x":68,"x_end":462,"height":18,"n_words":6,"text":"3 Secure platform for developing transparent","line_no":207}
+{"page":10,"col":1,"y":678,"x":135,"x_end":322,"height":18,"n_words":3,"text":"Danish language models","line_no":208}
+{"page":10,"col":1,"y":738,"x":68,"x_end":323,"height":18,"n_words":6,"text":"4 Danish text data must be","line_no":209}
+{"page":10,"col":1,"y":758,"x":135,"x_end":262,"height":18,"n_words":2,"text":"freely accessible","line_no":210}
+{"page":11,"col":1,"y":25,"x":42,"x_end":566,"height":10,"n_words":6,"text":"STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE 11","line_no":211}
+{"page":11,"col":1,"y":85,"x":149,"x_end":244,"height":25,"n_words":2,"text":"Initiative 1","line_no":212}
+{"page":11,"col":1,"y":104,"x":73,"x_end":508,"height":25,"n_words":6,"text":"1 The Digital Taskforce on Artificial","line_no":213}
+{"page":11,"col":1,"y":133,"x":149,"x_end":519,"height":25,"n_words":5,"text":"Intelligence shall make the public","line_no":214}
+{"page":11,"col":1,"y":157,"x":149,"x_end":377,"height":25,"n_words":2,"text":"sector world-leading","line_no":215}
+{"page":11,"col":1,"y":224,"x":149,"x_end":546,"height":12,"n_words":15,"text":"The Danish public sector must be world-leading in and coordinated initiative to develop and scale","line_no":216}
+{"page":11,"col":1,"y":236,"x":149,"x_end":551,"height":12,"n_words":19,"text":"using AI, which is already used in some areas in the AI solutions in the Danish public sector, thereby","line_no":217}
+{"page":11,"col":1,"y":248,"x":149,"x_end":552,"height":12,"n_words":15,"text":"Danish public sector, but the potential is much helping to free up labour, reduce administration,","line_no":218}
+{"page":11,"col":1,"y":260,"x":149,"x_end":540,"height":12,"n_words":9,"text":"greater. and increase the quality of public services for","line_no":219}
+{"page":11,"col":1,"y":272,"x":363,"x_end":512,"height":12,"n_words":6,"text":"the benefit of citizens and businesses.","line_no":220}
+{"page":11,"col":1,"y":284,"x":149,"x_end":350,"height":12,"n_words":9,"text":"This also applies to the healthcare sector. There are","line_no":221}
+{"page":11,"col":1,"y":296,"x":149,"x_end":546,"height":12,"n_words":15,"text":"examples of AI being used in some hospitals, for Today, there are some organisational, technical","line_no":222}
+{"page":11,"col":1,"y":308,"x":149,"x_end":542,"height":12,"n_words":16,"text":"instance, by specialists assessing X-rays regarding and legal barriers to the utilization of AI in the","line_no":223}
+{"page":11,"col":1,"y":320,"x":149,"x_end":556,"height":12,"n_words":15,"text":"breast cancer screening, where the technology Danish public sector. The Task force will focus on","line_no":224}
+{"page":11,"col":1,"y":332,"x":149,"x_end":542,"height":12,"n_words":14,"text":"can replace one of the two specialists assessing identifying the most critical prerequisites and,","line_no":225}
+{"page":11,"col":1,"y":344,"x":149,"x_end":550,"height":12,"n_words":14,"text":"the screening examination. The tool frees up time if necessary, propose adjustments to regulation,","line_no":226}
+{"page":11,"col":1,"y":356,"x":149,"x_end":484,"height":12,"n_words":10,"text":"among specialists and supports faster patient care. legislation and/or organisation.","line_no":227}
+{"page":11,"col":1,"y":368,"x":149,"x_end":346,"height":12,"n_words":8,"text":"AI can also provide additional decision support for","line_no":228}
+{"page":11,"col":1,"y":380,"x":149,"x_end":545,"height":12,"n_words":15,"text":"healthcare professionals. For instance, there are The Task force will as its assignment develop a","line_no":229}
+{"page":11,"col":1,"y":392,"x":149,"x_end":554,"height":12,"n_words":19,"text":"examples of AI used in emergency phone calls with vision for using AI in the public sector. The vision","line_no":230}
+{"page":11,"col":1,"y":404,"x":149,"x_end":545,"height":12,"n_words":15,"text":"patients where the technology is used to help must include specific objectives for the impact","line_no":231}
+{"page":11,"col":1,"y":416,"x":149,"x_end":553,"height":12,"n_words":18,"text":"detect signs of cardiac arrest. In this way, the of the task force’s work, including the number of","line_no":232}
+{"page":11,"col":1,"y":428,"x":149,"x_end":559,"height":12,"n_words":19,"text":"technology can contribute to a faster and better FTEs that can be freed up through AI in the public","line_no":233}
+{"page":11,"col":1,"y":440,"x":149,"x_end":538,"height":12,"n_words":14,"text":"assessment of patients and relieve essential sector by 2030. The vision must also include","line_no":234}
+{"page":11,"col":1,"y":452,"x":149,"x_end":558,"height":12,"n_words":17,"text":"resources in the healthcare service. In other a proposal for which sectors or areas in the public","line_no":235}
+{"page":11,"col":1,"y":464,"x":149,"x_end":553,"height":12,"n_words":14,"text":"words, the potential of AI is huge. sector where initiatives should be launched first.","line_no":236}
+{"page":11,"col":1,"y":476,"x":363,"x_end":544,"height":12,"n_words":8,"text":"The task force must then deliver proposals for","line_no":237}
+{"page":11,"col":1,"y":488,"x":149,"x_end":542,"height":12,"n_words":16,"text":"A third example is the home care sector, where specific solutions that can fulfil the objectives","line_no":238}
+{"page":11,"col":1,"y":500,"x":149,"x_end":413,"height":12,"n_words":8,"text":"speech-to-text technology could support increased in the vision.","line_no":239}
+{"page":11,"col":1,"y":512,"x":149,"x_end":334,"height":12,"n_words":7,"text":"quality and efficiency in task fulfilment. Speech","line_no":240}
+{"page":11,"col":1,"y":524,"x":149,"x_end":550,"height":12,"n_words":11,"text":"recognition and text-to-speech technology will In future financial agreements, the government,","line_no":241}
+{"page":11,"col":1,"y":536,"x":149,"x_end":553,"height":12,"n_words":12,"text":"ease the documentation work for employees, Local Government Denmark and Danish Regions","line_no":242}
+{"page":11,"col":1,"y":548,"x":149,"x_end":545,"height":12,"n_words":17,"text":"allowing them to focus their time on their core will provide the necessary funding for the task","line_no":243}
+{"page":11,"col":1,"y":560,"x":149,"x_end":562,"height":12,"n_words":9,"text":"tasks. force’s work and for the implementation of specific","line_no":244}
+{"page":11,"col":1,"y":572,"x":363,"x_end":553,"height":12,"n_words":7,"text":"solutions in the state, municipalities and regions.","line_no":245}
+{"page":11,"col":1,"y":584,"x":149,"x_end":538,"height":12,"n_words":19,"text":"To accelerate the roll-out of AI in the public sector, The parties also agree that the benefits of AI","line_no":246}
+{"page":11,"col":1,"y":596,"x":149,"x_end":555,"height":12,"n_words":15,"text":"the government, together with Local Government and new technology in the public sector must, to","line_no":247}
+{"page":11,"col":1,"y":608,"x":149,"x_end":547,"height":12,"n_words":13,"text":"Denmark and Danish Regions, have established the greatest extent possible, be made available","line_no":248}
+{"page":11,"col":1,"y":620,"x":149,"x_end":462,"height":12,"n_words":10,"text":"a Digital Taskforce for Artificial Intelligence (Task and prioritised politically.","line_no":249}
+{"page":11,"col":1,"y":632,"x":149,"x_end":337,"height":12,"n_words":8,"text":"force). The Task force shall promote a structured","line_no":250}
+{"page":11,"col":1,"y":692,"x":166,"x_end":427,"height":13,"n_words":9,"text":"AI can reduce waiting time for a new carport","line_no":251}
+{"page":11,"col":1,"y":711,"x":166,"x_end":515,"height":12,"n_words":13,"text":"AI can streamline the case processing of building applications for citizens and businesses.","line_no":252}
+{"page":11,"col":1,"y":723,"x":166,"x_end":529,"height":12,"n_words":14,"text":"By using AI to screen applications to assess their completeness and whether the applications","line_no":253}
+{"page":11,"col":1,"y":735,"x":166,"x_end":539,"height":12,"n_words":15,"text":"are ready to be included in case processing, administration in building projects can be improved","line_no":254}
+{"page":11,"col":1,"y":747,"x":166,"x_end":515,"height":12,"n_words":14,"text":"and made more efficient. This can give citizens and businesses faster answers to whether","line_no":255}
+{"page":11,"col":1,"y":759,"x":166,"x_end":368,"height":12,"n_words":9,"text":"they can build a carport or expand their warehouse.","line_no":256}
+{"page":12,"col":1,"y":25,"x":28,"x_end":552,"height":10,"n_words":6,"text":"12 STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE","line_no":257}
+{"page":12,"col":1,"y":85,"x":135,"x_end":234,"height":25,"n_words":2,"text":"Initiative 2","line_no":258}
+{"page":12,"col":1,"y":104,"x":57,"x_end":342,"height":25,"n_words":4,"text":"2 Centre for Artificial","line_no":259}
+{"page":12,"col":1,"y":133,"x":135,"x_end":377,"height":25,"n_words":3,"text":"Intelligence in Society","line_no":260}
+{"page":12,"col":1,"y":224,"x":135,"x_end":533,"height":12,"n_words":17,"text":"Governments and businesses see great opportuni - The centre will serve as a single point of access","line_no":261}
+{"page":12,"col":1,"y":236,"x":135,"x_end":540,"height":12,"n_words":16,"text":"ties in using AI to improve efficiency, increase to knowledge and advice on how authorities and","line_no":262}
+{"page":12,"col":1,"y":248,"x":135,"x_end":528,"height":12,"n_words":16,"text":"quality and drive innovation. However, many need companies can best use AI in practice. It must","line_no":263}
+{"page":12,"col":1,"y":260,"x":135,"x_end":540,"height":12,"n_words":15,"text":"more knowledge and advice on how best to use provide advice that combines technical solutions","line_no":264}
+{"page":12,"col":1,"y":272,"x":135,"x_end":524,"height":12,"n_words":14,"text":"technology in a socially responsible and ethical with social, political, cultural and ethical con-","line_no":265}
+{"page":12,"col":1,"y":284,"x":135,"x_end":532,"height":12,"n_words":8,"text":"way. siderations. The centre will ensure that leading","line_no":266}
+{"page":12,"col":1,"y":296,"x":349,"x_end":526,"height":12,"n_words":7,"text":"researchers in AI in Denmark contribute their","line_no":267}
+{"page":12,"col":1,"y":308,"x":135,"x_end":537,"height":12,"n_words":16,"text":"In 2023, 15% of Danish companies used AI. expertise to increase the quality of the develop-","line_no":268}
+{"page":12,"col":1,"y":320,"x":135,"x_end":516,"height":12,"n_words":15,"text":"In 2024, this has increased to 28%. However, ment of specific projects in authorities and","line_no":269}
+{"page":12,"col":1,"y":332,"x":135,"x_end":542,"height":12,"n_words":14,"text":"we need more people on board. companies. By bridging the gap between interna -","line_no":270}
+{"page":12,"col":1,"y":344,"x":349,"x_end":536,"height":12,"n_words":7,"text":"tional research results and practice in Denmark,","line_no":271}
+{"page":12,"col":1,"y":356,"x":135,"x_end":535,"height":12,"n_words":15,"text":"To equip governments and businesses for the new the centre can boost responsible innovation for","line_no":272}
+{"page":12,"col":1,"y":368,"x":135,"x_end":518,"height":12,"n_words":13,"text":"digital reality where AI enables the far-reaching authorities and companies working with AI.","line_no":273}
+{"page":12,"col":1,"y":380,"x":135,"x_end":311,"height":12,"n_words":7,"text":"transformation of our work, they need better","line_no":274}
+{"page":12,"col":1,"y":392,"x":135,"x_end":533,"height":12,"n_words":17,"text":"access to the latest research-based knowledge and At the same time, the centre will conduct inde -","line_no":275}
+{"page":12,"col":1,"y":404,"x":135,"x_end":547,"height":12,"n_words":12,"text":"international experience, which will put them in pendent research and practice-oriented evaluation","line_no":276}
+{"page":12,"col":1,"y":416,"x":135,"x_end":535,"height":12,"n_words":15,"text":"a better position to handle the technological and monitoring of generative AI. The centre will","line_no":277}
+{"page":12,"col":1,"y":428,"x":135,"x_end":537,"height":12,"n_words":14,"text":"transformation. At the same time, we must ensure contribute to a dedicated research environment","line_no":278}
+{"page":12,"col":1,"y":440,"x":135,"x_end":526,"height":12,"n_words":14,"text":"that technology development and its implementa - and retain and attract talented researchers in","line_no":279}
+{"page":12,"col":1,"y":452,"x":135,"x_end":526,"height":12,"n_words":13,"text":"tion reflect Danish values such as democracy, Denmark. With its interdisciplinary focus, the","line_no":280}
+{"page":12,"col":1,"y":464,"x":135,"x_end":549,"height":12,"n_words":12,"text":"rights, ethics and responsibility. centre will create new and valuable knowledge and","line_no":281}
+{"page":12,"col":1,"y":476,"x":349,"x_end":544,"height":12,"n_words":7,"text":"ensure that Denmark can actively and responsibly","line_no":282}
+{"page":12,"col":1,"y":488,"x":135,"x_end":525,"height":12,"n_words":15,"text":"The government wants to establish an inter - influence the development and roll-out of AI.","line_no":283}
+{"page":12,"col":1,"y":500,"x":135,"x_end":335,"height":12,"n_words":8,"text":"disciplinary centre for research and advice on using","line_no":284}
+{"page":12,"col":1,"y":512,"x":135,"x_end":535,"height":12,"n_words":19,"text":"AI in society. The centre will work closely with the DKK 20.7 million will be allocated to the centre","line_no":285}
+{"page":12,"col":1,"y":524,"x":135,"x_end":542,"height":12,"n_words":15,"text":"Pioneer Centre for Artificial Intelligence, which in 2024-2027. In addition, DKK 30 million will be","line_no":286}
+{"page":12,"col":1,"y":536,"x":135,"x_end":545,"height":12,"n_words":12,"text":"involves several Danish universities. set aside in the 2025 research reserve agreement.","line_no":287}
+{"page":12,"col":1,"y":692,"x":152,"x_end":441,"height":13,"n_words":6,"text":"Great potential for responsible language models","line_no":288}
+{"page":12,"col":1,"y":711,"x":152,"x_end":491,"height":12,"n_words":12,"text":"For example, generative AI is increasingly used for information retrieval and generating","line_no":289}
+{"page":12,"col":1,"y":723,"x":152,"x_end":518,"height":12,"n_words":13,"text":"new text, images and sound, offering huge potential for innovation and resource optimisation","line_no":290}
+{"page":12,"col":1,"y":735,"x":152,"x_end":518,"height":12,"n_words":14,"text":"in many parts of society. Generative AI can ‘hallucinate’, fabricate information, and not always","line_no":291}
+{"page":12,"col":1,"y":747,"x":152,"x_end":489,"height":12,"n_words":14,"text":"provide source references. The centre will research how we can create more value and","line_no":292}
+{"page":12,"col":1,"y":759,"x":152,"x_end":481,"height":12,"n_words":11,"text":"ensure transparency and fewer errors and misinformation when using generative AI.","line_no":293}
+{"page":13,"col":1,"y":25,"x":42,"x_end":566,"height":10,"n_words":6,"text":"STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE 13","line_no":294}
+{"page":13,"col":1,"y":85,"x":149,"x_end":248,"height":25,"n_words":2,"text":"Initiative 3","line_no":295}
+{"page":13,"col":1,"y":104,"x":72,"x_end":490,"height":25,"n_words":5,"text":"3 Secure platform for developing","line_no":296}
+{"page":13,"col":1,"y":133,"x":149,"x_end":465,"height":25,"n_words":3,"text":"transparent Danish language","line_no":297}
+{"page":13,"col":1,"y":157,"x":149,"x_end":230,"height":25,"n_words":1,"text":"models","line_no":298}
+{"page":13,"col":1,"y":224,"x":149,"x_end":557,"height":12,"n_words":14,"text":"There is a need to develop transparent Danish resources for citizen-centric services and improve","line_no":299}
+{"page":13,"col":1,"y":236,"x":149,"x_end":529,"height":12,"n_words":12,"text":"language models to solve limited tasks where the competitiveness of Danish companies.","line_no":300}
+{"page":13,"col":1,"y":248,"x":149,"x_end":337,"height":12,"n_words":7,"text":"understanding Danish norms and values and the","line_no":301}
+{"page":13,"col":1,"y":260,"x":149,"x_end":544,"height":12,"n_words":13,"text":"Danish language is important. The initiative will be run under the auspices of","line_no":302}
+{"page":13,"col":1,"y":272,"x":363,"x_end":556,"height":12,"n_words":7,"text":"the Danish Foundations Models – a collaboration","line_no":303}
+{"page":13,"col":1,"y":284,"x":149,"x_end":540,"height":12,"n_words":13,"text":"Generative language models are AI capable of between Aarhus University, the University of","line_no":304}
+{"page":13,"col":1,"y":296,"x":149,"x_end":559,"height":12,"n_words":11,"text":"understanding and generating human language. Southern Denmark, the University of Copenhagen","line_no":305}
+{"page":13,"col":1,"y":308,"x":149,"x_end":544,"height":12,"n_words":15,"text":"For example, they can be used to develop chatbots and the Alexandra Institute on research-based","line_no":306}
+{"page":13,"col":1,"y":320,"x":149,"x_end":558,"height":12,"n_words":14,"text":"that can understand and respond to users. development of language models. The models can","line_no":307}
+{"page":13,"col":1,"y":332,"x":363,"x_end":565,"height":12,"n_words":9,"text":"be accessed free of charge (open source) by, among","line_no":308}
+{"page":13,"col":1,"y":344,"x":149,"x_end":560,"height":12,"n_words":14,"text":"Therefore, a secure platform for developing and others, authorities and companies, which will pave","line_no":309}
+{"page":13,"col":1,"y":356,"x":149,"x_end":556,"height":12,"n_words":17,"text":"training language models based on principles such the way for Denmark to utilise the potential of AI","line_no":310}
+{"page":13,"col":1,"y":368,"x":149,"x_end":563,"height":12,"n_words":13,"text":"as transparency and data protection must be with accountability, data security and transparency","line_no":311}
+{"page":13,"col":1,"y":380,"x":149,"x_end":426,"height":12,"n_words":9,"text":"established for Danish companies and authorities at the forefront.","line_no":312}
+{"page":13,"col":1,"y":392,"x":149,"x_end":333,"height":12,"n_words":6,"text":"to access. Smaller, specialised language models","line_no":313}
+{"page":13,"col":1,"y":404,"x":149,"x_end":533,"height":12,"n_words":15,"text":"can be developed from the platform for Danish The initiative also interacts with the Danish","line_no":314}
+{"page":13,"col":1,"y":416,"x":149,"x_end":562,"height":12,"n_words":13,"text":"companies and authorities. For example, in health- Language Model Consortium, where the Alexandra","line_no":315}
+{"page":13,"col":1,"y":428,"x":149,"x_end":551,"height":12,"n_words":13,"text":"care, citizen contact or administration. Smaller, Institute, IBM Denmark, the Danish Chamber of","line_no":316}
+{"page":13,"col":1,"y":440,"x":149,"x_end":560,"height":12,"n_words":14,"text":"specialised language models could, for example, Commerce and a wide range of other stakeholders","line_no":317}
+{"page":13,"col":1,"y":452,"x":149,"x_end":558,"height":12,"n_words":17,"text":"be used in clinical research in healthcare. When are working to secure more Danish data on which","line_no":318}
+{"page":13,"col":1,"y":464,"x":149,"x_end":544,"height":12,"n_words":13,"text":"contacting the hospital or local municipality, Danish language models can be safely trained.","line_no":319}
+{"page":13,"col":1,"y":476,"x":149,"x_end":342,"height":12,"n_words":7,"text":"chatbots can provide accurate and quick answers","line_no":320}
+{"page":13,"col":1,"y":488,"x":149,"x_end":557,"height":12,"n_words":18,"text":"and guide you around the clock to the correct DKK 20.7 million will be allocated to the platform","line_no":321}
+{"page":13,"col":1,"y":500,"x":149,"x_end":551,"height":12,"n_words":9,"text":"information. in 2024-2027. Moreover, DKK 10 million will be","line_no":322}
+{"page":13,"col":1,"y":512,"x":363,"x_end":545,"height":12,"n_words":7,"text":"allocated to research and innovation in Danish","line_no":323}
+{"page":13,"col":1,"y":524,"x":149,"x_end":547,"height":12,"n_words":15,"text":"The models will be freely available for, among language models based on generative AI under","line_no":324}
+{"page":13,"col":1,"y":536,"x":149,"x_end":546,"height":12,"n_words":14,"text":"others, companies and authorities to use and the auspices of the Danish Foundation Models","line_no":325}
+{"page":13,"col":1,"y":548,"x":149,"x_end":535,"height":12,"n_words":13,"text":"further develop Danish language models for with the agreement on the research reserve","line_no":326}
+{"page":13,"col":1,"y":560,"x":149,"x_end":400,"height":12,"n_words":5,"text":"their own contexts. for 2025.","line_no":327}
+{"page":13,"col":1,"y":584,"x":149,"x_end":321,"height":12,"n_words":8,"text":"With the platform, the public sector and the","line_no":328}
+{"page":13,"col":1,"y":596,"x":149,"x_end":347,"height":12,"n_words":6,"text":"business community can use secure, Danish-based","line_no":329}
+{"page":13,"col":1,"y":608,"x":149,"x_end":347,"height":12,"n_words":8,"text":"language models to improve service levels, free up","line_no":330}
+{"page":13,"col":1,"y":692,"x":166,"x_end":338,"height":13,"n_words":5,"text":"A chatbot that helps patients","line_no":331}
+{"page":13,"col":1,"y":711,"x":166,"x_end":529,"height":12,"n_words":13,"text":"Rigshospitalet (a highly specialised hospital in Denmark) uses a chatbot in some departments","line_no":332}
+{"page":13,"col":1,"y":723,"x":166,"x_end":513,"height":12,"n_words":14,"text":"that can answer questions from patients and relatives around the clock. For instance, the","line_no":333}
+{"page":13,"col":1,"y":735,"x":166,"x_end":529,"height":12,"n_words":13,"text":"chatbot can answer questions about fasting rules, common side effects and restrictions after","line_no":334}
+{"page":13,"col":1,"y":747,"x":166,"x_end":523,"height":12,"n_words":16,"text":"surgery. The chatbot will, in turn, direct patients to speak to a healthcare professional if, for","line_no":335}
+{"page":13,"col":1,"y":759,"x":166,"x_end":371,"height":12,"n_words":7,"text":"example, they ask about life expectancy predictions.","line_no":336}
+{"page":14,"col":1,"y":25,"x":28,"x_end":552,"height":10,"n_words":6,"text":"14 STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE","line_no":337}
+{"page":14,"col":1,"y":85,"x":135,"x_end":234,"height":25,"n_words":2,"text":"Initiative 4","line_no":338}
+{"page":14,"col":1,"y":104,"x":57,"x_end":371,"height":25,"n_words":5,"text":"4 Danish text data must","line_no":339}
+{"page":14,"col":1,"y":133,"x":135,"x_end":351,"height":25,"n_words":3,"text":"be freely accessible","line_no":340}
+{"page":14,"col":1,"y":224,"x":135,"x_end":547,"height":12,"n_words":17,"text":"Denmark is a small country with a unique language The initiative will initially provide open Danish text","line_no":341}
+{"page":14,"col":1,"y":236,"x":135,"x_end":544,"height":12,"n_words":16,"text":"and culture. Language models are only as effective data from the Danish National Archives, the Royal","line_no":342}
+{"page":14,"col":1,"y":248,"x":135,"x_end":538,"height":12,"n_words":16,"text":"as the data they are trained on. Today, most Danish Library and the Danish Parliament. There","line_no":343}
+{"page":14,"col":1,"y":260,"x":135,"x_end":543,"height":12,"n_words":17,"text":"major language models are developed by US tech are already large amounts of Danish data that can","line_no":344}
+{"page":14,"col":1,"y":272,"x":135,"x_end":534,"height":12,"n_words":14,"text":"companies and are primarily trained on English/ create tremendous value, such as in developing","line_no":345}
+{"page":14,"col":1,"y":284,"x":135,"x_end":536,"height":12,"n_words":14,"text":"US data. This can, for instance, reinforce American limited language models. However, this requires","line_no":346}
+{"page":14,"col":1,"y":296,"x":135,"x_end":533,"height":12,"n_words":18,"text":"cultural values and traditions, which means these the data to be presented in a way that makes it","line_no":347}
+{"page":14,"col":1,"y":308,"x":135,"x_end":543,"height":12,"n_words":16,"text":"language models sometimes perform less accessible and in a format that can be used in, for","line_no":348}
+{"page":14,"col":1,"y":320,"x":135,"x_end":548,"height":12,"n_words":10,"text":"effectively in Denmark. instance, developing language models. At the same","line_no":349}
+{"page":14,"col":1,"y":332,"x":349,"x_end":540,"height":12,"n_words":6,"text":"time, copyright and personal data considerations","line_no":350}
+{"page":14,"col":1,"y":344,"x":135,"x_end":540,"height":12,"n_words":18,"text":"In many contexts, it can be vital that a digital must be addressed. The initiative will explore the","line_no":351}
+{"page":14,"col":1,"y":356,"x":135,"x_end":537,"height":12,"n_words":17,"text":"assistant – based on a language model – can be possibility of acquiring copyrighted data for free","line_no":352}
+{"page":14,"col":1,"y":368,"x":135,"x_end":364,"height":12,"n_words":12,"text":"used in Danish and in a Danish context, such as if use.","line_no":353}
+{"page":14,"col":1,"y":380,"x":135,"x_end":314,"height":12,"n_words":10,"text":"it is to help a doctor dictate patient records in","line_no":354}
+{"page":14,"col":1,"y":392,"x":135,"x_end":519,"height":12,"n_words":8,"text":"Danish. Open-source text data will ensure easy and","line_no":355}
+{"page":14,"col":1,"y":404,"x":349,"x_end":538,"height":12,"n_words":7,"text":"efficient access to data and thereby accelerating","line_no":356}
+{"page":14,"col":1,"y":416,"x":135,"x_end":526,"height":12,"n_words":14,"text":"Danish text data is a critical prerequisite for innovation in small and medium-sized Danish","line_no":357}
+{"page":14,"col":1,"y":428,"x":135,"x_end":517,"height":12,"n_words":15,"text":"ensuring AI performs well in Danish in the future companies. With open-source text data, all","line_no":358}
+{"page":14,"col":1,"y":440,"x":135,"x_end":533,"height":12,"n_words":17,"text":"– both in terms of language and cultural under - stakeholders – both Danish and international –","line_no":359}
+{"page":14,"col":1,"y":452,"x":135,"x_end":519,"height":12,"n_words":15,"text":"standing. Therefore, Danish text data must be can use data to create competitive, Danish -","line_no":360}
+{"page":14,"col":1,"y":464,"x":135,"x_end":541,"height":12,"n_words":15,"text":"standardised and made open source and freely language AI solutions. The available data must be","line_no":361}
+{"page":14,"col":1,"y":476,"x":135,"x_end":544,"height":12,"n_words":12,"text":"available for developing AI solutions, such as accessible and open-source on sprogteknologi.dk,","line_no":362}
+{"page":14,"col":1,"y":488,"x":135,"x_end":528,"height":12,"n_words":10,"text":"Danish language models. where it will be displayed alongside additional","line_no":363}
+{"page":14,"col":1,"y":500,"x":349,"x_end":435,"height":12,"n_words":3,"text":"Danish language data.","line_no":364}
+{"page":14,"col":1,"y":512,"x":135,"x_end":335,"height":12,"n_words":7,"text":"The ongoing development of new language models","line_no":365}
+{"page":14,"col":1,"y":524,"x":135,"x_end":549,"height":12,"n_words":17,"text":"and innovative applications has led to an increasing DKK 21.1 million will be allocated to making Danish","line_no":366}
+{"page":14,"col":1,"y":536,"x":135,"x_end":537,"height":12,"n_words":15,"text":"demand for Danish data to train models and text data available from 2024-2027. In addition,","line_no":367}
+{"page":14,"col":1,"y":548,"x":135,"x_end":540,"height":12,"n_words":13,"text":"algorithms. Making Danish text data available will the Agreement on the Entrepreneurship Package","line_no":368}
+{"page":14,"col":1,"y":560,"x":135,"x_end":548,"height":12,"n_words":15,"text":"support better integration of the Danish language, allocates DKK 30 million annually for the purchase","line_no":369}
+{"page":14,"col":1,"y":572,"x":135,"x_end":537,"height":12,"n_words":16,"text":"culture and values into language models and AI of public Danish data, including focusing on text","line_no":370}
+{"page":14,"col":1,"y":584,"x":135,"x_end":505,"height":12,"n_words":14,"text":"solutions. For example, Danish text data can enable data for training models and algorithms.","line_no":371}
+{"page":14,"col":1,"y":596,"x":135,"x_end":337,"height":12,"n_words":8,"text":"companies to train their language models in Danish.","line_no":372}
+{"page":14,"col":1,"y":704,"x":152,"x_end":398,"height":13,"n_words":7,"text":"MUNI helps citizens in their everyday lives","line_no":373}
+{"page":14,"col":1,"y":723,"x":152,"x_end":486,"height":12,"n_words":14,"text":"The chatbot MUNI helps citizens in more than 30 of the country’s municipalities with","line_no":374}
+{"page":14,"col":1,"y":735,"x":152,"x_end":514,"height":12,"n_words":12,"text":"everything from building projects, passport orders, and MitID to assistive technology, school","line_no":375}
+{"page":14,"col":1,"y":747,"x":152,"x_end":524,"height":12,"n_words":13,"text":"enrolment, and elections, which has resulted in more than 400,000 conversations with citizens.","line_no":376}
+{"page":14,"col":1,"y":759,"x":152,"x_end":510,"height":12,"n_words":14,"text":"Today, MUNI can answer questions in 70 categories with more than 8,500 built-in answers.","line_no":377}
+{"page":15,"col":1,"y":25,"x":42,"x_end":566,"height":10,"n_words":6,"text":"STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE 15","line_no":378}
+{"page":15,"col":1,"y":82,"x":42,"x_end":419,"height":37,"n_words":3,"text":"Danish digital strengths","line_no":379}
+{"page":15,"col":1,"y":114,"x":42,"x_end":448,"height":37,"n_words":6,"text":"– a solid starting point for","line_no":380}
+{"page":15,"col":1,"y":146,"x":42,"x_end":419,"height":37,"n_words":4,"text":"using and developing AI","line_no":381}
+{"page":15,"col":1,"y":280,"x":149,"x_end":530,"height":12,"n_words":15,"text":"Denmark has been at the forefront of digital starting points for introducing AI. We must","line_no":382}
+{"page":15,"col":1,"y":292,"x":149,"x_end":548,"height":12,"n_words":12,"text":"development from an international perspective. maintain and accelerate this solid starting point","line_no":383}
+{"page":15,"col":1,"y":304,"x":149,"x_end":459,"height":12,"n_words":13,"text":"For example, Denmark has long been at the top of and ambitious approach.","line_no":384}
+{"page":15,"col":1,"y":316,"x":149,"x_end":343,"height":12,"n_words":8,"text":"the EU Digital Economy and Society Index (DESI),","line_no":385}
+{"page":15,"col":1,"y":328,"x":149,"x_end":556,"height":12,"n_words":14,"text":"which is partly because strategically important In 2024, the Ministry of Digital Affairs conducted","line_no":386}
+{"page":15,"col":1,"y":340,"x":149,"x_end":551,"height":12,"n_words":17,"text":"political decisions have been made since the turn a survey of ongoing and planned initiatives con -","line_no":387}
+{"page":15,"col":1,"y":352,"x":149,"x_end":521,"height":12,"n_words":17,"text":"of the millennium that has paved the way for digital cerning AI. The survey showed that over","line_no":388}
+{"page":15,"col":1,"y":364,"x":149,"x_end":533,"height":12,"n_words":16,"text":"transformation in Denmark. Today, we are at the DKK 1 billion has been allocated to projects","line_no":389}
+{"page":15,"col":1,"y":376,"x":149,"x_end":543,"height":12,"n_words":16,"text":"forefront of utilising the potential of digitalisation in involving AI. The projects are spread across 18","line_no":390}
+{"page":15,"col":1,"y":388,"x":149,"x_end":526,"height":12,"n_words":14,"text":"all parts of society. For example, Danish companies ministerial areas, ranging from concept to","line_no":391}
+{"page":15,"col":1,"y":400,"x":149,"x_end":551,"height":12,"n_words":16,"text":"are the most advanced in using AI in Europe. 15% operational. The most significant investments in","line_no":392}
+{"page":15,"col":1,"y":412,"x":149,"x_end":544,"height":12,"n_words":17,"text":"of Danish companies used AI in 2023 – almost AI have been made in research and education.","line_no":393}
+{"page":15,"col":1,"y":424,"x":149,"x_end":537,"height":12,"n_words":17,"text":"twice as many as the EU average, where 8% of Some projects investigate whether AI can be","line_no":394}
+{"page":15,"col":1,"y":436,"x":149,"x_end":553,"height":12,"n_words":15,"text":"companies used AI. In 2024, 28% of Danish labour-saving or used for mapping and analysing","line_no":395}
+{"page":15,"col":1,"y":448,"x":149,"x_end":451,"height":12,"n_words":8,"text":"companies will use AI. large amounts of data.","line_no":396}
+{"page":15,"col":1,"y":472,"x":149,"x_end":539,"height":12,"n_words":14,"text":"The development has been driven by high AI is already embedded in many cross-sector","line_no":397}
+{"page":15,"col":1,"y":484,"x":149,"x_end":551,"height":12,"n_words":14,"text":"ambitions across sectors where citizens, businesses initiatives that benefit society as a whole. These","line_no":398}
+{"page":15,"col":1,"y":496,"x":149,"x_end":537,"height":12,"n_words":15,"text":"and authorities have been ready for digital transfor - examples emphasise a strong foundation for","line_no":399}
+{"page":15,"col":1,"y":508,"x":149,"x_end":507,"height":12,"n_words":12,"text":"mation. Today, the International Monetary Fund developing and using AI in Denmark.","line_no":400}
+{"page":15,"col":1,"y":520,"x":149,"x_end":331,"height":12,"n_words":7,"text":"(IMF) estimates that the Danish labour market,","line_no":401}
+{"page":15,"col":1,"y":532,"x":149,"x_end":340,"height":12,"n_words":9,"text":"compared to other countries, has one of the best","line_no":402}
+{"page":15,"col":1,"y":661,"x":363,"x_end":542,"height":25,"n_words":4,"text":"Over DKK 1 billion","line_no":403}
+{"page":15,"col":1,"y":688,"x":363,"x_end":556,"height":25,"n_words":3,"text":"has been allocated","line_no":404}
+{"page":15,"col":1,"y":715,"x":363,"x_end":567,"height":25,"n_words":3,"text":"to projects involving","line_no":405}
+{"page":15,"col":1,"y":742,"x":363,"x_end":387,"height":25,"n_words":1,"text":"AI.","line_no":406}
+{"page":16,"col":1,"y":25,"x":28,"x_end":552,"height":10,"n_words":6,"text":"16 STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE","line_no":407}
+{"page":16,"col":1,"y":102,"x":152,"x_end":502,"height":12,"n_words":15,"text":"In 2021, a Pioneer Centre for Artificial Intelligence was established to put Denmark at the","line_no":408}
+{"page":16,"col":1,"y":114,"x":152,"x_end":503,"height":12,"n_words":11,"text":"forefront of human-centric AI. The centre conducts world-class fundamental research and","line_no":409}
+{"page":16,"col":1,"y":126,"x":28,"x_end":341,"height":12,"n_words":8,"text":"Pioneer Centre develops new platforms, methods and practices.","line_no":410}
+{"page":16,"col":1,"y":142,"x":28,"x_end":510,"height":12,"n_words":16,"text":"for Artificial The centre is located at the University of Copenhagen with participation from the Technical","line_no":411}
+{"page":16,"col":1,"y":156,"x":28,"x_end":495,"height":12,"n_words":13,"text":"Intelligence University of Denmark, the IT University of Copenhagen, Aalborg University and Aarhus","line_no":412}
+{"page":16,"col":1,"y":168,"x":152,"x_end":516,"height":12,"n_words":13,"text":"University. The centre was established in collaboration with the Ministry of Higher Education","line_no":413}
+{"page":16,"col":1,"y":180,"x":152,"x_end":525,"height":12,"n_words":12,"text":"and Science, the Danish National Research Foundation, and four private foundations: Carlsberg","line_no":414}
+{"page":16,"col":1,"y":192,"x":152,"x_end":503,"height":12,"n_words":10,"text":"Foundation, Lundbeck Foundation, Novo Nordisk Foundation, and the Villum Foundation.","line_no":415}
+{"page":16,"col":1,"y":204,"x":152,"x_end":490,"height":12,"n_words":14,"text":"DKK 354 million has been allocated to the Pioneer Centre over 13 years (2021-2034).","line_no":416}
+{"page":16,"col":1,"y":259,"x":152,"x_end":493,"height":12,"n_words":15,"text":"In the agreement on the research reserve for 2024, a separate grant was earmarked for","line_no":417}
+{"page":16,"col":1,"y":271,"x":152,"x_end":505,"height":12,"n_words":15,"text":"Innovation Fund Denmark for research into AI for the first time. With the research reserve","line_no":418}
+{"page":16,"col":1,"y":283,"x":28,"x_end":389,"height":12,"n_words":13,"text":"Research for 2024, DKK 100 million was set aside for research into AI.","line_no":419}
+{"page":16,"col":1,"y":299,"x":28,"x_end":494,"height":12,"n_words":17,"text":"reserve and The agreement on the research reserve for 2025 again allocated DKK 100 million to AI,","line_no":420}
+{"page":16,"col":1,"y":313,"x":28,"x_end":512,"height":12,"n_words":15,"text":"funding for AI including DKK 60 million to Independent Research Fund Denmark for fundamental research","line_no":421}
+{"page":16,"col":1,"y":325,"x":152,"x_end":503,"height":12,"n_words":15,"text":"in AI with a particular focus on ethical issues and explainability in mathematical models to","line_no":422}
+{"page":16,"col":1,"y":337,"x":152,"x_end":261,"height":12,"n_words":4,"text":"understand their use better.","line_no":423}
+{"page":16,"col":1,"y":392,"x":152,"x_end":224,"height":13,"n_words":1,"text":"Supercomputers","line_no":424}
+{"page":16,"col":1,"y":408,"x":152,"x_end":509,"height":12,"n_words":13,"text":"Technological infrastructure plays a crucial role in developing and using AI. High computing","line_no":425}
+{"page":16,"col":1,"y":417,"x":28,"x_end":496,"height":12,"n_words":14,"text":"Super - power through so-called supercomputers is a highly sought-after technology in a rapidly","line_no":426}
+{"page":16,"col":1,"y":432,"x":28,"x_end":495,"height":12,"n_words":14,"text":"computers developing global field. The need for supercomputing access in the Danish research and","line_no":427}
+{"page":16,"col":1,"y":444,"x":152,"x_end":346,"height":12,"n_words":7,"text":"innovation environments is estimated to be huge.","line_no":428}
+{"page":16,"col":1,"y":462,"x":152,"x_end":528,"height":12,"n_words":12,"text":"Denmark is currently part of a European collaboration on supercomputer research infrastructure","line_no":429}
+{"page":16,"col":1,"y":474,"x":152,"x_end":497,"height":12,"n_words":10,"text":"(EuroHPC) and co-owns several supercomputers, including LUMI (Large Unified Modern","line_no":430}
+{"page":16,"col":1,"y":486,"x":152,"x_end":530,"height":12,"n_words":12,"text":"Infrastructure) in Finland, one of the world’s fastest supercomputers, which possesses significant","line_no":431}
+{"page":16,"col":1,"y":498,"x":152,"x_end":459,"height":12,"n_words":12,"text":"computing power that allows Danish players to process large amounts of data.","line_no":432}
+{"page":16,"col":1,"y":521,"x":152,"x_end":402,"height":13,"n_words":8,"text":"Danish Centre for AI Innovation - Gefion Supercomputer","line_no":433}
+{"page":16,"col":1,"y":537,"x":152,"x_end":513,"height":12,"n_words":11,"text":"A public-private partnership between the Novo Nordisk Foundation, NVIDIA and Denmark’s","line_no":434}
+{"page":16,"col":1,"y":549,"x":152,"x_end":504,"height":12,"n_words":14,"text":"Export Promotion Centre and Investment Fund (EIFO) means that one of the world’s most","line_no":435}
+{"page":16,"col":1,"y":561,"x":152,"x_end":530,"height":12,"n_words":14,"text":"powerful supercomputers, Gefion, is now on Danish soil. The Danish Centre operates the Gefion","line_no":436}
+{"page":16,"col":1,"y":573,"x":152,"x_end":519,"height":12,"n_words":12,"text":"supercomputer for AI Innovation and offers entirely new opportunities for Danish researchers","line_no":437}
+{"page":16,"col":1,"y":585,"x":152,"x_end":213,"height":12,"n_words":2,"text":"and companies.","line_no":438}
+{"page":16,"col":1,"y":603,"x":152,"x_end":528,"height":12,"n_words":13,"text":"The supercomputer is based on GPUs (Graphic Processing Units), which are particularly efficient","line_no":439}
+{"page":16,"col":1,"y":615,"x":152,"x_end":252,"height":12,"n_words":5,"text":"for processing data for AI.","line_no":440}
+{"page":16,"col":1,"y":633,"x":152,"x_end":534,"height":12,"n_words":14,"text":"Gefion can help accelerate research and innovation through using AI while using this cutting-edge","line_no":441}
+{"page":16,"col":1,"y":645,"x":152,"x_end":521,"height":12,"n_words":12,"text":"technology to develop the strengths and international competitiveness of the Danish business","line_no":442}
+{"page":16,"col":1,"y":657,"x":152,"x_end":511,"height":12,"n_words":14,"text":"community. For example, companies can use Gefion to simulate virtual factories where AI is","line_no":443}
+{"page":16,"col":1,"y":669,"x":152,"x_end":525,"height":12,"n_words":14,"text":"used to design and optimise production facilities and workflows, helping to develop the Danish","line_no":444}
+{"page":16,"col":1,"y":681,"x":152,"x_end":520,"height":12,"n_words":13,"text":"business community in areas of strength such as green technologies and quantum technology.","line_no":445}
+{"page":16,"col":1,"y":699,"x":152,"x_end":532,"height":12,"n_words":16,"text":"With Gefion, Danish players will have unique access to computing power and software on a scale","line_no":446}
+{"page":16,"col":1,"y":711,"x":152,"x_end":517,"height":12,"n_words":12,"text":"not currently available in Denmark, which is expected to significantly accelerate development","line_no":447}
+{"page":16,"col":1,"y":723,"x":152,"x_end":524,"height":12,"n_words":14,"text":"opportunities for Danish research and the business community in three flagship areas: pharma -","line_no":448}
+{"page":16,"col":1,"y":735,"x":152,"x_end":527,"height":12,"n_words":11,"text":"ceutical and biotechnology research, accelerating the green transition and developing error-free","line_no":449}
+{"page":16,"col":1,"y":747,"x":152,"x_end":515,"height":12,"n_words":13,"text":"quantum computers, which supports the development of innovative solutions to some of the","line_no":450}
+{"page":16,"col":1,"y":759,"x":152,"x_end":251,"height":12,"n_words":3,"text":"world’s biggest problems.","line_no":451}
+{"page":17,"col":1,"y":25,"x":42,"x_end":566,"height":10,"n_words":6,"text":"STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE 17","line_no":452}
+{"page":17,"col":1,"y":85,"x":248,"x_end":359,"height":25,"n_words":3,"text":"Using AI in","line_no":453}
+{"page":17,"col":1,"y":107,"x":173,"x_end":436,"height":25,"n_words":3,"text":"the business community","line_no":454}
+{"page":17,"col":1,"y":167,"x":42,"x_end":518,"height":12,"n_words":18,"text":"According to Eurostat, Danish companies are the most advanced Large companies are quicker to adopt and utilise new","line_no":455}
+{"page":17,"col":1,"y":179,"x":42,"x_end":530,"height":12,"n_words":22,"text":"in using AI in Europe. 15% of Danish companies used AI in 2023, technologies than smaller companies.¹ 1 More than half of","line_no":456}
+{"page":17,"col":1,"y":191,"x":42,"x_end":553,"height":12,"n_words":23,"text":"double the EU average, with 8% of companies using AI. The EU companies with at least 250 employees use AI, while just over","line_no":457}
+{"page":17,"col":1,"y":203,"x":42,"x_end":559,"height":12,"n_words":25,"text":"also has a target that at least 75% of companies with at least one in ten companies with 10-49 employees do so, see Figure 1.","line_no":458}
+{"page":17,"col":1,"y":215,"x":42,"x_end":290,"height":12,"n_words":11,"text":"10 employees will use AI, cloud, or data analytics technology by","line_no":459}
+{"page":17,"col":1,"y":227,"x":42,"x_end":550,"height":12,"n_words":21,"text":"2030. The latest data from Statistics Denmark also shows that The relevance of AI also depends on what the technology can","line_no":460}
+{"page":17,"col":1,"y":239,"x":42,"x_end":561,"height":12,"n_words":21,"text":"Danish companies’ use of AI will increase to 28% in 2024. be used for. In Danish companies, technology is most frequently","line_no":461}
+{"page":17,"col":1,"y":251,"x":310,"x_end":566,"height":12,"n_words":10,"text":"used for producing written text or spoken language and analysing","line_no":462}
+{"page":17,"col":1,"y":263,"x":310,"x_end":380,"height":12,"n_words":4,"text":"text, see Figure 2.","line_no":463}
+{"page":17,"col":1,"y":314,"x":283,"x_end":325,"height":11,"n_words":2,"text":"Figure 1.","line_no":464}
+{"page":17,"col":1,"y":327,"x":205,"x_end":402,"height":13,"n_words":6,"text":"Danish companies’ use of AI, 2024","line_no":465}
+{"page":17,"col":1,"y":357,"x":455,"x_end":472,"height":11,"n_words":2,"text":"63 %","line_no":466}
+{"page":17,"col":1,"y":389,"x":375,"x_end":392,"height":11,"n_words":2,"text":"46 %","line_no":467}
+{"page":17,"col":1,"y":404,"x":295,"x_end":312,"height":11,"n_words":2,"text":"38 %","line_no":468}
+{"page":17,"col":1,"y":422,"x":137,"x_end":154,"height":11,"n_words":2,"text":"28 %","line_no":469}
+{"page":17,"col":1,"y":429,"x":216,"x_end":233,"height":11,"n_words":2,"text":"24 %","line_no":470}
+{"page":17,"col":1,"y":491,"x":122,"x_end":503,"height":9,"n_words":12,"text":"All companies 10-49 employees 50-99 employees 100-124 employees 250 employees and above","line_no":471}
+{"page":17,"col":1,"y":542,"x":283,"x_end":325,"height":11,"n_words":2,"text":"Figure 2.","line_no":472}
+{"page":17,"col":1,"y":555,"x":173,"x_end":434,"height":13,"n_words":7,"text":"Applications of AI in Danish companies, 2024","line_no":473}
+{"page":17,"col":1,"y":594,"x":154,"x_end":342,"height":9,"n_words":9,"text":"For machines to move autonomously based on 7 %","line_no":474}
+{"page":17,"col":1,"y":602,"x":192,"x_end":298,"height":9,"n_words":4,"text":"observations of their surroundings","line_no":475}
+{"page":17,"col":1,"y":617,"x":145,"x_end":389,"height":9,"n_words":10,"text":"For identifying objects or people based on images 21 %","line_no":476}
+{"page":17,"col":1,"y":640,"x":112,"x_end":413,"height":9,"n_words":9,"text":"For converting spoken language into machine-readable code 29 %","line_no":477}
+{"page":17,"col":1,"y":664,"x":219,"x_end":443,"height":9,"n_words":5,"text":"For workflow automation 39 %","line_no":478}
+{"page":17,"col":1,"y":688,"x":182,"x_end":443,"height":9,"n_words":8,"text":"For machine learning for data analysis 39 %","line_no":479}
+{"page":17,"col":1,"y":711,"x":243,"x_end":508,"height":9,"n_words":5,"text":"For analysing text 61 %","line_no":480}
+{"page":17,"col":1,"y":735,"x":155,"x_end":517,"height":9,"n_words":9,"text":"For producing written text or spoken language 64 %","line_no":481}
+{"page":17,"col":1,"y":770,"x":214,"x_end":383,"height":9,"n_words":7,"text":"Source: Eurostat, Statistics Denmark and own calculations.","line_no":482}
+{"page":17,"col":1,"y":784,"x":150,"x_end":438,"height":9,"n_words":17,"text":"1 The same picture is seen when using other technologies such as cloud, big data, robotics, etc.","line_no":483}
+{"page":18,"col":1,"y":25,"x":28,"x_end":552,"height":10,"n_words":6,"text":"18 STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE","line_no":484}
+{"page":18,"col":1,"y":82,"x":28,"x_end":390,"height":37,"n_words":4,"text":"Danes have a balanced","line_no":485}
+{"page":18,"col":1,"y":114,"x":28,"x_end":334,"height":37,"n_words":3,"text":"and optimistic view","line_no":486}
+{"page":18,"col":1,"y":146,"x":28,"x_end":200,"height":37,"n_words":3,"text":"of AI usage","line_no":487}
+{"page":18,"col":1,"y":224,"x":135,"x_end":548,"height":12,"n_words":17,"text":"Trust is a crucial factor in reaping the benefits The consultation showed that the population has a","line_no":488}
+{"page":18,"col":1,"y":236,"x":135,"x_end":544,"height":12,"n_words":10,"text":"of AI. nuanced and generally optimistic view of using AI.","line_no":489}
+{"page":18,"col":1,"y":260,"x":135,"x_end":323,"height":12,"n_words":8,"text":"In February 2024, the Ministry of Digital Affairs,","line_no":490}
+{"page":18,"col":1,"y":272,"x":135,"x_end":317,"height":12,"n_words":7,"text":"in collaboration with TrygFonden, held a public","line_no":491}
+{"page":18,"col":1,"y":284,"x":135,"x_end":330,"height":12,"n_words":7,"text":"consultation on AI for a representative population","line_no":492}
+{"page":18,"col":1,"y":296,"x":135,"x_end":327,"height":12,"n_words":7,"text":"sample. The themes were labour market, welfare,","line_no":493}
+{"page":18,"col":1,"y":308,"x":135,"x_end":336,"height":12,"n_words":8,"text":"digital security and democracy. The purpose was to","line_no":494}
+{"page":18,"col":1,"y":320,"x":135,"x_end":319,"height":12,"n_words":8,"text":"provide insight into what Danes think about AI.","line_no":495}
+{"page":19,"col":1,"y":25,"x":42,"x_end":566,"height":10,"n_words":6,"text":"STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE 19","line_no":496}
+{"page":19,"col":1,"y":85,"x":199,"x_end":409,"height":25,"n_words":2,"text":"Public consultation","line_no":497}
+{"page":19,"col":1,"y":107,"x":278,"x_end":330,"height":25,"n_words":2,"text":"on AI","line_no":498}
+{"page":19,"col":1,"y":167,"x":42,"x_end":531,"height":12,"n_words":18,"text":"Public consultation is a method that can be used to involve Concerning the public consultation, a questionnaire was","line_no":499}
+{"page":19,"col":1,"y":179,"x":42,"x_end":530,"height":12,"n_words":19,"text":"the population in complex issues. At the public consultation sent out to more than 25,000 Danes before, during, and","line_no":500}
+{"page":19,"col":1,"y":191,"x":42,"x_end":535,"height":12,"n_words":20,"text":"on AI in February 2024, 356 representative Danes from all after the consultation about Danes’ views on AI, of which","line_no":501}
+{"page":19,"col":1,"y":203,"x":42,"x_end":484,"height":12,"n_words":17,"text":"over the country and in all age groups from 18-90 discussed just over 1,500 answered the questionnaire.","line_no":502}
+{"page":19,"col":1,"y":215,"x":42,"x_end":290,"height":12,"n_words":10,"text":"various topics about AI over two days. Before the consultation,","line_no":503}
+{"page":19,"col":1,"y":227,"x":42,"x_end":544,"height":12,"n_words":17,"text":"participants received material on different aspects and Of the just over 1,500 respondents, a majority believed just","line_no":504}
+{"page":19,"col":1,"y":239,"x":42,"x_end":552,"height":12,"n_words":12,"text":"perspectives of AI. before the public consultation that developments in AI would","line_no":505}
+{"page":19,"col":1,"y":251,"x":310,"x_end":541,"height":12,"n_words":8,"text":"benefit Danish companies (78%), Danish society (61%) and","line_no":506}
+{"page":19,"col":1,"y":263,"x":310,"x_end":507,"height":12,"n_words":9,"text":"people like themselves (55%) in the next 20 years.","line_no":507}
+{"page":19,"col":1,"y":308,"x":283,"x_end":325,"height":11,"n_words":2,"text":"Figure 3.","line_no":508}
+{"page":19,"col":1,"y":321,"x":189,"x_end":419,"height":13,"n_words":7,"text":"Overall, the development of AI over the","line_no":509}
+{"page":19,"col":1,"y":336,"x":231,"x_end":378,"height":13,"n_words":5,"text":"next 20 years will benefit","line_no":510}
+{"page":19,"col":1,"y":355,"x":109,"x_end":127,"height":11,"n_words":2,"text":"78 %","line_no":511}
+{"page":19,"col":1,"y":390,"x":209,"x_end":226,"height":11,"n_words":2,"text":"61 %","line_no":512}
+{"page":19,"col":1,"y":403,"x":308,"x_end":325,"height":11,"n_words":2,"text":"55 %","line_no":513}
+{"page":19,"col":1,"y":423,"x":408,"x_end":425,"height":11,"n_words":2,"text":"45 %","line_no":514}
+{"page":19,"col":1,"y":455,"x":430,"x_end":447,"height":11,"n_words":2,"text":"30 %","line_no":515}
+{"page":19,"col":1,"y":465,"x":330,"x_end":347,"height":11,"n_words":2,"text":"25 %","line_no":516}
+{"page":19,"col":1,"y":473,"x":231,"x_end":248,"height":11,"n_words":2,"text":"21 %","line_no":517}
+{"page":19,"col":1,"y":483,"x":131,"x_end":468,"height":11,"n_words":8,"text":"12 % 11 % 14 % 16 %","line_no":518}
+{"page":19,"col":1,"y":508,"x":155,"x_end":167,"height":11,"n_words":2,"text":"4 %","line_no":519}
+{"page":19,"col":1,"y":535,"x":111,"x_end":467,"height":9,"n_words":12,"text":"Danish companies Danish society as a whole People like me Danish employees","line_no":520}
+{"page":19,"col":1,"y":565,"x":228,"x_end":404,"height":9,"n_words":4,"text":"Agree Neither nor Disagree","line_no":521}
+{"page":19,"col":1,"y":589,"x":154,"x_end":454,"height":9,"n_words":15,"text":"Note: For the category “Danish companies” and “Danish employees”, it is N=1500, for the category","line_no":522}
+{"page":19,"col":1,"y":598,"x":169,"x_end":439,"height":9,"n_words":17,"text":"“Danish society as a whole”, it is N=1501, for the category “People like me”, it is N=1502.","line_no":523}
+{"page":19,"col":1,"y":633,"x":42,"x_end":545,"height":12,"n_words":17,"text":"Out of the 1,500 respondents, 356 were representatively generally moved from the wings towards the centre, making","line_no":524}
+{"page":19,"col":1,"y":645,"x":42,"x_end":559,"height":12,"n_words":18,"text":"selected to participate in the public consultation. Participants the most insecure feel safer and vice versa. Overall, participants","line_no":525}
+{"page":19,"col":1,"y":657,"x":42,"x_end":537,"height":12,"n_words":17,"text":"answered the same questionnaire both before and after the have overwhelmingly become even more supportive of AI.","line_no":526}
+{"page":19,"col":1,"y":669,"x":42,"x_end":530,"height":12,"n_words":16,"text":"public consultation to explore how participants’ attitudes Danes believe that technology has the potential to solve","line_no":527}
+{"page":19,"col":1,"y":681,"x":42,"x_end":538,"height":12,"n_words":20,"text":"changed as they became more informed about the topic and societal challenges in areas such as welfare and the labour","line_no":528}
+{"page":19,"col":1,"y":693,"x":42,"x_end":543,"height":12,"n_words":18,"text":"engaged in the democratic conversation about AI. Before market, and many, therefore, want to see a general increase","line_no":529}
+{"page":19,"col":1,"y":705,"x":42,"x_end":541,"height":12,"n_words":24,"text":"and after the public consultation, most of the Danes who in the use of AI in society. At the same time, a majority also","line_no":530}
+{"page":19,"col":1,"y":717,"x":42,"x_end":500,"height":12,"n_words":18,"text":"participated had a positive attitude towards AI. Participants believe there is a need for regulation in this area.","line_no":531}
+{"page":19,"col":1,"y":757,"x":143,"x_end":464,"height":9,"n_words":15,"text":"Note: The response categories “Strongly agree” and “Mostly agree” are grouped into the “Agree” category,","line_no":532}
+{"page":19,"col":1,"y":766,"x":152,"x_end":456,"height":9,"n_words":13,"text":"while the response categories “Strongly disagree” and “Mostly disagree” are grouped into “Disagree”.","line_no":533}
+{"page":19,"col":1,"y":784,"x":104,"x_end":504,"height":9,"n_words":21,"text":"Source: Public consultation on AI by Verian for Operate, TrygFonden and the Ministry of Digital Affairs and Gender Equality, February 2024.","line_no":534}
+{"page":20,"col":1,"y":25,"x":28,"x_end":552,"height":10,"n_words":6,"text":"20 STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE","line_no":535}
+{"page":20,"col":1,"y":82,"x":28,"x_end":420,"height":37,"n_words":3,"text":"A responsible framework","line_no":536}
+{"page":20,"col":1,"y":114,"x":28,"x_end":297,"height":37,"n_words":4,"text":"for AI in Denmark","line_no":537}
+{"page":20,"col":1,"y":224,"x":135,"x_end":535,"height":12,"n_words":19,"text":"In Denmark, we must support a solid foundation on the pros and cons. This is why it is necessary","line_no":538}
+{"page":20,"col":1,"y":236,"x":135,"x_end":548,"height":12,"n_words":17,"text":"to accelerate the development and use of AI in to establish safeguards and ensure a common legal","line_no":539}
+{"page":20,"col":1,"y":248,"x":135,"x_end":550,"height":12,"n_words":11,"text":"Denmark. framework for the use of AI, so that the technology","line_no":540}
+{"page":20,"col":1,"y":260,"x":349,"x_end":538,"height":12,"n_words":8,"text":"is not misused to violate our fundamental rights,","line_no":541}
+{"page":20,"col":1,"y":272,"x":135,"x_end":467,"height":12,"n_words":13,"text":"Therefore, we need a common and clear playing privacy, or freedom of speech.","line_no":542}
+{"page":20,"col":1,"y":284,"x":135,"x_end":263,"height":12,"n_words":6,"text":"field for using and developing AI.","line_no":543}
+{"page":20,"col":1,"y":296,"x":349,"x_end":541,"height":12,"n_words":8,"text":"The legal framework for working with AI systems","line_no":544}
+{"page":20,"col":1,"y":308,"x":135,"x_end":526,"height":12,"n_words":15,"text":"In Denmark and Europe, we believe that the in Denmark includes, among other things, EU","line_no":545}
+{"page":20,"col":1,"y":320,"x":135,"x_end":527,"height":12,"n_words":16,"text":"development and use of AI must be credible and regulations. With the adoption of the Artifical","line_no":546}
+{"page":20,"col":1,"y":332,"x":135,"x_end":540,"height":12,"n_words":18,"text":"human-centric. The potential of AI must not be Intelligence Act (AI Act) in June 2024, we got the","line_no":547}
+{"page":20,"col":1,"y":344,"x":135,"x_end":540,"height":12,"n_words":15,"text":"realised at the expense of our fundamental rights, world's first comprehensive regulation of AI. This","line_no":548}
+{"page":20,"col":1,"y":356,"x":135,"x_end":544,"height":12,"n_words":10,"text":"safety, or health. regulation establishes binding rules to ensure that","line_no":549}
+{"page":20,"col":1,"y":368,"x":349,"x_end":539,"height":12,"n_words":6,"text":"citizens are better protected fromt inappropriate","line_no":550}
+{"page":20,"col":1,"y":380,"x":135,"x_end":550,"height":12,"n_words":16,"text":"In Denmark, we must maintain our fundamentally and harmful use of AI. It regulates the development","line_no":551}
+{"page":20,"col":1,"y":392,"x":135,"x_end":522,"height":12,"n_words":15,"text":"positive approach to new technologies. However, and use of AI systems based on a risk-based","line_no":552}
+{"page":20,"col":1,"y":404,"x":135,"x_end":387,"height":12,"n_words":10,"text":"we should never be blind to valid concerns and approach.","line_no":553}
+{"page":20,"col":1,"y":416,"x":135,"x_end":331,"height":12,"n_words":6,"text":"naively adopt new technologies without reflecting","line_no":554}
+{"page":20,"col":1,"y":537,"x":152,"x_end":501,"height":12,"n_words":17,"text":"The AI Act represents the first comprehensive set of binding rules for AI. The AI Act came","line_no":555}
+{"page":20,"col":1,"y":549,"x":152,"x_end":491,"height":12,"n_words":15,"text":"into force on 1 August 2024 and aims, among other things, to promote the responsible","line_no":556}
+{"page":20,"col":1,"y":561,"x":28,"x_end":492,"height":12,"n_words":15,"text":"The purpose development and deployment of AI across the EU. Specifically, this is achieved through","line_no":557}
+{"page":20,"col":1,"y":573,"x":28,"x_end":505,"height":12,"n_words":21,"text":"of the AI Act2 2 a risk-based approach to AI usage, ensuring that AI systems posing a higher risk to citizens","line_no":558}
+{"page":20,"col":1,"y":585,"x":152,"x_end":340,"height":12,"n_words":8,"text":"and society are subject to more restrictive rules.","line_no":559}
+{"page":20,"col":1,"y":603,"x":152,"x_end":288,"height":12,"n_words":8,"text":"The objectives of the AI Act are to:","line_no":560}
+{"page":20,"col":1,"y":627,"x":152,"x_end":503,"height":12,"n_words":13,"text":"– Improve the functioning of the internal market and promote adoption of human-centric","line_no":561}
+{"page":20,"col":1,"y":639,"x":161,"x_end":506,"height":12,"n_words":14,"text":"and trustworthy AI by facilitating market access for safe and innovative AI solutions with","line_no":562}
+{"page":20,"col":1,"y":651,"x":161,"x_end":348,"height":12,"n_words":6,"text":"consistent regulation across EU Member States.","line_no":563}
+{"page":20,"col":1,"y":669,"x":152,"x_end":490,"height":12,"n_words":15,"text":"– Ensure a high level of protection of health, safety and fundamental rights against the","line_no":564}
+{"page":20,"col":1,"y":681,"x":161,"x_end":314,"height":12,"n_words":6,"text":"potential harmful effects of AI systems.","line_no":565}
+{"page":20,"col":1,"y":709,"x":153,"x_end":212,"height":9,"n_words":5,"text":"2 AI Act, Article 1(1)","line_no":566}
+{"page":21,"col":1,"y":25,"x":42,"x_end":566,"height":10,"n_words":6,"text":"STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE 21","line_no":567}
+{"page":21,"col":1,"y":85,"x":208,"x_end":400,"height":25,"n_words":4,"text":"The AI Act follows","line_no":568}
+{"page":21,"col":1,"y":109,"x":180,"x_end":428,"height":25,"n_words":3,"text":"a Risk-Based Approach","line_no":569}
+{"page":21,"col":1,"y":224,"x":42,"x_end":565,"height":12,"n_words":22,"text":"The AI Act follows a risk-based approach where the level of The AI Act stipulates that all parties involved in the development,","line_no":570}
+{"page":21,"col":1,"y":236,"x":42,"x_end":547,"height":12,"n_words":18,"text":"obligations corresponds ti the level of risks to citizens’ health, deployment, import, distribution or production of AI systems","line_no":571}
+{"page":21,"col":1,"y":248,"x":42,"x_end":543,"height":12,"n_words":13,"text":"safety and fundamental rights. must comply with the obligations outlined in the regulation.","line_no":572}
+{"page":21,"col":1,"y":260,"x":310,"x_end":557,"height":12,"n_words":10,"text":"At the national level, it is competent authorities are responsible","line_no":573}
+{"page":21,"col":1,"y":272,"x":42,"x_end":475,"height":12,"n_words":17,"text":"In practice, this means that AI systems posing an unacceptable for overseeing compliance with the AI Act.","line_no":574}
+{"page":21,"col":1,"y":284,"x":42,"x_end":287,"height":12,"n_words":11,"text":"risk are banned, while high-risk AI systems are subject to strict","line_no":575}
+{"page":21,"col":1,"y":296,"x":42,"x_end":548,"height":12,"n_words":17,"text":"requirements. For example, high-risk systems must be subject In Denmark, the Danish Agency for Digitisation is designated","line_no":576}
+{"page":21,"col":1,"y":308,"x":42,"x_end":560,"height":12,"n_words":16,"text":"to human oversight. as the central point of contact and fulfils the role of the national","line_no":577}
+{"page":21,"col":1,"y":320,"x":310,"x_end":555,"height":12,"n_words":8,"text":"coordinating supervisory authority. In this capacity, the Danish","line_no":578}
+{"page":21,"col":1,"y":332,"x":42,"x_end":542,"height":12,"n_words":19,"text":"AI systems with limited risk will be subject to transparency Agency for Digitisation will provide advice and guidance on","line_no":579}
+{"page":21,"col":1,"y":344,"x":42,"x_end":366,"height":12,"n_words":13,"text":"obligations, and AI systems with minimal risk will not be subject the regulation.","line_no":580}
+{"page":21,"col":1,"y":356,"x":42,"x_end":98,"height":12,"n_words":2,"text":"to obligations.","line_no":581}
+{"page":21,"col":1,"y":380,"x":42,"x_end":289,"height":12,"n_words":9,"text":"The regulation provides for a phased implementation. The bans","line_no":582}
+{"page":21,"col":1,"y":392,"x":42,"x_end":273,"height":12,"n_words":10,"text":"on AI systems with unacceptable risks will come into effect","line_no":583}
+{"page":21,"col":1,"y":404,"x":42,"x_end":280,"height":12,"n_words":10,"text":"as early as February 2025. The high-risk requirements will be","line_no":584}
+{"page":21,"col":1,"y":416,"x":42,"x_end":276,"height":12,"n_words":10,"text":"phased in, starting in August 2026 and continuing in August","line_no":585}
+{"page":21,"col":1,"y":428,"x":42,"x_end":64,"height":12,"n_words":1,"text":"2027.","line_no":586}
+{"page":22,"col":1,"y":25,"x":28,"x_end":552,"height":10,"n_words":6,"text":"22 STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE","line_no":587}
+{"page":22,"col":1,"y":85,"x":224,"x_end":356,"height":25,"n_words":2,"text":"Examples of","line_no":588}
+{"page":22,"col":1,"y":107,"x":173,"x_end":406,"height":25,"n_words":3,"text":"AI system Application","line_no":589}
+{"page":22,"col":1,"y":319,"x":28,"x_end":449,"height":13,"n_words":4,"text":"Prohibited use High-Risk Applications","line_no":590}
+{"page":22,"col":1,"y":339,"x":28,"x_end":493,"height":12,"n_words":15,"text":"– AI systems used for social scoring. – AI systems used to determine admission to","line_no":591}
+{"page":22,"col":1,"y":351,"x":28,"x_end":418,"height":12,"n_words":10,"text":"– AI systems that intentionally manipulate a person’s educational institutions.","line_no":592}
+{"page":22,"col":1,"y":369,"x":36,"x_end":506,"height":12,"n_words":10,"text":"behaviour. – AI systems used to recruit or select candidates","line_no":593}
+{"page":22,"col":1,"y":381,"x":28,"x_end":394,"height":12,"n_words":11,"text":"– AI systems that exploit vulnerabilities of vulnerable for job interviews.","line_no":594}
+{"page":22,"col":1,"y":399,"x":36,"x_end":506,"height":12,"n_words":12,"text":"groups or individuals. – AI systems used as security components in the","line_no":595}
+{"page":22,"col":1,"y":411,"x":324,"x_end":496,"height":12,"n_words":6,"text":"management and operation of critical digital","line_no":596}
+{"page":22,"col":1,"y":423,"x":324,"x_end":379,"height":12,"n_words":1,"text":"infrastructure.","line_no":597}
+{"page":22,"col":1,"y":688,"x":28,"x_end":471,"height":13,"n_words":5,"text":"Limited-Risk Applications Minimal- Risk Applications","line_no":598}
+{"page":22,"col":1,"y":707,"x":28,"x_end":372,"height":12,"n_words":9,"text":"– AI systems used in advertising. – Spam filters.","line_no":599}
+{"page":22,"col":1,"y":725,"x":28,"x_end":494,"height":12,"n_words":9,"text":"– Chatbots with AI. – Recommendations from streaming services.","line_no":600}
+{"page":23,"col":1,"y":25,"x":42,"x_end":566,"height":10,"n_words":6,"text":"STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE 23","line_no":601}
+{"page":23,"col":1,"y":85,"x":149,"x_end":533,"height":12,"n_words":15,"text":"A Safe Path to using AI This is why it is essential that the necessary","line_no":602}
+{"page":23,"col":1,"y":97,"x":363,"x_end":546,"height":12,"n_words":7,"text":"advice and guidance is available for authorities","line_no":603}
+{"page":23,"col":1,"y":104,"x":149,"x_end":542,"height":12,"n_words":16,"text":"AI is a rapidly evolving field of technology. In and businesses. Such support will help ensure","line_no":604}
+{"page":23,"col":1,"y":116,"x":149,"x_end":554,"height":12,"n_words":19,"text":"addition to enforcing the AI Act, we in Denmark that compliance with the AI Act is not dispropor -","line_no":605}
+{"page":23,"col":1,"y":128,"x":149,"x_end":542,"height":12,"n_words":13,"text":"must also continuously focus on creating and tionately burdensome. Unclear rules must not","line_no":606}
+{"page":23,"col":1,"y":140,"x":149,"x_end":547,"height":12,"n_words":13,"text":"implementing necessary frameworks and guide - hinder the development and use of responsible","line_no":607}
+{"page":23,"col":1,"y":152,"x":149,"x_end":422,"height":12,"n_words":12,"text":"lines. This must be done as the technology evolves, AI in Denmark.","line_no":608}
+{"page":23,"col":1,"y":164,"x":149,"x_end":318,"height":12,"n_words":7,"text":"ensuring we can harness its potential while","line_no":609}
+{"page":23,"col":1,"y":176,"x":149,"x_end":344,"height":12,"n_words":6,"text":"safeguarding our fundamental rights and ensuring","line_no":610}
+{"page":23,"col":1,"y":188,"x":149,"x_end":304,"height":12,"n_words":5,"text":"transparency and accountability in both","line_no":611}
+{"page":23,"col":1,"y":200,"x":149,"x_end":235,"height":12,"n_words":3,"text":"development and use.","line_no":612}
+{"page":23,"col":1,"y":335,"x":166,"x_end":297,"height":13,"n_words":5,"text":"Implementation of the AI Act:","line_no":613}
+{"page":23,"col":1,"y":351,"x":166,"x_end":548,"height":12,"n_words":14,"text":"The Danish Agency for Digitisation coordinates the implementation of the AI Act. In collaboration","line_no":614}
+{"page":23,"col":1,"y":360,"x":42,"x_end":536,"height":12,"n_words":14,"text":"Guidance for with other competent authorities, the Danish Agency for Digitisation establishes a governance","line_no":615}
+{"page":23,"col":1,"y":375,"x":42,"x_end":526,"height":12,"n_words":14,"text":"Businesses and structure ensure appropriate oversight of the regulation. The Danish Agency for Digitisation","line_no":616}
+{"page":23,"col":1,"y":387,"x":42,"x_end":534,"height":12,"n_words":13,"text":"Authorities provides ongoing information about the implementation process and guidance on the content","line_no":617}
+{"page":23,"col":1,"y":399,"x":166,"x_end":525,"height":12,"n_words":14,"text":"of the AI Act at digst.dk.The Agency for Digitisation regularly involves stakeholders from the","line_no":618}
+{"page":23,"col":1,"y":411,"x":166,"x_end":536,"height":12,"n_words":14,"text":"business community, civil society and other sectors in discussions about the need for guidance","line_no":619}
+{"page":23,"col":1,"y":423,"x":166,"x_end":235,"height":12,"n_words":3,"text":"on the regulation.","line_no":620}
+{"page":23,"col":1,"y":451,"x":166,"x_end":381,"height":13,"n_words":8,"text":"Guides for the Responsible Use of Generative AI:","line_no":621}
+{"page":23,"col":1,"y":466,"x":166,"x_end":543,"height":12,"n_words":13,"text":"The Danish Agency for Digitisation has developed guides for businesses, authorities and citizens","line_no":622}
+{"page":23,"col":1,"y":478,"x":166,"x_end":548,"height":12,"n_words":15,"text":"on the responsible use of generative AI. These guides aim to inspire relevant considerations when","line_no":623}
+{"page":23,"col":1,"y":490,"x":166,"x_end":538,"height":12,"n_words":12,"text":"using generative AI. Additionally, an inspiration catalogue has been published, containing seven","line_no":624}
+{"page":23,"col":1,"y":502,"x":166,"x_end":536,"height":12,"n_words":14,"text":"examples of how authorities are already using generative AI to benefit employees and citizens.","line_no":625}
+{"page":23,"col":1,"y":514,"x":166,"x_end":444,"height":12,"n_words":12,"text":"More information is available on the Agency for Digitisation’s website 3 .","line_no":626}
+{"page":23,"col":1,"y":543,"x":166,"x_end":353,"height":13,"n_words":5,"text":"Lessons Learned on Experience Gathering:","line_no":627}
+{"page":23,"col":1,"y":558,"x":166,"x_end":537,"height":12,"n_words":13,"text":"The Danish Agency for Digitisation regularly publishes summaries of experiences related to the","line_no":628}
+{"page":23,"col":1,"y":570,"x":166,"x_end":535,"height":12,"n_words":14,"text":"use of AI within public authorities. This includes insights about the so-called signature projects","line_no":629}
+{"page":23,"col":1,"y":582,"x":166,"x_end":524,"height":12,"n_words":15,"text":"- 40 projects initiated from 2020-2022 in regions and municipalities with the aim of testing","line_no":630}
+{"page":23,"col":1,"y":594,"x":166,"x_end":538,"height":12,"n_words":15,"text":"the use of AI across the tasks of public authorities. The ongoing experience gathering identifies","line_no":631}
+{"page":23,"col":1,"y":606,"x":166,"x_end":541,"height":12,"n_words":15,"text":"barriers to AI adoption that need to be addressed and provides guidance for authorities wishing","line_no":632}
+{"page":23,"col":1,"y":618,"x":166,"x_end":509,"height":12,"n_words":14,"text":"to implement the technology. More information can be found on the Danish Agency for","line_no":633}
+{"page":23,"col":1,"y":630,"x":166,"x_end":516,"height":12,"n_words":15,"text":"Digitisation’s website 4 . The Danish Data Protection Agency has also published a guide for","line_no":634}
+{"page":23,"col":1,"y":642,"x":166,"x_end":518,"height":12,"n_words":14,"text":"public authorities that will develop and use AI that involving the processing personal data.","line_no":635}
+{"page":23,"col":1,"y":670,"x":166,"x_end":327,"height":9,"n_words":10,"text":"3 New guides for the responsible use of generative AI","line_no":636}
+{"page":23,"col":1,"y":688,"x":166,"x_end":298,"height":9,"n_words":7,"text":"4 Lessons learnt from the signature projects","line_no":637}
+{"page":24,"col":1,"y":25,"x":28,"x_end":552,"height":10,"n_words":6,"text":"24 STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE","line_no":638}
+{"page":24,"col":1,"y":103,"x":152,"x_end":518,"height":12,"n_words":14,"text":"As part of the government’s digitalisation strategy, the Danish Agency for Digitisation and the","line_no":639}
+{"page":24,"col":1,"y":115,"x":152,"x_end":534,"height":12,"n_words":14,"text":"Danish Data Protection Agency has established a regulatory sandbox for AI where companies and","line_no":640}
+{"page":24,"col":1,"y":127,"x":28,"x_end":532,"height":12,"n_words":16,"text":"Regulatory authorities can access relevant expertise and guidance on GDPR and the AI Act when developing","line_no":641}
+{"page":24,"col":1,"y":139,"x":28,"x_end":251,"height":12,"n_words":5,"text":"Sandbox or deploying AI solutions.","line_no":642}
+{"page":24,"col":1,"y":157,"x":28,"x_end":530,"height":12,"n_words":18,"text":"for AI The sandbox is designed to support innovation and the use of effective AI solutions by providing","line_no":643}
+{"page":24,"col":1,"y":169,"x":152,"x_end":516,"height":12,"n_words":11,"text":"project- and practice-oriented guidance on specific regulatory frameworks, helping to ensure","line_no":644}
+{"page":24,"col":1,"y":181,"x":152,"x_end":331,"height":12,"n_words":8,"text":"the responsible and lawful use of AI solutions.","line_no":645}
+{"page":24,"col":1,"y":199,"x":152,"x_end":528,"height":12,"n_words":16,"text":"It also aims to reduce the time from development to deployment and ensure that fewer projects","line_no":646}
+{"page":24,"col":1,"y":211,"x":152,"x_end":433,"height":12,"n_words":11,"text":"fail or are cancelled due to uncertainty about the regulatory framework.","line_no":647}
+{"page":24,"col":1,"y":229,"x":152,"x_end":501,"height":12,"n_words":12,"text":"The sandbox offers businesses and authorities access to relevant expertise and guidance,","line_no":648}
+{"page":24,"col":1,"y":241,"x":152,"x_end":515,"height":12,"n_words":14,"text":"initially, focusing on GDPR and eventually expanding to include the AI Act. More information","line_no":649}
+{"page":24,"col":1,"y":253,"x":152,"x_end":512,"height":12,"n_words":16,"text":"can be found on the websites of the Danish Data Protection Agency and the Danish Agency","line_no":650}
+{"page":24,"col":1,"y":265,"x":152,"x_end":220,"height":12,"n_words":4,"text":"for Digitisation 5,6 .","line_no":651}
+{"page":24,"col":1,"y":288,"x":152,"x_end":234,"height":9,"n_words":5,"text":"5 Regulatory sandbox for AI","line_no":652}
+{"page":24,"col":1,"y":300,"x":152,"x_end":266,"height":9,"n_words":4,"text":"6 Regulatory sandbox (datatilsynet.dk)","line_no":653}
+{"page":25,"col":1,"y":25,"x":42,"x_end":566,"height":10,"n_words":6,"text":"STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE 25","line_no":654}
+{"page":25,"col":1,"y":82,"x":42,"x_end":290,"height":37,"n_words":3,"text":"Denmark and AI","line_no":655}
+{"page":25,"col":1,"y":114,"x":42,"x_end":331,"height":37,"n_words":3,"text":"in an International","line_no":656}
+{"page":25,"col":1,"y":146,"x":42,"x_end":228,"height":37,"n_words":1,"text":"Perspective","line_no":657}
+{"page":25,"col":1,"y":224,"x":149,"x_end":539,"height":12,"n_words":16,"text":"Denmark’s efforts to responsible development and With the EU Act as a framework and in close","line_no":658}
+{"page":25,"col":1,"y":236,"x":149,"x_end":548,"height":12,"n_words":16,"text":"use of AI continues both in Europe and globally. coordination with Member States, the EU must","line_no":659}
+{"page":25,"col":1,"y":248,"x":149,"x_end":532,"height":12,"n_words":16,"text":"The EU plays a central role in setting responsible take the lead in ensuring responsible global","line_no":660}
+{"page":25,"col":1,"y":260,"x":149,"x_end":528,"height":12,"n_words":16,"text":"frameworks for utilisation of AI through the AI Act governance of AI. This means promoting a","line_no":661}
+{"page":25,"col":1,"y":272,"x":149,"x_end":532,"height":12,"n_words":11,"text":"as well as promoting innovation and productivity risk-based, human-centric, trustworthy and","line_no":662}
+{"page":25,"col":1,"y":284,"x":149,"x_end":546,"height":12,"n_words":14,"text":"through the development and dissemination of the responsible use of technology which also takes","line_no":663}
+{"page":25,"col":1,"y":296,"x":149,"x_end":539,"height":12,"n_words":11,"text":"technology. Such initiatives across EU Member energy consumption into account. Therefore,","line_no":664}
+{"page":25,"col":1,"y":308,"x":149,"x_end":559,"height":12,"n_words":12,"text":"States are necessary, as individual countries Denmark must actively participate in international","line_no":665}
+{"page":25,"col":1,"y":320,"x":149,"x_end":543,"height":12,"n_words":16,"text":"typically do not have the resources to implement forums such as the UN, ITU, UNESCO, OECD,","line_no":666}
+{"page":25,"col":1,"y":332,"x":149,"x_end":559,"height":12,"n_words":12,"text":"them alone. G20, G7, GPAI, Council of Europe, D9+ and the AI","line_no":667}
+{"page":25,"col":1,"y":344,"x":363,"x_end":564,"height":12,"n_words":6,"text":"Action Summit. Here, conventions and declarations","line_no":668}
+{"page":25,"col":1,"y":356,"x":149,"x_end":551,"height":12,"n_words":16,"text":"With the adoption of the new regulation, the are signed, which are important steps towards a","line_no":669}
+{"page":25,"col":1,"y":368,"x":149,"x_end":556,"height":12,"n_words":14,"text":"EU can now focus even more on supporting broad international consensus on the responsible","line_no":670}
+{"page":25,"col":1,"y":380,"x":149,"x_end":470,"height":12,"n_words":10,"text":"development, innovation, investments and capacity use and development of AI.","line_no":671}
+{"page":25,"col":1,"y":392,"x":149,"x_end":351,"height":12,"n_words":8,"text":"building in AI for both businesses and governments.","line_no":672}
+{"page":25,"col":1,"y":404,"x":149,"x_end":542,"height":12,"n_words":14,"text":"Mario Draghi’s report on the future competitive- From a broader international perspective, it is","line_no":673}
+{"page":25,"col":1,"y":416,"x":149,"x_end":556,"height":12,"n_words":18,"text":"ness of the EU highlights the need for this. The EU crucial that Denmark has access to world-leading","line_no":674}
+{"page":25,"col":1,"y":428,"x":149,"x_end":562,"height":12,"n_words":15,"text":"must take a central role in the development and knowledge and innovation environments within AI.","line_no":675}
+{"page":25,"col":1,"y":440,"x":149,"x_end":556,"height":12,"n_words":13,"text":"use of European language models. Denmark is This ensures that Danish researchers, authorities,","line_no":676}
+{"page":25,"col":1,"y":452,"x":149,"x_end":552,"height":12,"n_words":13,"text":"already actively contributing through the Alliance and companies can develop, test and implement","line_no":677}
+{"page":25,"col":1,"y":464,"x":149,"x_end":551,"height":12,"n_words":17,"text":"for Language Technologies 7 . Global models often new solutions based on AI that are necessary to","line_no":678}
+{"page":25,"col":1,"y":476,"x":149,"x_end":552,"height":12,"n_words":16,"text":"build on data from the most spoken languages keep Denmark at the forefront and maintain our","line_no":679}
+{"page":25,"col":1,"y":488,"x":149,"x_end":545,"height":12,"n_words":13,"text":"and cultures, such as English and American, which global competitiveness. The Danish innovation","line_no":680}
+{"page":25,"col":1,"y":500,"x":149,"x_end":565,"height":12,"n_words":13,"text":"can create linguistic, cultural, socio-political, and centres, which work strategically with AI innovation","line_no":681}
+{"page":25,"col":1,"y":512,"x":149,"x_end":549,"height":12,"n_words":14,"text":"gender-related biases that can amplify inequalities. players, are located in leading countries such as","line_no":682}
+{"page":25,"col":1,"y":524,"x":149,"x_end":552,"height":12,"n_words":15,"text":"Therefore, it's crucial that Denmark works for the US, China, South Korea, Germany, Israel and","line_no":683}
+{"page":25,"col":1,"y":536,"x":149,"x_end":554,"height":12,"n_words":16,"text":"responsible data and knowledge sharing, as well as India. It is important to strengthen these existing","line_no":684}
+{"page":25,"col":1,"y":548,"x":149,"x_end":551,"height":12,"n_words":14,"text":"the development of language models that reflect partnerships while also focusing on new growth","line_no":685}
+{"page":25,"col":1,"y":560,"x":149,"x_end":563,"height":12,"n_words":15,"text":"Danish language and values, to ensure credible regions, such as Africa, where an innovation centre","line_no":686}
+{"page":25,"col":1,"y":572,"x":149,"x_end":549,"height":12,"n_words":14,"text":"and locally relevant use of AI. in Kenya is planned. By ensuring Danish players","line_no":687}
+{"page":25,"col":1,"y":584,"x":363,"x_end":560,"height":12,"n_words":8,"text":"utilise these networks, Denmark can remain at the","line_no":688}
+{"page":25,"col":1,"y":596,"x":149,"x_end":540,"height":12,"n_words":14,"text":"The 2024 AI Innovation Package is an important forefront of developments to support Danish","line_no":689}
+{"page":25,"col":1,"y":608,"x":149,"x_end":541,"height":12,"n_words":13,"text":"step towards strengthening Europe’s AI ecosystem. strengths in life science, digitalisation and the","line_no":690}
+{"page":25,"col":1,"y":620,"x":149,"x_end":427,"height":12,"n_words":8,"text":"Improved access to supercomputing power, quality green transition.","line_no":691}
+{"page":25,"col":1,"y":632,"x":149,"x_end":334,"height":12,"n_words":7,"text":"data and European language resources will help","line_no":692}
+{"page":25,"col":1,"y":644,"x":149,"x_end":329,"height":12,"n_words":6,"text":"drive AI-based solutions and business models.","line_no":693}
+{"page":25,"col":1,"y":656,"x":149,"x_end":338,"height":12,"n_words":9,"text":"Denmark is working for the EU to accelerate the","line_no":694}
+{"page":25,"col":1,"y":668,"x":149,"x_end":341,"height":12,"n_words":9,"text":"rollout of AI across the public and private sectors","line_no":695}
+{"page":25,"col":1,"y":680,"x":149,"x_end":323,"height":12,"n_words":8,"text":"- including an ambitious Apply AI Strategy as","line_no":696}
+{"page":25,"col":1,"y":692,"x":149,"x_end":324,"height":12,"n_words":7,"text":"mentioned in Ursula von der Leyen’s political","line_no":697}
+{"page":25,"col":1,"y":704,"x":149,"x_end":252,"height":12,"n_words":3,"text":"guidelines for 2024-2029.","line_no":698}
+{"page":25,"col":1,"y":784,"x":149,"x_end":372,"height":7,"n_words":2,"text":"7 https://language-data-space.ec.europa.eu/related-initiatives/alt-edic_en","line_no":699}
+{"page":26,"col":1,"y":25,"x":28,"x_end":552,"height":10,"n_words":6,"text":"26 STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE","line_no":700}
+{"page":26,"col":1,"y":102,"x":152,"x_end":522,"height":12,"n_words":17,"text":"An active Danish initiative in the EU regarding the dissemination and use of AI is crucial, which","line_no":701}
+{"page":26,"col":1,"y":114,"x":152,"x_end":509,"height":12,"n_words":15,"text":"is also the ambition of the European political agreement from 15 December 2023. The new","line_no":702}
+{"page":26,"col":1,"y":126,"x":28,"x_end":505,"height":12,"n_words":16,"text":"An active Commission is expected to launch several new initiatives on AI. For example, the so-called","line_no":703}
+{"page":26,"col":1,"y":138,"x":28,"x_end":508,"height":12,"n_words":15,"text":"Danish Effort “AI Factories Initiative” that aims to give companies and startups access to supercomputing","line_no":704}
+{"page":26,"col":1,"y":150,"x":152,"x_end":529,"height":12,"n_words":16,"text":"power. Additionally, an Apply AI Strategy is espected to increase industrial use of AI and improve","line_no":705}
+{"page":26,"col":1,"y":157,"x":28,"x_end":497,"height":12,"n_words":19,"text":"in the EU the delivery of public services, as well as a new legislation on cloud and AI development.","line_no":706}
+{"page":26,"col":1,"y":180,"x":152,"x_end":530,"height":12,"n_words":14,"text":"The EU proposals will impact the opportunities for Danish companies and authorities to develop","line_no":707}
+{"page":26,"col":1,"y":192,"x":152,"x_end":508,"height":12,"n_words":15,"text":"and use AI. The government will, therefore, focus strongly on its EU efforts, including those","line_no":708}
+{"page":26,"col":1,"y":204,"x":152,"x_end":519,"height":12,"n_words":14,"text":"connected with the Danish EU Presidency, where active and early advocacy will help ensuring","line_no":709}
+{"page":26,"col":1,"y":216,"x":152,"x_end":406,"height":12,"n_words":10,"text":"that the upcoming EU proposals on AI support Danish ambitions.","line_no":710}
+{"page":26,"col":1,"y":281,"x":152,"x_end":522,"height":12,"n_words":13,"text":"The Alliance 8 focuses on building enabling infrastructure to develop competitive and European","line_no":711}
+{"page":26,"col":1,"y":293,"x":152,"x_end":524,"height":12,"n_words":13,"text":"alternatives to English language models. For example, ALT-EDIC tries to coordinate and engage","line_no":712}
+{"page":26,"col":1,"y":305,"x":28,"x_end":513,"height":12,"n_words":14,"text":"European in development projects under the Digital Europe Programme. Denmark has been a member","line_no":713}
+{"page":26,"col":1,"y":317,"x":28,"x_end":217,"height":12,"n_words":5,"text":"Alliance for since May 2024.","line_no":714}
+{"page":26,"col":1,"y":335,"x":28,"x_end":87,"height":13,"n_words":1,"text":"Language","line_no":715}
+{"page":26,"col":1,"y":349,"x":28,"x_end":375,"height":9,"n_words":3,"text":"Technologies 8 https://language-data-space.ec.europa.eu/related-initiatives/alt-edic_en","line_no":716}
+{"page":26,"col":1,"y":365,"x":28,"x_end":89,"height":13,"n_words":1,"text":"(ALT-EDIC)","line_no":717}
+{"page":26,"col":1,"y":412,"x":152,"x_end":507,"height":12,"n_words":12,"text":"As part of the Danish government’s digitisation strategy, Denmark supports Danish players","line_no":718}
+{"page":26,"col":1,"y":424,"x":152,"x_end":497,"height":12,"n_words":13,"text":"in AI test and experimentation facilities (TEFs) under the EU’s Digital Europe Investment","line_no":719}
+{"page":26,"col":1,"y":436,"x":28,"x_end":199,"height":13,"n_words":3,"text":"Test facilities Programme.","line_no":720}
+{"page":26,"col":1,"y":452,"x":28,"x_end":502,"height":12,"n_words":16,"text":"for AI Product These facilities enable companies to test and validate AI-based products based in realistic","line_no":721}
+{"page":26,"col":1,"y":466,"x":28,"x_end":504,"height":12,"n_words":13,"text":"Testing environments. The TEFs are designed to accelerate the market introduction of responsible","line_no":722}
+{"page":26,"col":1,"y":478,"x":152,"x_end":508,"height":12,"n_words":13,"text":"and ethical AI, in line with European values. Danish stakesholders include business clusters,","line_no":723}
+{"page":26,"col":1,"y":490,"x":152,"x_end":479,"height":12,"n_words":10,"text":"municipal organisations and knowledge institutions. TEFs have been created within:","line_no":724}
+{"page":26,"col":1,"y":514,"x":152,"x_end":275,"height":12,"n_words":3,"text":"– Manufacturing: AI-MATTERS","line_no":725}
+{"page":26,"col":1,"y":532,"x":152,"x_end":251,"height":12,"n_words":4,"text":"– Agrifood: Agrifood TEF","line_no":726}
+{"page":26,"col":1,"y":550,"x":152,"x_end":235,"height":12,"n_words":4,"text":"– Health: TEF Health","line_no":727}
+{"page":26,"col":1,"y":568,"x":152,"x_end":378,"height":12,"n_words":9,"text":"– Smart cities: Smart Cities and Communities – CitCom.ai","line_no":728}
+{"page":28,"col":1,"y":25,"x":28,"x_end":552,"height":10,"n_words":6,"text":"28 STRATEGIC APPROACH TO ARTIFICIAL INTELLIGENCE","line_no":729}
+{"page":28,"col":1,"y":750,"x":42,"x_end":157,"height":12,"n_words":5,"text":"The Ministry of Digital Affairs","line_no":730}
+{"page":28,"col":1,"y":762,"x":42,"x_end":100,"height":12,"n_words":2,"text":"Stormgade 2-6","line_no":731}
+{"page":28,"col":1,"y":774,"x":42,"x_end":137,"height":12,"n_words":3,"text":"DK-1470 Copenhagen K","line_no":732}
+{"page":28,"col":1,"y":786,"x":42,"x_end":124,"height":12,"n_words":6,"text":"Tel. +45 72 28 24 00","line_no":733}

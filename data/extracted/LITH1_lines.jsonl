@@ -1,0 +1,616 @@
+{"page":1,"col":1,"y":543,"x":78,"x_end":530,"height":50,"n_words":2,"text":"LITHUANIAN ARTIFICIAL","line_no":1}
+{"page":1,"col":1,"y":588,"x":78,"x_end":554,"height":50,"n_words":2,"text":"INTELLIGENCE STRATEGY","line_no":2}
+{"page":1,"col":1,"y":658,"x":105,"x_end":350,"height":33,"n_words":5,"text":"A Vision of the Future","line_no":3}
+{"page":2,"col":1,"y":113,"x":109,"x_end":151,"height":194,"n_words":1,"text":"„","line_no":4}
+{"page":2,"col":1,"y":299,"x":134,"x_end":435,"height":15,"n_words":8,"text":"Artificial intelligence (AI) refers to systems that display","line_no":5}
+{"page":2,"col":1,"y":325,"x":103,"x_end":449,"height":15,"n_words":8,"text":"intelligent behavior by analyzing their environment and taking","line_no":6}
+{"page":2,"col":1,"y":351,"x":103,"x_end":444,"height":15,"n_words":11,"text":"actions – with some degree of autonomy – to achieve specific","line_no":7}
+{"page":2,"col":1,"y":377,"x":103,"x_end":135,"height":15,"n_words":1,"text":"goals.","line_no":8}
+{"page":2,"col":1,"y":403,"x":139,"x_end":444,"height":15,"n_words":7,"text":"AI-based systems can be purely software-based, acting","line_no":9}
+{"page":2,"col":1,"y":429,"x":103,"x_end":412,"height":15,"n_words":9,"text":"in the virtual world (e.g. voice assistants, image analysis","line_no":10}
+{"page":2,"col":1,"y":455,"x":103,"x_end":404,"height":15,"n_words":7,"text":"software, search engines, speech and face recognition","line_no":11}
+{"page":2,"col":1,"y":481,"x":103,"x_end":426,"height":15,"n_words":10,"text":"systems) or AI can be embedded in hardware devices (e.g.","line_no":12}
+{"page":2,"col":1,"y":507,"x":103,"x_end":426,"height":15,"n_words":8,"text":"advanced robots, autonomous cars, drones, or Internet of","line_no":13}
+{"page":2,"col":1,"y":518,"x":403,"x_end":447,"height":194,"n_words":1,"text":"”","line_no":14}
+{"page":2,"col":1,"y":533,"x":103,"x_end":217,"height":15,"n_words":2,"text":"Things applications).","line_no":15}
+{"page":2,"col":1,"y":796,"x":64,"x_end":291,"height":11,"n_words":5,"text":"2 LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY","line_no":16}
+{"page":3,"col":1,"y":85,"x":132,"x_end":387,"height":71,"n_words":1,"text":"CONTENT","line_no":17}
+{"page":3,"col":1,"y":172,"x":132,"x_end":500,"height":13,"n_words":3,"text":"EXECUTIVE SUMMARY 4","line_no":18}
+{"page":3,"col":1,"y":206,"x":132,"x_end":500,"height":13,"n_words":2,"text":"INTRODUCTION 5","line_no":19}
+{"page":3,"col":1,"y":241,"x":132,"x_end":500,"height":13,"n_words":8,"text":"SUMMARY OF THE AI LANDSCAPE IN LITHUANIA 6","line_no":20}
+{"page":3,"col":1,"y":273,"x":132,"x_end":500,"height":13,"n_words":3,"text":"KEY SECTIONS 8","line_no":21}
+{"page":3,"col":1,"y":310,"x":132,"x_end":500,"height":13,"n_words":8,"text":"ETHICAL AND LEGAL CORE PRINCIPLES FOR THE 8","line_no":22}
+{"page":3,"col":1,"y":322,"x":132,"x_end":397,"height":13,"n_words":6,"text":"DEVELOPMENT AND USE OF ARTIFICIAL INTELLIGENCE","line_no":23}
+{"page":3,"col":1,"y":349,"x":132,"x_end":500,"height":13,"n_words":11,"text":"A BREAK DOWN OF LITHUANIA’S POSITION IN THE AI ECOSYSTEM 10","line_no":24}
+{"page":3,"col":1,"y":384,"x":132,"x_end":500,"height":13,"n_words":8,"text":"INTEGRATION OF ARTIFICIAL INTELLIGENCE SYSTEMS ACROSS ALL 11","line_no":25}
+{"page":3,"col":1,"y":396,"x":132,"x_end":233,"height":13,"n_words":2,"text":"ECONOMIC SECTORS","line_no":26}
+{"page":3,"col":1,"y":419,"x":132,"x_end":500,"height":13,"n_words":8,"text":"NATIONAL DEVELOPMENT OF SKILLS AND COMPETENCIES NEEDED 14","line_no":27}
+{"page":3,"col":1,"y":431,"x":132,"x_end":361,"height":13,"n_words":6,"text":"FOR A FUTURE WITH ARTIFICIAL INTELLIGENCE","line_no":28}
+{"page":3,"col":1,"y":456,"x":132,"x_end":500,"height":13,"n_words":7,"text":"GROWTH OF ARTIFICIAL INTELLIGENCE RESEARCH AND 16","line_no":29}
+{"page":3,"col":1,"y":468,"x":132,"x_end":205,"height":13,"n_words":1,"text":"DEVELOPMENT","line_no":30}
+{"page":3,"col":1,"y":494,"x":132,"x_end":500,"height":13,"n_words":8,"text":"A RESPONSIBLE AND EFFICIENT APPROACH TO DATA 19","line_no":31}
+{"page":3,"col":1,"y":796,"x":284,"x_end":531,"height":11,"n_words":5,"text":"LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY 3","line_no":32}
+{"page":4,"col":1,"y":82,"x":62,"x_end":558,"height":59,"n_words":2,"text":"EXECUTIVE SUMMARY","line_no":33}
+{"page":4,"col":1,"y":203,"x":62,"x_end":304,"height":14,"n_words":5,"text":"The following document constitutes an","line_no":34}
+{"page":4,"col":1,"y":217,"x":62,"x_end":304,"height":14,"n_words":6,"text":"analysis of Lithuania’s prospective with artificial","line_no":35}
+{"page":4,"col":1,"y":231,"x":62,"x_end":304,"height":14,"n_words":6,"text":"intelligence systems and presentation of strategic","line_no":36}
+{"page":4,"col":1,"y":245,"x":62,"x_end":304,"height":14,"n_words":4,"text":"recommendations for government consideration.","line_no":37}
+{"page":4,"col":1,"y":273,"x":62,"x_end":304,"height":14,"n_words":10,"text":"In the fall of 2018, a group of experts began","line_no":38}
+{"page":4,"col":1,"y":287,"x":62,"x_end":304,"height":14,"n_words":8,"text":"meeting with the Ministry of Economy of the","line_no":39}
+{"page":4,"col":1,"y":301,"x":62,"x_end":493,"height":14,"n_words":10,"text":"Republic of Lithuania to discuss the impact of “TO MODERNIZE","line_no":40}
+{"page":4,"col":1,"y":315,"x":62,"x_end":303,"height":14,"n_words":5,"text":"artificial intelligence technologies. The group,","line_no":41}
+{"page":4,"col":1,"y":329,"x":62,"x_end":304,"height":14,"n_words":9,"text":"whose purpose is to guide and advise on the","line_no":42}
+{"page":4,"col":1,"y":337,"x":62,"x_end":466,"height":14,"n_words":9,"text":"contents of this document, consisted of expert AND EXPAND","line_no":43}
+{"page":4,"col":1,"y":357,"x":62,"x_end":304,"height":14,"n_words":6,"text":"representatives from the private sector, public","line_no":44}
+{"page":4,"col":1,"y":368,"x":62,"x_end":494,"height":14,"n_words":10,"text":"sector and academia (see Appendix A). The THE CURRENT AI","line_no":45}
+{"page":4,"col":1,"y":385,"x":62,"x_end":304,"height":14,"n_words":6,"text":"Lithuanian Artificial Intelligence Strategy: A Vision","line_no":46}
+{"page":4,"col":1,"y":399,"x":62,"x_end":477,"height":14,"n_words":10,"text":"of the Future seeks to communicate the current ECOSYSTEM IN","line_no":47}
+{"page":4,"col":1,"y":413,"x":62,"x_end":304,"height":14,"n_words":8,"text":"position and future strategic vision of the Republic","line_no":48}
+{"page":4,"col":1,"y":427,"x":62,"x_end":492,"height":14,"n_words":9,"text":"of Lithuania in regard to artificial intelligence. LITHUANIA AND","line_no":49}
+{"page":4,"col":1,"y":455,"x":62,"x_end":509,"height":14,"n_words":11,"text":"The report first begins with an introduction that ENSURE THAT THE","line_no":50}
+{"page":4,"col":1,"y":469,"x":62,"x_end":304,"height":14,"n_words":8,"text":"defines artificial intelligence as a field of computer","line_no":51}
+{"page":4,"col":1,"y":483,"x":62,"x_end":304,"height":14,"n_words":7,"text":"science. Once the definition is established, there","line_no":52}
+{"page":4,"col":1,"y":492,"x":62,"x_end":504,"height":14,"n_words":13,"text":"will be an overview of how AI is impacting the NATION IS READY","line_no":53}
+{"page":4,"col":1,"y":511,"x":62,"x_end":304,"height":14,"n_words":8,"text":"global economy, followed by an overview of the","line_no":54}
+{"page":4,"col":1,"y":523,"x":62,"x_end":527,"height":14,"n_words":13,"text":"current landscape in Lithuania in regard to AI. The FOR A FUTURE WITH","line_no":55}
+{"page":4,"col":1,"y":539,"x":62,"x_end":304,"height":14,"n_words":6,"text":"landscape presents the strengths and weaknesses","line_no":56}
+{"page":4,"col":1,"y":553,"x":62,"x_end":379,"height":14,"n_words":12,"text":"of AI in Lithuania, and serves as a base for the AI.”","line_no":57}
+{"page":4,"col":1,"y":567,"x":62,"x_end":304,"height":14,"n_words":5,"text":"establishment of the recommendations contained","line_no":58}
+{"page":4,"col":1,"y":581,"x":62,"x_end":304,"height":14,"n_words":8,"text":"later in the report. After the introduction, the","line_no":59}
+{"page":4,"col":1,"y":595,"x":62,"x_end":304,"height":14,"n_words":8,"text":"report moves into the key sections: [1] Ethical","line_no":60}
+{"page":4,"col":1,"y":608,"x":62,"x_end":558,"height":14,"n_words":14,"text":"and legal core principles for the development The results and findings of this report","line_no":61}
+{"page":4,"col":1,"y":622,"x":62,"x_end":559,"height":14,"n_words":16,"text":"and use of artificial intelligence; [2] A break down are represented by a series of strategic","line_no":62}
+{"page":4,"col":1,"y":636,"x":62,"x_end":558,"height":14,"n_words":12,"text":"of Lithuania’s position in the AI ecosystem, [3] recommendations for the government","line_no":63}
+{"page":4,"col":1,"y":650,"x":62,"x_end":558,"height":14,"n_words":12,"text":"Integration of artificial intelligence systems across of the Republic of Lithuania. The","line_no":64}
+{"page":4,"col":1,"y":664,"x":62,"x_end":559,"height":14,"n_words":11,"text":"all economic sectors, [4] National development recommendations are organized in the","line_no":65}
+{"page":4,"col":1,"y":678,"x":62,"x_end":558,"height":14,"n_words":14,"text":"of skills and competencies needed for a future form of mechanisms, which are specific","line_no":66}
+{"page":4,"col":1,"y":692,"x":62,"x_end":558,"height":14,"n_words":12,"text":"with artificial intelligence, [5] Growth of Artificial actions, programs and initiatives. Successful","line_no":67}
+{"page":4,"col":1,"y":706,"x":62,"x_end":558,"height":14,"n_words":11,"text":"Intelligence Research and Development, [6] A execution of these recommendations will","line_no":68}
+{"page":4,"col":1,"y":720,"x":62,"x_end":559,"height":14,"n_words":13,"text":"responsible and efficient approach to data. Each ensure Lithuania utilizes the full economic","line_no":69}
+{"page":4,"col":1,"y":734,"x":62,"x_end":559,"height":14,"n_words":12,"text":"section represents a different area the Republic potential of artificial intelligence systems,","line_no":70}
+{"page":4,"col":1,"y":748,"x":62,"x_end":538,"height":14,"n_words":14,"text":"of Lithuania will target in order to accomplish the while avoiding possible societal pitfalls.","line_no":71}
+{"page":4,"col":1,"y":762,"x":62,"x_end":409,"height":14,"n_words":9,"text":"strategic goal set hereby set forth: and expand Introduction","line_no":72}
+{"page":4,"col":1,"y":796,"x":64,"x_end":291,"height":11,"n_words":5,"text":"4 LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY","line_no":73}
+{"page":5,"col":1,"y":82,"x":36,"x_end":433,"height":71,"n_words":1,"text":"INTRODUCTION","line_no":74}
+{"page":5,"col":1,"y":197,"x":36,"x_end":532,"height":14,"n_words":8,"text":"DEFINITION to capitalize on this potential growth. Countries","line_no":75}
+{"page":5,"col":1,"y":211,"x":290,"x_end":532,"height":14,"n_words":7,"text":"looking to become forerunners in new technology","line_no":76}
+{"page":5,"col":1,"y":225,"x":36,"x_end":532,"height":14,"n_words":14,"text":"Artificial intelligence (AI) is a diverse field of have developed national strategies aimed at","line_no":77}
+{"page":5,"col":1,"y":239,"x":36,"x_end":425,"height":14,"n_words":11,"text":"computer science that is constantly evolving. promoting the growth of AI.","line_no":78}
+{"page":5,"col":1,"y":254,"x":36,"x_end":277,"height":14,"n_words":10,"text":"While any brief description will fail to capture all of","line_no":79}
+{"page":5,"col":1,"y":267,"x":36,"x_end":532,"height":14,"n_words":17,"text":"the nuances and capabilities of AI, it is important The European Union is taking initiative with a","line_no":80}
+{"page":5,"col":1,"y":281,"x":36,"x_end":531,"height":14,"n_words":16,"text":"that an agreed upon definition is defined before coordinated plan on AI that was released in","line_no":81}
+{"page":5,"col":1,"y":295,"x":36,"x_end":532,"height":14,"n_words":18,"text":"moving on to any further analysis. For the December of 2018. The main goal of the plan is","line_no":82}
+{"page":5,"col":1,"y":309,"x":36,"x_end":532,"height":14,"n_words":16,"text":"purposes of this report, we will be using the “for Europe to become the world-leading region","line_no":83}
+{"page":5,"col":1,"y":323,"x":36,"x_end":532,"height":14,"n_words":12,"text":"most recent definition released by the European for developing and deploying cutting-edge,","line_no":84}
+{"page":5,"col":1,"y":337,"x":36,"x_end":531,"height":14,"n_words":10,"text":"Commission on AI: ethical and secure AI, promoting a human-centric","line_no":85}
+{"page":5,"col":1,"y":351,"x":417,"x_end":532,"height":14,"n_words":4,"text":"approach in the global","line_no":86}
+{"page":5,"col":1,"y":365,"x":55,"x_end":532,"height":14,"n_words":11,"text":"“ARTIFICIAL INTELLIGENCE (AI) REFERS TO SYSTEMS THAT DIS- context.” The member","line_no":87}
+{"page":5,"col":1,"y":379,"x":55,"x_end":532,"height":14,"n_words":10,"text":"PLAY INTELLIGENT BEHAVIOR BY ANALYZING THEIR ENVIRON- states taking the","line_no":88}
+{"page":5,"col":1,"y":392,"x":55,"x_end":532,"height":14,"n_words":14,"text":"MENT AND TAKING ACTIONS – WITH SOME DEGREE OF AUTONO- lead on this currently","line_no":89}
+{"page":5,"col":1,"y":405,"x":55,"x_end":532,"height":14,"n_words":9,"text":"MY – TO ACHIEVE SPECIFIC GOALS. include France, Finland,","line_no":90}
+{"page":5,"col":1,"y":418,"x":55,"x_end":531,"height":14,"n_words":10,"text":"“AI-BASED SYSTEMS CAN BE PURELY SOFTWARE-BASED, ACTING Sweden and Germany.","line_no":91}
+{"page":5,"col":1,"y":432,"x":55,"x_end":532,"height":14,"n_words":12,"text":"IN THE VIRTUAL WORLD (E.G. VOICE ASSISTANTS, IMAGE ANALY- Each strategy takes","line_no":92}
+{"page":5,"col":1,"y":445,"x":55,"x_end":532,"height":14,"n_words":11,"text":"SIS SOFTWARE, SEARCH ENGINES, SPEECH AND FACE RECOGNI- a different approach","line_no":93}
+{"page":5,"col":1,"y":458,"x":55,"x_end":532,"height":14,"n_words":13,"text":"TION SYSTEMS) OR AI CAN BE EMBEDDED IN HARDWARE DEVIC- when targeting AI","line_no":94}
+{"page":5,"col":1,"y":471,"x":55,"x_end":532,"height":14,"n_words":18,"text":"ES INTERNET (E.G. ADVANCED OF THINGS ROBOTS, APPLICATIONS).” AUTONOMOUS CARS, DRONES, OR policy scientific with focus research, on","line_no":95}
+{"page":5,"col":1,"y":505,"x":417,"x_end":532,"height":14,"n_words":2,"text":"talent development,","line_no":96}
+{"page":5,"col":1,"y":519,"x":417,"x_end":532,"height":14,"n_words":3,"text":"skills and education,","line_no":97}
+{"page":5,"col":1,"y":533,"x":36,"x_end":532,"height":14,"n_words":16,"text":"This definition is not meant to be a complete public and private sector adoption, ethics and","line_no":98}
+{"page":5,"col":1,"y":547,"x":36,"x_end":532,"height":14,"n_words":12,"text":"representation of artificial intelligence. Rather, it inclusion, standards and regulations, and data","line_no":99}
+{"page":5,"col":1,"y":561,"x":36,"x_end":531,"height":14,"n_words":17,"text":"will be used as a launching point to base the ideas and digital infrastructure. Furthermore the EU","line_no":100}
+{"page":5,"col":1,"y":575,"x":36,"x_end":531,"height":14,"n_words":11,"text":"of this report off of. High-Level Expert Group on Artificial Intelligence","line_no":101}
+{"page":5,"col":1,"y":589,"x":290,"x_end":532,"height":14,"n_words":7,"text":"is publishing AI ethics guidance document that","line_no":102}
+{"page":5,"col":1,"y":603,"x":290,"x_end":532,"height":14,"n_words":6,"text":"will include recommendations on how member","line_no":103}
+{"page":5,"col":1,"y":613,"x":36,"x_end":532,"height":14,"n_words":12,"text":"GLOBAL IMPACT OF AI states and create trustworthy AI with a human-","line_no":104}
+{"page":5,"col":1,"y":631,"x":290,"x_end":532,"height":14,"n_words":7,"text":"centric approach. The draft for this document","line_no":105}
+{"page":5,"col":1,"y":642,"x":36,"x_end":532,"height":14,"n_words":13,"text":"If current growth trends continue, artificial was published in December of 2018 with","line_no":106}
+{"page":5,"col":1,"y":656,"x":36,"x_end":532,"height":14,"n_words":15,"text":"intelligence has the potential to become one of the finalization happening in March of 2019.","line_no":107}
+{"page":5,"col":1,"y":670,"x":36,"x_end":532,"height":14,"n_words":13,"text":"the main contributors to global economic growth. Stakeholders and member states are encouraged","line_no":108}
+{"page":5,"col":1,"y":684,"x":36,"x_end":532,"height":14,"n_words":14,"text":"According to the “Artificial Intelligence is the to voluntarily endorse the guidelines and they","line_no":109}
+{"page":5,"col":1,"y":698,"x":36,"x_end":532,"height":14,"n_words":16,"text":"future of growth” report done by Accenture, AI should serve as starting point for the discussion","line_no":110}
+{"page":5,"col":1,"y":712,"x":36,"x_end":353,"height":14,"n_words":10,"text":"can help double annual economic growth rates, for ethical AI.","line_no":111}
+{"page":5,"col":1,"y":726,"x":36,"x_end":278,"height":14,"n_words":7,"text":"boost labor productivity, and shorten the timeline","line_no":112}
+{"page":5,"col":1,"y":740,"x":36,"x_end":277,"height":14,"n_words":7,"text":"to growth with various degrees of effectiveness","line_no":113}
+{"page":5,"col":1,"y":754,"x":36,"x_end":278,"height":14,"n_words":7,"text":"for most countries. Global economies are looking","line_no":114}
+{"page":5,"col":1,"y":796,"x":284,"x_end":531,"height":11,"n_words":5,"text":"LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY 5","line_no":115}
+{"page":6,"col":1,"y":110,"x":62,"x_end":304,"height":14,"n_words":8,"text":"Lithuania is also ready to move forward with","line_no":116}
+{"page":6,"col":1,"y":124,"x":62,"x_end":304,"height":14,"n_words":9,"text":"it’s own strategic plan for the future of artificial","line_no":117}
+{"page":6,"col":1,"y":138,"x":62,"x_end":303,"height":14,"n_words":10,"text":"intelligence. In the fall of 2018, a group of private","line_no":118}
+{"page":6,"col":1,"y":152,"x":62,"x_end":304,"height":14,"n_words":6,"text":"and public sector representatives began meeting","line_no":119}
+{"page":6,"col":1,"y":166,"x":62,"x_end":303,"height":14,"n_words":8,"text":"with the Ministry of Economy and Innovation in","line_no":120}
+{"page":6,"col":1,"y":180,"x":62,"x_end":304,"height":14,"n_words":7,"text":"Lithuania to discuss the current AI landscape","line_no":121}
+{"page":6,"col":1,"y":194,"x":62,"x_end":304,"height":14,"n_words":9,"text":"and discuss plans for the way forward. The group","line_no":122}
+{"page":6,"col":1,"y":208,"x":62,"x_end":303,"height":14,"n_words":7,"text":"consists of industry leaders, academic experts and","line_no":123}
+{"page":6,"col":1,"y":222,"x":62,"x_end":304,"height":14,"n_words":5,"text":"government representatives, all with knowledge","line_no":124}
+{"page":6,"col":1,"y":236,"x":62,"x_end":304,"height":14,"n_words":7,"text":"on the Lithuanian AI ecosystem. A Landscape","line_no":125}
+{"page":6,"col":1,"y":250,"x":62,"x_end":304,"height":14,"n_words":7,"text":"Report released by the group in November","line_no":126}
+{"page":6,"col":1,"y":264,"x":62,"x_end":304,"height":14,"n_words":8,"text":"of 2018 highlights both the key areas where","line_no":127}
+{"page":6,"col":1,"y":278,"x":62,"x_end":304,"height":14,"n_words":9,"text":"Lithuania is successful in AI and where there is","line_no":128}
+{"page":6,"col":1,"y":292,"x":62,"x_end":304,"height":14,"n_words":8,"text":"room for growth. The group is responsible for","line_no":129}
+{"page":6,"col":1,"y":306,"x":62,"x_end":303,"height":14,"n_words":6,"text":"reviewing and approving the strategic guidelines","line_no":130}
+{"page":6,"col":1,"y":320,"x":62,"x_end":242,"height":14,"n_words":5,"text":"and recommendations in this report.","line_no":131}
+{"page":6,"col":1,"y":357,"x":38,"x_end":523,"height":71,"n_words":3,"text":"SUMMARY OF THE","line_no":132}
+{"page":6,"col":1,"y":412,"x":38,"x_end":495,"height":71,"n_words":3,"text":"AI LANDSCAPE IN","line_no":133}
+{"page":6,"col":1,"y":467,"x":38,"x_end":331,"height":71,"n_words":1,"text":"LITHUANIA","line_no":134}
+{"page":6,"col":1,"y":558,"x":62,"x_end":304,"height":14,"n_words":8,"text":"This section highlights some of the key findings","line_no":135}
+{"page":6,"col":1,"y":572,"x":62,"x_end":304,"height":14,"n_words":8,"text":"of the analysis done for the Landscape Report","line_no":136}
+{"page":6,"col":1,"y":586,"x":62,"x_end":304,"height":14,"n_words":8,"text":"in order to create understanding of the current","line_no":137}
+{"page":6,"col":1,"y":600,"x":62,"x_end":304,"height":14,"n_words":8,"text":"situation of AI in Lithuania. The Landscape Report","line_no":138}
+{"page":6,"col":1,"y":614,"x":62,"x_end":303,"height":14,"n_words":7,"text":"is separated into 4 parts: Academic Ecosystem,","line_no":139}
+{"page":6,"col":1,"y":628,"x":62,"x_end":304,"height":14,"n_words":6,"text":"Industry, Financial and Community. Each part","line_no":140}
+{"page":6,"col":1,"y":642,"x":62,"x_end":303,"height":14,"n_words":8,"text":"showed a set of strengths and challenges and","line_no":141}
+{"page":6,"col":1,"y":656,"x":62,"x_end":304,"height":14,"n_words":9,"text":"is used as evidence for the development of the","line_no":142}
+{"page":6,"col":1,"y":670,"x":62,"x_end":90,"height":14,"n_words":1,"text":"ideas.","line_no":143}
+{"page":6,"col":1,"y":796,"x":64,"x_end":291,"height":11,"n_words":5,"text":"6 LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY","line_no":144}
+{"page":7,"col":1,"y":109,"x":46,"x_end":148,"height":25,"n_words":1,"text":"ACADEMIC:","line_no":145}
+{"page":7,"col":1,"y":152,"x":36,"x_end":278,"height":14,"n_words":5,"text":"In 2017, Information and Communications","line_no":146}
+{"page":7,"col":1,"y":166,"x":36,"x_end":278,"height":14,"n_words":6,"text":"Technology (ICT) programs in universities were","line_no":147}
+{"page":7,"col":1,"y":180,"x":36,"x_end":277,"height":14,"n_words":7,"text":"the fourth most popular choice for students,","line_no":148}
+{"page":7,"col":1,"y":194,"x":36,"x_end":277,"height":14,"n_words":7,"text":"showing that there is significant interest from","line_no":149}
+{"page":7,"col":1,"y":208,"x":36,"x_end":277,"height":14,"n_words":7,"text":"students in Lithuania to pursue technology as","line_no":150}
+{"page":7,"col":1,"y":222,"x":36,"x_end":277,"height":14,"n_words":8,"text":"a field of study. The main institutions leading","line_no":151}
+{"page":7,"col":1,"y":236,"x":36,"x_end":278,"height":14,"n_words":8,"text":"the charge on AI research and development are","line_no":152}
+{"page":7,"col":1,"y":250,"x":36,"x_end":406,"height":14,"n_words":6,"text":"Vilnius University, Vytautas Magnus University FINANCIAL:","line_no":153}
+{"page":7,"col":1,"y":264,"x":36,"x_end":277,"height":14,"n_words":8,"text":"and Kaunas University of Technology. Where AI is","line_no":154}
+{"page":7,"col":1,"y":278,"x":36,"x_end":278,"height":14,"n_words":8,"text":"concerned, the areas of focus are deep learning,","line_no":155}
+{"page":7,"col":1,"y":287,"x":36,"x_end":532,"height":14,"n_words":14,"text":"data mining, natural language processing, game There are a few channels for receiving financial","line_no":156}
+{"page":7,"col":1,"y":301,"x":36,"x_end":532,"height":14,"n_words":13,"text":"development, computer vision and robotics. investment for AI projects and startups. In the","line_no":157}
+{"page":7,"col":1,"y":315,"x":36,"x_end":532,"height":14,"n_words":15,"text":"While there are no unique bachelors, masters or period between 2015 and 2018, public sector","line_no":158}
+{"page":7,"col":1,"y":329,"x":36,"x_end":532,"height":14,"n_words":14,"text":"PhD program for artificial intelligence, relevant investment in AI was more significant than private","line_no":159}
+{"page":7,"col":1,"y":343,"x":36,"x_end":532,"height":14,"n_words":18,"text":"coursework is deeply integrated into the computer sector with a total of EUR 26.5 million and EUR 3.2","line_no":160}
+{"page":7,"col":1,"y":357,"x":36,"x_end":532,"height":14,"n_words":17,"text":"science majors. Another obstacle is the lack of the million respectively. In total 39 different AI projects","line_no":161}
+{"page":7,"col":1,"y":371,"x":36,"x_end":532,"height":14,"n_words":13,"text":"sophisticated hardware needed for students to received funding from Ministry of Economy and","line_no":162}
+{"page":7,"col":1,"y":385,"x":36,"x_end":532,"height":14,"n_words":11,"text":"conduct research in AI systems. Innovation initiatives, totaling EUR 12.5 million","line_no":163}
+{"page":7,"col":1,"y":399,"x":290,"x_end":532,"height":14,"n_words":7,"text":"since 2016. When combined with private capital","line_no":164}
+{"page":7,"col":1,"y":413,"x":290,"x_end":532,"height":14,"n_words":10,"text":"brought in, the total value of projects for the last","line_no":165}
+{"page":7,"col":1,"y":427,"x":290,"x_end":532,"height":14,"n_words":9,"text":"three years was over EUR 20 million. Almost all","line_no":166}
+{"page":7,"col":1,"y":441,"x":290,"x_end":532,"height":14,"n_words":7,"text":"of the submitted projects that were approved","line_no":167}
+{"page":7,"col":1,"y":452,"x":46,"x_end":532,"height":14,"n_words":9,"text":"INDUSTRY: received funding greater than or equal to 50","line_no":168}
+{"page":7,"col":1,"y":469,"x":290,"x_end":532,"height":14,"n_words":9,"text":"percent of the total value of the project. AI","line_no":169}
+{"page":7,"col":1,"y":483,"x":36,"x_end":532,"height":14,"n_words":13,"text":"The industry portion mainly focused on the academic research projects also received EUR","line_no":170}
+{"page":7,"col":1,"y":497,"x":36,"x_end":532,"height":14,"n_words":15,"text":"artificial intelligence industry itself. In total, there 6.5 million under the Ministry of Education and","line_no":171}
+{"page":7,"col":1,"y":511,"x":36,"x_end":532,"height":14,"n_words":14,"text":"were 39 SMEs engaged in AI product research Science. Private investment came primarily from","line_no":172}
+{"page":7,"col":1,"y":525,"x":36,"x_end":532,"height":14,"n_words":16,"text":"and delivery. 89% of these were engaged in B2B venture capital firms with varying origins including","line_no":173}
+{"page":7,"col":1,"y":539,"x":36,"x_end":504,"height":14,"n_words":13,"text":"product delivery. There is a significant amount Lithuania, United States, France and Russia.","line_no":174}
+{"page":7,"col":1,"y":558,"x":36,"x_end":277,"height":14,"n_words":7,"text":"of companies originating in Lithuania, as well","line_no":175}
+{"page":7,"col":1,"y":572,"x":36,"x_end":278,"height":14,"n_words":7,"text":"as international companies with offices in the","line_no":176}
+{"page":7,"col":1,"y":586,"x":36,"x_end":278,"height":14,"n_words":7,"text":"country engaged in AI systems development. The","line_no":177}
+{"page":7,"col":1,"y":600,"x":36,"x_end":423,"height":14,"n_words":9,"text":"SMEs are developing products that cover a wide COMMUNITY:","line_no":178}
+{"page":7,"col":1,"y":614,"x":36,"x_end":278,"height":14,"n_words":7,"text":"range of industries: Development & IT, Internal","line_no":179}
+{"page":7,"col":1,"y":628,"x":36,"x_end":278,"height":14,"n_words":7,"text":"Data and Intel, Security, Human Resources, IOT,","line_no":180}
+{"page":7,"col":1,"y":637,"x":36,"x_end":532,"height":14,"n_words":11,"text":"Computer Vision, Research, Language Processing, Lithuania has an active artificial intelligence","line_no":181}
+{"page":7,"col":1,"y":651,"x":36,"x_end":532,"height":14,"n_words":14,"text":"AR/VR, Analytics and Insights, Advanced Targeting, community with a handful of regular events and","line_no":182}
+{"page":7,"col":1,"y":665,"x":36,"x_end":532,"height":14,"n_words":10,"text":"Agriculture, Medical Imaging and Biometrics. meetups bringing together the professionals","line_no":183}
+{"page":7,"col":1,"y":679,"x":290,"x_end":532,"height":14,"n_words":6,"text":"working the field. Around 1000-1500 people","line_no":184}
+{"page":7,"col":1,"y":693,"x":290,"x_end":532,"height":14,"n_words":7,"text":"are attending these events, with 300-500 active","line_no":185}
+{"page":7,"col":1,"y":707,"x":290,"x_end":400,"height":14,"n_words":2,"text":"working professionals.","line_no":186}
+{"page":7,"col":1,"y":796,"x":284,"x_end":531,"height":11,"n_words":5,"text":"LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY 7","line_no":187}
+{"page":8,"col":1,"y":62,"x":61,"x_end":439,"height":71,"n_words":2,"text":"KEY SECTIONS","line_no":188}
+{"page":8,"col":1,"y":172,"x":62,"x_end":558,"height":14,"n_words":15,"text":"The focus of Lithuanian national strategic plan for artificial intelligence is split into six key","line_no":189}
+{"page":8,"col":1,"y":186,"x":62,"x_end":110,"height":14,"n_words":1,"text":"sections:","line_no":190}
+{"page":8,"col":1,"y":200,"x":62,"x_end":558,"height":14,"n_words":15,"text":"[1] Ethical and legal core principles for the development and use of artificial intelligence; [2]","line_no":191}
+{"page":8,"col":1,"y":214,"x":62,"x_end":375,"height":14,"n_words":10,"text":"A break down of Lithuania’s position in the AI ecosystem,","line_no":192}
+{"page":8,"col":1,"y":228,"x":62,"x_end":473,"height":14,"n_words":10,"text":"[3] Integration of artificial intelligence systems across all economic sectors,","line_no":193}
+{"page":8,"col":1,"y":242,"x":62,"x_end":558,"height":14,"n_words":13,"text":"[4] National development of skills and competencies needed for a future with artificial","line_no":194}
+{"page":8,"col":1,"y":256,"x":62,"x_end":129,"height":14,"n_words":1,"text":"intelligence,","line_no":195}
+{"page":8,"col":1,"y":270,"x":62,"x_end":407,"height":14,"n_words":8,"text":"[5] Growth of Artificial Intelligence Research and Development,","line_no":196}
+{"page":8,"col":1,"y":284,"x":62,"x_end":325,"height":14,"n_words":8,"text":"[6] A responsible and efficient approach to data.","line_no":197}
+{"page":8,"col":1,"y":368,"x":62,"x_end":486,"height":25,"n_words":7,"text":"[1] ETHICAL AND LEGAL CORE PRINCIPLES FOR","line_no":198}
+{"page":8,"col":1,"y":391,"x":62,"x_end":474,"height":25,"n_words":6,"text":"THE DEVELOPMENT AND USE OF ARTIFICIAL","line_no":199}
+{"page":8,"col":1,"y":414,"x":62,"x_end":197,"height":25,"n_words":1,"text":"INTELLIGENCE","line_no":200}
+{"page":8,"col":1,"y":450,"x":62,"x_end":558,"height":14,"n_words":15,"text":"Having the capability to generate tremendous benefits for individuals and society, AI also gives rise","line_no":201}
+{"page":8,"col":1,"y":464,"x":62,"x_end":558,"height":14,"n_words":17,"text":"to certain risks that should be properly managed. Given that, on the whole, AI’s benefits outweigh its","line_no":202}
+{"page":8,"col":1,"y":478,"x":62,"x_end":559,"height":14,"n_words":19,"text":"risks, we must ensure to follow the road that maximizes the benefits of AI while minimizing its risks. To","line_no":203}
+{"page":8,"col":1,"y":492,"x":62,"x_end":558,"height":14,"n_words":18,"text":"ensure that we stay on the right track, a human-centric approach to AI is needed. Trustworthy AI has","line_no":204}
+{"page":8,"col":1,"y":506,"x":62,"x_end":558,"height":14,"n_words":14,"text":"two components: (1) ethical purpose - it should respect fundamental rights, applicable regulation and","line_no":205}
+{"page":8,"col":1,"y":520,"x":62,"x_end":559,"height":14,"n_words":17,"text":"core principles and values and (2) it should be technically robust and reliable since, even with good","line_no":206}
+{"page":8,"col":1,"y":534,"x":62,"x_end":418,"height":14,"n_words":10,"text":"intentions, a lack of technological mastery can cause unintentional harm.","line_no":207}
+{"page":8,"col":1,"y":562,"x":62,"x_end":559,"height":14,"n_words":14,"text":"This Document therefore sets out a framework of core strategically principles and main mechanisms","line_no":208}
+{"page":8,"col":1,"y":576,"x":62,"x_end":544,"height":14,"n_words":16,"text":"for further ethical and legal regulation for the development and use of Trustworthy AI in Lithuania:","line_no":209}
+{"page":8,"col":1,"y":620,"x":62,"x_end":413,"height":33,"n_words":2,"text":"POLICY RECOMMENDATIONS:","line_no":210}
+{"page":8,"col":1,"y":659,"x":62,"x_end":558,"height":14,"n_words":12,"text":"1. PRINCIPLE TO ADVICE THE PUBLIC SECTOR ON ETHICAL AI REGULATION AND","line_no":211}
+{"page":8,"col":1,"y":680,"x":178,"x_end":281,"height":14,"n_words":1,"text":"IMPLEMENTATION.","line_no":212}
+{"page":8,"col":1,"y":700,"x":96,"x_end":524,"height":14,"n_words":11,"text":"Mechanism: Establish AI ethics committee that reviews impact of technology on","line_no":213}
+{"page":8,"col":1,"y":714,"x":96,"x_end":192,"height":14,"n_words":2,"text":"fundamental rights.","line_no":214}
+{"page":8,"col":1,"y":734,"x":96,"x_end":525,"height":14,"n_words":9,"text":"The committee should include representatives from academia, government, industry","line_no":215}
+{"page":8,"col":1,"y":748,"x":96,"x_end":178,"height":14,"n_words":3,"text":"and NGO sector.","line_no":216}
+{"page":8,"col":1,"y":767,"x":96,"x_end":524,"height":14,"n_words":10,"text":"The committee should provide (independently created) short and long-term analysis","line_no":217}
+{"page":8,"col":1,"y":796,"x":64,"x_end":291,"height":11,"n_words":5,"text":"8 LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY","line_no":218}
+{"page":9,"col":1,"y":50,"x":70,"x_end":498,"height":14,"n_words":11,"text":"and recommendations. These recommendations should be used to create and update","line_no":219}
+{"page":9,"col":1,"y":64,"x":70,"x_end":257,"height":14,"n_words":5,"text":"existing ethical standards in Lithuania.","line_no":220}
+{"page":9,"col":1,"y":84,"x":70,"x_end":498,"height":14,"n_words":12,"text":"The committee should foster the development of AI-related skills in the public","line_no":221}
+{"page":9,"col":1,"y":98,"x":70,"x_end":144,"height":14,"n_words":1,"text":"administration.","line_no":222}
+{"page":9,"col":1,"y":117,"x":70,"x_end":498,"height":14,"n_words":10,"text":"Mechanism: Develop feedback mechanisms for societal input on regulations created","line_no":223}
+{"page":9,"col":1,"y":132,"x":70,"x_end":210,"height":14,"n_words":4,"text":"by the public administration.","line_no":224}
+{"page":9,"col":1,"y":151,"x":70,"x_end":498,"height":14,"n_words":12,"text":"Mechanism: Government should recognize citizens’ “understanding of AI as a new civic","line_no":225}
+{"page":9,"col":1,"y":165,"x":70,"x_end":93,"height":14,"n_words":1,"text":"skill.”","line_no":226}
+{"page":9,"col":1,"y":190,"x":36,"x_end":532,"height":14,"n_words":13,"text":"2. PRINCIPLE TO ESTABLISH TRUST IN THE RULES, LAWS AND NORMS THAT GOVERNS","line_no":227}
+{"page":9,"col":1,"y":211,"x":152,"x_end":166,"height":14,"n_words":1,"text":"AI.","line_no":228}
+{"page":9,"col":1,"y":245,"x":70,"x_end":498,"height":14,"n_words":16,"text":"It should be noted that currently there still is ethical and legal vacuum in Lithuania, but","line_no":229}
+{"page":9,"col":1,"y":259,"x":70,"x_end":498,"height":14,"n_words":16,"text":"there is no legal vacuum in Europe, as Europe already has some regulation in place that","line_no":230}
+{"page":9,"col":1,"y":273,"x":70,"x_end":131,"height":14,"n_words":3,"text":"applies to AI.","line_no":231}
+{"page":9,"col":1,"y":312,"x":70,"x_end":498,"height":14,"n_words":11,"text":"Mechanism: Lithuania needs to develop rules, standards, guidelines, norms and ethics","line_no":232}
+{"page":9,"col":1,"y":326,"x":70,"x_end":480,"height":14,"n_words":15,"text":"principles in order to guide ethical and sustainable development of AI and use of AI.","line_no":233}
+{"page":9,"col":1,"y":365,"x":70,"x_end":498,"height":14,"n_words":10,"text":"Mechanism: Lithuania needs to work for Lithuanian, European and international","line_no":234}
+{"page":9,"col":1,"y":380,"x":70,"x_end":421,"height":14,"n_words":12,"text":"standards and regulations that promote the use of AI and prevent risks.","line_no":235}
+{"page":9,"col":1,"y":419,"x":70,"x_end":498,"height":14,"n_words":11,"text":"Mechanism: As advances bring greater linkages between humans and AI systems,","line_no":236}
+{"page":9,"col":1,"y":433,"x":70,"x_end":498,"height":14,"n_words":13,"text":"Lithuania needs to establish governing principles and policies for the study of best","line_no":237}
+{"page":9,"col":1,"y":447,"x":70,"x_end":498,"height":14,"n_words":12,"text":"practices for design, construction, and use, including proper operator training for safe","line_no":238}
+{"page":9,"col":1,"y":461,"x":70,"x_end":120,"height":14,"n_words":1,"text":"operation.","line_no":239}
+{"page":9,"col":1,"y":500,"x":70,"x_end":498,"height":14,"n_words":11,"text":"Mechanism: Lithuania needs additional investments to advance AI safety and security,","line_no":240}
+{"page":9,"col":1,"y":514,"x":70,"x_end":498,"height":14,"n_words":9,"text":"including explainability and transparency, trust, verification and validation, security","line_no":241}
+{"page":9,"col":1,"y":528,"x":70,"x_end":367,"height":14,"n_words":8,"text":"against attacks, and long-term AI safety and value-alignment.","line_no":242}
+{"page":9,"col":1,"y":553,"x":36,"x_end":525,"height":14,"n_words":10,"text":"3. PRINCIPLE TO ENCOURAGE TRANSPARENCY AND FAIRNESS IN AI APPLICATIONS.","line_no":243}
+{"page":9,"col":1,"y":592,"x":70,"x_end":498,"height":14,"n_words":11,"text":"AI applications should be ethical, safe, reliable and transparent. Achieving effective","line_no":244}
+{"page":9,"col":1,"y":606,"x":70,"x_end":498,"height":14,"n_words":13,"text":"interactions between humans and AI systems requires additional R&D to ensure that the","line_no":245}
+{"page":9,"col":1,"y":620,"x":70,"x_end":498,"height":14,"n_words":15,"text":"system design and the use of data does not lead to excessive complexity, undertrust, or","line_no":246}
+{"page":9,"col":1,"y":634,"x":70,"x_end":498,"height":14,"n_words":15,"text":"overtrust. The familiarity of citizens with the AI systems can be increased in many ways,","line_no":247}
+{"page":9,"col":1,"y":648,"x":70,"x_end":498,"height":14,"n_words":15,"text":"to ensure that the human has a good understanding of the AI system’s capabilities and","line_no":248}
+{"page":9,"col":1,"y":662,"x":70,"x_end":498,"height":14,"n_words":14,"text":"what the AI system can and cannot do. To address these concerns, certain human-","line_no":249}
+{"page":9,"col":1,"y":676,"x":70,"x_end":278,"height":14,"n_words":5,"text":"centered mechanism should be improved.","line_no":250}
+{"page":9,"col":1,"y":695,"x":70,"x_end":377,"height":14,"n_words":9,"text":"Mechanism: Support research to minimize bias in AI systems.","line_no":251}
+{"page":9,"col":1,"y":715,"x":70,"x_end":498,"height":14,"n_words":12,"text":"Mechanism: Create quality marks for relevant companies that abide by standards set","line_no":252}
+{"page":9,"col":1,"y":729,"x":70,"x_end":328,"height":14,"n_words":8,"text":"forth by AI ethics committee. Publish results publicly.","line_no":253}
+{"page":9,"col":1,"y":749,"x":70,"x_end":498,"height":14,"n_words":13,"text":"Mechanism: Facilitate the creation of a national interdisciplinary center on AI to promote","line_no":254}
+{"page":9,"col":1,"y":763,"x":70,"x_end":267,"height":14,"n_words":6,"text":"discussions surrounding the ethics of AI.","line_no":255}
+{"page":9,"col":1,"y":796,"x":284,"x_end":531,"height":11,"n_words":5,"text":"LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY 9","line_no":256}
+{"page":10,"col":1,"y":50,"x":96,"x_end":525,"height":14,"n_words":12,"text":"Mechanism: Many algorithms, including those based on deep learning, are opaque to","line_no":257}
+{"page":10,"col":1,"y":64,"x":96,"x_end":524,"height":14,"n_words":11,"text":"users; thus, Lithuania needs to establish the safeguarding mechanism that researchers","line_no":258}
+{"page":10,"col":1,"y":78,"x":96,"x_end":525,"height":14,"n_words":12,"text":"would develop systems that are transparent, and intrinsically capable of explaining the","line_no":259}
+{"page":10,"col":1,"y":92,"x":96,"x_end":259,"height":14,"n_words":6,"text":"reasons for their results to users.","line_no":260}
+{"page":10,"col":1,"y":122,"x":62,"x_end":369,"height":14,"n_words":7,"text":"4. PRINCIPLE TO ENCOURAGE ETHICS BY DESIGN.","line_no":261}
+{"page":10,"col":1,"y":163,"x":96,"x_end":525,"height":14,"n_words":12,"text":"Mechanism: Encourage schools at the high school level to discuss ethical implications","line_no":262}
+{"page":10,"col":1,"y":178,"x":96,"x_end":164,"height":14,"n_words":2,"text":"of technology.","line_no":263}
+{"page":10,"col":1,"y":217,"x":96,"x_end":525,"height":14,"n_words":10,"text":"Mechanism: Encourage universities to develop courses on the ethical implications","line_no":264}
+{"page":10,"col":1,"y":231,"x":96,"x_end":524,"height":14,"n_words":12,"text":"of technology for as many disciplines as possible. Ethical education must constitute","line_no":265}
+{"page":10,"col":1,"y":245,"x":96,"x_end":524,"height":14,"n_words":13,"text":"integral part of higher technical and non-technical education in AI and related programs","line_no":266}
+{"page":10,"col":1,"y":259,"x":96,"x_end":231,"height":14,"n_words":4,"text":"of universities and colleges.","line_no":267}
+{"page":10,"col":1,"y":278,"x":96,"x_end":525,"height":14,"n_words":13,"text":"Mechanism: Request University IT and engineering programs to take a course on the","line_no":268}
+{"page":10,"col":1,"y":293,"x":96,"x_end":196,"height":14,"n_words":3,"text":"ethics of technology.","line_no":269}
+{"page":10,"col":1,"y":312,"x":96,"x_end":486,"height":14,"n_words":10,"text":"Mechanism: Facilitate society-wide discussion of AI and its ethical implications.","line_no":270}
+{"page":10,"col":1,"y":332,"x":96,"x_end":489,"height":14,"n_words":8,"text":"Mechanism: Develop mediation capabilities to support vulnerable populations.","line_no":271}
+{"page":10,"col":1,"y":351,"x":96,"x_end":524,"height":14,"n_words":12,"text":"Mechanism: Actively work with the principles on data infrastructure to ensure protection","line_no":272}
+{"page":10,"col":1,"y":366,"x":96,"x_end":208,"height":14,"n_words":4,"text":"of privacy and security.","line_no":273}
+{"page":10,"col":1,"y":436,"x":62,"x_end":544,"height":25,"n_words":9,"text":"[2] A BREAK DOWN OF LITHUANIA’S POSITION IN THE","line_no":274}
+{"page":10,"col":1,"y":459,"x":62,"x_end":205,"height":25,"n_words":2,"text":"AI ECOSYSTEM.","line_no":275}
+{"page":10,"col":1,"y":495,"x":62,"x_end":559,"height":14,"n_words":14,"text":"This section seeks to strengthen Lithuania’s national and international AI network through two different","line_no":276}
+{"page":10,"col":1,"y":509,"x":62,"x_end":345,"height":14,"n_words":8,"text":"cross-sections: conception of place and division of sector.","line_no":277}
+{"page":10,"col":1,"y":540,"x":62,"x_end":558,"height":14,"n_words":11,"text":"THE NATIONAL AND INTERNATIONAL AI NETWORK CAN BE CONCEPTUALIZED THROUGH 6","line_no":278}
+{"page":10,"col":1,"y":555,"x":62,"x_end":157,"height":14,"n_words":3,"text":"LEVELS OF PLACE:","line_no":279}
+{"page":10,"col":1,"y":579,"x":62,"x_end":559,"height":14,"n_words":15,"text":"LITHUANIA – The innermost network consists of two central hubs: Vilnius and Kaunas. Regional cities","line_no":280}
+{"page":10,"col":1,"y":593,"x":62,"x_end":559,"height":14,"n_words":15,"text":"constitute network nodes. This layer seeks to encourage the existing AI ecosystem and promote future","line_no":281}
+{"page":10,"col":1,"y":607,"x":62,"x_end":559,"height":14,"n_words":15,"text":"growth. This could be done by supporting new AI applications, promote existing applications, and the","line_no":282}
+{"page":10,"col":1,"y":621,"x":62,"x_end":545,"height":14,"n_words":15,"text":"sharing of knowledge (ex: AI meetups, conferences, online portal with a list of relevant companies).","line_no":283}
+{"page":10,"col":1,"y":645,"x":62,"x_end":558,"height":14,"n_words":15,"text":"GLOBAL LITHUANIA – The second innermost network seeks to strengthen ties with AI experts in","line_no":284}
+{"page":10,"col":1,"y":659,"x":62,"x_end":558,"height":14,"n_words":15,"text":"Lithuania’s diaspora. Global Lithuania is drawn out as a separate layer to highlight Lithuania’s relatively","line_no":285}
+{"page":10,"col":1,"y":673,"x":62,"x_end":558,"height":14,"n_words":14,"text":"unique diaspora positioning (especially considering its history, size and activism in Lithuania). This layer","line_no":286}
+{"page":10,"col":1,"y":687,"x":62,"x_end":558,"height":14,"n_words":18,"text":"seeks to identify AI experts in the diaspora, to create and maintain a registrar of diaspora AI expert’s","line_no":287}
+{"page":10,"col":1,"y":701,"x":62,"x_end":558,"height":14,"n_words":15,"text":"contacts, and to facilitate the transfer of knowledge and competence. This transfer of knowledge and","line_no":288}
+{"page":10,"col":1,"y":715,"x":62,"x_end":558,"height":14,"n_words":14,"text":"competence can occur indirectly (ex: highlighting success stories to build trust, attract new investors)","line_no":289}
+{"page":10,"col":1,"y":729,"x":62,"x_end":490,"height":14,"n_words":13,"text":"and directly (ex: inviting individuals to participate as advisors on AI related committees).","line_no":290}
+{"page":10,"col":1,"y":796,"x":64,"x_end":291,"height":11,"n_words":5,"text":"10 LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY","line_no":291}
+{"page":11,"col":1,"y":96,"x":36,"x_end":532,"height":14,"n_words":14,"text":"BALTIC REGION – The third innermost network aims to develop and maintain relationships with","line_no":292}
+{"page":11,"col":1,"y":110,"x":36,"x_end":532,"height":14,"n_words":13,"text":"Lithuania’s neighbors: Latvia and Estonia. This layer highlights the countries’ shared modern history","line_no":293}
+{"page":11,"col":1,"y":123,"x":36,"x_end":532,"height":14,"n_words":12,"text":"and geopolitical situation. The network could be strengthened through pan-Baltic initiatives. Such","line_no":294}
+{"page":11,"col":1,"y":136,"x":36,"x_end":425,"height":14,"n_words":13,"text":"initiatives could also help promote the region’s shared values on a global stage.","line_no":295}
+{"page":11,"col":1,"y":160,"x":36,"x_end":532,"height":14,"n_words":12,"text":"NORDIC-BALTIC REGION – The first outermost network positions Lithuania with its extended","line_no":296}
+{"page":11,"col":1,"y":174,"x":36,"x_end":532,"height":14,"n_words":14,"text":"neighbors. This network can similarly be strengthened through more shared initiatives and transfer of","line_no":297}
+{"page":11,"col":1,"y":188,"x":36,"x_end":91,"height":14,"n_words":1,"text":"knowledge.","line_no":298}
+{"page":11,"col":1,"y":212,"x":36,"x_end":532,"height":14,"n_words":13,"text":"EUROPEAN UNION – The second outermost network identifies Lithuania within the European Union","line_no":299}
+{"page":11,"col":1,"y":226,"x":36,"x_end":164,"height":14,"n_words":3,"text":"framework and legislation.","line_no":300}
+{"page":11,"col":1,"y":250,"x":36,"x_end":532,"height":14,"n_words":14,"text":"GLOBAL – The third outermost network frames Lithuania within a global context. Lithuania seeks","line_no":301}
+{"page":11,"col":1,"y":264,"x":36,"x_end":532,"height":14,"n_words":16,"text":"to take an active role in the global artificial intelligence community. This could include organizing an","line_no":302}
+{"page":11,"col":1,"y":278,"x":36,"x_end":531,"height":14,"n_words":13,"text":"international AI conference, encouraging international companies to open initiatives (such as labs) in","line_no":303}
+{"page":11,"col":1,"y":292,"x":36,"x_end":514,"height":14,"n_words":14,"text":"Lithuania, encouraging local AI experts to participate in international AI conferences, and so forth.","line_no":304}
+{"page":11,"col":1,"y":321,"x":36,"x_end":532,"height":14,"n_words":11,"text":"THE NATIONAL AND INTERNATIONAL AI NETWORK CAN BE CONCEPTUALIZED THROUGH 5","line_no":305}
+{"page":11,"col":1,"y":336,"x":36,"x_end":86,"height":14,"n_words":1,"text":"SECTORS:","line_no":306}
+{"page":11,"col":1,"y":350,"x":54,"x_end":120,"height":14,"n_words":2,"text":"• Academia","line_no":307}
+{"page":11,"col":1,"y":364,"x":54,"x_end":135,"height":14,"n_words":3,"text":"• Public sector","line_no":308}
+{"page":11,"col":1,"y":378,"x":54,"x_end":139,"height":14,"n_words":3,"text":"• Private sector","line_no":309}
+{"page":11,"col":1,"y":392,"x":54,"x_end":96,"height":14,"n_words":2,"text":"• NGO","line_no":310}
+{"page":11,"col":1,"y":406,"x":54,"x_end":207,"height":14,"n_words":4,"text":"• Independent AI enthusiasts","line_no":311}
+{"page":11,"col":1,"y":449,"x":36,"x_end":467,"height":25,"n_words":5,"text":"[3] INTEGRATION OF ARTIFICIAL INTELLIGENCE","line_no":312}
+{"page":11,"col":1,"y":471,"x":36,"x_end":440,"height":25,"n_words":5,"text":"SYSTEMS ACROSS ALL ECONOMIC SECTORS.","line_no":313}
+{"page":11,"col":1,"y":508,"x":36,"x_end":532,"height":14,"n_words":17,"text":"A simulation done by McKinsey Global Institute showed that AI has the potential to deliver a global","line_no":314}
+{"page":11,"col":1,"y":522,"x":36,"x_end":532,"height":14,"n_words":18,"text":"economic impact of an estimated $13 trillion by 2030. The adoption of AI systems can be broken down","line_no":315}
+{"page":11,"col":1,"y":536,"x":36,"x_end":298,"height":14,"n_words":9,"text":"further into sections for the private and public sector.","line_no":316}
+{"page":11,"col":1,"y":560,"x":36,"x_end":124,"height":14,"n_words":2,"text":"PRIVATE SECTOR","line_no":317}
+{"page":11,"col":1,"y":574,"x":36,"x_end":532,"height":14,"n_words":16,"text":"The private sector has long been the leader in the adoption of innovative technologies. The benefits","line_no":318}
+{"page":11,"col":1,"y":588,"x":36,"x_end":532,"height":14,"n_words":14,"text":"of AI for business are apparent: greater work productivity, optimization of logistics, automation of","line_no":319}
+{"page":11,"col":1,"y":602,"x":36,"x_end":532,"height":14,"n_words":13,"text":"routine processes, faster business decisions and more accurate consumer market prediction. By 2020","line_no":320}
+{"page":11,"col":1,"y":616,"x":36,"x_end":532,"height":14,"n_words":17,"text":"businesses that currently use or are planning to use AI systems anticipate a 39% increase in revenue,","line_no":321}
+{"page":11,"col":1,"y":630,"x":36,"x_end":532,"height":14,"n_words":17,"text":"on average. This metric alone is ensures that a large percentage of businesses, both small and large,","line_no":322}
+{"page":11,"col":1,"y":644,"x":36,"x_end":437,"height":14,"n_words":14,"text":"will attempt to integrate AI systems into their operational structure in part or fully.","line_no":323}
+{"page":11,"col":1,"y":672,"x":36,"x_end":532,"height":14,"n_words":16,"text":"The implementation of AI systems in businesses can present unique challenges. There is a chance of","line_no":324}
+{"page":11,"col":1,"y":686,"x":36,"x_end":532,"height":14,"n_words":15,"text":"high entry costs, especially for businesses that do not have the significant digital infrastructure needed","line_no":325}
+{"page":11,"col":1,"y":700,"x":36,"x_end":531,"height":14,"n_words":15,"text":"as foundation for AI integration. Despite this, businesses that build toward integrating AI systems as","line_no":326}
+{"page":11,"col":1,"y":796,"x":284,"x_end":531,"height":11,"n_words":5,"text":"LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY 11","line_no":327}
+{"page":12,"col":1,"y":66,"x":62,"x_end":557,"height":14,"n_words":17,"text":"early as possible have a unique advantage to late comers: a greater assurance that future value will","line_no":328}
+{"page":12,"col":1,"y":80,"x":62,"x_end":557,"height":14,"n_words":16,"text":"outweigh initial cost. This is due to the fact that front-runners in adoption of technological innovation","line_no":329}
+{"page":12,"col":1,"y":94,"x":62,"x_end":358,"height":14,"n_words":9,"text":"have historically benefited more than those who adopt later.","line_no":330}
+{"page":12,"col":1,"y":132,"x":62,"x_end":145,"height":14,"n_words":2,"text":"PUBLIC SECTOR","line_no":331}
+{"page":12,"col":1,"y":146,"x":62,"x_end":557,"height":14,"n_words":16,"text":"Artificial intelligence systems promise a unique set of advantages for the public sector. Creative use of","line_no":332}
+{"page":12,"col":1,"y":160,"x":62,"x_end":513,"height":14,"n_words":15,"text":"AI can lift a country’s citizen’s well being. Some examples of public oriented projects include:","line_no":333}
+{"page":12,"col":1,"y":174,"x":101,"x_end":557,"height":14,"n_words":18,"text":"1. Crime prediction: AI models can be used to discover high risk areas for crime in cities so","line_no":334}
+{"page":12,"col":1,"y":188,"x":119,"x_end":413,"height":14,"n_words":9,"text":"law enforcement is better adept at servicing the population.","line_no":335}
+{"page":12,"col":1,"y":202,"x":101,"x_end":511,"height":14,"n_words":12,"text":"2. Better services for citizens: Intelligent virtual assistants can better serve citizens.","line_no":336}
+{"page":12,"col":1,"y":216,"x":101,"x_end":558,"height":14,"n_words":13,"text":"3. AI for public institutions: Internal government workflow can be optimized using intelligent","line_no":337}
+{"page":12,"col":1,"y":230,"x":119,"x_end":161,"height":14,"n_words":1,"text":"systems.","line_no":338}
+{"page":12,"col":1,"y":258,"x":62,"x_end":557,"height":14,"n_words":16,"text":"The biggest obstacles to greater implementation of AI systems in the public sectors are the barriers","line_no":339}
+{"page":12,"col":1,"y":272,"x":62,"x_end":558,"height":14,"n_words":17,"text":"to innovation. Public institutions are slower to adopt new technologies due to either a lack of proper","line_no":340}
+{"page":12,"col":1,"y":286,"x":62,"x_end":558,"height":14,"n_words":19,"text":"funding or a slow bureaucratic procedures. In order to ensure the best quality of life for citizens in the","line_no":341}
+{"page":12,"col":1,"y":300,"x":62,"x_end":531,"height":14,"n_words":18,"text":"digital age, the public sector will need to adopt a culture of innovation, especially in regard to AI.","line_no":342}
+{"page":12,"col":1,"y":338,"x":62,"x_end":261,"height":14,"n_words":3,"text":"LITHUANIA ECONOMIC BREAKDOWN","line_no":343}
+{"page":12,"col":1,"y":352,"x":62,"x_end":558,"height":14,"n_words":15,"text":"In regard to artificial intelligence, Lithuania has a unique position in the global economy. According","line_no":344}
+{"page":12,"col":1,"y":366,"x":62,"x_end":558,"height":14,"n_words":13,"text":"the McKinsey report, Lithuania falls within the “economies with moderate foundations” country group.","line_no":345}
+{"page":12,"col":1,"y":380,"x":62,"x_end":557,"height":14,"n_words":17,"text":"This means that even though the country has a weaker starting position than countries in the higher","line_no":346}
+{"page":12,"col":1,"y":394,"x":62,"x_end":557,"height":14,"n_words":17,"text":"ranked groups, the potential for AI to have economic impact is there. Therefore, in order to take","line_no":347}
+{"page":12,"col":1,"y":408,"x":62,"x_end":558,"height":14,"n_words":15,"text":"full advantage of the opportunities presented by artificial intelligence, Lithuania must work off of its","line_no":348}
+{"page":12,"col":1,"y":422,"x":62,"x_end":313,"height":14,"n_words":9,"text":"current foundation and strive to be a future leader.","line_no":349}
+{"page":12,"col":1,"y":450,"x":62,"x_end":304,"height":14,"n_words":9,"text":"AI growth in Lithuania should be targeted in the","line_no":350}
+{"page":12,"col":1,"y":464,"x":62,"x_end":460,"height":14,"n_words":10,"text":"key sectors that need it the most. These sectors AGRICULTURE:","line_no":351}
+{"page":12,"col":1,"y":478,"x":62,"x_end":303,"height":14,"n_words":8,"text":"are identified based off of two factors: importance","line_no":352}
+{"page":12,"col":1,"y":492,"x":62,"x_end":559,"height":14,"n_words":17,"text":"to the Lithuanian economy and potential for AI to An area that is often slow to technological","line_no":353}
+{"page":12,"col":1,"y":506,"x":62,"x_end":559,"height":14,"n_words":15,"text":"have a significant impact in the sector. advancement, agriculture plays a vital role in the","line_no":354}
+{"page":12,"col":1,"y":520,"x":316,"x_end":558,"height":14,"n_words":7,"text":"Lithuanian economy. There are many examples of","line_no":355}
+{"page":12,"col":1,"y":534,"x":316,"x_end":559,"height":14,"n_words":7,"text":"AI being used successfully in agriculture including:","line_no":356}
+{"page":12,"col":1,"y":548,"x":72,"x_end":559,"height":14,"n_words":7,"text":"MANUFACTURING: robotic automation of crop harvesting, intelligent","line_no":357}
+{"page":12,"col":1,"y":562,"x":316,"x_end":558,"height":14,"n_words":7,"text":"analysis of soil conditions and prediction of","line_no":358}
+{"page":12,"col":1,"y":576,"x":62,"x_end":558,"height":14,"n_words":13,"text":"Manufacturing is the largest sector of the weather patterns and crop sustainability. Sector","line_no":359}
+{"page":12,"col":1,"y":590,"x":62,"x_end":558,"height":14,"n_words":15,"text":"Lithuanian economy, generating 20,4% of the leaders in agriculture need to be made aware of","line_no":360}
+{"page":12,"col":1,"y":604,"x":62,"x_end":558,"height":14,"n_words":18,"text":"country’s GDP. The biggest challenges faced by the potential of AI so they can learn how it can","line_no":361}
+{"page":12,"col":1,"y":618,"x":62,"x_end":540,"height":14,"n_words":13,"text":"the Lithuanian manufacturing sector are the low benefit their operation and apply accordingly.","line_no":362}
+{"page":12,"col":1,"y":632,"x":62,"x_end":303,"height":14,"n_words":6,"text":"levels of labor productivity. Artificial intelligence","line_no":363}
+{"page":12,"col":1,"y":646,"x":62,"x_end":303,"height":14,"n_words":6,"text":"systems can mitigate these challenges by","line_no":364}
+{"page":12,"col":1,"y":660,"x":62,"x_end":304,"height":14,"n_words":6,"text":"automating routine tasks. Together with intelligent","line_no":365}
+{"page":12,"col":1,"y":674,"x":62,"x_end":457,"height":14,"n_words":7,"text":"robotics systems, the manufacturing sector looks HEALTHCARE:","line_no":366}
+{"page":12,"col":1,"y":688,"x":62,"x_end":303,"height":14,"n_words":9,"text":"to reap some of the biggest benefits from AI.","line_no":367}
+{"page":12,"col":1,"y":702,"x":62,"x_end":558,"height":14,"n_words":15,"text":"Incentivizing the integration of AI systems now will The recent adoption of a national Electronic","line_no":368}
+{"page":12,"col":1,"y":716,"x":62,"x_end":559,"height":14,"n_words":12,"text":"help the Lithuanian manufacturing sector remain Health Record system has helped modernize","line_no":369}
+{"page":12,"col":1,"y":730,"x":62,"x_end":558,"height":14,"n_words":14,"text":"competitive in the regional and global markets. the healthcare system in Lithuania. An aging","line_no":370}
+{"page":12,"col":1,"y":744,"x":316,"x_end":559,"height":14,"n_words":7,"text":"population ensures care providers have a growing","line_no":371}
+{"page":12,"col":1,"y":758,"x":316,"x_end":558,"height":14,"n_words":8,"text":"number of patients assigned to them, causing an","line_no":372}
+{"page":12,"col":1,"y":796,"x":64,"x_end":291,"height":11,"n_words":5,"text":"12 LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY","line_no":373}
+{"page":13,"col":1,"y":69,"x":36,"x_end":532,"height":14,"n_words":16,"text":"increase in the amount of paperwork they need to the logistical dynamics in the country. Lithuania","line_no":374}
+{"page":13,"col":1,"y":83,"x":36,"x_end":532,"height":14,"n_words":21,"text":"do and a decrease in the amount of time they can should look to be an early adopter of this by","line_no":375}
+{"page":13,"col":1,"y":97,"x":36,"x_end":532,"height":14,"n_words":17,"text":"spend with their patient. AI systems can be used participating in EU initiatives like the 5G cross-","line_no":376}
+{"page":13,"col":1,"y":111,"x":36,"x_end":532,"height":14,"n_words":15,"text":"to optimize visits and shorten the time needed to border corridors for testing automated mobility.","line_no":377}
+{"page":13,"col":1,"y":125,"x":36,"x_end":532,"height":14,"n_words":14,"text":"spend on documentation, allowing providers to This will allow the nation to build experience","line_no":378}
+{"page":13,"col":1,"y":139,"x":36,"x_end":532,"height":14,"n_words":14,"text":"have more face-to-face time with their patients. in autonomous vehicles and prepare for risk","line_no":379}
+{"page":13,"col":1,"y":153,"x":36,"x_end":471,"height":14,"n_words":13,"text":"Both the adoption of currently available AI systems mitigation and future policy changes.","line_no":380}
+{"page":13,"col":1,"y":167,"x":36,"x_end":277,"height":14,"n_words":7,"text":"into healthcare processes and the creation of","line_no":381}
+{"page":13,"col":1,"y":181,"x":36,"x_end":277,"height":14,"n_words":8,"text":"new ones should be promoted if Lithuania seeks","line_no":382}
+{"page":13,"col":1,"y":195,"x":36,"x_end":226,"height":14,"n_words":7,"text":"to improve the wellbeing of its citizens.","line_no":383}
+{"page":13,"col":1,"y":208,"x":300,"x_end":379,"height":25,"n_words":1,"text":"ENERGY:","line_no":384}
+{"page":13,"col":1,"y":235,"x":46,"x_end":532,"height":14,"n_words":9,"text":"TRANSPORTATION: The energy sector should utilize AI systems to","line_no":385}
+{"page":13,"col":1,"y":252,"x":290,"x_end":532,"height":14,"n_words":6,"text":"create more efficient methods for delivering","line_no":386}
+{"page":13,"col":1,"y":265,"x":36,"x_end":532,"height":14,"n_words":14,"text":"Transportation, especially logistics, is vital to power. With a more efficient approach to power","line_no":387}
+{"page":13,"col":1,"y":279,"x":36,"x_end":532,"height":14,"n_words":12,"text":"the interworking of the Lithuanian economy. AI distribution, Lithuania can increase sustainability","line_no":388}
+{"page":13,"col":1,"y":293,"x":36,"x_end":532,"height":14,"n_words":14,"text":"systems can automate traffic control and reduce and become less dependent on foreign sources","line_no":389}
+{"page":13,"col":1,"y":307,"x":36,"x_end":339,"height":14,"n_words":9,"text":"travel times. The widespread use of autonomous of energy.","line_no":390}
+{"page":13,"col":1,"y":321,"x":36,"x_end":278,"height":14,"n_words":7,"text":"vehicles has the potential to significantly alter","line_no":391}
+{"page":13,"col":1,"y":388,"x":36,"x_end":387,"height":33,"n_words":2,"text":"POLICY RECOMMENDATIONS:","line_no":392}
+{"page":13,"col":1,"y":435,"x":36,"x_end":487,"height":14,"n_words":13,"text":"PRINCIPLE 1 TO INCREASE THE USE OF AI SYSTEMS IN THE PRIVATE SECTOR.","line_no":393}
+{"page":13,"col":1,"y":474,"x":70,"x_end":498,"height":14,"n_words":13,"text":"Mechanism: Analyze the potential for AI research and development in one of the","line_no":394}
+{"page":13,"col":1,"y":488,"x":70,"x_end":287,"height":14,"n_words":6,"text":"existing Digital Innovation Hubs in Lithuania.","line_no":395}
+{"page":13,"col":1,"y":508,"x":70,"x_end":498,"height":14,"n_words":11,"text":"Mechanism: Incentivize companies that are forerunners of their sectors for AI","line_no":396}
+{"page":13,"col":1,"y":522,"x":70,"x_end":498,"height":14,"n_words":12,"text":"implementation. Companies can be granted an AI Badge that will publically position","line_no":397}
+{"page":13,"col":1,"y":536,"x":70,"x_end":205,"height":14,"n_words":6,"text":"them as leaders in the field.","line_no":398}
+{"page":13,"col":1,"y":555,"x":70,"x_end":498,"height":14,"n_words":10,"text":"Mechanism: Establish a platform where industry leaders can communicate innovative","line_no":399}
+{"page":13,"col":1,"y":570,"x":70,"x_end":246,"height":14,"n_words":7,"text":"uses of AI systems in their business.","line_no":400}
+{"page":13,"col":1,"y":589,"x":70,"x_end":443,"height":14,"n_words":11,"text":"Mechanism: Encourage AI startups by creating a Lithuanian AI startup hub.","line_no":401}
+{"page":13,"col":1,"y":627,"x":36,"x_end":481,"height":14,"n_words":13,"text":"PRINCIPLE 2 TO INCREASE THE USE OF AI SYSTEMS IN THE PUBLIC SECTOR.","line_no":402}
+{"page":13,"col":1,"y":666,"x":70,"x_end":498,"height":14,"n_words":13,"text":"Mechanism: Create a culture of innovation in the public sector that promotes AI","line_no":403}
+{"page":13,"col":1,"y":681,"x":70,"x_end":255,"height":14,"n_words":6,"text":"solutions to be developed and tested.","line_no":404}
+{"page":13,"col":1,"y":700,"x":70,"x_end":498,"height":14,"n_words":14,"text":"Mechanism: Create a regulatory sandbox that will allow the use and testing of AI","line_no":405}
+{"page":13,"col":1,"y":714,"x":70,"x_end":498,"height":14,"n_words":16,"text":"systems in the public sector for a limited time frame. This will allow the developers to","line_no":406}
+{"page":13,"col":1,"y":728,"x":70,"x_end":498,"height":14,"n_words":15,"text":"test out there product in a live environment and allow the public sector to determine","line_no":407}
+{"page":13,"col":1,"y":742,"x":70,"x_end":233,"height":14,"n_words":5,"text":"what solutions can be integrated.","line_no":408}
+{"page":13,"col":1,"y":796,"x":284,"x_end":531,"height":11,"n_words":5,"text":"LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY 13","line_no":409}
+{"page":14,"col":1,"y":50,"x":96,"x_end":524,"height":14,"n_words":11,"text":"Mechanism: Assist public institutions in implementing AI systems that help benefit","line_no":410}
+{"page":14,"col":1,"y":64,"x":96,"x_end":246,"height":14,"n_words":4,"text":"citizens and improve workflow.","line_no":411}
+{"page":14,"col":1,"y":84,"x":96,"x_end":524,"height":14,"n_words":11,"text":"Mechanism: Establish a Lithuanian Artificial Intelligence Advisory Board that will assist","line_no":412}
+{"page":14,"col":1,"y":98,"x":96,"x_end":524,"height":14,"n_words":15,"text":"government in decisions on future AI policy. The board can be split into national and","line_no":413}
+{"page":14,"col":1,"y":112,"x":96,"x_end":190,"height":14,"n_words":2,"text":"international levels.","line_no":414}
+{"page":14,"col":1,"y":131,"x":96,"x_end":525,"height":14,"n_words":9,"text":"Mechanism: Create public-partnerships that create better conditions for development","line_no":415}
+{"page":14,"col":1,"y":146,"x":96,"x_end":163,"height":14,"n_words":3,"text":"of AI systems.","line_no":416}
+{"page":14,"col":1,"y":176,"x":62,"x_end":558,"height":14,"n_words":12,"text":"PRINCIPLE 3 TO TARGET KEY ECONOMIC SECTORS THAT WILL BENEFIT THE MOST","line_no":417}
+{"page":14,"col":1,"y":197,"x":178,"x_end":468,"height":14,"n_words":5,"text":"FROM ARTIFICIAL INTELLIGENCE SYSTEMS ADOPTION.","line_no":418}
+{"page":14,"col":1,"y":241,"x":96,"x_end":525,"height":14,"n_words":10,"text":"Mechanism: Develop individual approaches for AI innovation in the Manufacturing,","line_no":419}
+{"page":14,"col":1,"y":255,"x":96,"x_end":389,"height":14,"n_words":6,"text":"Agriculture, Healthcare, Transportation, and Energy sectors.","line_no":420}
+{"page":14,"col":1,"y":274,"x":96,"x_end":524,"height":14,"n_words":14,"text":"Mechanism: Research into other sectors of industry in which the adoption of AI systems","line_no":421}
+{"page":14,"col":1,"y":289,"x":96,"x_end":234,"height":14,"n_words":5,"text":"can create the most benefit.","line_no":422}
+{"page":14,"col":1,"y":387,"x":62,"x_end":473,"height":25,"n_words":6,"text":"[4] NATIONAL DEVELOPMENT OF SKILLS AND","line_no":423}
+{"page":14,"col":1,"y":410,"x":62,"x_end":487,"height":25,"n_words":6,"text":"COMPETENCIES NEEDED FOR A FUTURE WITH","line_no":424}
+{"page":14,"col":1,"y":433,"x":62,"x_end":307,"height":25,"n_words":2,"text":"ARTIFICIAL INTELLIGENCE","line_no":425}
+{"page":14,"col":1,"y":469,"x":62,"x_end":558,"height":14,"n_words":17,"text":"In an era where the requirements to enter the job market are constantly shifting, a greater aptitude","line_no":426}
+{"page":14,"col":1,"y":483,"x":62,"x_end":558,"height":14,"n_words":14,"text":"for continuous learning is needed. Widespread application of AI systems presents a serious dilemma","line_no":427}
+{"page":14,"col":1,"y":497,"x":62,"x_end":559,"height":14,"n_words":15,"text":"for the labor force: the robotization and automation of work tasks traditionally considered to require","line_no":428}
+{"page":14,"col":1,"y":511,"x":62,"x_end":558,"height":14,"n_words":15,"text":"human input. As AI becomes more developed, cheaper to produce and easier to implement, more","line_no":429}
+{"page":14,"col":1,"y":525,"x":62,"x_end":558,"height":14,"n_words":16,"text":"companies will have to integrate AI systems in order to remain competitive. This will undoubtedly lead","line_no":430}
+{"page":14,"col":1,"y":539,"x":62,"x_end":559,"height":14,"n_words":19,"text":"to a shift in the job market and a decrease in the availability of routine non-creative job tasks. Some","line_no":431}
+{"page":14,"col":1,"y":553,"x":62,"x_end":559,"height":14,"n_words":16,"text":"job markets are at greater risk than others, especially service, sales and construction. According to the","line_no":432}
+{"page":14,"col":1,"y":567,"x":62,"x_end":559,"height":14,"n_words":17,"text":"Automation, skills use and training report done by OECD, in Lithuania the work tasks of the median","line_no":433}
+{"page":14,"col":1,"y":581,"x":62,"x_end":558,"height":14,"n_words":16,"text":"laborer have a 57% chance of being automated. This positions Lithuania as the second most country","line_no":434}
+{"page":14,"col":1,"y":595,"x":62,"x_end":558,"height":14,"n_words":16,"text":"with the highest chance of job automation, behind only the Slovak Republic. To prepare citizens, a","line_no":435}
+{"page":14,"col":1,"y":609,"x":62,"x_end":558,"height":14,"n_words":13,"text":"three-point approach should be implemented to target technical skill development in school children,","line_no":436}
+{"page":14,"col":1,"y":623,"x":62,"x_end":356,"height":14,"n_words":8,"text":"students in higher education and those currently employed.","line_no":437}
+{"page":14,"col":1,"y":651,"x":62,"x_end":559,"height":14,"n_words":15,"text":"The adaptation to the shift in labor markets should start with reevaluating the curriculum currently","line_no":438}
+{"page":14,"col":1,"y":665,"x":62,"x_end":558,"height":14,"n_words":17,"text":"being taught at schools. A greater emphasis needs to be placed on teaching the technical skills needed","line_no":439}
+{"page":14,"col":1,"y":679,"x":62,"x_end":558,"height":14,"n_words":17,"text":"for a future where most work is augmented with AI. This is especially true for Lithuania’s regional","line_no":440}
+{"page":14,"col":1,"y":693,"x":62,"x_end":558,"height":14,"n_words":14,"text":"districts, which need greater educational support than city centers in regard to new technologies.","line_no":441}
+{"page":14,"col":1,"y":707,"x":62,"x_end":559,"height":14,"n_words":18,"text":"These are also the areas where the labor market is composed of jobs that are most susceptible to","line_no":442}
+{"page":14,"col":1,"y":721,"x":62,"x_end":558,"height":14,"n_words":15,"text":"automation as the majority of the regional economy is based on manufacturing. The exploration of","line_no":443}
+{"page":14,"col":1,"y":796,"x":64,"x_end":291,"height":11,"n_words":5,"text":"14 LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY","line_no":444}
+{"page":15,"col":1,"y":67,"x":36,"x_end":516,"height":14,"n_words":14,"text":"STEM fields should be encouraged for students to develop a positive relationship with technology.","line_no":445}
+{"page":15,"col":1,"y":95,"x":36,"x_end":532,"height":14,"n_words":15,"text":"The second point to target is higher education. Rather than replacing the current academic structure,","line_no":446}
+{"page":15,"col":1,"y":109,"x":36,"x_end":532,"height":14,"n_words":15,"text":"more emphasis should be made on supplemental course work that teaches AI and technologies for","line_no":447}
+{"page":15,"col":1,"y":123,"x":36,"x_end":532,"height":14,"n_words":18,"text":"students in programs that do not traditionally require it. Studies in fields that have a high risk of","line_no":448}
+{"page":15,"col":1,"y":137,"x":36,"x_end":531,"height":14,"n_words":15,"text":"automation and change should have classes that teach the fundamental skills needed to adapt their","line_no":449}
+{"page":15,"col":1,"y":151,"x":36,"x_end":216,"height":14,"n_words":7,"text":"workflow to meet the demands of AI.","line_no":450}
+{"page":15,"col":1,"y":179,"x":36,"x_end":532,"height":14,"n_words":19,"text":"The current labor force also needs to have the tools needed to succeed in a future with AI. Opportunities","line_no":451}
+{"page":15,"col":1,"y":193,"x":36,"x_end":532,"height":14,"n_words":16,"text":"for vocational training need to be created, prioritizing those with jobs and occupations that have the","line_no":452}
+{"page":15,"col":1,"y":207,"x":36,"x_end":532,"height":14,"n_words":16,"text":"greatest risk of automation. The focus should be on how to augment and optimize current work","line_no":453}
+{"page":15,"col":1,"y":221,"x":36,"x_end":532,"height":14,"n_words":17,"text":"with AI, rather than re-training for a different occupation. This will allow the current labor force to","line_no":454}
+{"page":15,"col":1,"y":235,"x":36,"x_end":532,"height":14,"n_words":14,"text":"remain relevant, as the new generation prepares for work with AI. Leadership should communicate","line_no":455}
+{"page":15,"col":1,"y":249,"x":36,"x_end":532,"height":14,"n_words":18,"text":"the positives of AI and the potential for increase of productivity and time for tasks that require critical","line_no":456}
+{"page":15,"col":1,"y":263,"x":36,"x_end":261,"height":14,"n_words":8,"text":"thinking, rather than the possibility of job loss.","line_no":457}
+{"page":15,"col":1,"y":321,"x":36,"x_end":387,"height":33,"n_words":2,"text":"POLICY RECOMMENDATIONS:","line_no":458}
+{"page":15,"col":1,"y":374,"x":36,"x_end":531,"height":14,"n_words":14,"text":"PRINCIPLE 1 TO DEVELOP THE SKILLS NEEDED FOR A FUTURE WITH AI FROM THE","line_no":459}
+{"page":15,"col":1,"y":395,"x":152,"x_end":304,"height":14,"n_words":3,"text":"BEGINNING OF EDUCATION.","line_no":460}
+{"page":15,"col":1,"y":429,"x":70,"x_end":498,"height":14,"n_words":11,"text":"Mechanism: A public-private partnership where school children are taken to businesses","line_no":461}
+{"page":15,"col":1,"y":443,"x":70,"x_end":498,"height":14,"n_words":14,"text":"that are creating innovative AI products to be shown the new technologies being worked","line_no":462}
+{"page":15,"col":1,"y":457,"x":70,"x_end":85,"height":14,"n_words":1,"text":"on.","line_no":463}
+{"page":15,"col":1,"y":476,"x":70,"x_end":498,"height":14,"n_words":14,"text":"Mechanism: Create classwork for children that will have AI basics as a learning objective.","line_no":464}
+{"page":15,"col":1,"y":496,"x":70,"x_end":498,"height":14,"n_words":13,"text":"Mechanism: Focus on a development of technical skills for school children in Lithuania’s","line_no":465}
+{"page":15,"col":1,"y":510,"x":70,"x_end":153,"height":14,"n_words":2,"text":"regional districts.","line_no":466}
+{"page":15,"col":1,"y":530,"x":70,"x_end":463,"height":14,"n_words":9,"text":"Mechanism: Modernize the teaching of STEM subjects, especially mathematics.","line_no":467}
+{"page":15,"col":1,"y":549,"x":70,"x_end":498,"height":14,"n_words":13,"text":"Mechanism: Train a new generation of teachers to both have high technical competencies","line_no":468}
+{"page":15,"col":1,"y":564,"x":70,"x_end":461,"height":14,"n_words":13,"text":"themselves and the ability to instruct students on how to use new technologies.","line_no":469}
+{"page":15,"col":1,"y":608,"x":36,"x_end":464,"height":14,"n_words":9,"text":"PRINCIPLE 2 TO PROVIDE STUDENTS IN HIGHER EDUCATION LEARNING","line_no":470}
+{"page":15,"col":1,"y":629,"x":152,"x_end":282,"height":14,"n_words":3,"text":"OPPORTUNITIES FOR AI.","line_no":471}
+{"page":15,"col":1,"y":663,"x":70,"x_end":498,"height":14,"n_words":14,"text":"Mechanism: A semester course in university that teaches AI basics and how they can","line_no":472}
+{"page":15,"col":1,"y":677,"x":70,"x_end":286,"height":14,"n_words":8,"text":"be applied in students chosen field of study.","line_no":473}
+{"page":15,"col":1,"y":696,"x":70,"x_end":498,"height":14,"n_words":15,"text":"Mechanism: Identification of areas of study that lead to jobs with high risk of automation.","line_no":474}
+{"page":15,"col":1,"y":711,"x":70,"x_end":497,"height":14,"n_words":12,"text":"Creation of supplemental coursework for these areas that teaches positive ways their","line_no":475}
+{"page":15,"col":1,"y":725,"x":70,"x_end":226,"height":14,"n_words":6,"text":"work can be augmented with AI.","line_no":476}
+{"page":15,"col":1,"y":796,"x":284,"x_end":531,"height":11,"n_words":5,"text":"LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY 15","line_no":477}
+{"page":16,"col":1,"y":75,"x":62,"x_end":530,"height":14,"n_words":11,"text":"PRINCIPLE 3 TO ENSURE THE CURRENT LABOR FORCE HAS THE COMPETENCIES","line_no":478}
+{"page":16,"col":1,"y":96,"x":178,"x_end":385,"height":14,"n_words":6,"text":"NEEDED FOR A SHIFTING JOB MARKET.","line_no":479}
+{"page":16,"col":1,"y":130,"x":96,"x_end":524,"height":14,"n_words":11,"text":"Mechanism: Creation of vocational training programs in artificial intelligence and other","line_no":480}
+{"page":16,"col":1,"y":144,"x":96,"x_end":524,"height":14,"n_words":10,"text":"emerging technologies. Prioritization should be on developing programs for occupations","line_no":481}
+{"page":16,"col":1,"y":158,"x":96,"x_end":471,"height":14,"n_words":13,"text":"with the highest number of employees at risk of having job tasks automated.","line_no":482}
+{"page":16,"col":1,"y":197,"x":96,"x_end":525,"height":14,"n_words":11,"text":"Mechanism: Creation of a massively accessible online training program in artificial","line_no":483}
+{"page":16,"col":1,"y":211,"x":96,"x_end":524,"height":14,"n_words":15,"text":"intelligence that will teach citizens the basics of AI, as well as communicate the impact","line_no":484}
+{"page":16,"col":1,"y":225,"x":96,"x_end":239,"height":14,"n_words":7,"text":"that it will have on the future.","line_no":485}
+{"page":16,"col":1,"y":299,"x":62,"x_end":554,"height":25,"n_words":6,"text":"[5] GROWTH OF ARTIFICIAL INTELLIGENCE RESEARCH","line_no":486}
+{"page":16,"col":1,"y":321,"x":62,"x_end":249,"height":25,"n_words":2,"text":"AND DEVELOPMENT","line_no":487}
+{"page":16,"col":1,"y":358,"x":62,"x_end":558,"height":14,"n_words":13,"text":"Sustainable growth of artificial intelligence systems requires an infrastructure of related research and","line_no":488}
+{"page":16,"col":1,"y":372,"x":62,"x_end":558,"height":14,"n_words":17,"text":"development (R&D). In recent years, countries that have invested the most in AI R&D have emerged as","line_no":489}
+{"page":16,"col":1,"y":386,"x":62,"x_end":558,"height":14,"n_words":16,"text":"global leaders. High levels of R&D growth can be accomplished in two distinct ways: significant private","line_no":490}
+{"page":16,"col":1,"y":400,"x":62,"x_end":558,"height":14,"n_words":16,"text":"investment into AI R&D in countries that have large technology companies, such as the United States,","line_no":491}
+{"page":16,"col":1,"y":414,"x":62,"x_end":558,"height":14,"n_words":18,"text":"or direct government investment, in the case of China and the European Union. In the EU, France has","line_no":492}
+{"page":16,"col":1,"y":428,"x":62,"x_end":558,"height":14,"n_words":18,"text":"committed a EUR 1.5 billion plan to stimulate the AI ecosystem, with the bulk of the investment going","line_no":493}
+{"page":16,"col":1,"y":442,"x":62,"x_end":558,"height":14,"n_words":15,"text":"to AI research. However, this is dwarfed by the Chinese government’s New Generation of Artificial","line_no":494}
+{"page":16,"col":1,"y":456,"x":62,"x_end":558,"height":14,"n_words":16,"text":"Intelligence Development plan that looks to invest US$150 billion in the next few years. Smaller states","line_no":495}
+{"page":16,"col":1,"y":470,"x":62,"x_end":559,"height":14,"n_words":20,"text":"do not have the resources to match this level of investment, which is why it is important for them to","line_no":496}
+{"page":16,"col":1,"y":484,"x":62,"x_end":397,"height":14,"n_words":11,"text":"tailor individual strategies that are more focused and work for them.","line_no":497}
+{"page":16,"col":1,"y":512,"x":62,"x_end":558,"height":14,"n_words":14,"text":"Research and development needs to be targeted toward artificial intelligence on a national level,","line_no":498}
+{"page":16,"col":1,"y":526,"x":62,"x_end":558,"height":14,"n_words":18,"text":"if Lithuania seeks to be a leader in AI. A well-outlined and structured program will help to draw","line_no":499}
+{"page":16,"col":1,"y":540,"x":62,"x_end":558,"height":14,"n_words":16,"text":"international talent, as well as help retain Lithuania’s research leaders in AI. Since 2016, the Lithuanian","line_no":500}
+{"page":16,"col":1,"y":554,"x":62,"x_end":558,"height":14,"n_words":14,"text":"government financed EUR 12.5 million worth of projects in artificial intelligence systems, which were","line_no":501}
+{"page":16,"col":1,"y":568,"x":62,"x_end":558,"height":14,"n_words":12,"text":"for private sector organizations creating innovative solutions. In addition, academic research projects","line_no":502}
+{"page":16,"col":1,"y":582,"x":62,"x_end":558,"height":14,"n_words":15,"text":"in artificial intelligence received EUR 6.5 million. While investment is significant, it is unstructured and","line_no":503}
+{"page":16,"col":1,"y":596,"x":62,"x_end":559,"height":14,"n_words":15,"text":"relies on existing initiatives for innovation financing. If Lithuania seeks to remain competitive in the","line_no":504}
+{"page":16,"col":1,"y":610,"x":62,"x_end":558,"height":14,"n_words":16,"text":"global market for AI research, the government a strategically organized plan for financing AI R&D that","line_no":505}
+{"page":16,"col":1,"y":624,"x":62,"x_end":330,"height":14,"n_words":9,"text":"is both direct in approach and encompassing in scope.","line_no":506}
+{"page":16,"col":1,"y":652,"x":62,"x_end":558,"height":14,"n_words":15,"text":"Currently, all research done in Lithuania is linked together in the Lithuanian Roadmap for Research","line_no":507}
+{"page":16,"col":1,"y":666,"x":62,"x_end":558,"height":14,"n_words":13,"text":"Infrastructures. The roadmap highlights research infrastructure in the areas of Social Sciences and","line_no":508}
+{"page":16,"col":1,"y":680,"x":62,"x_end":558,"height":14,"n_words":10,"text":"Humanities, Biomedical Sciences, Environment Sciences, Energy, Materials and Analysis Centers,","line_no":509}
+{"page":16,"col":1,"y":694,"x":62,"x_end":558,"height":14,"n_words":11,"text":"Physical and Technology Sciences and E-Infrastructures. While Lithuania has research centers","line_no":510}
+{"page":16,"col":1,"y":708,"x":62,"x_end":558,"height":14,"n_words":12,"text":"for technically relevant areas like chemistry (Centre of Innovative Chemistry [INOCHEMAS]), high-","line_no":511}
+{"page":16,"col":1,"y":722,"x":62,"x_end":559,"height":14,"n_words":9,"text":"performance computing (Lithuanian Grid Infrastructure for High-Performance Computing [LitGrid-","line_no":512}
+{"page":16,"col":1,"y":736,"x":62,"x_end":558,"height":14,"n_words":12,"text":"HPC]) and mechatronics (Research Infrastructure of Mechatronics [Mechatronika]), there is no center","line_no":513}
+{"page":16,"col":1,"y":796,"x":64,"x_end":291,"height":11,"n_words":5,"text":"16 LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY","line_no":514}
+{"page":17,"col":1,"y":67,"x":36,"x_end":532,"height":14,"n_words":14,"text":"that focuses primarily on AI. Other countries, such as Czech Republic, Demark, France, Germany,","line_no":515}
+{"page":17,"col":1,"y":81,"x":36,"x_end":532,"height":14,"n_words":13,"text":"Ireland, Netherlands, Sweden, Switzerland and the United Kingdom have dedicated AI research centers","line_no":516}
+{"page":17,"col":1,"y":95,"x":36,"x_end":532,"height":14,"n_words":16,"text":"working with the latest technologies. In order to remain relevant in the global AI community, Lithuania","line_no":517}
+{"page":17,"col":1,"y":109,"x":36,"x_end":393,"height":14,"n_words":13,"text":"must consider the possibility of financing a center or hub for AI research.","line_no":518}
+{"page":17,"col":1,"y":167,"x":36,"x_end":387,"height":33,"n_words":2,"text":"POLICY RECOMMENDATIONS:","line_no":519}
+{"page":17,"col":1,"y":220,"x":36,"x_end":525,"height":14,"n_words":12,"text":"PRINCIPLE 1 TO CREATE A LEVEL OF EXCELLENCE IN RESEARCH AND DEVELOPMENT","line_no":520}
+{"page":17,"col":1,"y":241,"x":152,"x_end":370,"height":14,"n_words":4,"text":"FOR ARTIFICIAL INTELLIGENCE SYSTEMS.","line_no":521}
+{"page":17,"col":1,"y":275,"x":70,"x_end":498,"height":14,"n_words":9,"text":"Mechanism: Create a dedicated artificial intelligence research-funding program that","line_no":522}
+{"page":17,"col":1,"y":289,"x":70,"x_end":322,"height":14,"n_words":9,"text":"focuses on the key elements outlined in this report.","line_no":523}
+{"page":17,"col":1,"y":308,"x":70,"x_end":498,"height":14,"n_words":12,"text":"Mechanism: Meet the standards set out by the European Commission of increasing","line_no":524}
+{"page":17,"col":1,"y":323,"x":70,"x_end":456,"height":14,"n_words":14,"text":"funding into AI research and development projects by 70% by the end of 2020.","line_no":525}
+{"page":17,"col":1,"y":342,"x":70,"x_end":329,"height":14,"n_words":7,"text":"Mechanism: Establish a national AI research center.","line_no":526}
+{"page":17,"col":1,"y":362,"x":70,"x_end":498,"height":14,"n_words":13,"text":"Mechanism: Analyze the ability for one of Lithuania’s Digital Innovation Hubs (DIH) to","line_no":527}
+{"page":17,"col":1,"y":376,"x":70,"x_end":305,"height":14,"n_words":9,"text":"be a leader in research of innovative AI systems.","line_no":528}
+{"page":17,"col":1,"y":395,"x":70,"x_end":498,"height":14,"n_words":11,"text":"Mechanism: Integrate AI research and development funding into the Smart Specialization","line_no":529}
+{"page":17,"col":1,"y":410,"x":70,"x_end":178,"height":14,"n_words":3,"text":"2020 Investment Plan.","line_no":530}
+{"page":17,"col":1,"y":462,"x":36,"x_end":515,"height":14,"n_words":10,"text":"PRINCIPLE 2 TO CREATE A HIGH-LEVEL EDUCATIONAL ENVIRONMENT THAT WILL","line_no":531}
+{"page":17,"col":1,"y":483,"x":152,"x_end":380,"height":14,"n_words":5,"text":"ENCOURAGE CONTINUED RESEARCH IN AI.","line_no":532}
+{"page":17,"col":1,"y":517,"x":70,"x_end":498,"height":14,"n_words":14,"text":"Mechanism: Create an AI Fast Track online portal for prospective students that will list","line_no":533}
+{"page":17,"col":1,"y":531,"x":70,"x_end":295,"height":14,"n_words":9,"text":"all of the university programs that focus on AI.","line_no":534}
+{"page":17,"col":1,"y":551,"x":70,"x_end":498,"height":14,"n_words":14,"text":"Mechanism: Plan the first ever Lithuanian masters program that will focus on AI systems","line_no":535}
+{"page":17,"col":1,"y":565,"x":70,"x_end":199,"height":14,"n_words":6,"text":"as the main topic of study.","line_no":536}
+{"page":17,"col":1,"y":584,"x":70,"x_end":439,"height":14,"n_words":9,"text":"Mechanism: Fund academic PhD research in artificial intelligence systems.","line_no":537}
+{"page":17,"col":1,"y":604,"x":70,"x_end":498,"height":14,"n_words":10,"text":"Mechanism: Increase funding for university hardware required for artificial intelligence","line_no":538}
+{"page":17,"col":1,"y":618,"x":70,"x_end":498,"height":14,"n_words":12,"text":"research. Work with universities to present a cost-benefit analysis of funding the","line_no":539}
+{"page":17,"col":1,"y":632,"x":70,"x_end":425,"height":14,"n_words":11,"text":"purchase of hardware in a physical space, or using cloud-based services.","line_no":540}
+{"page":17,"col":1,"y":652,"x":70,"x_end":498,"height":14,"n_words":10,"text":"Mechanism: Refocus current IT programs in Lithuania’s universities. Modernize the","line_no":541}
+{"page":17,"col":1,"y":666,"x":70,"x_end":432,"height":14,"n_words":11,"text":"qualifications needed to pursue an academic career in IT related subjects.","line_no":542}
+{"page":17,"col":1,"y":685,"x":70,"x_end":498,"height":14,"n_words":11,"text":"Mechanism: Promote joint research in AI between private organizations and public","line_no":543}
+{"page":17,"col":1,"y":700,"x":70,"x_end":187,"height":14,"n_words":2,"text":"educational institutions.","line_no":544}
+{"page":17,"col":1,"y":728,"x":40,"x_end":494,"height":25,"n_words":7,"text":"[6] A RESPONSIBLE AND EFFICIENT APPROACH TO","line_no":545}
+{"page":17,"col":1,"y":751,"x":36,"x_end":84,"height":25,"n_words":1,"text":"DATA","line_no":546}
+{"page":17,"col":1,"y":796,"x":284,"x_end":531,"height":11,"n_words":5,"text":"LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY 17","line_no":547}
+{"page":18,"col":1,"y":81,"x":62,"x_end":558,"height":14,"n_words":16,"text":"Greater accessibility to data is one of the key driving factors of the artificial intelligence expansion","line_no":548}
+{"page":18,"col":1,"y":95,"x":62,"x_end":558,"height":14,"n_words":14,"text":"in recent years. AI methodologies like deep learning, natural language processing and data mining","line_no":549}
+{"page":18,"col":1,"y":109,"x":62,"x_end":558,"height":14,"n_words":17,"text":"require large data sets in order to develop working products. The bigger and more complete the data","line_no":550}
+{"page":18,"col":1,"y":123,"x":62,"x_end":559,"height":14,"n_words":19,"text":"set upon which an AI system is being tested, the more reliable the final product. Data serves as the","line_no":551}
+{"page":18,"col":1,"y":137,"x":62,"x_end":381,"height":14,"n_words":9,"text":"foundation upon which artificial intelligence systems can be built.","line_no":552}
+{"page":18,"col":1,"y":165,"x":62,"x_end":558,"height":14,"n_words":20,"text":"AI requires that data is not only accessible, but also of high quality. The higher the quality of the data","line_no":553}
+{"page":18,"col":1,"y":179,"x":62,"x_end":558,"height":14,"n_words":20,"text":"set, the more precise the AI system will be. Unfortunately, it is often the case, that public data that is","line_no":554}
+{"page":18,"col":1,"y":193,"x":62,"x_end":558,"height":14,"n_words":13,"text":"collected by different administrations is fragmented with limited accessibility. While the private sector","line_no":555}
+{"page":18,"col":1,"y":207,"x":62,"x_end":558,"height":14,"n_words":17,"text":"has the ability to set their own individual standards based on business needs, the public sector will","line_no":556}
+{"page":18,"col":1,"y":221,"x":62,"x_end":558,"height":14,"n_words":18,"text":"need to adopt a unified approach to data management that is favorable for use in AI systems. This","line_no":557}
+{"page":18,"col":1,"y":235,"x":62,"x_end":558,"height":14,"n_words":17,"text":"can be accomplished by introducing the data maturity model to the public sector and ensuring that all","line_no":558}
+{"page":18,"col":1,"y":249,"x":62,"x_end":314,"height":14,"n_words":7,"text":"institutions strive to better their data management.","line_no":559}
+{"page":18,"col":1,"y":277,"x":62,"x_end":558,"height":14,"n_words":15,"text":"The Lithuanian government has initiatives aimed at creating an open data ecosystem in the public","line_no":560}
+{"page":18,"col":1,"y":291,"x":62,"x_end":558,"height":14,"n_words":15,"text":"sector. An online portal Opendata.gov.lt exists where users may upload data; however, the lack of","line_no":561}
+{"page":18,"col":1,"y":305,"x":62,"x_end":558,"height":14,"n_words":19,"text":"data literacy limits usability. 91% of data is uploaded in a closed format, and up to 64% data sets","line_no":562}
+{"page":18,"col":1,"y":319,"x":62,"x_end":558,"height":14,"n_words":14,"text":"uploaded are single purpose and not regularly updated. Furthermore, the portal does not guarantee","line_no":563}
+{"page":18,"col":1,"y":333,"x":62,"x_end":558,"height":14,"n_words":18,"text":"that any data will be uploaded, as it is up to administration at public organizations to determine when","line_no":564}
+{"page":18,"col":1,"y":347,"x":62,"x_end":558,"height":14,"n_words":16,"text":"and what data will be uploaded. Some public institutions have their own separate open data portals,","line_no":565}
+{"page":18,"col":1,"y":361,"x":62,"x_end":558,"height":14,"n_words":19,"text":"which creates a disconnect and a lack of centralization. This makes it difficult to monitor if data is being","line_no":566}
+{"page":18,"col":1,"y":375,"x":62,"x_end":559,"height":14,"n_words":16,"text":"provided correctly, as well as complicating the process for accessing the data. A centralized hub for","line_no":567}
+{"page":18,"col":1,"y":389,"x":62,"x_end":558,"height":14,"n_words":15,"text":"data administration in the public sector would unify Lithuania’s approach to data and promote more","line_no":568}
+{"page":18,"col":1,"y":403,"x":62,"x_end":558,"height":14,"n_words":17,"text":"involvement from the public sector in the open data ecosystem. The hub will create standards for data","line_no":569}
+{"page":18,"col":1,"y":417,"x":62,"x_end":307,"height":14,"n_words":8,"text":"literacy that will ensure data is managed correctly.","line_no":570}
+{"page":18,"col":1,"y":475,"x":62,"x_end":413,"height":33,"n_words":2,"text":"POLICY RECOMMENDATIONS:","line_no":571}
+{"page":18,"col":1,"y":528,"x":62,"x_end":537,"height":14,"n_words":11,"text":"1 PRINCIPLE TO CREATE A STABLE AND AI-FRIENDLY DATA ENVIRONMENT, WITH","line_no":572}
+{"page":18,"col":1,"y":549,"x":178,"x_end":348,"height":14,"n_words":5,"text":"FOCUS ON THE PUBLIC SECTOR.","line_no":573}
+{"page":18,"col":1,"y":583,"x":96,"x_end":525,"height":14,"n_words":12,"text":"Mechanism: Sandbox environments that will open up public sector data for the","line_no":574}
+{"page":18,"col":1,"y":597,"x":96,"x_end":524,"height":14,"n_words":13,"text":"development of artificial intelligence tools. The purpose of the sandbox is to provide","line_no":575}
+{"page":18,"col":1,"y":611,"x":96,"x_end":524,"height":14,"n_words":13,"text":"individuals and organizations that are seeking to develop AI systems access to public","line_no":576}
+{"page":18,"col":1,"y":625,"x":96,"x_end":120,"height":14,"n_words":1,"text":"data.","line_no":577}
+{"page":18,"col":1,"y":644,"x":96,"x_end":524,"height":14,"n_words":14,"text":"Mechanism: Establish funding for a public sector data team that will oversee the open","line_no":578}
+{"page":18,"col":1,"y":659,"x":96,"x_end":422,"height":14,"n_words":11,"text":"data initiatives. The data team will have certain key tasks including:","line_no":579}
+{"page":18,"col":1,"y":678,"x":132,"x_end":357,"height":14,"n_words":6,"text":"• Enforcing standards of data management.","line_no":580}
+{"page":18,"col":1,"y":698,"x":132,"x_end":414,"height":14,"n_words":8,"text":"• Creating an environment for AI systems development.","line_no":581}
+{"page":18,"col":1,"y":718,"x":132,"x_end":398,"height":14,"n_words":9,"text":"• Educating institutions with a focus on data literacy.","line_no":582}
+{"page":18,"col":1,"y":796,"x":64,"x_end":291,"height":11,"n_words":5,"text":"18 LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY","line_no":583}
+{"page":19,"col":1,"y":80,"x":70,"x_end":498,"height":14,"n_words":12,"text":"Mechanism: Data scientists and experts need to work together with Lithuania’s current","line_no":584}
+{"page":19,"col":1,"y":94,"x":70,"x_end":498,"height":14,"n_words":17,"text":"data team in order to create a model for data management. The model will serve as a","line_no":585}
+{"page":19,"col":1,"y":108,"x":70,"x_end":405,"height":14,"n_words":10,"text":"basis for revisions to current data infrastructure and future updates.","line_no":586}
+{"page":19,"col":1,"y":172,"x":36,"x_end":480,"height":14,"n_words":9,"text":"2 PRINCIPLE TO ENSURE THAT LITHUANIA’S DATA MEETS INTERNATIONAL","line_no":587}
+{"page":19,"col":1,"y":194,"x":152,"x_end":303,"height":14,"n_words":2,"text":"STANDARD REQUIREMENTS.","line_no":588}
+{"page":19,"col":1,"y":227,"x":70,"x_end":498,"height":14,"n_words":12,"text":"Mechanism: Ensure research data used for AI systems meets the requirements of","line_no":589}
+{"page":19,"col":1,"y":241,"x":70,"x_end":498,"height":14,"n_words":13,"text":"the European Union’s FAIR Data Management in Horizon 2020 project. This will enable","line_no":590}
+{"page":19,"col":1,"y":255,"x":70,"x_end":443,"height":14,"n_words":10,"text":"research data to be “findable, accessible, interoperable and reusable (FAIR)”.","line_no":591}
+{"page":19,"col":1,"y":275,"x":70,"x_end":498,"height":14,"n_words":12,"text":"Mechanism: Ensure that private and public entities using data for AI development","line_no":592}
+{"page":19,"col":1,"y":289,"x":70,"x_end":498,"height":14,"n_words":11,"text":"purposes comply with the European Union’s General Data Protection Regulation (GDPR).","line_no":593}
+{"page":19,"col":1,"y":796,"x":284,"x_end":531,"height":11,"n_words":5,"text":"LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY 19","line_no":594}
+{"page":20,"col":1,"y":83,"x":62,"x_end":354,"height":25,"n_words":4,"text":"AI THINK TANK CONTRIBUTORS","line_no":595}
+{"page":20,"col":1,"y":136,"x":62,"x_end":380,"height":14,"n_words":9,"text":"Elijus Čivilis – Viceministras - Ekonomikos ir Inovacijų Ministerija","line_no":596}
+{"page":20,"col":1,"y":158,"x":62,"x_end":392,"height":14,"n_words":9,"text":"Gintaras Vilda - Viceministras - Ekonomikos ir Inovacijų Ministerija","line_no":597}
+{"page":20,"col":1,"y":180,"x":62,"x_end":454,"height":14,"n_words":10,"text":"Vaidas Gricius - Departamento direktorius - Ekonomikos ir Inovacijų Ministerija","line_no":598}
+{"page":20,"col":1,"y":202,"x":62,"x_end":276,"height":14,"n_words":6,"text":"Paulius Vertelka – Direktorius - INFOBALT","line_no":599}
+{"page":20,"col":1,"y":224,"x":62,"x_end":494,"height":14,"n_words":11,"text":"Darius Amilevičius, dr. - Intelektualių sistemų laboratorijos vadovas – Vytauto Didžiojo","line_no":600}
+{"page":20,"col":1,"y":246,"x":178,"x_end":359,"height":14,"n_words":3,"text":"Universitetas, Informatikos fakultetas","line_no":601}
+{"page":20,"col":1,"y":268,"x":62,"x_end":270,"height":14,"n_words":8,"text":"Gediminas Peksys – CEO - Oxipit Lt, UAB","line_no":602}
+{"page":20,"col":1,"y":290,"x":62,"x_end":305,"height":14,"n_words":9,"text":"Tomas Dirvonskas – CEO – Lemon Labs Lt, UAB","line_no":603}
+{"page":20,"col":1,"y":312,"x":62,"x_end":491,"height":14,"n_words":10,"text":"Tomas Krilavičius - Informatikos fakulteto profesorius - Vytauto Didžiojo Universitetas","line_no":604}
+{"page":20,"col":1,"y":334,"x":62,"x_end":200,"height":14,"n_words":6,"text":"Audrius Zujus – CTO - BPTI","line_no":605}
+{"page":20,"col":1,"y":356,"x":62,"x_end":239,"height":14,"n_words":6,"text":"Tomas Zalandauskas – CEO - BPTI","line_no":606}
+{"page":20,"col":1,"y":378,"x":62,"x_end":290,"height":14,"n_words":8,"text":"Mindaugas Eglinskas – CEO - Pixevia Lt, UAB","line_no":607}
+{"page":20,"col":1,"y":400,"x":62,"x_end":378,"height":14,"n_words":9,"text":"Vilius Kontrimas – Directorius - Advantes Technologies Lt, UAB","line_no":608}
+{"page":20,"col":1,"y":422,"x":62,"x_end":489,"height":14,"n_words":11,"text":"Giedrius Karauskas - Verslo vystymo vadovas – Tilde informacinės technologijos, UAB","line_no":609}
+{"page":20,"col":1,"y":444,"x":62,"x_end":443,"height":14,"n_words":10,"text":"Aleksas Pielikis - Programinės įrangos inžinierius - Neurotechnology Lt, UAB","line_no":610}
+{"page":20,"col":1,"y":466,"x":62,"x_end":389,"height":14,"n_words":10,"text":"Renaldas Zioma - Programinės įrangos inžinierius - Unity Lt, UAB","line_no":611}
+{"page":20,"col":1,"y":488,"x":62,"x_end":222,"height":14,"n_words":5,"text":"Saulė Petraitytė - Kurk Lietuvai","line_no":612}
+{"page":20,"col":1,"y":510,"x":62,"x_end":237,"height":14,"n_words":5,"text":"Markas Mongirdas – Kurk Lietuvai","line_no":613}
+{"page":20,"col":1,"y":532,"x":62,"x_end":231,"height":14,"n_words":5,"text":"Aistė Zalepugaitė – Kurk Lietuvai","line_no":614}
+{"page":20,"col":1,"y":554,"x":62,"x_end":221,"height":14,"n_words":5,"text":"Arūnė Matelytė – Kurk Lietuvai","line_no":615}
+{"page":20,"col":1,"y":796,"x":64,"x_end":291,"height":11,"n_words":5,"text":"20 LITHUANIAN ARTIFICIAL INTELLIGENCE STRATEGY","line_no":616}

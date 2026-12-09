@@ -1,0 +1,1064 @@
+{"page":1,"col":1,"y":42,"x":197,"x_end":397,"height":24,"n_words":3,"text":"Kingdom of Cambodia","line_no":1}
+{"page":1,"col":1,"y":70,"x":216,"x_end":378,"height":21,"n_words":3,"text":"Nation Religion King","line_no":2}
+{"page":1,"col":1,"y":264,"x":271,"x_end":322,"height":29,"n_words":1,"text":"Draft","line_no":3}
+{"page":1,"col":1,"y":298,"x":100,"x_end":494,"height":29,"n_words":4,"text":"National Artificial Intelligence Strategy","line_no":4}
+{"page":1,"col":1,"y":331,"x":242,"x_end":352,"height":29,"n_words":1,"text":"2025-2030","line_no":5}
+{"page":1,"col":1,"y":668,"x":63,"x_end":530,"height":23,"n_words":8,"text":"Prepared by the Ministry of Post and Telecommunications","line_no":6}
+{"page":1,"col":1,"y":695,"x":256,"x_end":337,"height":23,"n_words":2,"text":"June 2025","line_no":7}
+{"page":2,"col":1,"y":42,"x":51,"x_end":107,"height":17,"n_words":1,"text":"Foreword","line_no":8}
+{"page":2,"col":1,"y":795,"x":541,"x_end":543,"height":11,"n_words":1,"text":"i","line_no":9}
+{"page":3,"col":1,"y":42,"x":51,"x_end":97,"height":17,"n_words":1,"text":"Preface","line_no":10}
+{"page":3,"col":1,"y":795,"x":538,"x_end":543,"height":11,"n_words":1,"text":"ii","line_no":11}
+{"page":4,"col":1,"y":50,"x":51,"x_end":114,"height":19,"n_words":1,"text":"Contents","line_no":12}
+{"page":4,"col":1,"y":71,"x":51,"x_end":542,"height":14,"n_words":3,"text":"Foreword .............................................................................................................................. i","line_no":13}
+{"page":4,"col":1,"y":91,"x":51,"x_end":543,"height":14,"n_words":3,"text":"Preface ................................................................................................................................ ii","line_no":14}
+{"page":4,"col":1,"y":110,"x":51,"x_end":543,"height":14,"n_words":5,"text":"List of Acronyms ................................................................................................................. iv","line_no":15}
+{"page":4,"col":1,"y":130,"x":51,"x_end":543,"height":14,"n_words":4,"text":"I. Introduction ...................................................................................................................... 1","line_no":16}
+{"page":4,"col":1,"y":150,"x":63,"x_end":543,"height":14,"n_words":6,"text":"What is Artificial Intelligence? ............................................................................................ 1","line_no":17}
+{"page":4,"col":1,"y":169,"x":63,"x_end":543,"height":14,"n_words":6,"text":"Artificial Intelligence for Cambodia .................................................................................... 2","line_no":18}
+{"page":4,"col":1,"y":189,"x":75,"x_end":543,"height":14,"n_words":4,"text":"Existing Policies ............................................................................................................ 2","line_no":19}
+{"page":4,"col":1,"y":209,"x":75,"x_end":543,"height":14,"n_words":9,"text":"Role of the National Artificial Intelligence Strategy ........................................................... 2","line_no":20}
+{"page":4,"col":1,"y":228,"x":75,"x_end":543,"height":14,"n_words":7,"text":"Status of AI in Cambodia ................................................................................................ 3","line_no":21}
+{"page":4,"col":1,"y":248,"x":51,"x_end":543,"height":14,"n_words":6,"text":"II. Vision and Aims ................................................................................................................ 4","line_no":22}
+{"page":4,"col":1,"y":268,"x":63,"x_end":543,"height":14,"n_words":3,"text":"Vision .............................................................................................................................. 4","line_no":23}
+{"page":4,"col":1,"y":287,"x":63,"x_end":543,"height":14,"n_words":3,"text":"Aims ................................................................................................................................ 4","line_no":24}
+{"page":4,"col":1,"y":307,"x":51,"x_end":543,"height":14,"n_words":5,"text":"III. Strategic Priorities ........................................................................................................... 4","line_no":25}
+{"page":4,"col":1,"y":327,"x":63,"x_end":543,"height":14,"n_words":9,"text":"Strategic Priority 1 – Human Resource Development ........................................................... 4","line_no":26}
+{"page":4,"col":1,"y":346,"x":63,"x_end":543,"height":14,"n_words":11,"text":"Strategic Priority 2 – Data, Infrastructure, and Key Technologies ........................................... 6","line_no":27}
+{"page":4,"col":1,"y":366,"x":75,"x_end":543,"height":14,"n_words":3,"text":"Data ............................................................................................................................. 6","line_no":28}
+{"page":4,"col":1,"y":386,"x":75,"x_end":543,"height":14,"n_words":6,"text":"Infrastructure and Key Technologies ............................................................................... 7","line_no":29}
+{"page":4,"col":1,"y":405,"x":63,"x_end":543,"height":14,"n_words":15,"text":"Strategic Priority 3 – Promoting the AI Adoption and Development for Digital Government ...... 8","line_no":30}
+{"page":4,"col":1,"y":425,"x":63,"x_end":543,"height":14,"n_words":11,"text":"Strategic Priority 4 – Promoting Sectoral Adoption and Development .................................... 9","line_no":31}
+{"page":4,"col":1,"y":445,"x":75,"x_end":543,"height":14,"n_words":4,"text":"General Overview .......................................................................................................... 9","line_no":32}
+{"page":4,"col":1,"y":464,"x":75,"x_end":542,"height":14,"n_words":6,"text":"Strategic Direction - Education ..................................................................................... 10","line_no":33}
+{"page":4,"col":1,"y":484,"x":75,"x_end":542,"height":14,"n_words":6,"text":"Strategic Direction - Healthcare ................................................................................... 10","line_no":34}
+{"page":4,"col":1,"y":503,"x":75,"x_end":542,"height":14,"n_words":6,"text":"Strategic Direction - Agriculture .................................................................................... 11","line_no":35}
+{"page":4,"col":1,"y":523,"x":75,"x_end":542,"height":14,"n_words":6,"text":"Strategic Direction - Manufacturing ............................................................................... 12","line_no":36}
+{"page":4,"col":1,"y":543,"x":75,"x_end":542,"height":14,"n_words":6,"text":"Strategic Direction - Tourism ........................................................................................ 12","line_no":37}
+{"page":4,"col":1,"y":562,"x":75,"x_end":542,"height":14,"n_words":6,"text":"Strategic Direction - MSMEs ......................................................................................... 13","line_no":38}
+{"page":4,"col":1,"y":582,"x":75,"x_end":542,"height":14,"n_words":6,"text":"Strategic Direction - Finance ........................................................................................ 13","line_no":39}
+{"page":4,"col":1,"y":602,"x":75,"x_end":542,"height":14,"n_words":6,"text":"Strategic Direction - Transport ...................................................................................... 14","line_no":40}
+{"page":4,"col":1,"y":621,"x":75,"x_end":542,"height":14,"n_words":6,"text":"Strategic Priority - Digital .............................................................................................. 14","line_no":41}
+{"page":4,"col":1,"y":641,"x":63,"x_end":542,"height":14,"n_words":11,"text":"Strategic Priority 5 – Promoting Ethical and Responsible AI ................................................ 15","line_no":42}
+{"page":4,"col":1,"y":661,"x":63,"x_end":542,"height":14,"n_words":12,"text":"Strategic Priority 6 – Promoting Collaboration, Research, Development, and Innovation ...... 16","line_no":43}
+{"page":4,"col":1,"y":680,"x":51,"x_end":542,"height":14,"n_words":9,"text":"V. Implementation and Monitoring and Evaluation Mechanism .............................................. 18","line_no":44}
+{"page":4,"col":1,"y":700,"x":51,"x_end":542,"height":14,"n_words":4,"text":"VI. Conclusion ................................................................................................................... 18","line_no":45}
+{"page":4,"col":1,"y":720,"x":51,"x_end":542,"height":14,"n_words":10,"text":"VII. Annex – Strategic Measures and their Timeframe ............................................................ 19","line_no":46}
+{"page":4,"col":1,"y":739,"x":51,"x_end":542,"height":14,"n_words":4,"text":"VIII. Glossary ..................................................................................................................... 24","line_no":47}
+{"page":4,"col":1,"y":795,"x":536,"x_end":544,"height":11,"n_words":1,"text":"iii","line_no":48}
+{"page":5,"col":1,"y":42,"x":51,"x_end":150,"height":17,"n_words":3,"text":"List of Acronyms","line_no":49}
+{"page":5,"col":1,"y":66,"x":51,"x_end":218,"height":13,"n_words":3,"text":"AI artificial intelligence","line_no":50}
+{"page":5,"col":1,"y":81,"x":51,"x_end":318,"height":13,"n_words":6,"text":"CADT Cambodia Academy of Digital Technology","line_no":51}
+{"page":5,"col":1,"y":97,"x":51,"x_end":321,"height":13,"n_words":7,"text":"CDC Council for the Development of Cambodia","line_no":52}
+{"page":5,"col":1,"y":112,"x":51,"x_end":269,"height":13,"n_words":4,"text":"DGC Digital Government Committee","line_no":53}
+{"page":5,"col":1,"y":127,"x":51,"x_end":190,"height":13,"n_words":3,"text":"DL Deep Learning","line_no":54}
+{"page":5,"col":1,"y":143,"x":51,"x_end":238,"height":13,"n_words":4,"text":"GDP Gross Domestic Product","line_no":55}
+{"page":5,"col":1,"y":158,"x":51,"x_end":336,"height":13,"n_words":7,"text":"MAFF Ministry of Agriculture, Forestry, and Fisheries","line_no":56}
+{"page":5,"col":1,"y":174,"x":51,"x_end":229,"height":13,"n_words":4,"text":"MInfo Ministry of Information","line_no":57}
+{"page":5,"col":1,"y":189,"x":51,"x_end":390,"height":13,"n_words":8,"text":"MISTI Ministry of Industry, Science, Technology, and Innovation","line_no":58}
+{"page":5,"col":1,"y":205,"x":51,"x_end":386,"height":13,"n_words":8,"text":"MFAIC Ministry of Foreign Affairs and International Cooperation","line_no":59}
+{"page":5,"col":1,"y":220,"x":51,"x_end":206,"height":13,"n_words":3,"text":"ML Machine Learning","line_no":60}
+{"page":5,"col":1,"y":236,"x":51,"x_end":313,"height":13,"n_words":7,"text":"MLVT Ministry of Labor and Vocational Training","line_no":61}
+{"page":5,"col":1,"y":251,"x":51,"x_end":227,"height":13,"n_words":4,"text":"MoC Ministry of Commerce","line_no":62}
+{"page":5,"col":1,"y":267,"x":51,"x_end":311,"height":13,"n_words":7,"text":"MoEYS Ministry of Education, Youth, and Sports","line_no":63}
+{"page":5,"col":1,"y":282,"x":51,"x_end":208,"height":13,"n_words":4,"text":"MoI Ministry of Interior","line_no":64}
+{"page":5,"col":1,"y":297,"x":51,"x_end":316,"height":13,"n_words":6,"text":"MPTC Ministry of Post and Telecommunications","line_no":65}
+{"page":5,"col":1,"y":313,"x":51,"x_end":426,"height":13,"n_words":8,"text":"UNESCO United Nations Educational, Scientific and Cultural Organization","line_no":66}
+{"page":5,"col":1,"y":795,"x":536,"x_end":543,"height":11,"n_words":1,"text":"iv","line_no":67}
+{"page":6,"col":1,"y":42,"x":51,"x_end":135,"height":17,"n_words":2,"text":"I. Introduction","line_no":68}
+{"page":6,"col":1,"y":66,"x":87,"x_end":543,"height":13,"n_words":12,"text":"“Artificial Intelligence” has been studied, researched, developed, and deployed for many decades,","line_no":69}
+{"page":6,"col":1,"y":81,"x":51,"x_end":543,"height":13,"n_words":19,"text":"but in the last two decades this technology has significantly evolved due in part to the abundance of data","line_no":70}
+{"page":6,"col":1,"y":97,"x":51,"x_end":543,"height":13,"n_words":16,"text":"and computing power and in part to the emergence of more effective techniques for training models.","line_no":71}
+{"page":6,"col":1,"y":112,"x":51,"x_end":543,"height":13,"n_words":13,"text":"Notably, since late-2022, artificial intelligence has gained mainstream global attention due to the","line_no":72}
+{"page":6,"col":1,"y":127,"x":51,"x_end":544,"height":13,"n_words":17,"text":"capabilities of a category of AI that can compose texts, audio, images, code, etc. resembling those created","line_no":73}
+{"page":6,"col":1,"y":143,"x":51,"x_end":543,"height":13,"n_words":16,"text":"by humans. The advances and ubiquity of these technologies bring with them both opportunities and risks","line_no":74}
+{"page":6,"col":1,"y":158,"x":51,"x_end":183,"height":13,"n_words":5,"text":"to society and the economy.","line_no":75}
+{"page":6,"col":1,"y":174,"x":87,"x_end":544,"height":13,"n_words":17,"text":"That is why both the public and private sectors and the people in many countries hurriedly find","line_no":76}
+{"page":6,"col":1,"y":189,"x":51,"x_end":543,"height":13,"n_words":16,"text":"ways to respond to this new trend according to their own capacities. Big technology companies invest","line_no":77}
+{"page":6,"col":1,"y":205,"x":51,"x_end":544,"height":13,"n_words":15,"text":"hundreds of millions of dollars to gain technological dominance and capture market share, whereas many","line_no":78}
+{"page":6,"col":1,"y":220,"x":51,"x_end":543,"height":13,"n_words":14,"text":"governments adopt policy measures, each with their own vision corresponding to their economic status","line_no":79}
+{"page":6,"col":1,"y":236,"x":51,"x_end":543,"height":13,"n_words":18,"text":"and national strengths. A report by Stanford University shows that as of 2023, 75 countries had a national","line_no":80}
+{"page":6,"col":1,"y":251,"x":51,"x_end":208,"height":13,"n_words":6,"text":"AI strategy or a similar document.","line_no":81}
+{"page":6,"col":1,"y":267,"x":87,"x_end":543,"height":13,"n_words":15,"text":"In this context, Cambodia must seize the new opportunities offered by global trends and manage","line_no":82}
+{"page":6,"col":1,"y":282,"x":51,"x_end":543,"height":13,"n_words":15,"text":"the risks posed by AI. Existing national digital transformation policies and some sectoral policies have","line_no":83}
+{"page":6,"col":1,"y":297,"x":51,"x_end":543,"height":13,"n_words":15,"text":"introduced measures with respect to AI, but there is no national document that systematically addresses","line_no":84}
+{"page":6,"col":1,"y":313,"x":51,"x_end":543,"height":13,"n_words":15,"text":"this technology. This National AI Strategy compiles and compliments existing measures to form a vision","line_no":85}
+{"page":6,"col":1,"y":328,"x":51,"x_end":543,"height":13,"n_words":18,"text":"and set the national direction, while sending a clear message to the public to pay attention to this","line_no":86}
+{"page":6,"col":1,"y":344,"x":51,"x_end":543,"height":13,"n_words":13,"text":"technology and mobilizing collaboration from all stakeholders, to enable Cambodia to maximize the","line_no":87}
+{"page":6,"col":1,"y":359,"x":51,"x_end":295,"height":13,"n_words":8,"text":"benefits of AI for economic and social development.","line_no":88}
+{"page":6,"col":1,"y":375,"x":87,"x_end":543,"height":13,"n_words":15,"text":"To align stakeholders’ views and actions, it is helpful to start with some common understandings","line_no":89}
+{"page":6,"col":1,"y":390,"x":51,"x_end":544,"height":13,"n_words":18,"text":"about the technology and its status. To provide a starting point for elaborating the Strategy, the following is","line_no":90}
+{"page":6,"col":1,"y":405,"x":51,"x_end":543,"height":13,"n_words":20,"text":"a brief run through of what AI is, its status in Cambodia, and key ideas in promoting AI adoption and","line_no":91}
+{"page":6,"col":1,"y":421,"x":51,"x_end":178,"height":13,"n_words":3,"text":"development in Cambodia.","line_no":92}
+{"page":6,"col":1,"y":440,"x":51,"x_end":227,"height":17,"n_words":4,"text":"What is Artificial Intelligence?","line_no":93}
+{"page":6,"col":1,"y":460,"x":87,"x_end":543,"height":13,"n_words":13,"text":"Artificial intelligence can be defined broadly or rigorously in scientific, technical, or legal","line_no":94}
+{"page":6,"col":1,"y":475,"x":51,"x_end":544,"height":13,"n_words":14,"text":"contexts, among others. Succinctly, artificial intelligence refers to the discipline or technology aimed at","line_no":95}
+{"page":6,"col":1,"y":491,"x":51,"x_end":543,"height":13,"n_words":14,"text":"enabling computers to perform tasks requiring cognitive abilities. Within AI, Machine Learning (ML) serves","line_no":96}
+{"page":6,"col":1,"y":506,"x":51,"x_end":542,"height":13,"n_words":16,"text":"as a crucial subset, focusing on algorithms that allow machines to learn from data without explicit","line_no":97}
+{"page":6,"col":1,"y":522,"x":51,"x_end":543,"height":13,"n_words":14,"text":"programming, enabling them to make predictions or decisions based on patterns identified within the","line_no":98}
+{"page":6,"col":1,"y":537,"x":51,"x_end":543,"height":13,"n_words":16,"text":"data. Deep Learning (DL) further refines ML by utilizing artificial neural networks, inspired by the human","line_no":99}
+{"page":6,"col":1,"y":553,"x":51,"x_end":543,"height":13,"n_words":16,"text":"brain, to analyze complex data, excelling in tasks like image and speech recognition. Finally, Generative AI","line_no":100}
+{"page":6,"col":1,"y":568,"x":51,"x_end":543,"height":13,"n_words":16,"text":"(GenAI), a more recent development within AI and often leveraging DL, concentrates on the creation of","line_no":101}
+{"page":6,"col":1,"y":584,"x":51,"x_end":543,"height":13,"n_words":16,"text":"new content, such as text, images, or music, by learning the underlying patterns of existing data.","line_no":102}
+{"page":6,"col":1,"y":599,"x":51,"x_end":450,"height":13,"n_words":11,"text":"Applications such as ChatGPT, Gemini, and DeepSeek are generative AI applications.","line_no":103}
+{"page":6,"col":1,"y":614,"x":87,"x_end":544,"height":13,"n_words":14,"text":"Before the proliferation of generative AI, predictive or analytical AI applications have been gradually","line_no":104}
+{"page":6,"col":1,"y":630,"x":51,"x_end":543,"height":13,"n_words":16,"text":"introduced into people’s everyday lives such that many are using or interacting with AI without knowing","line_no":105}
+{"page":6,"col":1,"y":645,"x":51,"x_end":544,"height":13,"n_words":16,"text":"(See Box 1). To date, generative AI are surprisingly capable; governments, companies, and the public are","line_no":106}
+{"page":6,"col":1,"y":661,"x":51,"x_end":543,"height":13,"n_words":17,"text":"still grasping with their capabilities and have not yet fully realized the potential of the technology. Recently,","line_no":107}
+{"page":6,"col":1,"y":676,"x":51,"x_end":543,"height":13,"n_words":18,"text":"there are growing attentions to and discussions on agentic AI and physical AI (or embodied AI). AI agents","line_no":108}
+{"page":6,"col":1,"y":692,"x":51,"x_end":543,"height":13,"n_words":15,"text":"are, generally speaking, the results of orchestrating one or more AI models with other technology","line_no":109}
+{"page":6,"col":1,"y":707,"x":51,"x_end":543,"height":13,"n_words":14,"text":"components to form an application or a system capable of perceiving its environment, process","line_no":110}
+{"page":6,"col":1,"y":723,"x":51,"x_end":543,"height":13,"n_words":14,"text":"information, and perform tasks autonomously to achieve defined objectives. Physical AI refers to the","line_no":111}
+{"page":6,"col":1,"y":738,"x":51,"x_end":543,"height":13,"n_words":14,"text":"integration between AI models that can process physical phenomena and physical elements systems to","line_no":112}
+{"page":6,"col":1,"y":753,"x":51,"x_end":208,"height":13,"n_words":5,"text":"form a smart mechanical system.","line_no":113}
+{"page":6,"col":1,"y":769,"x":87,"x_end":544,"height":13,"n_words":14,"text":"These technologies are capable of assisting humans in many ways, including assisting people with","line_no":114}
+{"page":6,"col":1,"y":784,"x":51,"x_end":544,"height":13,"n_words":12,"text":"everyday tasks, teachers with student assessment, physicians with diagnosis, and scientists with","line_no":115}
+{"page":6,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 1","line_no":116}
+{"page":7,"col":1,"y":42,"x":51,"x_end":543,"height":13,"n_words":12,"text":"pharmaceutical research. Along with its immense potential, artificial intelligence also brings about","line_no":117}
+{"page":7,"col":1,"y":57,"x":51,"x_end":543,"height":13,"n_words":15,"text":"disadvantages, which sometimes arise from technical risks or the inherent nature of the technology, and","line_no":118}
+{"page":7,"col":1,"y":73,"x":51,"x_end":375,"height":13,"n_words":12,"text":"some other times arise from the misuse and abuse of the technology.","line_no":119}
+{"page":7,"col":1,"y":89,"x":77,"x_end":367,"height":13,"n_words":12,"text":"Box 1: Examples of Every Day use of Analytical or Predictive AI","line_no":120}
+{"page":7,"col":1,"y":105,"x":82,"x_end":498,"height":13,"n_words":12,"text":"• Applications like YouTube, Facebook, and TikTok use artificial intelligence to predict","line_no":121}
+{"page":7,"col":1,"y":121,"x":100,"x_end":498,"height":13,"n_words":15,"text":"which videos, articles, or images are most relevant to a user’s interests or what the","line_no":122}
+{"page":7,"col":1,"y":136,"x":100,"x_end":499,"height":13,"n_words":16,"text":"user is looking for. This prediction is based on data that these apps collect from users,","line_no":123}
+{"page":7,"col":1,"y":152,"x":100,"x_end":498,"height":13,"n_words":13,"text":"including demographic data (age, gender, etc.), usage data (how long they have been","line_no":124}
+{"page":7,"col":1,"y":167,"x":100,"x_end":499,"height":13,"n_words":16,"text":"using the app, images or videos they have watched, images or videos that the user has","line_no":125}
+{"page":7,"col":1,"y":183,"x":100,"x_end":430,"height":13,"n_words":12,"text":"liked, etc.), and other data such as geographic region, device type, etc.","line_no":126}
+{"page":7,"col":1,"y":198,"x":82,"x_end":498,"height":13,"n_words":10,"text":"• Face-scanning or fingerprint-based attendance systems use artificial intelligence to","line_no":127}
+{"page":7,"col":1,"y":214,"x":100,"x_end":499,"height":13,"n_words":15,"text":"match a scanned face or fingerprint with a face or fingerprint in the database to","line_no":128}
+{"page":7,"col":1,"y":230,"x":100,"x_end":373,"height":13,"n_words":9,"text":"identify which employee the face or fingerprint belongs to.","line_no":129}
+{"page":7,"col":1,"y":245,"x":82,"x_end":498,"height":13,"n_words":16,"text":"• Some smartphones have smart assistant apps (such as Siri on the iPhone or Bixby on","line_no":130}
+{"page":7,"col":1,"y":261,"x":100,"x_end":498,"height":13,"n_words":13,"text":"Samsung) that use artificial intelligence to “listen” to human commands to search for","line_no":131}
+{"page":7,"col":1,"y":277,"x":100,"x_end":346,"height":13,"n_words":9,"text":"information, make phone calls, or set the alarm, etc.","line_no":132}
+{"page":7,"col":1,"y":292,"x":82,"x_end":498,"height":13,"n_words":15,"text":"• Some apps like Google Maps and Grab use artificial intelligence to predict travel times","line_no":133}
+{"page":7,"col":1,"y":309,"x":100,"x_end":499,"height":13,"n_words":14,"text":"from one point to another and then recommend the fastest route to a designated","line_no":134}
+{"page":7,"col":1,"y":324,"x":100,"x_end":156,"height":13,"n_words":1,"text":"destination.","line_no":135}
+{"page":7,"col":1,"y":344,"x":51,"x_end":259,"height":17,"n_words":4,"text":"Artificial Intelligence for Cambodia","line_no":136}
+{"page":7,"col":1,"y":364,"x":87,"x_end":543,"height":13,"n_words":15,"text":"Phase I of the Pentagonal Strategy positions “Technology” as its fifth Key Priority, recognizing the","line_no":137}
+{"page":7,"col":1,"y":379,"x":51,"x_end":544,"height":13,"n_words":13,"text":"role of technology—especially digital technology—as a powerful means for national development. As AI","line_no":138}
+{"page":7,"col":1,"y":394,"x":51,"x_end":543,"height":13,"n_words":16,"text":"is an emerging digital technology, AI initiatives need to viewed in the context of national digital","line_no":139}
+{"page":7,"col":1,"y":410,"x":51,"x_end":543,"height":13,"n_words":14,"text":"transformation agenda. Likewise, digital transformation should be framed within the context of the overall","line_no":140}
+{"page":7,"col":1,"y":425,"x":51,"x_end":259,"height":13,"n_words":4,"text":"socio-economic development of Cambodia.","line_no":141}
+{"page":7,"col":1,"y":447,"x":51,"x_end":125,"height":13,"n_words":2,"text":"Existing Policies","line_no":142}
+{"page":7,"col":1,"y":462,"x":87,"x_end":544,"height":13,"n_words":13,"text":"After the COVID-19 pandemic, the Royal Government of Cambodia adopted measures to restore","line_no":143}
+{"page":7,"col":1,"y":478,"x":51,"x_end":543,"height":13,"n_words":16,"text":"economic growth and protect vulnerable sections of the population. In the face of rising uncertainties in","line_no":144}
+{"page":7,"col":1,"y":493,"x":51,"x_end":543,"height":13,"n_words":14,"text":"the global economy, Cambodia intensifies efforts to strengthen growth resilience by investing in physical","line_no":145}
+{"page":7,"col":1,"y":509,"x":51,"x_end":543,"height":13,"n_words":11,"text":"infrastructure, human development, and economic diversification, especially in industry and service","line_no":146}
+{"page":7,"col":1,"y":524,"x":51,"x_end":543,"height":13,"n_words":17,"text":"sectors whose contribution to the national GDP are increasing. The digital sector is considered as both a","line_no":147}
+{"page":7,"col":1,"y":539,"x":51,"x_end":543,"height":13,"n_words":17,"text":"new source of growth and an enabler for other sectors’ growth. In addition, digital technologies have the","line_no":148}
+{"page":7,"col":1,"y":555,"x":51,"x_end":544,"height":13,"n_words":15,"text":"potential to support the strengthening of governance for an effective sector and better public service","line_no":149}
+{"page":7,"col":1,"y":570,"x":51,"x_end":543,"height":13,"n_words":13,"text":"delivery. The Cambodia Digital Economy and Society Policy Framework 2021-2035 and the Cambodia","line_no":150}
+{"page":7,"col":1,"y":586,"x":51,"x_end":543,"height":13,"n_words":14,"text":"Digital Government Policy 2022-2035 elaborate key policy measures and priority actions on these areas.","line_no":151}
+{"page":7,"col":1,"y":601,"x":51,"x_end":543,"height":13,"n_words":15,"text":"Before recent developments in AI, these two documents had already outlined measures for AI adoption","line_no":152}
+{"page":7,"col":1,"y":617,"x":51,"x_end":543,"height":13,"n_words":10,"text":"and development, focusing on infrastructure, public-sector adoption, promotion policies, talent","line_no":153}
+{"page":7,"col":1,"y":632,"x":51,"x_end":544,"height":13,"n_words":13,"text":"development, and standardization. Alongside these, AI adoption is also included in some sectoral","line_no":154}
+{"page":7,"col":1,"y":648,"x":51,"x_end":452,"height":13,"n_words":10,"text":"policies, such as the Cambodia Financial Technology Development Policy 2023-2028.","line_no":155}
+{"page":7,"col":1,"y":669,"x":51,"x_end":282,"height":13,"n_words":7,"text":"Role of the National Artificial Intelligence Strategy","line_no":156}
+{"page":7,"col":1,"y":684,"x":79,"x_end":543,"height":13,"n_words":15,"text":"In the context of rapid development and the existing policy framework, the preparation of the","line_no":157}
+{"page":7,"col":1,"y":700,"x":51,"x_end":287,"height":13,"n_words":7,"text":"National Artificial Intelligence Strategy is aimed at:","line_no":158}
+{"page":7,"col":1,"y":715,"x":65,"x_end":544,"height":13,"n_words":13,"text":"1. Complementing existing measures at the national level, by adopting strategic priorities and","line_no":159}
+{"page":7,"col":1,"y":731,"x":83,"x_end":456,"height":13,"n_words":8,"text":"strategic measures addressing horizontal activities and ecosystem dimensions.","line_no":160}
+{"page":7,"col":1,"y":746,"x":65,"x_end":543,"height":13,"n_words":14,"text":"2. Promoting sectoral AI adoption and management, by showcasing sectors with high levels of","line_no":161}
+{"page":7,"col":1,"y":762,"x":83,"x_end":543,"height":13,"n_words":12,"text":"readiness and determining strategic directions for sectors that have untapped potential of","line_no":162}
+{"page":7,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 2","line_no":163}
+{"page":8,"col":1,"y":42,"x":83,"x_end":543,"height":13,"n_words":14,"text":"adoption, together forming the bases for line ministries to determine the necessary measures or","line_no":164}
+{"page":8,"col":1,"y":57,"x":83,"x_end":315,"height":13,"n_words":6,"text":"adopt sectoral promotion strategies, if necessary.","line_no":165}
+{"page":8,"col":1,"y":73,"x":65,"x_end":543,"height":13,"n_words":14,"text":"3. Increasing synergy between the national AI ecosystem and sectoral adoption promotion, by setting","line_no":166}
+{"page":8,"col":1,"y":88,"x":83,"x_end":224,"height":13,"n_words":3,"text":"mutually reinforcing priorities.","line_no":167}
+{"page":8,"col":1,"y":104,"x":65,"x_end":543,"height":13,"n_words":13,"text":"4. Mobilizing multi-stakeholder participation in line with strategic priorities and measures at the","line_no":168}
+{"page":8,"col":1,"y":119,"x":83,"x_end":356,"height":13,"n_words":9,"text":"national level and strategic directions at the sectoral level.","line_no":169}
+{"page":8,"col":1,"y":141,"x":51,"x_end":166,"height":13,"n_words":5,"text":"Status of AI in Cambodia","line_no":170}
+{"page":8,"col":1,"y":156,"x":87,"x_end":543,"height":13,"n_words":14,"text":"From Novembre 2024 to May 2025, the Cambodia Academy of Digital Technology (CADT) in","line_no":171}
+{"page":8,"col":1,"y":172,"x":51,"x_end":543,"height":13,"n_words":13,"text":"collaboration with UNESCO, with support from the Ministry of Post and Telecommunications (MPTC),","line_no":172}
+{"page":8,"col":1,"y":187,"x":51,"x_end":544,"height":13,"n_words":11,"text":"conducted UNESCO’s Readiness Assessment Methodology (RAM) to assess Cambodia’s current AI","line_no":173}
+{"page":8,"col":1,"y":202,"x":51,"x_end":544,"height":13,"n_words":14,"text":"preparedness, identify gaps and ensure responsible and ethical AI development. From the public sector,","line_no":174}
+{"page":8,"col":1,"y":218,"x":51,"x_end":543,"height":13,"n_words":15,"text":"26 ministries and institutions participated in providing data, input, and feedback on 176 qualitative and","line_no":175}
+{"page":8,"col":1,"y":233,"x":51,"x_end":543,"height":13,"n_words":12,"text":"quantitative questions across five dimensions: legal, social and cultural, scientific and educational,","line_no":176}
+{"page":8,"col":1,"y":249,"x":51,"x_end":543,"height":13,"n_words":14,"text":"economic, and technological and infrastructure. Detailed results of the assessment is available in the","line_no":177}
+{"page":8,"col":1,"y":264,"x":51,"x_end":544,"height":13,"n_words":14,"text":"“Report on the Assessment of AI Readiness in Cambodia”. In addition, through various collaborations,","line_no":178}
+{"page":8,"col":1,"y":280,"x":51,"x_end":543,"height":13,"n_words":17,"text":"CADT has conducted surveys to focus on some dimensions, such as AI adoption in the education sector","line_no":179}
+{"page":8,"col":1,"y":295,"x":51,"x_end":222,"height":13,"n_words":5,"text":"and access to computing resources.","line_no":180}
+{"page":8,"col":1,"y":311,"x":87,"x_end":543,"height":13,"n_words":18,"text":"In summary, the result of the assessment shows that Cambodia is at an early stage of AI adoption","line_no":181}
+{"page":8,"col":1,"y":326,"x":51,"x_end":543,"height":13,"n_words":13,"text":"and development. Fundamental resources for AI adoption and development in Cambodia, including data,","line_no":182}
+{"page":8,"col":1,"y":342,"x":51,"x_end":543,"height":13,"n_words":16,"text":"computing resources, and talents are still limited. Adoption is still nascent among the public sector, the","line_no":183}
+{"page":8,"col":1,"y":357,"x":51,"x_end":543,"height":13,"n_words":14,"text":"private sector, and citizens. Nonetheless, Cambodia stands at a positive starting point, as demonstrated","line_no":184}
+{"page":8,"col":1,"y":372,"x":51,"x_end":543,"height":13,"n_words":16,"text":"by good use cases, such as the text-to-speech platform used in digital government, AI adoption by","line_no":185}
+{"page":8,"col":1,"y":388,"x":51,"x_end":543,"height":13,"n_words":14,"text":"established firms and startups in finance and logistics, and widespread AI adoption among university","line_no":186}
+{"page":8,"col":1,"y":403,"x":51,"x_end":543,"height":13,"n_words":13,"text":"students. In addition, ministries and institutions have begun collaborating to support AI research,","line_no":187}
+{"page":8,"col":1,"y":419,"x":51,"x_end":367,"height":13,"n_words":9,"text":"development, and innovation, such as in education and healthcare.","line_no":188}
+{"page":8,"col":1,"y":434,"x":87,"x_end":544,"height":13,"n_words":18,"text":"It is worth noting that a few public higher education institutions in Cambodia have put in efforts on","line_no":189}
+{"page":8,"col":1,"y":450,"x":51,"x_end":543,"height":13,"n_words":13,"text":"AI talent development, research and development, and accumulation of technology resources for several","line_no":190}
+{"page":8,"col":1,"y":465,"x":51,"x_end":544,"height":13,"n_words":14,"text":"years. Among them, the former National Institute of Post, Telecommunications, and ICT, the predecessor","line_no":191}
+{"page":8,"col":1,"y":480,"x":51,"x_end":544,"height":13,"n_words":14,"text":"of CADT stands out as the leading institution, who has produced publications, hosted regional","line_no":192}
+{"page":8,"col":1,"y":496,"x":51,"x_end":543,"height":13,"n_words":13,"text":"conferences, and pioneered Khmer NLP development in the country. More recently, more players,","line_no":193}
+{"page":8,"col":1,"y":511,"x":51,"x_end":347,"height":13,"n_words":9,"text":"including Techo Startup Center, are contributing to the process.","line_no":194}
+{"page":8,"col":1,"y":527,"x":87,"x_end":543,"height":13,"n_words":18,"text":"Turning to AI risks, there has not been a thorough assessment of the technical risks of AI in","line_no":195}
+{"page":8,"col":1,"y":542,"x":51,"x_end":543,"height":13,"n_words":16,"text":"Cambodia, but there are well-known anecdotal cases of AI being used in frauds and competent ministries","line_no":196}
+{"page":8,"col":1,"y":558,"x":51,"x_end":414,"height":13,"n_words":12,"text":"and institutions have all contributed to raising public awareness on this issue.","line_no":197}
+{"page":8,"col":1,"y":573,"x":87,"x_end":543,"height":13,"n_words":15,"text":"On regulation, Cambodia does not have a comprehensive AI law, but Sub-Decree 110 dated 21","line_no":198}
+{"page":8,"col":1,"y":589,"x":51,"x_end":542,"height":13,"n_words":16,"text":"July 2017 on ICT Licensing Regime applies to the supply side of artificial intelligence, including importers,","line_no":199}
+{"page":8,"col":1,"y":604,"x":51,"x_end":543,"height":13,"n_words":16,"text":"distributors, and developers of AI. MPTC has also completed the Draft Law on Personal Data Protection","line_no":200}
+{"page":8,"col":1,"y":619,"x":51,"x_end":482,"height":13,"n_words":12,"text":"and the Draft Law on Cybersecurity, which are undergoing interministerial review processes.","line_no":201}
+{"page":8,"col":1,"y":635,"x":87,"x_end":543,"height":13,"n_words":15,"text":"To strengthen the AI ecosystem in Cambodia, MPTC has been working with partners across the","line_no":202}
+{"page":8,"col":1,"y":650,"x":51,"x_end":503,"height":13,"n_words":13,"text":"public sector, the private sector, and international partners to implement key projects, including:","line_no":203}
+{"page":8,"col":1,"y":666,"x":105,"x_end":543,"height":13,"n_words":18,"text":"• Talent development initiatives in the AI and data skill track to achieve the targets set in the","line_no":204}
+{"page":8,"col":1,"y":682,"x":123,"x_end":402,"height":13,"n_words":6,"text":"Cambodia Digital Skills Development Roadmap 2024-2035.","line_no":205}
+{"page":8,"col":1,"y":697,"x":105,"x_end":383,"height":13,"n_words":10,"text":"• Establishment of the National AI and Data Science Lab.","line_no":206}
+{"page":8,"col":1,"y":714,"x":105,"x_end":362,"height":13,"n_words":9,"text":"• Data collection for the development of Khmer LLM.","line_no":207}
+{"page":8,"col":1,"y":730,"x":105,"x_end":543,"height":13,"n_words":13,"text":"• Preparation of the Data Governance Policy and the Cloud-First Policy to promote","line_no":208}
+{"page":8,"col":1,"y":746,"x":123,"x_end":544,"height":13,"n_words":12,"text":"production and circulation of high-quality data and increase the availability of computing","line_no":209}
+{"page":8,"col":1,"y":761,"x":123,"x_end":316,"height":13,"n_words":7,"text":"resources in diverse forms in the country.","line_no":210}
+{"page":8,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 3","line_no":211}
+{"page":9,"col":1,"y":42,"x":105,"x_end":543,"height":13,"n_words":13,"text":"• Establishment of a Digital Park, to bring together diverse partners, provide incentives,","line_no":212}
+{"page":9,"col":1,"y":58,"x":123,"x_end":543,"height":13,"n_words":11,"text":"support research, development, and innovation, and build national capacity in digital","line_no":213}
+{"page":9,"col":1,"y":74,"x":123,"x_end":328,"height":13,"n_words":4,"text":"technology, especially artificial intelligence.","line_no":214}
+{"page":9,"col":1,"y":89,"x":87,"x_end":544,"height":13,"n_words":14,"text":"In brief, although the adoption, development, management, and ecosystem of AI in Cambodia are","line_no":215}
+{"page":9,"col":1,"y":104,"x":51,"x_end":544,"height":13,"n_words":15,"text":"still at a nascent stage, Cambodia has suitable foundation along with high-level political support and","line_no":216}
+{"page":9,"col":1,"y":120,"x":51,"x_end":543,"height":13,"n_words":15,"text":"robust collaboration among stakeholders, all of which are favorable for the adoption and development of","line_no":217}
+{"page":9,"col":1,"y":135,"x":51,"x_end":543,"height":13,"n_words":17,"text":"AI in Cambodia. Amidst the rapid development of the global AI industry and rising uncertainties in the","line_no":218}
+{"page":9,"col":1,"y":151,"x":51,"x_end":543,"height":13,"n_words":17,"text":"global economy, now is the time for Cambodia to adopt a national strategy for artificial intelligence to","line_no":219}
+{"page":9,"col":1,"y":166,"x":51,"x_end":543,"height":13,"n_words":14,"text":"chaperone all stakeholders into collaboration that unleash the potential of the technology to serve","line_no":220}
+{"page":9,"col":1,"y":182,"x":51,"x_end":354,"height":13,"n_words":7,"text":"Cambodia’s economic and societal development and resilience.","line_no":221}
+{"page":9,"col":1,"y":213,"x":51,"x_end":160,"height":17,"n_words":4,"text":"II. Vision and Aims","line_no":222}
+{"page":9,"col":1,"y":236,"x":51,"x_end":88,"height":17,"n_words":1,"text":"Vision","line_no":223}
+{"page":9,"col":1,"y":256,"x":87,"x_end":543,"height":13,"n_words":13,"text":"The National Artificial Intelligence Strategy’s vision is to “leverage artificial intelligence to increase","line_no":224}
+{"page":9,"col":1,"y":271,"x":51,"x_end":544,"height":13,"n_words":14,"text":"productivity and generate added values, uplifting citizens' quality of life, strengthening and broadening the","line_no":225}
+{"page":9,"col":1,"y":287,"x":51,"x_end":543,"height":13,"n_words":14,"text":"bases of sustainable and inclusive economic and social development, and building a prosperous future","line_no":226}
+{"page":9,"col":1,"y":302,"x":51,"x_end":211,"height":13,"n_words":4,"text":"of Cambodia's digital technology.”","line_no":227}
+{"page":9,"col":1,"y":322,"x":51,"x_end":81,"height":17,"n_words":1,"text":"Aims","line_no":228}
+{"page":9,"col":1,"y":341,"x":54,"x_end":544,"height":13,"n_words":15,"text":"1. Improve Citizens’ Literacy and Skills: Integrate AI knowledge and skills into educational and training","line_no":229}
+{"page":9,"col":1,"y":357,"x":72,"x_end":543,"height":13,"n_words":17,"text":"efforts to enable the national workforce to participate in the digital economy and society of today and","line_no":230}
+{"page":9,"col":1,"y":372,"x":72,"x_end":121,"height":13,"n_words":2,"text":"the future.","line_no":231}
+{"page":9,"col":1,"y":388,"x":54,"x_end":543,"height":13,"n_words":15,"text":"2. Leverage AI for enhancing Digital Government: Promote the adoption and development of AI to","line_no":232}
+{"page":9,"col":1,"y":403,"x":72,"x_end":543,"height":13,"n_words":13,"text":"contribute to the strengthening of governance, efficient public service delivery, and improving the","line_no":233}
+{"page":9,"col":1,"y":419,"x":72,"x_end":219,"height":13,"n_words":4,"text":"accessibility of public services.","line_no":234}
+{"page":9,"col":1,"y":434,"x":54,"x_end":543,"height":13,"n_words":13,"text":"3. Promote Economic Development: Promote the adoption and development of AI for uplifting","line_no":235}
+{"page":9,"col":1,"y":450,"x":72,"x_end":422,"height":13,"n_words":7,"text":"productivity, competitiveness, economic growth, and economic resilience.","line_no":236}
+{"page":9,"col":1,"y":465,"x":54,"x_end":543,"height":13,"n_words":15,"text":"4. Enhance the AI Ecosystem: Invest on essential components of the ecosystem to support the","line_no":237}
+{"page":9,"col":1,"y":480,"x":72,"x_end":543,"height":13,"n_words":14,"text":"adoption and development of AI, responding to current demands and preparing for future market","line_no":238}
+{"page":9,"col":1,"y":496,"x":72,"x_end":137,"height":13,"n_words":1,"text":"development.","line_no":239}
+{"page":9,"col":1,"y":511,"x":54,"x_end":543,"height":13,"n_words":14,"text":"5. Manage AI Risks: Implement social, technical, and regulatory measures to ensure ethical and","line_no":240}
+{"page":9,"col":1,"y":527,"x":72,"x_end":544,"height":13,"n_words":12,"text":"responsible AI design, development, deployment, and use, taking into account sustainability and","line_no":241}
+{"page":9,"col":1,"y":542,"x":72,"x_end":139,"height":13,"n_words":1,"text":"inclusiveness.","line_no":242}
+{"page":9,"col":1,"y":573,"x":51,"x_end":177,"height":17,"n_words":3,"text":"III. Strategic Priorities","line_no":243}
+{"page":9,"col":1,"y":597,"x":87,"x_end":543,"height":13,"n_words":16,"text":"To support the aims and vision above, this strategy outlines 6 strategic priorities comprising of 41","line_no":244}
+{"page":9,"col":1,"y":612,"x":51,"x_end":543,"height":13,"n_words":13,"text":"strategic measures. These priorities and measures complement one another to help Cambodia achieve","line_no":245}
+{"page":9,"col":1,"y":628,"x":51,"x_end":544,"height":13,"n_words":18,"text":"the short-term target of becoming a skillful adopter of AI and the long-term goal of participating in the","line_no":246}
+{"page":9,"col":1,"y":643,"x":51,"x_end":544,"height":13,"n_words":14,"text":"AI development market. Under each strategic priority, flagship activities are listed, which will be","line_no":247}
+{"page":9,"col":1,"y":658,"x":51,"x_end":194,"height":13,"n_words":3,"text":"prioritized for implementation.","line_no":248}
+{"page":9,"col":1,"y":678,"x":51,"x_end":360,"height":17,"n_words":7,"text":"Strategic Priority 1 – Human Resource Development","line_no":249}
+{"page":9,"col":1,"y":698,"x":87,"x_end":543,"height":13,"n_words":13,"text":"To serve both short-term and long-term goals of adoption and development, Cambodia must","line_no":250}
+{"page":9,"col":1,"y":713,"x":51,"x_end":482,"height":13,"n_words":14,"text":"strengthen its human resources at multiple levels, according to the target groups as follows:","line_no":251}
+{"page":9,"col":1,"y":729,"x":87,"x_end":543,"height":13,"n_words":12,"text":"- Leaders: Leaders of ministries, institutions, private enterprises, and other organizations need","line_no":252}
+{"page":9,"col":1,"y":747,"x":105,"x_end":543,"height":13,"n_words":13,"text":"to understand the advantages and disadvantages of AI and the opportunities and challenges","line_no":253}
+{"page":9,"col":1,"y":763,"x":105,"x_end":543,"height":13,"n_words":13,"text":"in harnessing it to serve their institutional missions, whether those missions are governance,","line_no":254}
+{"page":9,"col":1,"y":778,"x":105,"x_end":543,"height":13,"n_words":15,"text":"economic, or social in nature. The use of artificial intelligence can take many different forms.","line_no":255}
+{"page":9,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 4","line_no":256}
+{"page":10,"col":1,"y":42,"x":105,"x_end":543,"height":13,"n_words":12,"text":"Currently, using existing software and integrating existing models, slightly adapting them for","line_no":257}
+{"page":10,"col":1,"y":57,"x":105,"x_end":543,"height":13,"n_words":13,"text":"specialized use, is the most feasible option. Modifying existing models or developing new","line_no":258}
+{"page":10,"col":1,"y":73,"x":105,"x_end":544,"height":13,"n_words":14,"text":"models requires varying levels of resources, techniques, and time, depending on the type and","line_no":259}
+{"page":10,"col":1,"y":88,"x":105,"x_end":543,"height":13,"n_words":14,"text":"complexity of the model. Each institutional leader needs to implement the right strategy for","line_no":260}
+{"page":10,"col":1,"y":104,"x":105,"x_end":543,"height":13,"n_words":14,"text":"their organization, in order to deploy limited resources correctly to achieve their goals and","line_no":261}
+{"page":10,"col":1,"y":119,"x":105,"x_end":202,"height":13,"n_words":2,"text":"proportional returns.","line_no":262}
+{"page":10,"col":1,"y":135,"x":87,"x_end":543,"height":13,"n_words":15,"text":"- Technical Talents: Every organization that decides to use AI needs different levels of expertise","line_no":263}
+{"page":10,"col":1,"y":153,"x":105,"x_end":543,"height":13,"n_words":14,"text":"to support it, including experts for user training, integrating models into existing systems, fine-","line_no":264}
+{"page":10,"col":1,"y":169,"x":105,"x_end":544,"height":13,"n_words":15,"text":"tune existing models for specific purposes, or developing new models, etc. In addition to AI","line_no":265}
+{"page":10,"col":1,"y":184,"x":105,"x_end":543,"height":13,"n_words":13,"text":"experts, the use and development of AI also require supporting expertise, including digital","line_no":266}
+{"page":10,"col":1,"y":200,"x":105,"x_end":543,"height":13,"n_words":12,"text":"professionals (data science, cybersecurity, personal data protection, etc.) and experts in the","line_no":267}
+{"page":10,"col":1,"y":215,"x":105,"x_end":543,"height":13,"n_words":11,"text":"humanities (law, ethics, culture, etc.). Ministries, relevant institutions, the private sector,","line_no":268}
+{"page":10,"col":1,"y":231,"x":105,"x_end":543,"height":13,"n_words":15,"text":"educational and research institutions, and civil society all have their own roles to play in","line_no":269}
+{"page":10,"col":1,"y":246,"x":105,"x_end":408,"height":13,"n_words":11,"text":"increasing the availability of AI and related talents in the country.","line_no":270}
+{"page":10,"col":1,"y":262,"x":87,"x_end":543,"height":13,"n_words":12,"text":"- Professionals: Various professionals, including teachers, those working in the fields of","line_no":271}
+{"page":10,"col":1,"y":280,"x":105,"x_end":543,"height":13,"n_words":11,"text":"advertising, marketing and audiovisual production, lawyers, financial analysts, etc., are all","line_no":272}
+{"page":10,"col":1,"y":296,"x":105,"x_end":543,"height":13,"n_words":14,"text":"those who can readily benefit from artificial intelligence. Training on the use of artificial","line_no":273}
+{"page":10,"col":1,"y":311,"x":105,"x_end":544,"height":13,"n_words":14,"text":"intelligence for professional use will help increase the adoption of artificial intelligence in the","line_no":274}
+{"page":10,"col":1,"y":327,"x":105,"x_end":542,"height":13,"n_words":14,"text":"short term and increase the demand leading to an expanding market for artificial intelligence","line_no":275}
+{"page":10,"col":1,"y":342,"x":105,"x_end":390,"height":13,"n_words":9,"text":"experts and products for long-term development in this area.","line_no":276}
+{"page":10,"col":1,"y":358,"x":87,"x_end":543,"height":13,"n_words":12,"text":"- Citizens: Increasing citizen’s basic AI literacy, including strengthening basic knowledge about","line_no":277}
+{"page":10,"col":1,"y":376,"x":105,"x_end":544,"height":13,"n_words":16,"text":"the advantages and disadvantages of AI and the skills to use AI ethically and responsibly and","line_no":278}
+{"page":10,"col":1,"y":392,"x":105,"x_end":543,"height":13,"n_words":16,"text":"protect oneself from risks, is a task that public institutions must fulfill and all parties must","line_no":279}
+{"page":10,"col":1,"y":407,"x":105,"x_end":543,"height":13,"n_words":12,"text":"participate in the form of a national campaign and widespread systematic dissemination.","line_no":280}
+{"page":10,"col":1,"y":423,"x":105,"x_end":543,"height":13,"n_words":15,"text":"Among members of the public, students and youth are the priority groups for whom additional","line_no":281}
+{"page":10,"col":1,"y":438,"x":105,"x_end":543,"height":13,"n_words":14,"text":"education and training should be provided to increase their adoption and prepare them to","line_no":282}
+{"page":10,"col":1,"y":453,"x":105,"x_end":543,"height":13,"n_words":13,"text":"participate in AI development. Generally, students at all levels should receive support in","line_no":283}
+{"page":10,"col":1,"y":469,"x":105,"x_end":544,"height":13,"n_words":14,"text":"strengthening critical thinking and collaborative use of AI to protect against entire reliance on","line_no":284}
+{"page":10,"col":1,"y":484,"x":105,"x_end":544,"height":13,"n_words":15,"text":"AI. Beside this, skills and knowledge in mathematics and science need to be strengthened to","line_no":285}
+{"page":10,"col":1,"y":500,"x":105,"x_end":543,"height":13,"n_words":15,"text":"increase the number of students capable of joining the AI talent pool. In addition, stakeholders","line_no":286}
+{"page":10,"col":1,"y":515,"x":105,"x_end":543,"height":13,"n_words":16,"text":"need to pay particular attention to groups who are vulnerable to changes in the labor market","line_no":287}
+{"page":10,"col":1,"y":531,"x":105,"x_end":544,"height":13,"n_words":14,"text":"at the national, regional or global level, to mitigate impacts on their livelihoods. Special","line_no":288}
+{"page":10,"col":1,"y":546,"x":105,"x_end":543,"height":13,"n_words":15,"text":"attention should be given to increase participation from women and girls at all levels, including","line_no":289}
+{"page":10,"col":1,"y":562,"x":105,"x_end":543,"height":13,"n_words":14,"text":"female students and employees, as well as people with disabilities and people with limited","line_no":290}
+{"page":10,"col":1,"y":577,"x":105,"x_end":282,"height":13,"n_words":5,"text":"means to access digital technologies.","line_no":291}
+{"page":10,"col":1,"y":592,"x":51,"x_end":315,"height":13,"n_words":7,"text":"Strategic measures under Strategic Priority 1 include:","line_no":292}
+{"page":10,"col":1,"y":608,"x":61,"x_end":524,"height":13,"n_words":14,"text":"1.1. Promote and support AI training for leaders of private enterprises and relevant institutions.","line_no":293}
+{"page":10,"col":1,"y":623,"x":61,"x_end":409,"height":13,"n_words":12,"text":"1.2. Train 1000 technical talents in AI, data science, and related areas.","line_no":294}
+{"page":10,"col":1,"y":639,"x":61,"x_end":543,"height":13,"n_words":15,"text":"1.3. Promote the development and support the delivery of degree and certificate programs in AI,","line_no":295}
+{"page":10,"col":1,"y":654,"x":100,"x_end":251,"height":13,"n_words":5,"text":"data science, and related areas.","line_no":296}
+{"page":10,"col":1,"y":670,"x":61,"x_end":543,"height":13,"n_words":14,"text":"1.4. Explore the possibilities of attracting and nurturing high school students with the right","line_no":297}
+{"page":10,"col":1,"y":685,"x":100,"x_end":543,"height":13,"n_words":15,"text":"predispositions to build a career in AI, data science, or related areas. Female students should","line_no":298}
+{"page":10,"col":1,"y":701,"x":100,"x_end":332,"height":13,"n_words":6,"text":"be given particular encouragement to participate.","line_no":299}
+{"page":10,"col":1,"y":716,"x":61,"x_end":544,"height":13,"n_words":12,"text":"1.5. Coordinate and conduct supply-demand matchmaking between providers and deployers of AI","line_no":300}
+{"page":10,"col":1,"y":731,"x":100,"x_end":544,"height":13,"n_words":11,"text":"solutions and related products (including training services for professionals) and relevant","line_no":301}
+{"page":10,"col":1,"y":747,"x":100,"x_end":226,"height":13,"n_words":2,"text":"professional communities.","line_no":302}
+{"page":10,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 5","line_no":303}
+{"page":11,"col":1,"y":42,"x":61,"x_end":543,"height":13,"n_words":13,"text":"1.6. Instill a broad understanding of the general concepts, advantages, disadvantages, basic use,","line_no":304}
+{"page":11,"col":1,"y":57,"x":100,"x_end":543,"height":13,"n_words":12,"text":"ethical and responsible use, and self-protection from the risks of artificial intelligence","line_no":305}
+{"page":11,"col":1,"y":73,"x":100,"x_end":155,"height":13,"n_words":1,"text":"technology.","line_no":306}
+{"page":11,"col":1,"y":88,"x":61,"x_end":516,"height":13,"n_words":14,"text":"1.7. Compile and disseminate self-learning materials on AI and data literacy in various forms.","line_no":307}
+{"page":11,"col":1,"y":104,"x":61,"x_end":541,"height":13,"n_words":16,"text":"1.8. Integrate materials related to AI, data science, and related lessons into all levels of education.","line_no":308}
+{"page":11,"col":1,"y":119,"x":61,"x_end":543,"height":13,"n_words":18,"text":"1.9. Conduct a study on the potential impact of AI on the labor market and propose risk mitigation","line_no":309}
+{"page":11,"col":1,"y":135,"x":100,"x_end":543,"height":13,"n_words":10,"text":"measures, including protection, upskilling, and providing alternative opportunities for groups","line_no":310}
+{"page":11,"col":1,"y":150,"x":100,"x_end":534,"height":13,"n_words":16,"text":"likely to be affected by AI, with special attention paid to women and other vulnerable groups.","line_no":311}
+{"page":11,"col":1,"y":166,"x":61,"x_end":544,"height":13,"n_words":13,"text":"1.10. Explore the possibilities of using, promoting, and supporting open-source resources or other","line_no":312}
+{"page":11,"col":1,"y":181,"x":100,"x_end":355,"height":13,"n_words":8,"text":"forms of open technologies (e.g., open weight models)","line_no":313}
+{"page":11,"col":1,"y":212,"x":489,"x_end":531,"height":13,"n_words":1,"text":"Strategic","line_no":314}
+{"page":11,"col":1,"y":228,"x":221,"x_end":533,"height":13,"n_words":3,"text":"Flagship Activities Measures","line_no":315}
+{"page":11,"col":1,"y":243,"x":485,"x_end":535,"height":13,"n_words":1,"text":"Addressed","line_no":316}
+{"page":11,"col":1,"y":259,"x":56,"x_end":516,"height":13,"n_words":11,"text":"(1) - Provide Master’s degrees in AI and data science 1.3","line_no":317}
+{"page":11,"col":1,"y":275,"x":74,"x_end":209,"height":13,"n_words":7,"text":"- CADT acts as the key HEI","line_no":318}
+{"page":11,"col":1,"y":290,"x":74,"x_end":216,"height":13,"n_words":5,"text":"- Partner HEIs to participate","line_no":319}
+{"page":11,"col":1,"y":306,"x":56,"x_end":529,"height":13,"n_words":13,"text":"(2) - Establish the AI Professional Community under the Digital Professional 1.2, 1.3,","line_no":320}
+{"page":11,"col":1,"y":321,"x":79,"x_end":527,"height":13,"n_words":3,"text":"Association/Society and 1.5","line_no":321}
+{"page":11,"col":1,"y":337,"x":74,"x_end":362,"height":13,"n_words":9,"text":"- MPTC and MoEYS collaborate to establish the community","line_no":322}
+{"page":11,"col":1,"y":352,"x":74,"x_end":470,"height":13,"n_words":11,"text":"- The private sector, digital professionals, and students are encouraged to","line_no":323}
+{"page":11,"col":1,"y":368,"x":92,"x_end":143,"height":13,"n_words":1,"text":"participate","line_no":324}
+{"page":11,"col":1,"y":384,"x":56,"x_end":516,"height":13,"n_words":9,"text":"(3) - Organize the National AI Literacy Campaign 1.6","line_no":325}
+{"page":11,"col":1,"y":399,"x":74,"x_end":470,"height":13,"n_words":10,"text":"- MPTC leads in the implementation, with participate from relevant","line_no":326}
+{"page":11,"col":1,"y":415,"x":92,"x_end":190,"height":13,"n_words":1,"text":"ministries/institution","line_no":327}
+{"page":11,"col":1,"y":430,"x":74,"x_end":470,"height":13,"n_words":12,"text":"- All ministries and institutions, the private sector, academia, civil society, and","line_no":328}
+{"page":11,"col":1,"y":446,"x":92,"x_end":292,"height":13,"n_words":6,"text":"citizens have a responsibility to participate","line_no":329}
+{"page":11,"col":1,"y":462,"x":56,"x_end":535,"height":13,"n_words":15,"text":"(4) - Launch the National AI Information Hub, ai.gov.kh, which includes self-study 1.6 and 1.7","line_no":330}
+{"page":11,"col":1,"y":477,"x":79,"x_end":469,"height":13,"n_words":9,"text":"materials for the general population, students, professionals, leaders, and","line_no":331}
+{"page":11,"col":1,"y":492,"x":79,"x_end":149,"height":13,"n_words":1,"text":"policymakers.","line_no":332}
+{"page":11,"col":1,"y":508,"x":74,"x_end":238,"height":13,"n_words":5,"text":"- MPTC administers the platform","line_no":333}
+{"page":11,"col":1,"y":523,"x":74,"x_end":401,"height":13,"n_words":10,"text":"- All ministries and institutions and partners can contribute content","line_no":334}
+{"page":11,"col":1,"y":539,"x":74,"x_end":337,"height":13,"n_words":7,"text":"- Participate with domestic and international partners","line_no":335}
+{"page":11,"col":1,"y":554,"x":74,"x_end":470,"height":13,"n_words":12,"text":"- Relevant stakeholders and the public are encouraged to utilize and further","line_no":336}
+{"page":11,"col":1,"y":570,"x":92,"x_end":281,"height":13,"n_words":6,"text":"disseminate the content on the platform","line_no":337}
+{"page":11,"col":1,"y":605,"x":51,"x_end":424,"height":17,"n_words":9,"text":"Strategic Priority 2 – Data, Infrastructure, and Key Technologies","line_no":338}
+{"page":11,"col":1,"y":625,"x":87,"x_end":543,"height":13,"n_words":10,"text":"Abundant high-quality data, supporting infrastructure (especially computing resources), and key","line_no":339}
+{"page":11,"col":1,"y":640,"x":51,"x_end":543,"height":13,"n_words":13,"text":"technological resources (especially models) are as indispensable as human resources for the adoption","line_no":340}
+{"page":11,"col":1,"y":656,"x":51,"x_end":542,"height":13,"n_words":14,"text":"and development of artificial intelligence in Cambodia, both for current needs and for strengthening","line_no":341}
+{"page":11,"col":1,"y":671,"x":51,"x_end":172,"height":13,"n_words":4,"text":"capabilities for the future.","line_no":342}
+{"page":11,"col":1,"y":692,"x":51,"x_end":73,"height":13,"n_words":1,"text":"Data","line_no":343}
+{"page":11,"col":1,"y":708,"x":87,"x_end":543,"height":13,"n_words":17,"text":"Data is food for AI, as it is necessary for both development and deployment stages. All institutions","line_no":344}
+{"page":11,"col":1,"y":723,"x":51,"x_end":543,"height":13,"n_words":18,"text":"in all sectors should properly and securely collect and store data of their institutions and sectors for the","line_no":345}
+{"page":11,"col":1,"y":739,"x":51,"x_end":543,"height":13,"n_words":18,"text":"benefit of AI adoption and development within the institution or the sector. But in addition to serving their","line_no":346}
+{"page":11,"col":1,"y":754,"x":51,"x_end":544,"height":13,"n_words":19,"text":"own institutions and sectors, data in an institution or a sector can also be useful for other institutions and","line_no":347}
+{"page":11,"col":1,"y":770,"x":51,"x_end":543,"height":13,"n_words":16,"text":"sectors. Therefore, all institutions in all sectors should consider the possibility of releasing the data opely","line_no":348}
+{"page":11,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 6","line_no":349}
+{"page":12,"col":1,"y":42,"x":51,"x_end":543,"height":13,"n_words":19,"text":"or sharing some of it in various ways. In this regard, MPTC has been preparing a \"Draft Data Governance","line_no":350}
+{"page":12,"col":1,"y":57,"x":51,"x_end":352,"height":13,"n_words":10,"text":"Policy\" and preparing to establish a national open data platform.","line_no":351}
+{"page":12,"col":1,"y":73,"x":87,"x_end":543,"height":13,"n_words":16,"text":"In addition to sectoral data, Cambodia lacks language data to serve the use and development of","line_no":352}
+{"page":12,"col":1,"y":88,"x":51,"x_end":543,"height":13,"n_words":12,"text":"artificial intelligence technologies for the Khmer language. All stakeholders should participate in","line_no":353}
+{"page":12,"col":1,"y":104,"x":51,"x_end":544,"height":13,"n_words":14,"text":"increasing and disseminating high-quality Khmer language data and data related to Khmer society and","line_no":354}
+{"page":12,"col":1,"y":119,"x":51,"x_end":544,"height":13,"n_words":17,"text":"culture to support the development of AI technologies for the Khmer language. In this regard, MPTC has","line_no":355}
+{"page":12,"col":1,"y":135,"x":51,"x_end":543,"height":13,"n_words":16,"text":"been collecting Khmer language data to advance the development of a large language model for the","line_no":356}
+{"page":12,"col":1,"y":150,"x":51,"x_end":195,"height":13,"n_words":4,"text":"national language, Khmer LLM.","line_no":357}
+{"page":12,"col":1,"y":172,"x":51,"x_end":217,"height":13,"n_words":4,"text":"Infrastructure and Key Technologies","line_no":358}
+{"page":12,"col":1,"y":187,"x":87,"x_end":544,"height":13,"n_words":11,"text":"Besides general infrastructure and technology resources required for digital transformation at","line_no":359}
+{"page":12,"col":1,"y":202,"x":51,"x_end":543,"height":13,"n_words":13,"text":"large, advanced AI technologies, especially AI content creation, require specialized or more computing","line_no":360}
+{"page":12,"col":1,"y":218,"x":51,"x_end":543,"height":13,"n_words":15,"text":"resources than usual to be developed and deployed. The level of additional infrastructure and digital","line_no":361}
+{"page":12,"col":1,"y":233,"x":51,"x_end":544,"height":13,"n_words":16,"text":"resources required depends on the use case and the deployment model of each individual or institution.","line_no":362}
+{"page":12,"col":1,"y":249,"x":51,"x_end":543,"height":13,"n_words":15,"text":"For example, institutions that need to train or fine-tune pre-trained foundation models will need more","line_no":363}
+{"page":12,"col":1,"y":264,"x":51,"x_end":543,"height":13,"n_words":14,"text":"computing resources than those simply using an existing specialized model or integrating an existing","line_no":364}
+{"page":12,"col":1,"y":280,"x":51,"x_end":543,"height":13,"n_words":19,"text":"model or adjusting it to a small amount of institutional data. Those that use existing software in its entirety","line_no":365}
+{"page":12,"col":1,"y":295,"x":51,"x_end":544,"height":13,"n_words":14,"text":"will need even less computing resources. Overall, Cambodia needs to increase computing resources for","line_no":366}
+{"page":12,"col":1,"y":311,"x":51,"x_end":543,"height":13,"n_words":17,"text":"the training or fine-tuning of AI models and maintain the availability of computing resources and AI models","line_no":367}
+{"page":12,"col":1,"y":326,"x":51,"x_end":544,"height":13,"n_words":20,"text":"in the market to meet the needs (of adoption) at an economically viable level for users. At the same time,","line_no":368}
+{"page":12,"col":1,"y":342,"x":51,"x_end":543,"height":13,"n_words":15,"text":"Cambodia needs a number of key technologies to serve large-scale use cases and research, development,","line_no":369}
+{"page":12,"col":1,"y":357,"x":51,"x_end":123,"height":13,"n_words":2,"text":"and innovation.","line_no":370}
+{"page":12,"col":1,"y":372,"x":51,"x_end":315,"height":13,"n_words":7,"text":"Strategic measures under Strategic Priority 2 include:","line_no":371}
+{"page":12,"col":1,"y":388,"x":61,"x_end":543,"height":13,"n_words":17,"text":"2.1. Induce public and private institutions in all sectors to properly collect and manage the data in","line_no":372}
+{"page":12,"col":1,"y":403,"x":100,"x_end":238,"height":13,"n_words":4,"text":"their institutions and sectors.","line_no":373}
+{"page":12,"col":1,"y":419,"x":61,"x_end":451,"height":13,"n_words":11,"text":"2.2. Support, coordinate, and encourage open data and data sharing initiatives.","line_no":374}
+{"page":12,"col":1,"y":434,"x":61,"x_end":543,"height":13,"n_words":15,"text":"2.3. Promote the increase and sharing of Khmer language data and data related to Cambodian","line_no":375}
+{"page":12,"col":1,"y":450,"x":100,"x_end":336,"height":13,"n_words":10,"text":"culture and society, as well as data in each sector.","line_no":376}
+{"page":12,"col":1,"y":465,"x":61,"x_end":543,"height":13,"n_words":15,"text":"2.4. Promote the use of cloud technology to contribute to increasing access to computing resources","line_no":377}
+{"page":12,"col":1,"y":480,"x":100,"x_end":389,"height":13,"n_words":8,"text":"and technology component for AI adoption and development.","line_no":378}
+{"page":12,"col":1,"y":496,"x":61,"x_end":508,"height":13,"n_words":12,"text":"2.5. Increase access to computing resources for AI research, development, and innovation.","line_no":379}
+{"page":12,"col":1,"y":511,"x":61,"x_end":543,"height":13,"n_words":15,"text":"2.6. Promote, incentivize, and invest in key technologies to support critical or large-scale use cases.","line_no":380}
+{"page":12,"col":1,"y":527,"x":61,"x_end":492,"height":13,"n_words":15,"text":"2.7. Conduct a study on the markets of computing resources, AI, and data in Cambodia.","line_no":381}
+{"page":12,"col":1,"y":543,"x":489,"x_end":531,"height":13,"n_words":1,"text":"Strategic","line_no":382}
+{"page":12,"col":1,"y":558,"x":221,"x_end":533,"height":13,"n_words":3,"text":"Flagship Activities Measures","line_no":383}
+{"page":12,"col":1,"y":574,"x":485,"x_end":535,"height":13,"n_words":1,"text":"Addressed","line_no":384}
+{"page":12,"col":1,"y":590,"x":56,"x_end":535,"height":13,"n_words":17,"text":"(1) - Expedite the preparation of the Data Governance Policy (including parts on open 2.1 and 2.2","line_no":385}
+{"page":12,"col":1,"y":605,"x":79,"x_end":104,"height":13,"n_words":1,"text":"data)","line_no":386}
+{"page":12,"col":1,"y":620,"x":74,"x_end":470,"height":13,"n_words":12,"text":"- MPTC leads the preparation, with participation from all ministries and institutions","line_no":387}
+{"page":12,"col":1,"y":636,"x":74,"x_end":470,"height":13,"n_words":11,"text":"- All ministries and institution participate in the implementation, and prepare","line_no":388}
+{"page":12,"col":1,"y":651,"x":92,"x_end":261,"height":13,"n_words":6,"text":"detailed measures for their own use","line_no":389}
+{"page":12,"col":1,"y":667,"x":56,"x_end":516,"height":13,"n_words":9,"text":"(2) - Establish the National Open Data Platform 2.2","line_no":390}
+{"page":12,"col":1,"y":683,"x":74,"x_end":303,"height":13,"n_words":7,"text":"- MPTC develops and administers the platform","line_no":391}
+{"page":12,"col":1,"y":698,"x":74,"x_end":470,"height":13,"n_words":13,"text":"- Ministries and institutions are encouraged to publish open data and use the","line_no":392}
+{"page":12,"col":1,"y":714,"x":92,"x_end":173,"height":13,"n_words":2,"text":"national platform","line_no":393}
+{"page":12,"col":1,"y":729,"x":74,"x_end":470,"height":13,"n_words":13,"text":"- Partners outside the government may request to use the national open data","line_no":394}
+{"page":12,"col":1,"y":745,"x":92,"x_end":291,"height":13,"n_words":4,"text":"platform, following established conditions","line_no":395}
+{"page":12,"col":1,"y":760,"x":56,"x_end":535,"height":13,"n_words":16,"text":"(3) - Openly publish non-sensitive data for the benefit of AI adoption and 2.2 and 2.3","line_no":396}
+{"page":12,"col":1,"y":776,"x":79,"x_end":145,"height":13,"n_words":1,"text":"development","line_no":397}
+{"page":12,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 7","line_no":398}
+{"page":13,"col":1,"y":43,"x":74,"x_end":447,"height":13,"n_words":13,"text":"- MPTC leads by example, publishing data on the national open data platform","line_no":399}
+{"page":13,"col":1,"y":58,"x":74,"x_end":470,"height":13,"n_words":10,"text":"- Ministries and institutions voluntarily participate in openly publishing data","line_no":400}
+{"page":13,"col":1,"y":73,"x":92,"x_end":223,"height":13,"n_words":4,"text":"according to their readiness","line_no":401}
+{"page":13,"col":1,"y":89,"x":56,"x_end":516,"height":13,"n_words":10,"text":"(4) - Collect data for the Khmer LLM project 2.3","line_no":402}
+{"page":13,"col":1,"y":105,"x":74,"x_end":201,"height":13,"n_words":5,"text":"- MPTC collects the data","line_no":403}
+{"page":13,"col":1,"y":120,"x":74,"x_end":469,"height":13,"n_words":14,"text":"- All ministries and institutions as well as partners are encouraged to contribute in","line_no":404}
+{"page":13,"col":1,"y":136,"x":92,"x_end":470,"height":13,"n_words":13,"text":"the data collection (text, images, audio, and videos in the Khmer language or","line_no":405}
+{"page":13,"col":1,"y":151,"x":92,"x_end":247,"height":13,"n_words":4,"text":"containing Khmer language data)","line_no":406}
+{"page":13,"col":1,"y":167,"x":56,"x_end":516,"height":13,"n_words":10,"text":"(5) - Expedite the preparation of the Cloud-First Policy 2.4","line_no":407}
+{"page":13,"col":1,"y":182,"x":74,"x_end":470,"height":13,"n_words":12,"text":"- MPTC leads the preparation, with participation from all ministries and institutions","line_no":408}
+{"page":13,"col":1,"y":198,"x":74,"x_end":469,"height":13,"n_words":12,"text":"- All ministries and institutions participate in the implement and prepare detailed","line_no":409}
+{"page":13,"col":1,"y":213,"x":92,"x_end":267,"height":13,"n_words":5,"text":"measures for their respective sectors","line_no":410}
+{"page":13,"col":1,"y":268,"x":56,"x_end":516,"height":13,"n_words":11,"text":"(6) - Establish the National AI and Data Science Lab 2.5","line_no":411}
+{"page":13,"col":1,"y":283,"x":74,"x_end":350,"height":13,"n_words":9,"text":"- MPTC oversees with CADT as the implementing agency","line_no":412}
+{"page":13,"col":1,"y":299,"x":74,"x_end":470,"height":13,"n_words":11,"text":"- All ministries and institutions, academia, the private sector, and development","line_no":413}
+{"page":13,"col":1,"y":314,"x":92,"x_end":470,"height":13,"n_words":13,"text":"partners are encouraged to request to use the Lab, following established terms of","line_no":414}
+{"page":13,"col":1,"y":330,"x":92,"x_end":109,"height":13,"n_words":1,"text":"use","line_no":415}
+{"page":13,"col":1,"y":346,"x":56,"x_end":516,"height":13,"n_words":6,"text":"(7) – Develop Khmer LLM 2.6","line_no":416}
+{"page":13,"col":1,"y":361,"x":74,"x_end":165,"height":13,"n_words":3,"text":"- MPTC develops","line_no":417}
+{"page":13,"col":1,"y":376,"x":74,"x_end":434,"height":13,"n_words":12,"text":"- All ministries and institutions participate in the use and provide feedback","line_no":418}
+{"page":13,"col":1,"y":392,"x":74,"x_end":405,"height":13,"n_words":12,"text":"- All partners may request to use, following established terms of use","line_no":419}
+{"page":13,"col":1,"y":412,"x":51,"x_end":476,"height":17,"n_words":11,"text":"Strategic Priority 3 – Promoting AI Adoption and Development for Digital","line_no":420}
+{"page":13,"col":1,"y":432,"x":51,"x_end":126,"height":17,"n_words":1,"text":"Government","line_no":421}
+{"page":13,"col":1,"y":451,"x":87,"x_end":543,"height":13,"n_words":16,"text":"In line with the adopted approach of having digital government lead by example in the development","line_no":422}
+{"page":13,"col":1,"y":467,"x":51,"x_end":543,"height":13,"n_words":18,"text":"of the digital economy and society, ministries and institutions in the public sector need to explore ways to","line_no":423}
+{"page":13,"col":1,"y":482,"x":51,"x_end":343,"height":13,"n_words":10,"text":"use AI to increase efficiency and better public service delivery.","line_no":424}
+{"page":13,"col":1,"y":498,"x":51,"x_end":315,"height":13,"n_words":7,"text":"Strategic measures under Strategic Priority 3 include:","line_no":425}
+{"page":13,"col":1,"y":513,"x":61,"x_end":536,"height":13,"n_words":14,"text":"3.1. Provide AI leadership training for leaders and senior officials from ministries and institutions.","line_no":426}
+{"page":13,"col":1,"y":528,"x":61,"x_end":544,"height":13,"n_words":16,"text":"3.2. Provide technical training on AI, data science, and related areas to officers from ministries and","line_no":427}
+{"page":13,"col":1,"y":544,"x":100,"x_end":367,"height":13,"n_words":9,"text":"institutions based on their skill levels and work priorities.","line_no":428}
+{"page":13,"col":1,"y":559,"x":61,"x_end":543,"height":13,"n_words":14,"text":"3.3. Incorporate AI knowledge and skills into existing training digital literacy training programs for","line_no":429}
+{"page":13,"col":1,"y":575,"x":100,"x_end":164,"height":13,"n_words":2,"text":"civil servants.","line_no":430}
+{"page":13,"col":1,"y":590,"x":61,"x_end":543,"height":13,"n_words":14,"text":"3.4. Disseminate AI literacy to academic and administrative staff in public education institutions, in","line_no":431}
+{"page":13,"col":1,"y":606,"x":100,"x_end":137,"height":13,"n_words":1,"text":"phases.","line_no":432}
+{"page":13,"col":1,"y":621,"x":61,"x_end":364,"height":13,"n_words":8,"text":"3.5. Increase AI technology resources for digital government.","line_no":433}
+{"page":13,"col":1,"y":637,"x":61,"x_end":543,"height":13,"n_words":14,"text":"3.6. Promote the use existing AI-driven Digital Government Products and promote the creation of","line_no":434}
+{"page":13,"col":1,"y":652,"x":100,"x_end":543,"height":13,"n_words":11,"text":"new AI-driven Digital Government Products in accordance with shared demand among","line_no":435}
+{"page":13,"col":1,"y":667,"x":100,"x_end":226,"height":13,"n_words":3,"text":"ministries and institutions.","line_no":436}
+{"page":13,"col":1,"y":683,"x":61,"x_end":543,"height":13,"n_words":15,"text":"3.7. Implement pilot and flagship projects for AI adoption for internal work improvement or better","line_no":437}
+{"page":13,"col":1,"y":698,"x":100,"x_end":207,"height":13,"n_words":3,"text":"public service delivery.","line_no":438}
+{"page":13,"col":1,"y":714,"x":61,"x_end":405,"height":13,"n_words":11,"text":"3.8. Promote ethical and responsible AI adoption in the public sector.","line_no":439}
+{"page":13,"col":1,"y":730,"x":489,"x_end":531,"height":13,"n_words":1,"text":"Strategic","line_no":440}
+{"page":13,"col":1,"y":745,"x":221,"x_end":532,"height":13,"n_words":3,"text":"Flagship Activities Measures","line_no":441}
+{"page":13,"col":1,"y":761,"x":484,"x_end":534,"height":13,"n_words":1,"text":"Addressed","line_no":442}
+{"page":13,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 8","line_no":443}
+{"page":14,"col":1,"y":43,"x":56,"x_end":516,"height":13,"n_words":16,"text":"(1) - Provide training to the AI focal points and AI technical officers nominated by 3.2","line_no":444}
+{"page":14,"col":1,"y":58,"x":79,"x_end":210,"height":13,"n_words":3,"text":"ministries and institutions","line_no":445}
+{"page":14,"col":1,"y":73,"x":74,"x_end":350,"height":13,"n_words":9,"text":"- MPTC oversees with CADT as the implementing agency","line_no":446}
+{"page":14,"col":1,"y":89,"x":74,"x_end":470,"height":13,"n_words":12,"text":"- All ministries and institutions send the nominated focal points and technical","line_no":447}
+{"page":14,"col":1,"y":104,"x":92,"x_end":195,"height":13,"n_words":4,"text":"officers to the training","line_no":448}
+{"page":14,"col":1,"y":120,"x":56,"x_end":516,"height":13,"n_words":15,"text":"(2) - Include materials related to AI, data science, and related areas into public 3.3","line_no":449}
+{"page":14,"col":1,"y":136,"x":79,"x_end":302,"height":13,"n_words":6,"text":"officers training programs organized by CADT","line_no":450}
+{"page":14,"col":1,"y":151,"x":74,"x_end":469,"height":13,"n_words":12,"text":"- CADT implements, with the Institute of Digital Governance as the key","line_no":451}
+{"page":14,"col":1,"y":167,"x":92,"x_end":178,"height":13,"n_words":2,"text":"implementing unit","line_no":452}
+{"page":14,"col":1,"y":182,"x":74,"x_end":469,"height":13,"n_words":11,"text":"- Ministries and institutions nominate officers to the training, per existing","line_no":453}
+{"page":14,"col":1,"y":197,"x":92,"x_end":153,"height":13,"n_words":1,"text":"mechanisms","line_no":454}
+{"page":14,"col":1,"y":213,"x":56,"x_end":516,"height":13,"n_words":15,"text":"(3) - Include materials related to AI, data science, and related areas into public 3.3","line_no":455}
+{"page":14,"col":1,"y":229,"x":79,"x_end":446,"height":13,"n_words":10,"text":"officers training programs organized by the Royal School of Administration","line_no":456}
+{"page":14,"col":1,"y":244,"x":74,"x_end":470,"height":13,"n_words":11,"text":"- The Royal School of Administration implements, with technical support from","line_no":457}
+{"page":14,"col":1,"y":260,"x":92,"x_end":118,"height":13,"n_words":1,"text":"CADT","line_no":458}
+{"page":14,"col":1,"y":276,"x":56,"x_end":516,"height":13,"n_words":14,"text":"(4) - Adapt the UNESCO AI Competency Frameworks for Teachers and Students to 3.4","line_no":459}
+{"page":14,"col":1,"y":291,"x":79,"x_end":470,"height":13,"n_words":11,"text":"the national context to ensure relevance, feasibility of adoption, and continuity","line_no":460}
+{"page":14,"col":1,"y":307,"x":79,"x_end":201,"height":13,"n_words":4,"text":"in the education system.","line_no":461}
+{"page":14,"col":1,"y":322,"x":74,"x_end":269,"height":13,"n_words":6,"text":"- MoEYS in collaboration with UNESCO","line_no":462}
+{"page":14,"col":1,"y":338,"x":56,"x_end":516,"height":13,"n_words":14,"text":"(5) - Develop and conduct training programs on basic digital literacy for teachers, 3.4","line_no":463}
+{"page":14,"col":1,"y":353,"x":79,"x_end":466,"height":13,"n_words":10,"text":"using MoEYS’ Capacity Development Platform (CDP) or other MOOC platforms","line_no":464}
+{"page":14,"col":1,"y":369,"x":74,"x_end":124,"height":12.5,"n_words":2,"text":"- MoEYS","line_no":465}
+{"page":14,"col":1,"y":385,"x":56,"x_end":513,"height":13,"n_words":14,"text":"(6) - Develop and conduct mandatory training courses on AI literacy education for 3.4","line_no":466}
+{"page":14,"col":1,"y":400,"x":79,"x_end":470,"height":13,"n_words":12,"text":"education officers to increase awareness of AI in education, using MoEYS’ CDP","line_no":467}
+{"page":14,"col":1,"y":416,"x":79,"x_end":204,"height":13,"n_words":4,"text":"or other MOOC platforms","line_no":468}
+{"page":14,"col":1,"y":431,"x":74,"x_end":124,"height":12.5,"n_words":2,"text":"- MoEYS","line_no":469}
+{"page":14,"col":1,"y":447,"x":56,"x_end":516,"height":13,"n_words":13,"text":"(7) - Provide lifelong learning courses online through platforms recognized by MoEYS 3.4","line_no":470}
+{"page":14,"col":1,"y":462,"x":79,"x_end":470,"height":13,"n_words":14,"text":"or in person to ensure everyone can gain literacy and awareness of AI in","line_no":471}
+{"page":14,"col":1,"y":478,"x":79,"x_end":470,"height":13,"n_words":10,"text":"education, providing opportunities to learn about AI and computational thinking","line_no":472}
+{"page":14,"col":1,"y":493,"x":79,"x_end":387,"height":13,"n_words":8,"text":"for primary, secondary, and upper secondary school students.","line_no":473}
+{"page":14,"col":1,"y":509,"x":74,"x_end":124,"height":12.5,"n_words":2,"text":"- MoEYS","line_no":474}
+{"page":14,"col":1,"y":525,"x":56,"x_end":516,"height":13,"n_words":9,"text":"(8) - Provide trainings on AI in agriculture 3.4","line_no":475}
+{"page":14,"col":1,"y":540,"x":74,"x_end":118,"height":12.5,"n_words":2,"text":"- MAFF","line_no":476}
+{"page":14,"col":1,"y":556,"x":56,"x_end":516,"height":13,"n_words":14,"text":"(9) - Prepare the Guidelines on Ethical and Responsible AI Adoption in Digital 3.5","line_no":477}
+{"page":14,"col":1,"y":572,"x":79,"x_end":141,"height":13,"n_words":1,"text":"Government","line_no":478}
+{"page":14,"col":1,"y":587,"x":74,"x_end":428,"height":13,"n_words":12,"text":"- General Secretariat of the DGC prepares for DGC’s review and adoption","line_no":479}
+{"page":14,"col":1,"y":603,"x":74,"x_end":464,"height":13,"n_words":10,"text":"- All ministries and institutions participate in the dissemination, implementation,","line_no":480}
+{"page":14,"col":1,"y":618,"x":92,"x_end":279,"height":13,"n_words":6,"text":"and providing feedback on the guideline","line_no":481}
+{"page":14,"col":1,"y":634,"x":56,"x_end":516,"height":13,"n_words":8,"text":"(10) - Promote the use of SARIKA.GOV.KH 3.6","line_no":482}
+{"page":14,"col":1,"y":649,"x":74,"x_end":239,"height":13,"n_words":6,"text":"- General Secretariat of the DGC","line_no":483}
+{"page":14,"col":1,"y":665,"x":74,"x_end":469,"height":13,"n_words":12,"text":"- All ministries and institutions participate in the adoption and providing feedback","line_no":484}
+{"page":14,"col":1,"y":700,"x":51,"x_end":454,"height":17,"n_words":9,"text":"Strategic Priority 4 – Promoting Sectoral Adoption and Development","line_no":485}
+{"page":14,"col":1,"y":720,"x":51,"x_end":133,"height":13,"n_words":2,"text":"General Overview","line_no":486}
+{"page":14,"col":1,"y":735,"x":87,"x_end":544,"height":13,"n_words":17,"text":"To truly harness AI to \"improve the citizens’ quality of life\" and \"strengthen and broaden the bases","line_no":487}
+{"page":14,"col":1,"y":751,"x":51,"x_end":543,"height":13,"n_words":13,"text":"of economic and social development\", productivity increase and value-added extraction must happen in","line_no":488}
+{"page":14,"col":1,"y":766,"x":51,"x_end":543,"height":13,"n_words":19,"text":"key sectors in line with the directions set by the Royal Government, as well as the actualities and potential","line_no":489}
+{"page":14,"col":1,"y":782,"x":51,"x_end":168,"height":13,"n_words":3,"text":"of Cambodia's economy.","line_no":490}
+{"page":14,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 9","line_no":491}
+{"page":15,"col":1,"y":42,"x":87,"x_end":543,"height":13,"n_words":13,"text":"This national strategy sets \"strategic directions\" to support and promote sectors that have","line_no":492}
+{"page":15,"col":1,"y":57,"x":51,"x_end":544,"height":13,"n_words":19,"text":"considered the adoption of AI and to provide initial guidance for sectors with the potential to adopt AI. All","line_no":493}
+{"page":15,"col":1,"y":73,"x":51,"x_end":543,"height":13,"n_words":13,"text":"sectoral directions are articulated in consultation with the relevant ministries and institutions. The","line_no":494}
+{"page":15,"col":1,"y":88,"x":51,"x_end":543,"height":13,"n_words":13,"text":"relevant ministries and institutions will prepare detailed measures or activities or prepare sectoral","line_no":495}
+{"page":15,"col":1,"y":104,"x":51,"x_end":543,"height":13,"n_words":18,"text":"strategies where necessary, in line with the directions set at the national and sectoral levels in this strategy.","line_no":496}
+{"page":15,"col":1,"y":119,"x":51,"x_end":543,"height":13,"n_words":17,"text":"Another method is to include AI aspects into sectoral policies, strategies, and plans, without the need to","line_no":497}
+{"page":15,"col":1,"y":135,"x":51,"x_end":543,"height":13,"n_words":13,"text":"prepare a standalone sectoral AI promotion strategy. Where necessary, ministries and institutions may","line_no":498}
+{"page":15,"col":1,"y":150,"x":51,"x_end":543,"height":13,"n_words":15,"text":"conduct additional studies and assessments of AI readiness by sector to prepare the most appropriate","line_no":499}
+{"page":15,"col":1,"y":166,"x":51,"x_end":165,"height":13,"n_words":3,"text":"measures and activities.","line_no":500}
+{"page":15,"col":1,"y":181,"x":87,"x_end":543,"height":13,"n_words":13,"text":"In accordance with the Royal Government's policies, the sectors that are considered priority","line_no":501}
+{"page":15,"col":1,"y":196,"x":51,"x_end":544,"height":13,"n_words":15,"text":"sectors for the adoption of artificial intelligence include (1) education, (2) healthcare, (3) agriculture, (4)","line_no":502}
+{"page":15,"col":1,"y":212,"x":51,"x_end":364,"height":13,"n_words":10,"text":"industry, (5) tourism, and (6) micro, small and medium enterprises.","line_no":503}
+{"page":15,"col":1,"y":227,"x":87,"x_end":543,"height":13,"n_words":16,"text":"The sectors with high levels of readiness or those that have the potential to increase economic","line_no":504}
+{"page":15,"col":1,"y":243,"x":51,"x_end":543,"height":13,"n_words":16,"text":"output through AI adoption, and the sectors that act as supporting sectors include (1) finance (including","line_no":505}
+{"page":15,"col":1,"y":258,"x":51,"x_end":543,"height":13,"n_words":15,"text":"banking and non-banking financial services), (2) transport, and (3) digital. Last but not least, the","line_no":506}
+{"page":15,"col":1,"y":274,"x":51,"x_end":416,"height":13,"n_words":12,"text":"information sector is one that is most heavily exposed to artificial intelligence.","line_no":507}
+{"page":15,"col":1,"y":289,"x":87,"x_end":543,"height":13,"n_words":14,"text":"In addition, the adoption of artificial intelligence technology is also important for other sectors,","line_no":508}
+{"page":15,"col":1,"y":305,"x":51,"x_end":544,"height":13,"n_words":12,"text":"including justice, land management, urban planning, construction, and social affairs, etc. The","line_no":509}
+{"page":15,"col":1,"y":320,"x":51,"x_end":543,"height":13,"n_words":17,"text":"determination of priority sectors in this strategy is to highlight national attention, but each sector has the","line_no":510}
+{"page":15,"col":1,"y":336,"x":51,"x_end":543,"height":13,"n_words":15,"text":"potential to adopt and develop artificial intelligence and can request support from the national ecosystem.","line_no":511}
+{"page":15,"col":1,"y":357,"x":51,"x_end":193,"height":13,"n_words":4,"text":"Strategic Direction - Education","line_no":512}
+{"page":15,"col":1,"y":378,"x":87,"x_end":543,"height":13,"n_words":14,"text":"AI can enhance the quality, accessibility, and efficiency of education in Cambodia, supporting the","line_no":513}
+{"page":15,"col":1,"y":392,"x":51,"x_end":543,"height":13,"n_words":14,"text":"country’s long-term human capital development goals. As part of broader digital transformation in the","line_no":514}
+{"page":15,"col":1,"y":405,"x":51,"x_end":544,"height":13,"n_words":15,"text":"education sector, AI will be leveraged to support personalized learning, improve access to education for","line_no":515}
+{"page":15,"col":1,"y":419,"x":51,"x_end":461,"height":13,"n_words":12,"text":"students in remote areas, and strengthen the capacity of educators and administrators.","line_no":516}
+{"page":15,"col":1,"y":444,"x":87,"x_end":205,"height":13,"n_words":3,"text":"Key applications include:","line_no":517}
+{"page":15,"col":1,"y":469,"x":68,"x_end":543,"height":13,"n_words":13,"text":"• Adaptive Learning: AI-powered platforms can tailor content delivery based on individual learners’","line_no":518}
+{"page":15,"col":1,"y":484,"x":86,"x_end":543,"height":13,"n_words":11,"text":"progress, pace, and preferred learning styles. By dynamically adjusting exercises, explanations,","line_no":519}
+{"page":15,"col":1,"y":497,"x":86,"x_end":544,"height":13,"n_words":13,"text":"and assessments, these systems help students engage more effectively and master subjects at","line_no":520}
+{"page":15,"col":1,"y":510,"x":86,"x_end":164,"height":13,"n_words":3,"text":"their own speed.","line_no":521}
+{"page":15,"col":1,"y":524,"x":68,"x_end":543,"height":13,"n_words":13,"text":"• Intelligent Tutoring Systems: AI-driven tutors can provide real-time support for students outside","line_no":522}
+{"page":15,"col":1,"y":538,"x":86,"x_end":544,"height":13,"n_words":12,"text":"of the classroom, helping them grasp complex concepts, practice problem-solving, and receive","line_no":523}
+{"page":15,"col":1,"y":552,"x":86,"x_end":543,"height":13,"n_words":12,"text":"instant feedback. These tools can complement traditional teaching, especially in STEM subjects","line_no":524}
+{"page":15,"col":1,"y":565,"x":86,"x_end":193,"height":13,"n_words":3,"text":"and language learning.","line_no":525}
+{"page":15,"col":1,"y":578,"x":68,"x_end":544,"height":13,"n_words":12,"text":"• Accessibility and Inclusion: AI tools such as speech-to-text, text-to-speech, and real-time","line_no":526}
+{"page":15,"col":1,"y":593,"x":86,"x_end":543,"height":13,"n_words":11,"text":"translation services can improve educational access for students with disabilities, non-Khmer","line_no":527}
+{"page":15,"col":1,"y":606,"x":86,"x_end":543,"height":13,"n_words":14,"text":"speakers, and learners in remote or multilingual settings. Given the challenges posed by the","line_no":528}
+{"page":15,"col":1,"y":619,"x":86,"x_end":542,"height":13,"n_words":14,"text":"complex Khmer alphabet, this may have wider applications for voice interaction across the digital","line_no":529}
+{"page":15,"col":1,"y":633,"x":86,"x_end":132,"height":13,"n_words":1,"text":"economy.","line_no":530}
+{"page":15,"col":1,"y":646,"x":68,"x_end":544,"height":13,"n_words":13,"text":"• Administrative Support: AI can automate tasks such as grading, attendance tracking, and","line_no":531}
+{"page":15,"col":1,"y":660,"x":86,"x_end":543,"height":13,"n_words":11,"text":"performance analytics, reducing the administrative burden on educators and enabling data-driven","line_no":532}
+{"page":15,"col":1,"y":674,"x":86,"x_end":337,"height":13,"n_words":7,"text":"insights for student support and curriculum planning.","line_no":533}
+{"page":15,"col":1,"y":699,"x":86,"x_end":543,"height":13,"n_words":11,"text":"These innovations align with Cambodia’s education reforms under the Pentagonal Strategy,","line_no":534}
+{"page":15,"col":1,"y":715,"x":51,"x_end":543,"height":13,"n_words":15,"text":"offering scalable solutions to enhance hybrid learning models, improve equity in education, and build a","line_no":535}
+{"page":15,"col":1,"y":730,"x":51,"x_end":227,"height":13,"n_words":5,"text":"more digitally fluent future workforce.","line_no":536}
+{"page":15,"col":1,"y":752,"x":51,"x_end":198,"height":13,"n_words":4,"text":"Strategic Direction - Healthcare","line_no":537}
+{"page":15,"col":1,"y":767,"x":87,"x_end":543,"height":13,"n_words":15,"text":"Artificial intelligence can play a role in modernizing the health sector to contribute to expanding","line_no":538}
+{"page":15,"col":1,"y":783,"x":51,"x_end":543,"height":13,"n_words":15,"text":"access to healthcare services, aiming to improve the health status of citizens, especially in underserved","line_no":539}
+{"page":15,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 10","line_no":540}
+{"page":16,"col":1,"y":42,"x":51,"x_end":543,"height":13,"n_words":15,"text":"communities. Cambodia has been piloting AI technologies to serve the health sector, including the project","line_no":541}
+{"page":16,"col":1,"y":57,"x":51,"x_end":543,"height":13,"n_words":11,"text":"“Participating in Reducing Antimicrobial Drug Resistance Using Machine Learning through Artificial","line_no":542}
+{"page":16,"col":1,"y":73,"x":51,"x_end":341,"height":13,"n_words":9,"text":"Intelligence” and the pilot use of AI-assisted medical imaging.","line_no":543}
+{"page":16,"col":1,"y":88,"x":87,"x_end":205,"height":13,"n_words":3,"text":"Key applications include:","line_no":544}
+{"page":16,"col":1,"y":116,"x":68,"x_end":543,"height":14,"n_words":14,"text":"• Medical Imaging: AI algorithms can assist in analyzing diagnostic images such as X-rays,","line_no":545}
+{"page":16,"col":1,"y":131,"x":86,"x_end":542,"height":14,"n_words":14,"text":"CT scans, and MRIs to detect conditions like cancer, pneumonia, and bone fractures with","line_no":546}
+{"page":16,"col":1,"y":146,"x":86,"x_end":543,"height":14,"n_words":14,"text":"a level of precision that may exceed human interpretation. These tools can help relieve","line_no":547}
+{"page":16,"col":1,"y":161,"x":86,"x_end":523,"height":14,"n_words":11,"text":"pressure on Cambodia’s limited pool of radiologists, especially in provincial hospitals","line_no":548}
+{"page":16,"col":1,"y":175,"x":68,"x_end":543,"height":14,"n_words":16,"text":"• Predictive Analytics: AI can be used to analyze patient data to forecast risks and identify","line_no":549}
+{"page":16,"col":1,"y":191,"x":86,"x_end":542,"height":14,"n_words":13,"text":"early warning signs for diseases such as diabetes and hypertension. This enables more","line_no":550}
+{"page":16,"col":1,"y":205,"x":86,"x_end":543,"height":14,"n_words":10,"text":"proactive, personalized care, and supports national efforts toward preventive health","line_no":551}
+{"page":16,"col":1,"y":220,"x":86,"x_end":416,"height":14,"n_words":8,"text":"models, potentially saving millions in long-term treatment costs.","line_no":552}
+{"page":16,"col":1,"y":235,"x":68,"x_end":543,"height":14,"n_words":9,"text":"• Telemedicine: AI-enabled telemedicine platforms can improve healthcare accessibility","line_no":553}
+{"page":16,"col":1,"y":250,"x":86,"x_end":543,"height":14,"n_words":11,"text":"for rural populations, enabling virtual consultations, basic diagnostics, and triage advice.","line_no":554}
+{"page":16,"col":1,"y":265,"x":86,"x_end":543,"height":14,"n_words":15,"text":"These systems can help reduce the burden on urban hospitals and ensure timely care in","line_no":555}
+{"page":16,"col":1,"y":279,"x":86,"x_end":157,"height":14,"n_words":2,"text":"remote areas.","line_no":556}
+{"page":16,"col":1,"y":294,"x":68,"x_end":543,"height":14,"n_words":9,"text":"• Administrative Efficiency: Routine administrative tasks such as appointment","line_no":557}
+{"page":16,"col":1,"y":310,"x":86,"x_end":543,"height":14,"n_words":11,"text":"scheduling, medical billing, and electronic health record management can be automated","line_no":558}
+{"page":16,"col":1,"y":324,"x":86,"x_end":461,"height":14,"n_words":13,"text":"using AI, freeing up time for healthcare providers to focus on patient care.","line_no":559}
+{"page":16,"col":1,"y":339,"x":68,"x_end":543,"height":14,"n_words":13,"text":"• Public health: Artificial intelligence has a high potential to modernize public health","line_no":560}
+{"page":16,"col":1,"y":354,"x":86,"x_end":543,"height":14,"n_words":12,"text":"systems, especially in the areas of infectious disease surveillance, health education, and","line_no":561}
+{"page":16,"col":1,"y":369,"x":86,"x_end":543,"height":14,"n_words":12,"text":"disease prevention. In addition, artificial intelligence can help improve the quality of","line_no":562}
+{"page":16,"col":1,"y":384,"x":86,"x_end":543,"height":14,"n_words":11,"text":"medical education and training, which contributes to increasing human resources in","line_no":563}
+{"page":16,"col":1,"y":398,"x":86,"x_end":137,"height":14,"n_words":1,"text":"medicine.","line_no":564}
+{"page":16,"col":1,"y":425,"x":51,"x_end":197,"height":13,"n_words":4,"text":"Strategic Direction - Agriculture","line_no":565}
+{"page":16,"col":1,"y":452,"x":86,"x_end":543,"height":14,"n_words":11,"text":"As a foundational sector for Cambodia’s economy and rural livelihoods, agriculture","line_no":566}
+{"page":16,"col":1,"y":467,"x":51,"x_end":543,"height":14,"n_words":14,"text":"presents one of the most immediate and impactful opportunities for AI adoption. By supporting","line_no":567}
+{"page":16,"col":1,"y":482,"x":51,"x_end":544,"height":14,"n_words":11,"text":"smarter, more precise farming practices, AI can help modernize Cambodia’s agricultural","line_no":568}
+{"page":16,"col":1,"y":496,"x":51,"x_end":394,"height":14,"n_words":9,"text":"systems, improve yields, and strengthen resilience to climate shocks.","line_no":569}
+{"page":16,"col":1,"y":523,"x":86,"x_end":204,"height":13,"n_words":3,"text":"Key applications include:","line_no":570}
+{"page":16,"col":1,"y":548,"x":68,"x_end":543,"height":13,"n_words":12,"text":"• Predictive Analytics: By analyzing historical agricultural data alongside current field conditions,","line_no":571}
+{"page":16,"col":1,"y":562,"x":86,"x_end":542,"height":13,"n_words":15,"text":"AI systems can forecast yields, identify early signs of pest infestations or crop disease, and","line_no":572}
+{"page":16,"col":1,"y":576,"x":86,"x_end":544,"height":13,"n_words":12,"text":"recommend preventive actions. This empowers farmers to take timely, informed decisions and","line_no":573}
+{"page":16,"col":1,"y":589,"x":86,"x_end":178,"height":13,"n_words":3,"text":"reduce crop losses.","line_no":574}
+{"page":16,"col":1,"y":603,"x":68,"x_end":543,"height":13,"n_words":12,"text":"• Smart Farming Technologies: AI-enabled internet of things (IoT) devices and autonomous","line_no":575}
+{"page":16,"col":1,"y":617,"x":86,"x_end":543,"height":13,"n_words":12,"text":"equipment can optimize farming operations such as seeding, irrigation, and harvesting. These","line_no":576}
+{"page":16,"col":1,"y":630,"x":86,"x_end":543,"height":13,"n_words":14,"text":"technologies reduce the reliance on manual labour, lower input costs, and contribute to more","line_no":577}
+{"page":16,"col":1,"y":644,"x":86,"x_end":393,"height":13,"n_words":8,"text":"consistent productivity, especially in areas with labour shortages.","line_no":578}
+{"page":16,"col":1,"y":657,"x":68,"x_end":543,"height":13,"n_words":14,"text":"• Crop Monitoring: AI-powered drones and sensors can monitor soil quality, plant health, and","line_no":579}
+{"page":16,"col":1,"y":671,"x":86,"x_end":543,"height":13,"n_words":13,"text":"weather patterns in real-time. These tools provide farmers with actionable insights to guide","line_no":580}
+{"page":16,"col":1,"y":685,"x":86,"x_end":531,"height":13,"n_words":9,"text":"irrigation, fertilization, and disease management—improving both efficiency and sustainability.","line_no":581}
+{"page":16,"col":1,"y":698,"x":68,"x_end":543,"height":13,"n_words":15,"text":"• Supply Chain Management: AI can also enhance efficiency beyond the farm. Tools for demand","line_no":582}
+{"page":16,"col":1,"y":712,"x":86,"x_end":543,"height":13,"n_words":11,"text":"forecasting, inventory management, and logistics optimization help reduce food waste, streamline","line_no":583}
+{"page":16,"col":1,"y":726,"x":86,"x_end":510,"height":13,"n_words":10,"text":"market delivery, and stabilize farmgate prices—benefiting both producers and consumers.","line_no":584}
+{"page":16,"col":1,"y":739,"x":68,"x_end":543,"height":13,"n_words":13,"text":"• Agricultural market: Artificial intelligence can analyze market data such as agricultural product","line_no":585}
+{"page":16,"col":1,"y":753,"x":86,"x_end":543,"height":13,"n_words":13,"text":"prices, consumer needs and preferences, and market trends, etc. Artificial intelligence can also","line_no":586}
+{"page":16,"col":1,"y":767,"x":86,"x_end":544,"height":13,"n_words":16,"text":"predict product prices based on weather data and supply data, which helps farmers make the right","line_no":587}
+{"page":16,"col":1,"y":780,"x":86,"x_end":293,"height":13,"n_words":6,"text":"decisions in producing and selling products.","line_no":588}
+{"page":16,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 11","line_no":589}
+{"page":17,"col":1,"y":42,"x":68,"x_end":543,"height":13,"n_words":16,"text":"• Agricultural extension: Support to farmers can be done quickly by integrating the use of artificial","line_no":590}
+{"page":17,"col":1,"y":56,"x":86,"x_end":543,"height":13,"n_words":14,"text":"intelligence in the form of chatbots, etc. to automatically provide solutions or instructions when","line_no":591}
+{"page":17,"col":1,"y":70,"x":86,"x_end":544,"height":13,"n_words":15,"text":"farmers have questions or concerns. In addition, searching for various knowledge can also be done","line_no":592}
+{"page":17,"col":1,"y":83,"x":86,"x_end":543,"height":13,"n_words":12,"text":"quickly by incorporating agricultural knowledge content extracted from agricultural libraries, all of","line_no":593}
+{"page":17,"col":1,"y":96,"x":86,"x_end":426,"height":13,"n_words":10,"text":"which can be easily summarized or searched using artificial intelligence.","line_no":594}
+{"page":17,"col":1,"y":122,"x":86,"x_end":543,"height":14,"n_words":14,"text":"The integration of AI in agriculture should be piloted in regions with digital infrastructure","line_no":595}
+{"page":17,"col":1,"y":137,"x":51,"x_end":543,"height":14,"n_words":15,"text":"readiness, with an emphasis on scalable tools that can be adapted for smallholder farmers. As","line_no":596}
+{"page":17,"col":1,"y":151,"x":51,"x_end":544,"height":14,"n_words":15,"text":"Cambodia expands its digital connectivity and develops enabling platforms, AI can play a key role","line_no":597}
+{"page":17,"col":1,"y":166,"x":51,"x_end":544,"height":14,"n_words":10,"text":"in transforming agriculture into a data-informed, climate-resilient, and increasingly value-","line_no":598}
+{"page":17,"col":1,"y":180,"x":51,"x_end":142,"height":14,"n_words":2,"text":"generating sector.","line_no":599}
+{"page":17,"col":1,"y":207,"x":51,"x_end":214,"height":13,"n_words":4,"text":"Strategic Direction - Manufacturing","line_no":600}
+{"page":17,"col":1,"y":235,"x":87,"x_end":543,"height":13,"n_words":11,"text":"Cambodia’s manufacturing sector—particularly light industry—has been a key driver of economic","line_no":601}
+{"page":17,"col":1,"y":248,"x":51,"x_end":543,"height":13,"n_words":19,"text":"growth and job creation. While the sector is still in the early stages of digital maturity, the strategic adoption","line_no":602}
+{"page":17,"col":1,"y":261,"x":51,"x_end":542,"height":13,"n_words":15,"text":"of AI offers clear opportunities to enhance productivity, quality, and operational efficiency. AI can help","line_no":603}
+{"page":17,"col":1,"y":275,"x":51,"x_end":522,"height":13,"n_words":12,"text":"local manufacturers remain competitive in global value chains and attract higher-value investments.","line_no":604}
+{"page":17,"col":1,"y":300,"x":51,"x_end":169,"height":13,"n_words":3,"text":"Key applications include:","line_no":605}
+{"page":17,"col":1,"y":326,"x":68,"x_end":543,"height":13,"n_words":11,"text":"• Process Automation: AI-powered robots and intelligent machinery can handle repetitive,","line_no":606}
+{"page":17,"col":1,"y":340,"x":86,"x_end":543,"height":13,"n_words":9,"text":"precision-based, and labour-intensive tasks—such as assembly, packaging, and inspection—at","line_no":607}
+{"page":17,"col":1,"y":353,"x":86,"x_end":534,"height":13,"n_words":12,"text":"scale. This reduces human error, increases throughput, and enables consistent product quality.","line_no":608}
+{"page":17,"col":1,"y":367,"x":68,"x_end":543,"height":13,"n_words":13,"text":"• Predictive Maintenance: By analyzing data from embedded sensors and industrial IoT systems,","line_no":609}
+{"page":17,"col":1,"y":381,"x":86,"x_end":543,"height":13,"n_words":11,"text":"AI can forecast equipment failures and schedule maintenance proactively. This helps","line_no":610}
+{"page":17,"col":1,"y":394,"x":86,"x_end":496,"height":13,"n_words":10,"text":"manufacturers minimize downtime, extend machine lifespans, and reduce repair costs.","line_no":611}
+{"page":17,"col":1,"y":408,"x":68,"x_end":544,"height":13,"n_words":14,"text":"• Quality Control: AI-based computer vision systems can detect defects and anomalies in real-","line_no":612}
+{"page":17,"col":1,"y":422,"x":86,"x_end":543,"height":13,"n_words":13,"text":"time, ensuring that quality standards are consistently upheld. These tools can be especially","line_no":613}
+{"page":17,"col":1,"y":435,"x":86,"x_end":524,"height":13,"n_words":11,"text":"valuable in export-oriented sectors where compliance with international standards is critical.","line_no":614}
+{"page":17,"col":1,"y":449,"x":68,"x_end":544,"height":13,"n_words":13,"text":"• Supply Chain Optimization: AI tools can enhance end-to-end supply chain efficiency by","line_no":615}
+{"page":17,"col":1,"y":463,"x":86,"x_end":543,"height":13,"n_words":10,"text":"predicting demand fluctuations, managing inventory more precisely, and streamlining logistics.","line_no":616}
+{"page":17,"col":1,"y":476,"x":86,"x_end":442,"height":13,"n_words":10,"text":"This reduces overhead costs and supports leaner, more resilient operations.","line_no":617}
+{"page":17,"col":1,"y":502,"x":86,"x_end":543,"height":13,"n_words":12,"text":"To accelerate adoption, the NAIS encourages pilot deployments in Cambodia’s Special Economic","line_no":618}
+{"page":17,"col":1,"y":515,"x":51,"x_end":543,"height":13,"n_words":13,"text":"Zones (SEZs)—particularly those near logistics hubs or with planned smart infrastructure. These zones","line_no":619}
+{"page":17,"col":1,"y":529,"x":51,"x_end":543,"height":13,"n_words":14,"text":"can serve as testbeds for AI-powered manufacturing, drawing lessons to scale across the sector.","line_no":620}
+{"page":17,"col":1,"y":542,"x":51,"x_end":543,"height":13,"n_words":14,"text":"Partnerships with vocational institutions and industry associations will also be promoted to build the","line_no":621}
+{"page":17,"col":1,"y":555,"x":51,"x_end":326,"height":13,"n_words":7,"text":"necessary skills pipeline and facilitate technology transfer.","line_no":622}
+{"page":17,"col":1,"y":581,"x":51,"x_end":183,"height":13,"n_words":4,"text":"Strategic Direction - Tourism","line_no":623}
+{"page":17,"col":1,"y":608,"x":51,"x_end":543,"height":13,"n_words":16,"text":"As one of Cambodia’s most important economic sectors and a window to its cultural identity, tourism","line_no":624}
+{"page":17,"col":1,"y":622,"x":51,"x_end":544,"height":13,"n_words":16,"text":"stands to gain significantly from the thoughtful integration of AI technologies. AI can both enhance the","line_no":625}
+{"page":17,"col":1,"y":635,"x":51,"x_end":543,"height":13,"n_words":12,"text":"visitor experience and support more efficient, data-driven operations across the industry, particularly","line_no":626}
+{"page":17,"col":1,"y":649,"x":51,"x_end":492,"height":13,"n_words":14,"text":"as Cambodia looks to rebuild and modernize its tourism ecosystem in the post-pandemic era.","line_no":627}
+{"page":17,"col":1,"y":674,"x":51,"x_end":169,"height":13,"n_words":3,"text":"Key applications include:","line_no":628}
+{"page":17,"col":1,"y":700,"x":68,"x_end":544,"height":13,"n_words":11,"text":"• Personalized Recommendations: AI systems can analyze tourist preferences, behaviors, and","line_no":629}
+{"page":17,"col":1,"y":714,"x":86,"x_end":543,"height":13,"n_words":12,"text":"historical trends to generate tailored suggestions for attractions, restaurants, tours, and cultural","line_no":630}
+{"page":17,"col":1,"y":727,"x":86,"x_end":544,"height":13,"n_words":11,"text":"activities. These personalized services enhance the tourist experience while promoting lesser-","line_no":631}
+{"page":17,"col":1,"y":741,"x":86,"x_end":261,"height":13,"n_words":4,"text":"known destinations and experiences.","line_no":632}
+{"page":17,"col":1,"y":754,"x":68,"x_end":543,"height":13,"n_words":12,"text":"• Chatbots and Virtual Assistants: AI-powered multilingual chatbots can provide real-time support","line_no":633}
+{"page":17,"col":1,"y":768,"x":86,"x_end":543,"height":13,"n_words":13,"text":"to travellers, offering assistance with bookings, directions, and general inquiries. These tools can","line_no":634}
+{"page":17,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 12","line_no":635}
+{"page":18,"col":1,"y":42,"x":86,"x_end":544,"height":13,"n_words":14,"text":"be integrated into tourism websites, apps, and even on-site kiosks to improve accessibility and","line_no":636}
+{"page":18,"col":1,"y":55,"x":86,"x_end":528,"height":13,"n_words":14,"text":"service quality, including in Khmer and languages of major foreign tourist groups to Cambodia.","line_no":637}
+{"page":18,"col":1,"y":69,"x":68,"x_end":543,"height":13,"n_words":14,"text":"• Crowd Management and Site Optimization: AI tools such as video analytics and predictive","line_no":638}
+{"page":18,"col":1,"y":83,"x":86,"x_end":543,"height":13,"n_words":16,"text":"models can help monitor and manage visitor flows at major heritage sites like Angkor Wat. This","line_no":639}
+{"page":18,"col":1,"y":96,"x":86,"x_end":544,"height":13,"n_words":12,"text":"improves safety, preserves cultural assets, and creates smoother visitor experiences during peak-","line_no":640}
+{"page":18,"col":1,"y":110,"x":86,"x_end":157,"height":13,"n_words":2,"text":"travel seasons.","line_no":641}
+{"page":18,"col":1,"y":123,"x":68,"x_end":543,"height":13,"n_words":15,"text":"• Predictive Analytics for Planning: By analyzing historical and real-time tourism data, AI can help","line_no":642}
+{"page":18,"col":1,"y":137,"x":86,"x_end":543,"height":13,"n_words":11,"text":"authorities and businesses forecast peak periods, optimize pricing strategies, and allocate","line_no":643}
+{"page":18,"col":1,"y":151,"x":86,"x_end":543,"height":13,"n_words":11,"text":"resources more effectively. This contributes to improved planning, staffing, and infrastructure","line_no":644}
+{"page":18,"col":1,"y":164,"x":86,"x_end":135,"height":13,"n_words":1,"text":"readiness.","line_no":645}
+{"page":18,"col":1,"y":190,"x":86,"x_end":543,"height":13,"n_words":14,"text":"Beyond its economic value, AI also offers tools to preserve and promote Cambodia’s cultural","line_no":646}
+{"page":18,"col":1,"y":205,"x":51,"x_end":544,"height":13,"n_words":12,"text":"heritage through automated translation, voice-guided tours, and immersive digital experiences that make","line_no":647}
+{"page":18,"col":1,"y":221,"x":51,"x_end":372,"height":13,"n_words":10,"text":"cultural content more engaging and accessible to a global audience.","line_no":648}
+{"page":18,"col":1,"y":273,"x":51,"x_end":180,"height":13,"n_words":4,"text":"Strategic Direction - MSMEs","line_no":649}
+{"page":18,"col":1,"y":300,"x":51,"x_end":543,"height":13,"n_words":12,"text":"Micro, small, and medium-sized enterprises (MSMEs) are the backbone of Cambodia’s economy,","line_no":650}
+{"page":18,"col":1,"y":314,"x":51,"x_end":543,"height":13,"n_words":15,"text":"accounting for the majority of businesses and a significant share of employment. As digital transformation","line_no":651}
+{"page":18,"col":1,"y":327,"x":51,"x_end":543,"height":13,"n_words":13,"text":"accelerates, AI offers MSMEs and startups powerful tools to enhance their efficiency, competitiveness,","line_no":652}
+{"page":18,"col":1,"y":341,"x":51,"x_end":543,"height":13,"n_words":15,"text":"and growth potential. Ensuring that these technologies are accessible to small businesses is critical to","line_no":653}
+{"page":18,"col":1,"y":354,"x":51,"x_end":248,"height":13,"n_words":6,"text":"creating a more inclusive digital economy.","line_no":654}
+{"page":18,"col":1,"y":380,"x":51,"x_end":169,"height":13,"n_words":3,"text":"Key applications include:","line_no":655}
+{"page":18,"col":1,"y":405,"x":68,"x_end":543,"height":13,"n_words":11,"text":"• Customer Insights: AI can analyze customer data—including purchase histories, browsing","line_no":656}
+{"page":18,"col":1,"y":419,"x":86,"x_end":543,"height":13,"n_words":12,"text":"behavior, and feedback—to generate deep insights into consumer preferences and market trends.","line_no":657}
+{"page":18,"col":1,"y":433,"x":86,"x_end":543,"height":13,"n_words":14,"text":"These insights help MSMEs tailor their product offerings, pricing strategies, and service models to","line_no":658}
+{"page":18,"col":1,"y":446,"x":86,"x_end":286,"height":13,"n_words":5,"text":"meet customer demands more effectively.","line_no":659}
+{"page":18,"col":1,"y":459,"x":68,"x_end":543,"height":13,"n_words":11,"text":"• Inventory Management: AI-powered tools can predict demand patterns, optimize inventory","line_no":660}
+{"page":18,"col":1,"y":474,"x":86,"x_end":543,"height":13,"n_words":11,"text":"levels, and automate reordering processes. This helps businesses minimize stockouts and","line_no":661}
+{"page":18,"col":1,"y":487,"x":86,"x_end":432,"height":13,"n_words":8,"text":"overstock situations, improving operational efficiency and reducing costs.","line_no":662}
+{"page":18,"col":1,"y":501,"x":68,"x_end":544,"height":13,"n_words":11,"text":"• Personalized Marketing: AI-driven platforms can create customized marketing campaigns based","line_no":663}
+{"page":18,"col":1,"y":515,"x":86,"x_end":543,"height":13,"n_words":12,"text":"on individual customer profiles. These campaigns increase engagement and drive conversions by","line_no":664}
+{"page":18,"col":1,"y":528,"x":86,"x_end":396,"height":13,"n_words":12,"text":"delivering the right message to the right audience at the right time.","line_no":665}
+{"page":18,"col":1,"y":541,"x":68,"x_end":543,"height":13,"n_words":14,"text":"• Customer Service: Chatbots and virtual assistants powered by AI can provide instant customer","line_no":666}
+{"page":18,"col":1,"y":556,"x":86,"x_end":543,"height":13,"n_words":11,"text":"support, answering common questions, assisting with transactions, and resolving service issues—","line_no":667}
+{"page":18,"col":1,"y":569,"x":86,"x_end":357,"height":13,"n_words":8,"text":"freeing up staff time and improving customer satisfaction.","line_no":668}
+{"page":18,"col":1,"y":595,"x":87,"x_end":543,"height":13,"n_words":10,"text":"To support widespread adoption, capacity-building programs, toolkits, and pilot partnerships","line_no":669}
+{"page":18,"col":1,"y":608,"x":51,"x_end":543,"height":13,"n_words":14,"text":"with local business associations could be launched. These initiatives will be integrated into broader","line_no":670}
+{"page":18,"col":1,"y":621,"x":51,"x_end":542,"height":13,"n_words":15,"text":"digitalization efforts under the Digital Economy and Society Policy Framework, with a focus on increasing","line_no":671}
+{"page":18,"col":1,"y":635,"x":51,"x_end":403,"height":13,"n_words":9,"text":"MSME participation in e-commerce, fintech, and cross-border digital trade.","line_no":672}
+{"page":18,"col":1,"y":660,"x":51,"x_end":183,"height":13,"n_words":4,"text":"Strategic Direction - Finance","line_no":673}
+{"page":18,"col":1,"y":676,"x":87,"x_end":543,"height":13,"n_words":15,"text":"The financial sector in Cambodia includes the banking sector under the jurisdiction of the National","line_no":674}
+{"page":18,"col":1,"y":691,"x":51,"x_end":544,"height":13,"n_words":15,"text":"Bank of Cambodia and the non-bank financial sector under the jurisdiction of the Non-Banking Financial","line_no":675}
+{"page":18,"col":1,"y":707,"x":51,"x_end":543,"height":13,"n_words":14,"text":"Services Authority. Artificial intelligence is an important digital technology that has the potential and","line_no":676}
+{"page":18,"col":1,"y":722,"x":51,"x_end":543,"height":13,"n_words":15,"text":"opportunity to develop financial technology and digital applications in the financial sector with a modern,","line_no":677}
+{"page":18,"col":1,"y":737,"x":51,"x_end":543,"height":13,"n_words":12,"text":"safe, secure, stable, reliable and innovative manner, including market diversification and customer","line_no":678}
+{"page":18,"col":1,"y":753,"x":51,"x_end":543,"height":13,"n_words":17,"text":"protection, as a benefit to reform and strengthen governance in the era of artificial intelligence and data.","line_no":679}
+{"page":18,"col":1,"y":768,"x":51,"x_end":543,"height":13,"n_words":15,"text":"The adoption and development of artificial intelligence in the financial sector mainly covers research and","line_no":680}
+{"page":18,"col":1,"y":784,"x":51,"x_end":543,"height":13,"n_words":12,"text":"development, the preparation of strategic and regulatory frameworks, the development of digital","line_no":681}
+{"page":18,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 13","line_no":682}
+{"page":19,"col":1,"y":42,"x":51,"x_end":543,"height":13,"n_words":11,"text":"infrastructure and/or systems, human resource development, promoting the widespread use and","line_no":683}
+{"page":19,"col":1,"y":57,"x":51,"x_end":543,"height":13,"n_words":13,"text":"development of digital technologies, and collaboration and cooperation in the ecosystem of relevant","line_no":684}
+{"page":19,"col":1,"y":73,"x":51,"x_end":543,"height":13,"n_words":16,"text":"actors. To maximize the benefits of artificial intelligence in the financial sector and minimize risks, the","line_no":685}
+{"page":19,"col":1,"y":88,"x":51,"x_end":314,"height":13,"n_words":7,"text":"Royal Government has launched the following activities:","line_no":686}
+{"page":19,"col":1,"y":104,"x":69,"x_end":393,"height":13,"n_words":10,"text":"- Research and develop artificial intelligence in the financial sector","line_no":687}
+{"page":19,"col":1,"y":119,"x":69,"x_end":543,"height":13,"n_words":11,"text":"- Prepare strategies/strategic plans, frameworks, projects and legal documents that include","line_no":688}
+{"page":19,"col":1,"y":135,"x":87,"x_end":543,"height":13,"n_words":12,"text":"responsibilities, ethics, security and safety protection and risk management related to artificial","line_no":689}
+{"page":19,"col":1,"y":150,"x":87,"x_end":245,"height":13,"n_words":5,"text":"intelligence in the financial sector","line_no":690}
+{"page":19,"col":1,"y":166,"x":69,"x_end":519,"height":13,"n_words":14,"text":"- Prepare, develop and launch an artificial intelligence test environment in the financial sector","line_no":691}
+{"page":19,"col":1,"y":181,"x":69,"x_end":520,"height":13,"n_words":13,"text":"- Develop capabilities and qualifications related to artificial intelligence in the financial sector","line_no":692}
+{"page":19,"col":1,"y":196,"x":69,"x_end":543,"height":13,"n_words":14,"text":"- Promote the use and development of artificial intelligence in, among others, regulatory and","line_no":693}
+{"page":19,"col":1,"y":212,"x":87,"x_end":543,"height":13,"n_words":8,"text":"supervisory technologies, including customer service improvement, process automation,","line_no":694}
+{"page":19,"col":1,"y":227,"x":87,"x_end":543,"height":13,"n_words":12,"text":"identification, fraud prevention, early warning, risk management and compliance, data and text","line_no":695}
+{"page":19,"col":1,"y":243,"x":87,"x_end":543,"height":13,"n_words":12,"text":"analysis, anti-money laundering and countering the financing of terrorism and proliferation of","line_no":696}
+{"page":19,"col":1,"y":258,"x":87,"x_end":543,"height":13,"n_words":11,"text":"weapons of mass destruction, cybersecurity and countering cybercrime, and diversification of","line_no":697}
+{"page":19,"col":1,"y":274,"x":87,"x_end":297,"height":13,"n_words":7,"text":"products and services in the financial sector.","line_no":698}
+{"page":19,"col":1,"y":289,"x":69,"x_end":543,"height":13,"n_words":13,"text":"- Strengthen collaboration and cooperation in the ecosystem of actors related to artificial","line_no":699}
+{"page":19,"col":1,"y":305,"x":87,"x_end":247,"height":13,"n_words":5,"text":"intelligence in the financial sector.","line_no":700}
+{"page":19,"col":1,"y":326,"x":51,"x_end":190,"height":13,"n_words":4,"text":"Strategic Direction - Transport","line_no":701}
+{"page":19,"col":1,"y":342,"x":87,"x_end":526,"height":13,"n_words":11,"text":"As Cambodia’s urban population and e-commerce grow, transportation and logistics systems","line_no":702}
+{"page":19,"col":1,"y":357,"x":51,"x_end":538,"height":13,"n_words":14,"text":"must evolve to be more efficient, reliable, and responsive to demand. Artificial intelligence technologies","line_no":703}
+{"page":19,"col":1,"y":372,"x":51,"x_end":502,"height":13,"n_words":15,"text":"can play a key role in improving urban mobility and end-to-end transportation systems to reduce","line_no":704}
+{"page":19,"col":1,"y":388,"x":51,"x_end":527,"height":13,"n_words":10,"text":"congestion, increase resource efficiency, and support more sustainable transportation infrastructure.","line_no":705}
+{"page":19,"col":1,"y":403,"x":87,"x_end":229,"height":13,"n_words":4,"text":"Key application cases include:","line_no":706}
+{"page":19,"col":1,"y":431,"x":68,"x_end":543,"height":13,"n_words":14,"text":"• Route Optimization: AI algorithms can analyze real-time traffic, road conditions, and weather data","line_no":707}
+{"page":19,"col":1,"y":445,"x":86,"x_end":542,"height":13,"n_words":15,"text":"to determine the most efficient delivery or transport routes. This reduces travel times, lowers fuel","line_no":708}
+{"page":19,"col":1,"y":458,"x":86,"x_end":544,"height":13,"n_words":11,"text":"consumption, and improves fleet efficiency—particularly important in congested urban areas like","line_no":709}
+{"page":19,"col":1,"y":472,"x":86,"x_end":149,"height":13,"n_words":2,"text":"Phnom Penh.","line_no":710}
+{"page":19,"col":1,"y":485,"x":68,"x_end":543,"height":13,"n_words":13,"text":"• Dynamic Scheduling and Load Optimization: AI systems can forecast demand patterns and","line_no":711}
+{"page":19,"col":1,"y":499,"x":86,"x_end":543,"height":13,"n_words":11,"text":"dynamically schedule deliveries or transport services, maximizing vehicle usage and reducing","line_no":712}
+{"page":19,"col":1,"y":513,"x":86,"x_end":543,"height":13,"n_words":13,"text":"operational delays. These tools also support load balancing, minimizing empty trips and improving","line_no":713}
+{"page":19,"col":1,"y":526,"x":86,"x_end":263,"height":13,"n_words":4,"text":"cost-efficiency for logistics providers.","line_no":714}
+{"page":19,"col":1,"y":540,"x":68,"x_end":543,"height":13,"n_words":11,"text":"• Real-Time Tracking and Customer Engagement: AI-powered platforms offer live tracking,","line_no":715}
+{"page":19,"col":1,"y":554,"x":86,"x_end":543,"height":13,"n_words":10,"text":"estimated delivery times, and automated notifications, improving transparency and customer","line_no":716}
+{"page":19,"col":1,"y":567,"x":86,"x_end":319,"height":13,"n_words":6,"text":"satisfaction for logistics and ride-hailing services.","line_no":717}
+{"page":19,"col":1,"y":581,"x":68,"x_end":543,"height":13,"n_words":13,"text":"• Address Validation and Predictive Analytics: AI tools help ensure accurate geolocation and","line_no":718}
+{"page":19,"col":1,"y":595,"x":86,"x_end":543,"height":13,"n_words":12,"text":"delivery estimates, reducing failed deliveries and enhancing reliability in areas with informal","line_no":719}
+{"page":19,"col":1,"y":608,"x":86,"x_end":182,"height":13,"n_words":2,"text":"addressing systems.","line_no":720}
+{"page":19,"col":1,"y":622,"x":68,"x_end":543,"height":13,"n_words":14,"text":"• Sustainable Mobility: By enabling smarter route planning and reducing idle time, AI contributes","line_no":721}
+{"page":19,"col":1,"y":637,"x":86,"x_end":543,"height":13,"n_words":9,"text":"to lower carbon emissions, supporting Cambodia’s commitments to environmental","line_no":722}
+{"page":19,"col":1,"y":650,"x":86,"x_end":307,"height":13,"n_words":5,"text":"sustainability and resilient urban development.","line_no":723}
+{"page":19,"col":1,"y":676,"x":87,"x_end":543,"height":13,"n_words":12,"text":"The national strategy encourages pilot projects using artificial intelligence in collaboration with","line_no":724}
+{"page":19,"col":1,"y":691,"x":51,"x_end":543,"height":13,"n_words":13,"text":"logistics companies, travel booking agencies, and municipal administrations to demonstrate the value of","line_no":725}
+{"page":19,"col":1,"y":706,"x":51,"x_end":537,"height":13,"n_words":12,"text":"artificial intelligence in traffic management, increasing fleet efficiency, and enhancing service reliability.","line_no":726}
+{"page":19,"col":1,"y":728,"x":51,"x_end":175,"height":13,"n_words":4,"text":"Strategic Direction - Digital","line_no":727}
+{"page":19,"col":1,"y":743,"x":87,"x_end":543,"height":13,"n_words":13,"text":"AI has the potential to accelerate digital transformation, improve the efficiency of digital","line_no":728}
+{"page":19,"col":1,"y":759,"x":51,"x_end":543,"height":13,"n_words":12,"text":"infrastructure and connectivity, reduce cybersecurity risks, protect personal data, and support the","line_no":729}
+{"page":19,"col":1,"y":774,"x":51,"x_end":268,"height":13,"n_words":6,"text":"creation of innovative digital business models.","line_no":730}
+{"page":19,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 14","line_no":731}
+{"page":20,"col":1,"y":42,"x":87,"x_end":205,"height":13,"n_words":3,"text":"Key applications include:","line_no":732}
+{"page":20,"col":1,"y":57,"x":68,"x_end":543,"height":13,"n_words":15,"text":"• Digital infrastructure and connectivity efficiency: AI can be used to enhance the service delivery","line_no":733}
+{"page":20,"col":1,"y":72,"x":86,"x_end":517,"height":13,"n_words":11,"text":"capacity of digital networks, enhance system security, and support high-density computing.","line_no":734}
+{"page":20,"col":1,"y":85,"x":68,"x_end":544,"height":13,"n_words":14,"text":"• Cybersecurity: AI can be used to detect cybersecurity threats and respond to malware","line_no":735}
+{"page":20,"col":1,"y":99,"x":86,"x_end":153,"height":13,"n_words":1,"text":"automatically.","line_no":736}
+{"page":20,"col":1,"y":113,"x":68,"x_end":543,"height":13,"n_words":14,"text":"• Personal data protection: AI systems for compliance can help meet personal data protection","line_no":737}
+{"page":20,"col":1,"y":127,"x":86,"x_end":544,"height":13,"n_words":12,"text":"requirements, identify data breaches, and monitor data sharing. AI-powered encryption can also","line_no":738}
+{"page":20,"col":1,"y":140,"x":86,"x_end":246,"height":13,"n_words":6,"text":"be used to securely transmit data.","line_no":739}
+{"page":20,"col":1,"y":154,"x":68,"x_end":543,"height":13,"n_words":16,"text":"• New businesses and digital commerce: Artificial intelligence is a useful tool for creating new digital","line_no":740}
+{"page":20,"col":1,"y":168,"x":86,"x_end":543,"height":13,"n_words":12,"text":"businesses and new digital commerce models by supporting business functions such as","line_no":741}
+{"page":20,"col":1,"y":181,"x":86,"x_end":543,"height":13,"n_words":8,"text":"predicting market movements, recommending or creating personalized advertisements,","line_no":742}
+{"page":20,"col":1,"y":195,"x":86,"x_end":543,"height":13,"n_words":10,"text":"increasing customer satisfaction, responding to customer questions and requests, managing","line_no":743}
+{"page":20,"col":1,"y":208,"x":86,"x_end":406,"height":13,"n_words":8,"text":"inventory, creating content, and rapidly creating product prototypes.","line_no":744}
+{"page":20,"col":1,"y":233,"x":51,"x_end":200,"height":13,"n_words":4,"text":"Strategic Direction - Information","line_no":745}
+{"page":20,"col":1,"y":249,"x":87,"x_end":543,"height":13,"n_words":11,"text":"Information integrity is an important part of socio-economic development, especially through","line_no":746}
+{"page":20,"col":1,"y":264,"x":51,"x_end":543,"height":13,"n_words":13,"text":"dissemination of knowledge and promotion of transparency, providing information for citizens to make","line_no":747}
+{"page":20,"col":1,"y":280,"x":51,"x_end":544,"height":13,"n_words":13,"text":"informed decisions about businesses and investment, data about the market, new research and","line_no":748}
+{"page":20,"col":1,"y":295,"x":51,"x_end":543,"height":13,"n_words":11,"text":"technology, and promote productivity and competitiveness. Besides economic support, clear information","line_no":749}
+{"page":20,"col":1,"y":311,"x":51,"x_end":543,"height":13,"n_words":18,"text":"is also important for social development and protection of people’s lives, for instance, in the case of clear","line_no":750}
+{"page":20,"col":1,"y":326,"x":51,"x_end":543,"height":13,"n_words":13,"text":"communication during disasters. Proper information management during periods of crises can help to","line_no":751}
+{"page":20,"col":1,"y":342,"x":51,"x_end":485,"height":13,"n_words":14,"text":"reduce face news, panic, and disruptions, and contributes to public order and national unity.","line_no":752}
+{"page":20,"col":1,"y":357,"x":87,"x_end":216,"height":13,"n_words":7,"text":"AI may be used as tools for:","line_no":753}
+{"page":20,"col":1,"y":373,"x":105,"x_end":544,"height":13,"n_words":13,"text":"• Information verification: Quickly identify fake news and their sources to respond quickly.","line_no":754}
+{"page":20,"col":1,"y":389,"x":105,"x_end":543,"height":13,"n_words":12,"text":"• Clear communication: Translate and adapt public information to different types of","line_no":755}
+{"page":20,"col":1,"y":405,"x":123,"x_end":170,"height":13,"n_words":1,"text":"audience.","line_no":756}
+{"page":20,"col":1,"y":420,"x":105,"x_end":499,"height":13,"n_words":13,"text":"• Quick answer from reliable souces: chatbots can link users to official sources.","line_no":757}
+{"page":20,"col":1,"y":437,"x":105,"x_end":544,"height":13,"n_words":11,"text":"• Understanding public sentiment: Understand the trends and concerns among members","line_no":758}
+{"page":20,"col":1,"y":453,"x":123,"x_end":381,"height":13,"n_words":8,"text":"of the public and quickly provide pertinent information.","line_no":759}
+{"page":20,"col":1,"y":480,"x":87,"x_end":543,"height":13,"n_words":13,"text":"Processes involving artificial intelligence must be under human supervision and there must be","line_no":760}
+{"page":20,"col":1,"y":496,"x":51,"x_end":543,"height":13,"n_words":15,"text":"clear indicators when artificial intelligence is the creator of content. Data managed by artificial intelligence","line_no":761}
+{"page":20,"col":1,"y":511,"x":51,"x_end":543,"height":13,"n_words":16,"text":"systems must be strictly protected by high standards of privacy, security and freedom in accordance with","line_no":762}
+{"page":20,"col":1,"y":526,"x":51,"x_end":543,"height":13,"n_words":16,"text":"relevant regulations. Reducing risks from artificial intelligence in the information sector is a way to protect","line_no":763}
+{"page":20,"col":1,"y":542,"x":51,"x_end":543,"height":13,"n_words":15,"text":"information integrity, that is, to protect truth, democracy and ensure the freedom of individual decision-","line_no":764}
+{"page":20,"col":1,"y":557,"x":51,"x_end":543,"height":13,"n_words":17,"text":"making in the age of artificial intelligence. The principles and measures related to the use of artificial","line_no":765}
+{"page":20,"col":1,"y":573,"x":51,"x_end":544,"height":13,"n_words":15,"text":"intelligence in the information sector are regularly reviewed and updated to ensure their suitability and","line_no":766}
+{"page":20,"col":1,"y":588,"x":51,"x_end":303,"height":13,"n_words":7,"text":"safety in the rapidly developing technological context.","line_no":767}
+{"page":20,"col":1,"y":616,"x":51,"x_end":396,"height":17,"n_words":9,"text":"Strategic Priority 5 – Promoting Ethical and Responsible AI","line_no":768}
+{"page":20,"col":1,"y":635,"x":87,"x_end":543,"height":13,"n_words":16,"text":"A key foundation for embracing digital technologies is trust. To increase the trust of all stakeholders","line_no":769}
+{"page":20,"col":1,"y":651,"x":51,"x_end":542,"height":13,"n_words":17,"text":"in the use of AI, Cambodia needs an appropriate governance framework in place to manage risks and","line_no":770}
+{"page":20,"col":1,"y":666,"x":51,"x_end":543,"height":13,"n_words":15,"text":"address the negative impacts of AI, aiming to promote ethics and responsibility in the development,","line_no":771}
+{"page":20,"col":1,"y":682,"x":51,"x_end":543,"height":13,"n_words":18,"text":"deployment, and use of AI. Some risks and impacts arise from the specific nature of AI technologies, but","line_no":772}
+{"page":20,"col":1,"y":697,"x":51,"x_end":543,"height":13,"n_words":17,"text":"many arise from the misuse or abuse of the technology. Different types of risks and impacts require","line_no":773}
+{"page":20,"col":1,"y":713,"x":51,"x_end":432,"height":13,"n_words":10,"text":"different solutions, which may include technical, social and regulatory measures.","line_no":774}
+{"page":20,"col":1,"y":728,"x":87,"x_end":544,"height":13,"n_words":14,"text":"To maintain a balance between the burdens of compliance and rooms for innovation, measures","line_no":775}
+{"page":20,"col":1,"y":743,"x":51,"x_end":543,"height":13,"n_words":16,"text":"must be proportionate. Cambodia adopts a light-touch approach to AI governance in line with regional and","line_no":776}
+{"page":20,"col":1,"y":759,"x":51,"x_end":543,"height":13,"n_words":16,"text":"global trends and builds a regulatory framework step by step as AI technology evolves, starting with","line_no":777}
+{"page":20,"col":1,"y":774,"x":51,"x_end":543,"height":13,"n_words":13,"text":"strengthening supply-side regulation and direct regulation for high-risk applications. It should be noted","line_no":778}
+{"page":20,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 15","line_no":779}
+{"page":21,"col":1,"y":42,"x":51,"x_end":543,"height":13,"n_words":15,"text":"that because AI systems are digital systems by nature, all policies, laws, regulations, and guidelines","line_no":780}
+{"page":21,"col":1,"y":57,"x":51,"x_end":543,"height":13,"n_words":14,"text":"generally applicable to digital systems, such as cybersecurity and personal data protection rules prepared","line_no":781}
+{"page":21,"col":1,"y":73,"x":51,"x_end":396,"height":13,"n_words":12,"text":"by MPTC and/or included in sectoral regulations, also apply to AI systems.","line_no":782}
+{"page":21,"col":1,"y":88,"x":87,"x_end":543,"height":13,"n_words":13,"text":"Additionally, AI risk management at the national level includes protecting cultural values, tradition,","line_no":783}
+{"page":21,"col":1,"y":104,"x":51,"x_end":543,"height":13,"n_words":18,"text":"and the national identity. To this end, priority measures related to the proliferation of data pertinent to the","line_no":784}
+{"page":21,"col":1,"y":119,"x":51,"x_end":543,"height":13,"n_words":15,"text":"Khmer language, culture, and national context under Strategic Priority 2 will contribute to addressing the","line_no":785}
+{"page":21,"col":1,"y":135,"x":51,"x_end":488,"height":13,"n_words":14,"text":"issues of representativeness as these data makes way into mainstream and future AI models.","line_no":786}
+{"page":21,"col":1,"y":150,"x":51,"x_end":315,"height":13,"n_words":7,"text":"Strategic measures under Strategic Priority 5 include:","line_no":787}
+{"page":21,"col":1,"y":166,"x":61,"x_end":543,"height":13,"n_words":13,"text":"5.1. Prepare the National AI Governance Framework to harmonize governance from the national","line_no":788}
+{"page":21,"col":1,"y":181,"x":100,"x_end":290,"height":13,"n_words":6,"text":"through sectoral to the enterprise levels.","line_no":789}
+{"page":21,"col":1,"y":196,"x":61,"x_end":543,"height":13,"n_words":12,"text":"5.2. Disseminate the AI ethics principles and the principles of responsible development,","line_no":790}
+{"page":21,"col":1,"y":212,"x":100,"x_end":312,"height":13,"n_words":6,"text":"deployment, and use of artificial intelligence.","line_no":791}
+{"page":21,"col":1,"y":227,"x":61,"x_end":543,"height":13,"n_words":12,"text":"5.3. Compile, enhance, and disseminate technical resources that facilitate compliance with ethical","line_no":792}
+{"page":21,"col":1,"y":243,"x":100,"x_end":463,"height":13,"n_words":9,"text":"principles and principles of responsible development of artificial intelligence.","line_no":793}
+{"page":21,"col":1,"y":258,"x":61,"x_end":543,"height":13,"n_words":15,"text":"5.4. Prevent and mitigate the negative impacts of digital content created or modified using artificial","line_no":794}
+{"page":21,"col":1,"y":274,"x":100,"x_end":157,"height":13,"n_words":1,"text":"intelligence.","line_no":795}
+{"page":21,"col":1,"y":289,"x":61,"x_end":543,"height":13,"n_words":17,"text":"5.5. Promote and support risk assessments of the use of artificial intelligence by sector and by key","line_no":796}
+{"page":21,"col":1,"y":305,"x":100,"x_end":538,"height":13,"n_words":11,"text":"institutions, with participation from relevant stakeholders according to each sectoral context.","line_no":797}
+{"page":21,"col":1,"y":320,"x":61,"x_end":497,"height":13,"n_words":13,"text":"5.6. Conduct a feasibility study for setting up a (regulatory) sandbox artificial intelligence.","line_no":798}
+{"page":21,"col":1,"y":336,"x":61,"x_end":488,"height":13,"n_words":12,"text":"5.7. Study the preparation of a response mechanism for artificial intelligence incidents.","line_no":799}
+{"page":21,"col":1,"y":351,"x":61,"x_end":543,"height":13,"n_words":13,"text":"5.8. Strengthen understanding and respect for intellectual property within the framework of the","line_no":800}
+{"page":21,"col":1,"y":366,"x":100,"x_end":427,"height":13,"n_words":9,"text":"ethical and responsible use and development of artificial intelligence.","line_no":801}
+{"page":21,"col":1,"y":382,"x":61,"x_end":544,"height":13,"n_words":17,"text":"5.9. Invest in research and training of human resources related to AI ethics, responsible AI and AI","line_no":802}
+{"page":21,"col":1,"y":397,"x":100,"x_end":151,"height":13,"n_words":1,"text":"regulation.","line_no":803}
+{"page":21,"col":1,"y":413,"x":489,"x_end":531,"height":13,"n_words":1,"text":"Strategic","line_no":804}
+{"page":21,"col":1,"y":429,"x":221,"x_end":531,"height":13,"n_words":3,"text":"Flagship Activities Priorities","line_no":805}
+{"page":21,"col":1,"y":444,"x":485,"x_end":535,"height":13,"n_words":1,"text":"Addressed","line_no":806}
+{"page":21,"col":1,"y":460,"x":56,"x_end":516,"height":13,"n_words":11,"text":"(1) - Prepare Cambodia Guidelines on AI Governance and Ethics 5.2","line_no":807}
+{"page":21,"col":1,"y":475,"x":74,"x_end":470,"height":13,"n_words":11,"text":"- MPTC to prepare, in consultation with relevant ministries, institutions, and","line_no":808}
+{"page":21,"col":1,"y":491,"x":92,"x_end":153,"height":13,"n_words":1,"text":"stakeholders","line_no":809}
+{"page":21,"col":1,"y":506,"x":74,"x_end":470,"height":13,"n_words":11,"text":"- Ministries and institutions participate in the dissemination and adapt the","line_no":810}
+{"page":21,"col":1,"y":522,"x":92,"x_end":216,"height":13,"n_words":4,"text":"guidelines for sectoral use","line_no":811}
+{"page":21,"col":1,"y":538,"x":56,"x_end":516,"height":13,"n_words":14,"text":"(2) - Create and disseminate datasets for safety evaluation of AI models for 5.3","line_no":812}
+{"page":21,"col":1,"y":553,"x":79,"x_end":177,"height":13,"n_words":2,"text":"Cambodian context","line_no":813}
+{"page":21,"col":1,"y":569,"x":74,"x_end":299,"height":13,"n_words":7,"text":"- CADT in collaboration with relevant partners","line_no":814}
+{"page":21,"col":1,"y":585,"x":56,"x_end":516,"height":13,"n_words":15,"text":"(3) - Prepare new regulation or update existing regulation to combat abuse of AI- 5.4","line_no":815}
+{"page":21,"col":1,"y":600,"x":79,"x_end":248,"height":13,"n_words":4,"text":"generated or manipulated content","line_no":816}
+{"page":21,"col":1,"y":616,"x":74,"x_end":281,"height":13,"n_words":9,"text":"- MInfo, MoI, and MPTC to work in tandem","line_no":817}
+{"page":21,"col":1,"y":631,"x":56,"x_end":529,"height":13,"n_words":15,"text":"(4) – Designate responsible units to prepare a “National AI Observatory” to monitor 5.2, 5.3,","line_no":818}
+{"page":21,"col":1,"y":647,"x":79,"x_end":527,"height":13,"n_words":13,"text":"developments related to the promotion of ethical and responsible AI adoption and 5.9","line_no":819}
+{"page":21,"col":1,"y":662,"x":79,"x_end":166,"height":13,"n_words":2,"text":"and development","line_no":820}
+{"page":21,"col":1,"y":678,"x":74,"x_end":354,"height":13,"n_words":9,"text":"- MPTC to execute, in collaboration with relevant partners","line_no":821}
+{"page":21,"col":1,"y":713,"x":51,"x_end":501,"height":17,"n_words":9,"text":"Strategic Priority 6 – Promoting Collaboration, Research, Development, and","line_no":822}
+{"page":21,"col":1,"y":733,"x":171,"x_end":234,"height":17,"n_words":1,"text":"Innovation","line_no":823}
+{"page":21,"col":1,"y":752,"x":87,"x_end":544,"height":13,"n_words":12,"text":"Domestic and international collaboration and partnerships will accelerate the AI adoption and","line_no":824}
+{"page":21,"col":1,"y":768,"x":51,"x_end":543,"height":13,"n_words":13,"text":"development in Cambodia. International cooperation, both bilateral and multilateral at the regional and","line_no":825}
+{"page":21,"col":1,"y":783,"x":51,"x_end":543,"height":13,"n_words":13,"text":"global levels, provides a source of knowledge and technological resources to drive domestic","line_no":826}
+{"page":21,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 16","line_no":827}
+{"page":22,"col":1,"y":42,"x":51,"x_end":543,"height":13,"n_words":12,"text":"development. Public, private, and international partners are all options for strengthening Cambodia’s","line_no":828}
+{"page":22,"col":1,"y":57,"x":51,"x_end":114,"height":13,"n_words":3,"text":"network in AI.","line_no":829}
+{"page":22,"col":1,"y":73,"x":87,"x_end":543,"height":13,"n_words":14,"text":"As a member of UNESCO, Cambodia supports the Recommendation on the Ethics of Artificial","line_no":830}
+{"page":22,"col":1,"y":88,"x":51,"x_end":543,"height":13,"n_words":14,"text":"Intelligence. At the same time, Cambodia actively participates in regional efforts, including the ASEAN","line_no":831}
+{"page":22,"col":1,"y":104,"x":51,"x_end":544,"height":13,"n_words":15,"text":"Working Group on AI Governance under ASEAN Digital Senior Officials’ and Digital Ministers’ Meetings, as","line_no":832}
+{"page":22,"col":1,"y":119,"x":51,"x_end":543,"height":13,"n_words":17,"text":"well as the Hiroshima AI Process Friends Group. Work products and principles born out by these regional","line_no":833}
+{"page":22,"col":1,"y":135,"x":51,"x_end":504,"height":13,"n_words":15,"text":"mechanisms are input in the process of preparing this strategy and will guide its implementation.","line_no":834}
+{"page":22,"col":1,"y":150,"x":87,"x_end":544,"height":13,"n_words":11,"text":"More importantly, partnerships with domestic institutions, including the private sector, academia,","line_no":835}
+{"page":22,"col":1,"y":166,"x":51,"x_end":542,"height":13,"n_words":17,"text":"and civil society, are indispensable for Cambodia to achieve the vision and objectives in this strategy. In","line_no":836}
+{"page":22,"col":1,"y":181,"x":51,"x_end":544,"height":13,"n_words":13,"text":"particular, state support for research, development, and innovation, whether carried out by academia","line_no":837}
+{"page":22,"col":1,"y":196,"x":51,"x_end":543,"height":13,"n_words":15,"text":"alone or through collaboration between academia and the private sector, are key to accelerating the","line_no":838}
+{"page":22,"col":1,"y":212,"x":51,"x_end":529,"height":13,"n_words":17,"text":"targeted use of AI and building a strong AI capacity in the country for Cambodia’s technological future.","line_no":839}
+{"page":22,"col":1,"y":227,"x":87,"x_end":543,"height":13,"n_words":17,"text":"In brief, collaboration is both a priority in its own right and a systematic approach to implementing","line_no":840}
+{"page":22,"col":1,"y":243,"x":51,"x_end":543,"height":13,"n_words":14,"text":"all strategic measures in this strategy. In other words, responsible ministries and institutions welcome","line_no":841}
+{"page":22,"col":1,"y":258,"x":51,"x_end":544,"height":13,"n_words":12,"text":"participation from all partners—domestic and international—who with the capacity, capability, and goals","line_no":842}
+{"page":22,"col":1,"y":274,"x":51,"x_end":263,"height":13,"n_words":6,"text":"of supporting Cambodia, for mutual benefits.","line_no":843}
+{"page":22,"col":1,"y":305,"x":51,"x_end":315,"height":13,"n_words":7,"text":"Strategic measures under Strategic Priority 6 include:","line_no":844}
+{"page":22,"col":1,"y":320,"x":61,"x_end":504,"height":13,"n_words":11,"text":"6.1. Strengthen cross-sectoral collaboration to promote the AI adoption and development.","line_no":845}
+{"page":22,"col":1,"y":336,"x":61,"x_end":543,"height":13,"n_words":11,"text":"6.2. Create a conducive environment for collaboration and partnership between relevant","line_no":846}
+{"page":22,"col":1,"y":351,"x":100,"x_end":541,"height":13,"n_words":11,"text":"stakeholders, including ministries, institutions, the private sector, academia, and civil society.","line_no":847}
+{"page":22,"col":1,"y":366,"x":61,"x_end":506,"height":13,"n_words":12,"text":"6.3. Establish collaboration with leading regional and global AI companies and institutions.","line_no":848}
+{"page":22,"col":1,"y":382,"x":61,"x_end":510,"height":13,"n_words":12,"text":"6.4. Strengthen and expand global, regional, and bilateral AI collaboration and partnerships.","line_no":849}
+{"page":22,"col":1,"y":397,"x":61,"x_end":544,"height":13,"n_words":13,"text":"6.5. Organize annual AI events to strengthen relations with relevant stakeholders both domestically","line_no":850}
+{"page":22,"col":1,"y":413,"x":100,"x_end":191,"height":13,"n_words":2,"text":"and internationally.","line_no":851}
+{"page":22,"col":1,"y":428,"x":61,"x_end":543,"height":13,"n_words":12,"text":"6.6. Implement a multi-stakeholder approach to implementing strategic priorities in the National","line_no":852}
+{"page":22,"col":1,"y":444,"x":100,"x_end":506,"height":13,"n_words":10,"text":"Artificial Intelligence Strategy through existing or additional mechanisms as necessary.","line_no":853}
+{"page":22,"col":1,"y":459,"x":61,"x_end":543,"height":13,"n_words":13,"text":"6.7. Promote and encourage AI research, development, and innovation, giving priority to creating","line_no":854}
+{"page":22,"col":1,"y":474,"x":100,"x_end":377,"height":13,"n_words":9,"text":"added value from AI for economic and social development.","line_no":855}
+{"page":22,"col":1,"y":490,"x":61,"x_end":544,"height":13,"n_words":14,"text":"6.8. Provide funding and incentives for new AI businesses and micro, small, and medium-sized","line_no":856}
+{"page":22,"col":1,"y":505,"x":100,"x_end":156,"height":13,"n_words":1,"text":"enterprises.","line_no":857}
+{"page":22,"col":1,"y":521,"x":61,"x_end":544,"height":13,"n_words":14,"text":"6.9. Gradually invest in scientific research in artificial intelligence to accumulate resources for the","line_no":858}
+{"page":22,"col":1,"y":536,"x":100,"x_end":131,"height":13,"n_words":1,"text":"future.","line_no":859}
+{"page":22,"col":1,"y":552,"x":61,"x_end":542,"height":13,"n_words":15,"text":"6.10. Establish research and innovation hubs or projects in collaboration with the private sector and","line_no":860}
+{"page":22,"col":1,"y":567,"x":100,"x_end":206,"height":13,"n_words":2,"text":"academic institutions.","line_no":861}
+{"page":22,"col":1,"y":583,"x":489,"x_end":531,"height":13,"n_words":1,"text":"Strategic","line_no":862}
+{"page":22,"col":1,"y":598,"x":221,"x_end":531,"height":13,"n_words":3,"text":"Flagship Activities Priorities","line_no":863}
+{"page":22,"col":1,"y":614,"x":485,"x_end":535,"height":13,"n_words":1,"text":"Addressed","line_no":864}
+{"page":22,"col":1,"y":630,"x":56,"x_end":535,"height":13,"n_words":13,"text":"(1) - Establish the Research Center for AI in Education 6.1 and 6.7","line_no":865}
+{"page":22,"col":1,"y":645,"x":74,"x_end":415,"height":13,"n_words":11,"text":"- MoEYS and the Rector Council of Cambodia, headquartered at CADT","line_no":866}
+{"page":22,"col":1,"y":661,"x":56,"x_end":516,"height":13,"n_words":12,"text":"(2) - Establish a multi-purpose Digital Park to serve multi-stakeholder collaboration 6.2","line_no":867}
+{"page":22,"col":1,"y":677,"x":74,"x_end":299,"height":13,"n_words":8,"text":"- MPTC to implement, with support from CDC","line_no":868}
+{"page":22,"col":1,"y":693,"x":56,"x_end":516,"height":13,"n_words":15,"text":"(3) - Continue to participate closely in AI work under the ASEAN Digital Ministers’ 6.4","line_no":869}
+{"page":22,"col":1,"y":708,"x":79,"x_end":119,"height":13,"n_words":1,"text":"Meeting","line_no":870}
+{"page":22,"col":1,"y":724,"x":74,"x_end":119,"height":12.5,"n_words":2,"text":"- MPTC","line_no":871}
+{"page":22,"col":1,"y":739,"x":56,"x_end":516,"height":13,"n_words":9,"text":"(4) - Participate in global AI collaboration platforms 6.4","line_no":872}
+{"page":22,"col":1,"y":755,"x":74,"x_end":239,"height":13,"n_words":6,"text":"- MPTC with support from MFAIC","line_no":873}
+{"page":22,"col":1,"y":771,"x":56,"x_end":516,"height":13,"n_words":8,"text":"(5) - Organize the National AI Forum 6.5","line_no":874}
+{"page":22,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 17","line_no":875}
+{"page":23,"col":1,"y":43,"x":74,"x_end":394,"height":13,"n_words":9,"text":"- MPTC with participation from relevant ministries and institutions","line_no":876}
+{"page":23,"col":1,"y":74,"x":51,"x_end":419,"height":17,"n_words":7,"text":"V. Implementation and Monitoring and Evaluation Mechanism","line_no":877}
+{"page":23,"col":1,"y":98,"x":87,"x_end":476,"height":13,"n_words":13,"text":"The timeframe and stakeholders for each strategic action are outlined in the Annex.","line_no":878}
+{"page":23,"col":1,"y":113,"x":87,"x_end":544,"height":13,"n_words":11,"text":"The Digital Government Committee is the inter-ministerial mechanism that provides high-level","line_no":879}
+{"page":23,"col":1,"y":128,"x":51,"x_end":543,"height":13,"n_words":12,"text":"coordination for the implementation of the National Artificial Intelligence Strategy. An Inter-Ministerial","line_no":880}
+{"page":23,"col":1,"y":144,"x":51,"x_end":543,"height":13,"n_words":13,"text":"Working Group on Artificial Intelligence will be established under DGC to provide working-level","line_no":881}
+{"page":23,"col":1,"y":159,"x":51,"x_end":543,"height":13,"n_words":14,"text":"coordination and support to relevant ministries and institutions in the process of implementing the","line_no":882}
+{"page":23,"col":1,"y":175,"x":51,"x_end":543,"height":13,"n_words":14,"text":"strategy. Relevant units and mechanisms MPTC shall provide technical and administrative support to the","line_no":883}
+{"page":23,"col":1,"y":190,"x":51,"x_end":543,"height":13,"n_words":14,"text":"inter-ministerial working group. The AI focal points and technical officers nominated by ministries and","line_no":884}
+{"page":23,"col":1,"y":206,"x":51,"x_end":544,"height":13,"n_words":19,"text":"institutions at the request of the Minister of MPTC and Chair of DGC will be the champions promoting the","line_no":885}
+{"page":23,"col":1,"y":221,"x":51,"x_end":544,"height":13,"n_words":13,"text":"dissemination and implementation of the National Artificial Intelligence Strategy on in their respective","line_no":886}
+{"page":23,"col":1,"y":237,"x":51,"x_end":543,"height":13,"n_words":14,"text":"ministries and institutions under the leadership of the designated leaders in their ministry/institution. In","line_no":887}
+{"page":23,"col":1,"y":252,"x":51,"x_end":543,"height":13,"n_words":13,"text":"case of necessity, sectoral sub-working groups may be established under the inter-ministerial working","line_no":888}
+{"page":23,"col":1,"y":267,"x":51,"x_end":81,"height":13,"n_words":1,"text":"group.","line_no":889}
+{"page":23,"col":1,"y":283,"x":87,"x_end":543,"height":13,"n_words":15,"text":"In order to implement and facilitate the monitoring and supervision of the implementation of the","line_no":890}
+{"page":23,"col":1,"y":298,"x":51,"x_end":543,"height":13,"n_words":13,"text":"strategy, the Inter-Ministerial Working Group will prepare annual action plans, adapting the strategic","line_no":891}
+{"page":23,"col":1,"y":314,"x":51,"x_end":543,"height":13,"n_words":18,"text":"measures to the actual situation and recent developments in the field of AI. In order to accelerate the","line_no":892}
+{"page":23,"col":1,"y":329,"x":51,"x_end":543,"height":13,"n_words":16,"text":"implementation of the first years, all the Flagship Activities identified under each strategic priority will be","line_no":893}
+{"page":23,"col":1,"y":345,"x":51,"x_end":543,"height":13,"n_words":17,"text":"automatically included in the overall action plan for 2025 and 2026. From 2027 onwards, the action plan","line_no":894}
+{"page":23,"col":1,"y":360,"x":51,"x_end":480,"height":13,"n_words":15,"text":"will be prepared annually. Key performance indicators will be set in the annual action plans.","line_no":895}
+{"page":23,"col":1,"y":376,"x":87,"x_end":543,"height":13,"n_words":14,"text":"The Inter-Ministerial Working Group on Artificial Intelligence will monitor the progress of the work","line_no":896}
+{"page":23,"col":1,"y":391,"x":51,"x_end":544,"height":13,"n_words":22,"text":"every 3 months and report to the DGC every 6 months, to resolve issues or set new directions, if any. At the","line_no":897}
+{"page":23,"col":1,"y":406,"x":51,"x_end":543,"height":13,"n_words":16,"text":"end of 2026 and 2028, MPTC will prepare an achievement report for dissemination to inform relevant","line_no":898}
+{"page":23,"col":1,"y":422,"x":51,"x_end":156,"height":13,"n_words":4,"text":"parties and the public.","line_no":899}
+{"page":23,"col":1,"y":437,"x":87,"x_end":543,"height":13,"n_words":16,"text":"By the end of 2030, the Inter-Ministerial Working Group will prepare an evaluation report of the","line_no":900}
+{"page":23,"col":1,"y":453,"x":51,"x_end":327,"height":13,"n_words":11,"text":"strategy to serve as a basis for learning and further actions.","line_no":901}
+{"page":23,"col":1,"y":468,"x":87,"x_end":543,"height":13,"n_words":14,"text":"The strategic measures in this national strategy are defined broadly enough to facilitate practical","line_no":902}
+{"page":23,"col":1,"y":484,"x":51,"x_end":542,"height":13,"n_words":15,"text":"implementation. However, this national strategy on artificial intelligence is a living document that can be","line_no":903}
+{"page":23,"col":1,"y":499,"x":51,"x_end":150,"height":13,"n_words":3,"text":"revised as necessary.","line_no":904}
+{"page":23,"col":1,"y":530,"x":51,"x_end":138,"height":17,"n_words":2,"text":"VI. Conclusion","line_no":905}
+{"page":23,"col":1,"y":554,"x":87,"x_end":543,"height":13,"n_words":15,"text":"The National Artificial Intelligence Strategy was developed in the context of rapid changes in AI","line_no":906}
+{"page":23,"col":1,"y":569,"x":51,"x_end":543,"height":13,"n_words":14,"text":"technology. Thanks to the Royal Government and relevant ministries and institutions having paid close","line_no":907}
+{"page":23,"col":1,"y":585,"x":51,"x_end":543,"height":13,"n_words":16,"text":"attention to harnessing the benefits of digital technology, Cambodia has a suitable basis on which to","line_no":908}
+{"page":23,"col":1,"y":600,"x":51,"x_end":462,"height":13,"n_words":12,"text":"promote AI adoption and development in support of economic and social development.","line_no":909}
+{"page":23,"col":1,"y":615,"x":87,"x_end":543,"height":13,"n_words":12,"text":"Setting realistic strategic priorities, flexible strategic measures, and flagship activities that can","line_no":910}
+{"page":23,"col":1,"y":631,"x":51,"x_end":543,"height":13,"n_words":18,"text":"yield immediate results are the keys to finding a balance between the need to act quickly while maintaining","line_no":911}
+{"page":23,"col":1,"y":646,"x":51,"x_end":237,"height":13,"n_words":6,"text":"agility to respond to new developments.","line_no":912}
+{"page":23,"col":1,"y":662,"x":87,"x_end":544,"height":13,"n_words":11,"text":"Through collaboration between ministries, institutions, the private sector, academia, civil society","line_no":913}
+{"page":23,"col":1,"y":677,"x":51,"x_end":543,"height":13,"n_words":16,"text":"organizations, and all partners, Cambodia will be able to maximize the benefits and minimize the negative","line_no":914}
+{"page":23,"col":1,"y":693,"x":51,"x_end":465,"height":13,"n_words":15,"text":"impacts of AI and realize a vision to build an advanced future for Cambodian technology.","line_no":915}
+{"page":23,"col":1,"y":815,"x":51,"x_end":518,"height":12,"n_words":4,"text":"National AI Strategy 18","line_no":916}
+{"page":24,"col":1,"y":51,"x":42,"x_end":352,"height":17,"n_words":8,"text":"VII. Annex – Strategic Measures and their Timeframe","line_no":917}
+{"page":24,"col":1,"y":82,"x":51,"x_end":762,"height":13,"n_words":6,"text":"No. Strategic Measures Relevant Entities Timeframe","line_no":918}
+{"page":24,"col":1,"y":111,"x":292,"x_end":549,"height":13,"n_words":7,"text":"Strategic Priority 1 – Human Resource Development","line_no":919}
+{"page":24,"col":1,"y":133,"x":48,"x_end":732,"height":13,"n_words":18,"text":"1.1 Promote and support AI training for leaders of private enterprises. - MPTC in collaboration with MoC Continually","line_no":920}
+{"page":24,"col":1,"y":149,"x":450,"x_end":735,"height":13,"n_words":6,"text":"- Ministries and institutions participate (2025-2030)","line_no":921}
+{"page":24,"col":1,"y":164,"x":460,"x_end":506,"height":13,"n_words":1,"text":"sectorally","line_no":922}
+{"page":24,"col":1,"y":180,"x":450,"x_end":665,"height":13,"n_words":8,"text":"- Private enterprises join in building their own","line_no":923}
+{"page":24,"col":1,"y":195,"x":460,"x_end":509,"height":13,"n_words":1,"text":"capacities","line_no":924}
+{"page":24,"col":1,"y":211,"x":48,"x_end":728,"height":13,"n_words":21,"text":"1.2 Train 1000 technical talents in AI, data science, and related areas. - MPTC with support from MoEYS and MLVT 2025-2027","line_no":925}
+{"page":24,"col":1,"y":243,"x":48,"x_end":728,"height":13,"n_words":21,"text":"1.3 Promote the development and support the delivery of degree and certificate - MPTC with support from MoEYS and MLVT 2025-2027","line_no":926}
+{"page":24,"col":1,"y":258,"x":83,"x_end":650,"height":13,"n_words":14,"text":"programs in AI, data science, and related areas. - Higher-ed institutions and technical and","line_no":927}
+{"page":24,"col":1,"y":273,"x":460,"x_end":615,"height":13,"n_words":4,"text":"vocational training institutions to","line_no":928}
+{"page":24,"col":1,"y":289,"x":460,"x_end":511,"height":13,"n_words":1,"text":"participate","line_no":929}
+{"page":24,"col":1,"y":305,"x":48,"x_end":701,"height":13,"n_words":20,"text":"1.4 Explore the possibilities of attracting and nurturing high school students - MPTC and MoEYS to implement in tandem 2026","line_no":930}
+{"page":24,"col":1,"y":320,"x":83,"x_end":437,"height":13,"n_words":14,"text":"with the right predispositions to build a career in AI, data science, or related","line_no":931}
+{"page":24,"col":1,"y":336,"x":83,"x_end":406,"height":13,"n_words":9,"text":"areas. Female students should be given particular encouragement to","line_no":932}
+{"page":24,"col":1,"y":351,"x":83,"x_end":137,"height":13,"n_words":1,"text":"participate.","line_no":933}
+{"page":24,"col":1,"y":367,"x":48,"x_end":728,"height":13,"n_words":15,"text":"1.5 Coordinate and conduct supply-demand matchmaking between providers - MPTC in collaboration with sectoral 2025-2027","line_no":934}
+{"page":24,"col":1,"y":383,"x":83,"x_end":583,"height":13,"n_words":13,"text":"and deployers of AI solutions and related products (including training ministries and institutions","line_no":935}
+{"page":24,"col":1,"y":398,"x":83,"x_end":614,"height":13,"n_words":12,"text":"services for professionals) and relevant professional communities - Professionals participate, to gain","line_no":936}
+{"page":24,"col":1,"y":413,"x":460,"x_end":613,"height":13,"n_words":4,"text":"understanding and provide input","line_no":937}
+{"page":24,"col":1,"y":429,"x":48,"x_end":732,"height":13,"n_words":16,"text":"1.6 Instill a broad understanding of the general concepts, advantages, - MPTC leads the implementation Continually","line_no":938}
+{"page":24,"col":1,"y":445,"x":83,"x_end":735,"height":13,"n_words":17,"text":"disadvantages, basic use, ethical and responsible use, and self-protection - All ministries and institutions to participate (2025-2030)","line_no":939}
+{"page":24,"col":1,"y":460,"x":83,"x_end":634,"height":13,"n_words":13,"text":"from the risks of artificial intelligence technology - All stakeholders participate in raising","line_no":940}
+{"page":24,"col":1,"y":476,"x":460,"x_end":511,"height":13,"n_words":1,"text":"awareness","line_no":941}
+{"page":24,"col":1,"y":492,"x":48,"x_end":728,"height":13,"n_words":18,"text":"1.7 Compile and disseminate self-learning materials on AI and data literacy in - MPTC leads the implementation 2025-2027","line_no":942}
+{"page":24,"col":1,"y":507,"x":83,"x_end":651,"height":13,"n_words":8,"text":"various forms - All ministries and institutions implement","line_no":943}
+{"page":24,"col":1,"y":523,"x":460,"x_end":506,"height":13,"n_words":1,"text":"sectorally","line_no":944}
+{"page":24,"col":1,"y":547,"x":42,"x_end":793,"height":12,"n_words":4,"text":"National AI Strategy 19","line_no":945}
+{"page":25,"col":1,"y":51,"x":450,"x_end":653,"height":13,"n_words":7,"text":"- All stakeholders join in raising awareness","line_no":946}
+{"page":25,"col":1,"y":67,"x":48,"x_end":732,"height":13,"n_words":21,"text":"1.8 Integrate materials related to AI, data science, and related lessons into all - MoEYS to implement, with support from Continually","line_no":947}
+{"page":25,"col":1,"y":82,"x":83,"x_end":735,"height":13,"n_words":5,"text":"levels of education. MPTC (2025-2030)","line_no":948}
+{"page":25,"col":1,"y":98,"x":48,"x_end":701,"height":13,"n_words":24,"text":"1.9 Conduct a study on the potential impact of AI on the labor market and - MPTC and MLVT to implement in tandem 2026","line_no":949}
+{"page":25,"col":1,"y":114,"x":83,"x_end":414,"height":13,"n_words":8,"text":"propose risk mitigation measures, including protection, upskilling, and","line_no":950}
+{"page":25,"col":1,"y":129,"x":83,"x_end":439,"height":13,"n_words":12,"text":"providing alternative opportunities for groups likely to be affected by AI, with","line_no":951}
+{"page":25,"col":1,"y":145,"x":83,"x_end":372,"height":13,"n_words":9,"text":"special attention paid to women and other vulnerable groups.","line_no":952}
+{"page":25,"col":1,"y":161,"x":48,"x_end":732,"height":13,"n_words":16,"text":"1.10 Explore the possibilities of using, promoting, and supporting open-source - MPTC leads the implementation Continually","line_no":953}
+{"page":25,"col":1,"y":176,"x":83,"x_end":735,"height":13,"n_words":19,"text":"resources or other forms of open technologies (e.g., open weight models) - Partners, the private sector, and digital (2025-2030)","line_no":954}
+{"page":25,"col":1,"y":192,"x":460,"x_end":647,"height":13,"n_words":5,"text":"professional community to support and","line_no":955}
+{"page":25,"col":1,"y":207,"x":460,"x_end":542,"height":13,"n_words":2,"text":"provide feedback","line_no":956}
+{"page":25,"col":1,"y":231,"x":265,"x_end":576,"height":13,"n_words":9,"text":"Strategic Priority 2 – Data, Infrastructure, and Key Technologies","line_no":957}
+{"page":25,"col":1,"y":256,"x":48,"x_end":728,"height":13,"n_words":19,"text":"2.1 Induce public and private institutions in all sectors to properly collect and - MPTC leads the implementation 2025-2027","line_no":958}
+{"page":25,"col":1,"y":271,"x":83,"x_end":651,"height":13,"n_words":14,"text":"manage the data in their institutions and sectors - All ministries and institutions implement","line_no":959}
+{"page":25,"col":1,"y":287,"x":460,"x_end":506,"height":13,"n_words":1,"text":"sectorally","line_no":960}
+{"page":25,"col":1,"y":302,"x":450,"x_end":639,"height":13,"n_words":6,"text":"- Private sector joins in implementation","line_no":961}
+{"page":25,"col":1,"y":318,"x":48,"x_end":732,"height":13,"n_words":17,"text":"2.2 Support, coordinate, and encourage open data and data sharing initiatives - MPTC leads the implementation Continually","line_no":962}
+{"page":25,"col":1,"y":334,"x":450,"x_end":735,"height":13,"n_words":7,"text":"- All ministries and institutions implement (2025-2030)","line_no":963}
+{"page":25,"col":1,"y":349,"x":460,"x_end":506,"height":13,"n_words":1,"text":"sectorally","line_no":964}
+{"page":25,"col":1,"y":365,"x":450,"x_end":633,"height":13,"n_words":8,"text":"- Private sector and civil society join in","line_no":965}
+{"page":25,"col":1,"y":380,"x":460,"x_end":535,"height":13,"n_words":1,"text":"implementation","line_no":966}
+{"page":25,"col":1,"y":396,"x":48,"x_end":732,"height":13,"n_words":19,"text":"2.3 Promote the increase and sharing of Khmer language data and data related - MPTC leads the implementation Continually","line_no":967}
+{"page":25,"col":1,"y":411,"x":83,"x_end":735,"height":13,"n_words":19,"text":"to Cambodian culture and society, as well as data in each sector - All ministries and institutions implement (2025-2030)","line_no":968}
+{"page":25,"col":1,"y":427,"x":460,"x_end":506,"height":13,"n_words":1,"text":"sectorally","line_no":969}
+{"page":25,"col":1,"y":442,"x":450,"x_end":633,"height":13,"n_words":8,"text":"- Private sector and civil society join in","line_no":970}
+{"page":25,"col":1,"y":458,"x":460,"x_end":535,"height":13,"n_words":1,"text":"implementation","line_no":971}
+{"page":25,"col":1,"y":473,"x":450,"x_end":620,"height":13,"n_words":6,"text":"- Members of the public participate","line_no":972}
+{"page":25,"col":1,"y":489,"x":460,"x_end":595,"height":13,"n_words":4,"text":"according to their profession","line_no":973}
+{"page":25,"col":1,"y":547,"x":42,"x_end":793,"height":12,"n_words":4,"text":"National AI Strategy 20","line_no":974}
+{"page":26,"col":1,"y":51,"x":48,"x_end":728,"height":13,"n_words":19,"text":"2.4 Promote the use of cloud technology to contribute to increasing access to - MPTC leads the implementation 2025-2027","line_no":975}
+{"page":26,"col":1,"y":66,"x":83,"x_end":651,"height":13,"n_words":15,"text":"computing resources and technology component for AI adoption and - All ministries and institutions implement","line_no":976}
+{"page":26,"col":1,"y":82,"x":83,"x_end":506,"height":13,"n_words":2,"text":"development sectorally","line_no":977}
+{"page":26,"col":1,"y":98,"x":48,"x_end":732,"height":13,"n_words":14,"text":"2.5 Increase access to computing resources for AI research, development, and - MPTC Continually","line_no":978}
+{"page":26,"col":1,"y":113,"x":83,"x_end":735,"height":13,"n_words":2,"text":"innovation (2025-2030)","line_no":979}
+{"page":26,"col":1,"y":129,"x":48,"x_end":732,"height":13,"n_words":15,"text":"2.6 Promote, incentivize, and invest in key technologies to support critical or - MPTC Continually","line_no":980}
+{"page":26,"col":1,"y":145,"x":83,"x_end":735,"height":13,"n_words":4,"text":"large-scale use cases (2025-2030)","line_no":981}
+{"page":26,"col":1,"y":161,"x":48,"x_end":701,"height":13,"n_words":22,"text":"2.7 Conduct a study on the markets of computing resources, AI, and data in - MPTC to implement with cooperation from 2026","line_no":982}
+{"page":26,"col":1,"y":176,"x":83,"x_end":638,"height":13,"n_words":7,"text":"Cambodia the relevant ministries and the private","line_no":983}
+{"page":26,"col":1,"y":192,"x":460,"x_end":490,"height":13,"n_words":1,"text":"sector","line_no":984}
+{"page":26,"col":1,"y":247,"x":202,"x_end":639,"height":13,"n_words":13,"text":"Strategic Priority 3 – Promoting the AI Adoption and Development for Digital Government","line_no":985}
+{"page":26,"col":1,"y":271,"x":48,"x_end":728,"height":13,"n_words":21,"text":"3.1 Provide AI leadership training for leaders and senior officials from ministries - MPTC to oversee with CADT as the 2025-2027","line_no":986}
+{"page":26,"col":1,"y":286,"x":83,"x_end":561,"height":13,"n_words":4,"text":"and institutions implementing agency","line_no":987}
+{"page":26,"col":1,"y":302,"x":450,"x_end":655,"height":13,"n_words":6,"text":"- Ministries and institutions assign trainees","line_no":988}
+{"page":26,"col":1,"y":318,"x":48,"x_end":732,"height":13,"n_words":22,"text":"3.2 Provide technical training on AI, data science, and related areas to officers - MPTC to oversee with CADT as the Continually","line_no":989}
+{"page":26,"col":1,"y":333,"x":83,"x_end":735,"height":13,"n_words":14,"text":"from ministries and institutions based on their skill levels and work implementing agency (2025-2030)","line_no":990}
+{"page":26,"col":1,"y":348,"x":83,"x_end":655,"height":13,"n_words":7,"text":"priorities - Ministries and institutions assign trainees","line_no":991}
+{"page":26,"col":1,"y":364,"x":48,"x_end":732,"height":13,"n_words":20,"text":"3.3 Incorporate AI knowledge and skills into existing training digital literacy - MCS and MPTC to work in tandem Continually","line_no":992}
+{"page":26,"col":1,"y":380,"x":83,"x_end":735,"height":13,"n_words":6,"text":"training programs for civil servants (2025-2030)","line_no":993}
+{"page":26,"col":1,"y":396,"x":48,"x_end":732,"height":13,"n_words":18,"text":"3.4 Disseminate AI literacy to academic and administrative staff in public - MoEYS with support from MPTC Continually","line_no":994}
+{"page":26,"col":1,"y":411,"x":83,"x_end":735,"height":13,"n_words":5,"text":"education institutions, in phases (2025-2030)","line_no":995}
+{"page":26,"col":1,"y":427,"x":48,"x_end":732,"height":13,"n_words":16,"text":"3.5 Increase AI technology resources for digital government - MPTC with participation from ministries and Continually","line_no":996}
+{"page":26,"col":1,"y":443,"x":460,"x_end":735,"height":13,"n_words":2,"text":"institutions (2025-2030)","line_no":997}
+{"page":26,"col":1,"y":459,"x":48,"x_end":732,"height":13,"n_words":18,"text":"3.6 Promote the use existing AI-driven Digital Government Products and - MPTC with participation from ministries and Continually","line_no":998}
+{"page":26,"col":1,"y":474,"x":83,"x_end":735,"height":13,"n_words":12,"text":"promote the creation of new AI-driven Digital Government Products in institutions (2025-2030)","line_no":999}
+{"page":26,"col":1,"y":489,"x":83,"x_end":398,"height":13,"n_words":8,"text":"accordance with shared demand among ministries and institutions","line_no":1000}
+{"page":26,"col":1,"y":505,"x":48,"x_end":728,"height":13,"n_words":18,"text":"3.7 Implement pilot and flagship projects for AI adoption for internal work - MPTC leads the implementation 2025-2027","line_no":1001}
+{"page":26,"col":1,"y":521,"x":83,"x_end":636,"height":13,"n_words":11,"text":"improvement or better public service delivery. - Ministries and institutions participate","line_no":1002}
+{"page":26,"col":1,"y":547,"x":42,"x_end":793,"height":12,"n_words":4,"text":"National AI Strategy 21","line_no":1003}
+{"page":27,"col":1,"y":51,"x":48,"x_end":732,"height":13,"n_words":18,"text":"3.8 Promote ethical and responsible AI adoption in the public sector. - All ministries and institutions participate Continually","line_no":1004}
+{"page":27,"col":1,"y":66,"x":678,"x_end":735,"height":13,"n_words":1,"text":"(2025-2030)","line_no":1005}
+{"page":27,"col":1,"y":90,"x":277,"x_end":564,"height":13,"n_words":9,"text":"Strategic Priority 5 – Promoting Ethical and Responsible AI","line_no":1006}
+{"page":27,"col":1,"y":113,"x":48,"x_end":728,"height":13,"n_words":17,"text":"5.1 Prepare the National AI Governance Framework to harmonize governance - MPTC leads the implementation with 2025-2026","line_no":1007}
+{"page":27,"col":1,"y":128,"x":83,"x_end":615,"height":13,"n_words":13,"text":"from the national through sectoral to the enterprise levels participation from ministries and","line_no":1008}
+{"page":27,"col":1,"y":144,"x":460,"x_end":513,"height":13,"n_words":1,"text":"institutions","line_no":1009}
+{"page":27,"col":1,"y":159,"x":450,"x_end":614,"height":13,"n_words":6,"text":"- The private sector provides input","line_no":1010}
+{"page":27,"col":1,"y":175,"x":48,"x_end":728,"height":13,"n_words":17,"text":"5.2 Disseminate the AI ethics principles and the principles of responsible - MPTC leads the implementation 2025-2026","line_no":1011}
+{"page":27,"col":1,"y":191,"x":83,"x_end":646,"height":13,"n_words":13,"text":"development, deployment, and use of artificial intelligence - Ministries and institutions participate in","line_no":1012}
+{"page":27,"col":1,"y":206,"x":460,"x_end":611,"height":13,"n_words":5,"text":"dissemination and may adapt or","line_no":1013}
+{"page":27,"col":1,"y":222,"x":460,"x_end":641,"height":13,"n_words":5,"text":"complement the materials for sectoral","line_no":1014}
+{"page":27,"col":1,"y":237,"x":460,"x_end":535,"height":13,"n_words":1,"text":"implementation","line_no":1015}
+{"page":27,"col":1,"y":253,"x":48,"x_end":732,"height":13,"n_words":15,"text":"5.3 Compile, enhance, and disseminate technical resources that facilitate - MPTC leads the implementation Continually","line_no":1016}
+{"page":27,"col":1,"y":268,"x":83,"x_end":735,"height":13,"n_words":15,"text":"compliance with ethical principles and principles of responsible - Ministries and institutions participate in (2025-2030)","line_no":1017}
+{"page":27,"col":1,"y":284,"x":83,"x_end":527,"height":13,"n_words":5,"text":"development of artificial intelligence dissemination","line_no":1018}
+{"page":27,"col":1,"y":300,"x":48,"x_end":732,"height":13,"n_words":22,"text":"5.4 Prevent and mitigate the negative impacts of digital content created or - MInfo, MoI, and MPTC to work in tandem Continually","line_no":1019}
+{"page":27,"col":1,"y":315,"x":83,"x_end":735,"height":13,"n_words":13,"text":"modified using artificial intelligence - The private sector and the public to (2025-2030)","line_no":1020}
+{"page":27,"col":1,"y":331,"x":460,"x_end":511,"height":13,"n_words":1,"text":"participate","line_no":1021}
+{"page":27,"col":1,"y":347,"x":48,"x_end":732,"height":13,"n_words":20,"text":"5.5 Promote and support risk assessments of the use of artificial intelligence by - Ministries and institutions implement and Continually","line_no":1022}
+{"page":27,"col":1,"y":362,"x":83,"x_end":735,"height":13,"n_words":16,"text":"sector and by key institutions, with participation from relevant stakeholders promote assessment in their respective (2025-2030)","line_no":1023}
+{"page":27,"col":1,"y":378,"x":83,"x_end":495,"height":13,"n_words":6,"text":"according to each sectoral context sectors","line_no":1024}
+{"page":27,"col":1,"y":393,"x":450,"x_end":539,"height":13,"n_words":4,"text":"- MPTC to support","line_no":1025}
+{"page":27,"col":1,"y":409,"x":48,"x_end":701,"height":13,"n_words":21,"text":"5.6 Conduct a feasibility study for setting up a (regulatory) sandbox for artificial - MPTC to implement with participation from 2027","line_no":1026}
+{"page":27,"col":1,"y":424,"x":83,"x_end":624,"height":13,"n_words":5,"text":"intelligence relevant ministries and institutions","line_no":1027}
+{"page":27,"col":1,"y":440,"x":48,"x_end":701,"height":13,"n_words":19,"text":"5.7 Study the preparation of a response mechanism for artificial intelligence - MPTC to implement with participation from 2026","line_no":1028}
+{"page":27,"col":1,"y":456,"x":83,"x_end":624,"height":13,"n_words":5,"text":"incidents relevant ministries and institutions","line_no":1029}
+{"page":27,"col":1,"y":472,"x":48,"x_end":732,"height":13,"n_words":18,"text":"5.8 Strengthen understanding and respect for intellectual property within the - MPTC implements in participation with the Continually","line_no":1030}
+{"page":27,"col":1,"y":487,"x":83,"x_end":735,"height":13,"n_words":16,"text":"framework of the ethical and responsible use and development of artificial National Committee on Intellectual (2025-2030)","line_no":1031}
+{"page":27,"col":1,"y":503,"x":83,"x_end":552,"height":13,"n_words":3,"text":"intelligence Property Protection","line_no":1032}
+{"page":27,"col":1,"y":547,"x":42,"x_end":793,"height":12,"n_words":4,"text":"National AI Strategy 22","line_no":1033}
+{"page":28,"col":1,"y":51,"x":48,"x_end":732,"height":13,"n_words":16,"text":"5.9 Invest in research and training of human resources related to AI ethics, - MPTC Continually","line_no":1034}
+{"page":28,"col":1,"y":66,"x":83,"x_end":735,"height":13,"n_words":6,"text":"responsible AI and AI regulation (2025-2030)","line_no":1035}
+{"page":28,"col":1,"y":130,"x":206,"x_end":635,"height":13,"n_words":10,"text":"Strategic Priority 6 – Promoting Collaboration, Research, Development, and Innovation","line_no":1036}
+{"page":28,"col":1,"y":146,"x":48,"x_end":732,"height":13,"n_words":18,"text":"6.1 Strengthen cross-sectoral collaboration to promote the AI adoption and - All ministries and institutions and private Continually","line_no":1037}
+{"page":28,"col":1,"y":162,"x":83,"x_end":735,"height":13,"n_words":8,"text":"development enterprises from all sectors to participate (2025-2030)","line_no":1038}
+{"page":28,"col":1,"y":178,"x":48,"x_end":732,"height":13,"n_words":16,"text":"6.2 Create a conducive environment for collaboration and partnership between - MPTC leads the implementation Continually","line_no":1039}
+{"page":28,"col":1,"y":193,"x":83,"x_end":735,"height":13,"n_words":14,"text":"relevant stakeholders, including ministries, institutions, the private sector, - Ministries and institutions participate (2025-2030)","line_no":1040}
+{"page":28,"col":1,"y":209,"x":83,"x_end":211,"height":13,"n_words":4,"text":"academia, and civil society","line_no":1041}
+{"page":28,"col":1,"y":225,"x":48,"x_end":732,"height":13,"n_words":14,"text":"6.3 Establish collaboration with leading regional and global AI companies and - MPTC Continually","line_no":1042}
+{"page":28,"col":1,"y":240,"x":83,"x_end":735,"height":13,"n_words":2,"text":"institutions (2025-2030)","line_no":1043}
+{"page":28,"col":1,"y":256,"x":48,"x_end":732,"height":13,"n_words":19,"text":"6.4 Strengthen and expand global, regional, and bilateral AI collaboration and - MPTC implements with support from MFAIC Continually","line_no":1044}
+{"page":28,"col":1,"y":271,"x":83,"x_end":735,"height":13,"n_words":2,"text":"partnerships (2025-2030)","line_no":1045}
+{"page":28,"col":1,"y":287,"x":48,"x_end":732,"height":13,"n_words":17,"text":"6.5 Organize annual AI events to strengthen relations with relevant stakeholders - MPTC leads the implementation Continually","line_no":1046}
+{"page":28,"col":1,"y":303,"x":83,"x_end":735,"height":13,"n_words":10,"text":"both domestically and internationally - Ministries and institutions participate (2025-2030)","line_no":1047}
+{"page":28,"col":1,"y":319,"x":48,"x_end":732,"height":13,"n_words":14,"text":"6.6 Implement a multi-stakeholder approach to implementing strategic - MPTC leads the implementation Continually","line_no":1048}
+{"page":28,"col":1,"y":334,"x":83,"x_end":735,"height":13,"n_words":16,"text":"priorities in the National Artificial Intelligence Strategy through existing or - Ministries and institutions participate (2025-2030)","line_no":1049}
+{"page":28,"col":1,"y":350,"x":83,"x_end":258,"height":13,"n_words":4,"text":"additional mechanisms as necessary","line_no":1050}
+{"page":28,"col":1,"y":366,"x":48,"x_end":728,"height":13,"n_words":20,"text":"6.7 Promote and encourage AI research, development, and innovation, giving - MPTC, MoEYS, and MISTI to work in tandem 2025-2027","line_no":1051}
+{"page":28,"col":1,"y":381,"x":83,"x_end":619,"height":13,"n_words":17,"text":"priority to creating added value from AI for economic and social - Academia, the private sector, and","line_no":1052}
+{"page":28,"col":1,"y":396,"x":83,"x_end":618,"height":13,"n_words":4,"text":"development development partners participate","line_no":1053}
+{"page":28,"col":1,"y":412,"x":48,"x_end":641,"height":13,"n_words":21,"text":"6.8 Provide funding and incentives for new AI businesses and micro, small, and - MPTC with support from MEF and CDC","line_no":1054}
+{"page":28,"col":1,"y":428,"x":83,"x_end":209,"height":13,"n_words":2,"text":"medium-sized enterprises.","line_no":1055}
+{"page":28,"col":1,"y":459,"x":48,"x_end":728,"height":13,"n_words":21,"text":"6.9 Gradually invest in scientific research in artificial intelligence to accumulate - MPTC, MoEYS, and MISTI to work in tandem 2027-2030","line_no":1056}
+{"page":28,"col":1,"y":475,"x":83,"x_end":619,"height":13,"n_words":10,"text":"resources for the future. - Academia, the private sector, and","line_no":1057}
+{"page":28,"col":1,"y":490,"x":460,"x_end":618,"height":13,"n_words":3,"text":"development partners participate","line_no":1058}
+{"page":28,"col":1,"y":506,"x":48,"x_end":732,"height":13,"n_words":19,"text":"6.10 Establish research and innovation hubs or projects in collaboration with the - MPTC through collaboration with MoEYS Continually","line_no":1059}
+{"page":28,"col":1,"y":522,"x":83,"x_end":735,"height":13,"n_words":8,"text":"private sector and academic institutions. and MISTI (2025-2030)","line_no":1060}
+{"page":28,"col":1,"y":547,"x":42,"x_end":793,"height":12,"n_words":4,"text":"National AI Strategy 23","line_no":1061}
+{"page":29,"col":1,"y":42,"x":51,"x_end":129,"height":17,"n_words":2,"text":"VIII. Glossary","line_no":1062}
+{"page":29,"col":1,"y":66,"x":87,"x_end":113,"height":13,"n_words":1,"text":"[TBD]","line_no":1063}
+{"page":29,"col":1,"y":794,"x":51,"x_end":543,"height":12,"n_words":4,"text":"National AI Strategy 24","line_no":1064}

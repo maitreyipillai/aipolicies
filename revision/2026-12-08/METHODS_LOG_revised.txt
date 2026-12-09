@@ -153,12 +153,129 @@ in "_revised" so a session cannot confuse them with older versions.
 - binding_status is not coded in the interactive run; the API run produces it.
 - Codebook version is 2.0.2. Study measures are documented in section 4.4.
 
-12. Revised run details (to be filled in by whoever runs it)
-- Run by:
-- Plan and tool:
-- Model:
-- Prompts used:
-- Documents coded:
+12. Revised run details
+- Run by: Jonathan Pinckney, 2026-12-08, in one Claude Code session.
+- Plan and tool: Claude Code CLI on Windows 11, run locally in this repo.
+  Claude subscription (plan: [fill in]). No API key was used and the Anthropic
+  API was not called; Claude was the coder.
+- Model: Claude Opus 5.5 (claude-opus-5-5) for the main session and for every
+  coding subagent. Default settings; no temperature or other parameters set.
+- Instruction files: revision/2026-12-08/CLAUDE_revised.md,
+  coder_interactive_revised.md and codebook_detailed_revised.md (v2.0.2).
+  Coders also read prompts/coder_v1.md (decision procedure and boundaries only)
+  and the 30 calibration benchmarks
+  (data/benchmarks/gold_standard_v2_30_benchmarks.json).
+
+Prompts used
+- First prompt: "Follow revision/2026-12-08/CLAUDE_revised.md and
+  revision/2026-12-08/coder_interactive_revised.md. The codebook is
+  revision/2026-12-08/codebook_detailed_revised.md. Code every PDF in Policy
+  Documents/ that is not yet in data/coded_revised/, preparing documents first
+  as CLAUDE_revised.md says. Write output to data/coded_revised/"
+- Follow-up instructions, in order:
+  - "Do not code any of the four candidates that don't look like national
+    strategies"
+  - "Okay, please proceed with coding through all the documents"
+  - "Can we speed this up by dispatching separate agents to code documents 5
+    at a time?"
+  - Two rulings given as answers to questions from the session (below).
+- Coding brief: the main session wrote a brief that every coding subagent read
+  before coding. It restated the run rules from the instruction files, the two
+  author rulings, the front/back matter and foreword convention, and the rule
+  that garbled text is coded at confidence 1. It also gave the helper commands
+  and the format of the final report. An unchanged copy is saved as
+  revision/2026-12-08/CODER_BRIEF_revised.md. The paths in it point to the
+  session's temporary scratchpad, where the brief and the helper scripts lived
+  during the run; the helper scripts were not saved.
+- Subagent prompt, one per document: "Read the coding brief at [path] and
+  follow it exactly, including reading all the files it lists in section 1
+  before you code anything. Your assignment: code document [DOC_ID] (country,
+  title; EU member or not; data/units/[DOC_ID].jsonl). Other documents are
+  being coded concurrently by other agents; touch only this document's batch
+  file and CSV. Code all remaining units in batches of 20 until the end of the
+  document, then stop. If you run low on context before finishing, stop
+  cleanly after a completed append and report the next unit_seq. Finish with
+  the final report described in section 5 of the brief."
+
+Document preparation
+- Policy Documents/ held 65 PDFs. Five (US1, GER1, IND1, SING1, SING2) already
+  had manifest rows and units and were kept as they were. The other 60 were
+  copied into data/raw_policies/ and given rows in data/corpus_manifest.csv.
+  Years and issuers that could not be identified are PENDING.
+  is_translation = FALSE and source_language = en for all new rows.
+- R/01_extract.R and R/02_segment.R were run unchanged. 02_segment.R stopped on
+  SPAIN1 (a zero-row data frame of dropped lines). Its functions were sourced
+  unchanged and its main loop re-run with a per-document error catch, so the
+  other documents could be segmented. SPAIN1 has no units and was not coded;
+  it is a 2-page summary of SPAIN2, which was coded.
+- Not coded, by author decision (non-strategy documents): Czech3 (CzechTrade
+  brochure), HUN1 (slides to the OECD), KEN2 (implementation roadmap of
+  unclear authorship), THAI2 and THAI3 (slide presentations). They were
+  prepared (manifest rows, units) but not coded.
+- GER1.pdf and SING2.pdf in Policy Documents/ differ from the copies in
+  data/raw_policies/. The existing units were kept, so DEU_AISTRAT_2018 and
+  SGP_NAIS2_2023 were coded from the older versions.
+
+Coding procedure
+- Each document was coded start to finish by one fresh subagent, in batches of
+  20 units, in unit order. Rows were appended to
+  data/coded_revised/{doc_id}.csv with Python's csv module (UTF-8, QUOTE_ALL)
+  through a helper script. The helper checked the scores and fields before
+  writing and filled country, doc_id, page and unit_id from the manifest and
+  units file. Its checks: scores 0-3, RR 0 or 1, RR = 1 only when T4 = 0,
+  confidence 1-3, notes present for any theme >= 1.
+- Documents were taken in manifest order. The first (USA_AIAP_2025) was coded
+  alone. After that, up to 5 documents were coded at the same time, by author
+  instruction. This overrides the "one at a time" line in
+  coder_interactive_revised.md.
+- After each document finished, the main session checked that the CSV matched
+  the units file row for row (unit_seq, unit_id, page) and that no RR rule was
+  broken. It then logged the coder's review items in
+  data/coded_revised/README.md.
+- Run conventions:
+  - Front/back matter gets all zeros, confidence 3, notes "front/back matter".
+  - Forewords, prefaces and ministerial statements that survived segmentation
+    are treated the same way (codebook section 6.2).
+  - Units garbled by extraction are coded on what can be read, at confidence 1.
+
+Author rulings during the run
+- Foreign mechanisms: a mechanism of another country or body that a unit gives
+  as context, comparison or model is framing for this state and scores at most
+  1 on any theme. Only mechanisms this government adopts, proposes or commits
+  to can score 2 or 3. Seven documents finished before this ruling and were not
+  re-coded: USA_AIAP_2025, SGP_NAIS2_2023, SGP_NAIS_2019, AUS1,
+  DEU_AISTRAT_2018, AUSTRIA2 and IND_NAIS_2018.
+- EU members: EU law and programmes that an EU member applies, implements or
+  joins count as its own mechanisms and can score 2 or 3. For non-EU states, EU
+  law stays foreign. AUSTRIA1, Bulgaria1 and Czech2 finished before this
+  ruling; the affected units are listed in data/coded_revised/README.md for
+  re-scoring.
+- Not ruled on, applied by the session: Norway and Switzerland were treated as
+  non-EU, except where a unit states their own participation in an EU
+  programme. This needs author confirmation.
+
+Documents coded: 59 documents, 3,767 units, all complete
+  USA_AIAP_2025, DEU_AISTRAT_2018, IND_NAIS_2018, SGP_NAIS_2019,
+  SGP_NAIS2_2023, AUS1, AUSTRIA1, AUSTRIA2, Brazil1, Bulgaria1, Cambodia1,
+  CostaRica1large, Czech2, DEN1, EGY1, EGY2, EST1, EST2, ETH1, FIN1, GER2,
+  GHA1, GRE2, Greece1large, ICL1, IRE1, ISR1, ITA1, ITA2, KEN1, KOR1, LES1,
+  LITH1, LUX1, MAL1, MAL2, Malta1, MAUN1, MAURITIUS2, NIG1, NOR1, NZ1, Poland1,
+  Portugal1, Romania1, RWA1, SAU1, SLV1, SPAIN2, SWE1, SWE2, SWE3, SWZ1, UAE1,
+  UK1, UZB1, VIET1, ZAM1, ZIM1.
+- RR = 1: none.
+- Confidence 1: 862 units (22.9%), almost all because the extracted text is
+  garbled (multi-column layouts and tables interleaved by 01_extract.R).
+- Scores of 3: 19, in 9 documents:
+  - USA_AIAP_2025: 8 (T2, T3, T6)
+  - ETH1: 4 (T1, T3, T4)
+  - LES1: 2 (T4)
+  - one each (T4): IND_NAIS_2018, CostaRica1large, DEN1, IRE1, SPAIN2
+- Per-document review items, the progress table and the open questions for the
+  author are in data/coded_revised/README.md.
+- All output is scoring_route = interactive_session: a first pass that is not
+  reproducible. It must be superseded by an API run before anything is
+  reported. Documents with heavily garbled extraction should be re-extracted
+  first (listed in the README).
 
 13. Open issues
 - Adoption years for several strategies are unverified.

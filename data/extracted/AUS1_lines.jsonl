@@ -1,0 +1,1086 @@
+{"page":1,"col":1,"y":185,"x":59,"x_end":316,"height":46,"n_words":1,"text":"AUSTRALIA’S","line_no":1}
+{"page":1,"col":1,"y":230,"x":59,"x_end":387,"height":48,"n_words":3,"text":"AI ACTION PLAN","line_no":2}
+{"page":1,"col":1,"y":308,"x":62,"x_end":167,"height":24,"n_words":2,"text":"JUNE 2021","line_no":3}
+{"page":1,"col":1,"y":742,"x":81,"x_end":371,"height":24,"n_words":1,"text":"industry.gov.au/ai-action-plan","line_no":4}
+{"page":2,"col":1,"y":370,"x":96,"x_end":239,"height":10,"n_words":5,"text":"© Commonwealth of Australia 2021","line_no":5}
+{"page":2,"col":1,"y":387,"x":96,"x_end":262,"height":10,"n_words":5,"text":"Ownership of intellectual property rights","line_no":6}
+{"page":2,"col":1,"y":403,"x":96,"x_end":492,"height":10,"n_words":15,"text":"Unless otherwise noted, copyright (and any other intellectual property rights, if any) in this publication","line_no":7}
+{"page":2,"col":1,"y":414,"x":96,"x_end":268,"height":10,"n_words":7,"text":"is owned by the Commonwealth of Australia.","line_no":8}
+{"page":2,"col":1,"y":430,"x":96,"x_end":203,"height":10,"n_words":3,"text":"Creative Commons licence","line_no":9}
+{"page":2,"col":1,"y":447,"x":96,"x_end":140,"height":10,"n_words":1,"text":"Attribution","line_no":10}
+{"page":2,"col":1,"y":463,"x":96,"x_end":121,"height":10,"n_words":2,"text":"CC BY","line_no":11}
+{"page":2,"col":1,"y":518,"x":96,"x_end":470,"height":10,"n_words":14,"text":"All material in this publication is licensed under a Creative Commons Attribution 4.0 International","line_no":12}
+{"page":2,"col":1,"y":528,"x":96,"x_end":470,"height":10,"n_words":15,"text":"Licence, save for content supplied by third parties, logos, any material protected by trademark or","line_no":13}
+{"page":2,"col":1,"y":539,"x":96,"x_end":382,"height":10,"n_words":11,"text":"otherwise noted in this publication, and the Commonwealth Coat of Arms.","line_no":14}
+{"page":2,"col":1,"y":556,"x":96,"x_end":474,"height":10,"n_words":13,"text":"Creative Commons Attribution 4.0 International Licence is a standard form licence agreement that","line_no":15}
+{"page":2,"col":1,"y":567,"x":96,"x_end":484,"height":10,"n_words":16,"text":"allows you to copy, distribute, transmit and adapt this publication provided you attribute the work. A","line_no":16}
+{"page":2,"col":1,"y":578,"x":96,"x_end":436,"height":10,"n_words":9,"text":"summary of the licence terms is available from https://creativecommons.org/licenses/by/4.0/","line_no":17}
+{"page":2,"col":1,"y":594,"x":96,"x_end":442,"height":10,"n_words":8,"text":"The full licence terms are available from https://creativecommons.org/licenses/by/4.0/legalcode","line_no":18}
+{"page":2,"col":1,"y":611,"x":96,"x_end":475,"height":10,"n_words":13,"text":"Content contained herein should be attributed as Australia’s AI Action Plan, Australian Government","line_no":19}
+{"page":2,"col":1,"y":622,"x":96,"x_end":312,"height":10,"n_words":7,"text":"Department of Industry, Science, Energy and Resources.","line_no":20}
+{"page":2,"col":1,"y":639,"x":96,"x_end":192,"height":10.5,"n_words":2,"text":"ISBN: 978-1-922125-87-3","line_no":21}
+{"page":2,"col":1,"y":656,"x":96,"x_end":138,"height":10,"n_words":1,"text":"Disclaimer","line_no":22}
+{"page":2,"col":1,"y":672,"x":96,"x_end":462,"height":10,"n_words":13,"text":"The Australian Government as represented by the Department of Industry, Science, Energy and","line_no":23}
+{"page":2,"col":1,"y":683,"x":96,"x_end":483,"height":10,"n_words":16,"text":"Resources has exercised due care and skill in the preparation and compilation of the information and","line_no":24}
+{"page":2,"col":1,"y":694,"x":96,"x_end":482,"height":10,"n_words":13,"text":"data in this publication. Notwithstanding, the Commonwealth of Australia, its officers, employees, or","line_no":25}
+{"page":2,"col":1,"y":705,"x":96,"x_end":485,"height":10,"n_words":13,"text":"agents disclaim any liability, including liability for negligence, loss howsoever caused, damage, injury,","line_no":26}
+{"page":2,"col":1,"y":716,"x":96,"x_end":466,"height":10,"n_words":19,"text":"expense or cost incurred by any person as a result of accessing, using or relying upon any of the","line_no":27}
+{"page":2,"col":1,"y":726,"x":96,"x_end":476,"height":10,"n_words":15,"text":"information or data in this publication to the maximum extent permitted by law. No representation","line_no":28}
+{"page":2,"col":1,"y":737,"x":96,"x_end":495,"height":10,"n_words":16,"text":"expressed or implied is made as to the currency, accuracy, reliability or completeness of the information","line_no":29}
+{"page":2,"col":1,"y":748,"x":96,"x_end":496,"height":10,"n_words":16,"text":"contained in this publication. The reader should rely on their own inquiries to independently confirm the","line_no":30}
+{"page":2,"col":1,"y":759,"x":96,"x_end":490,"height":10,"n_words":15,"text":"information and comment on which they intend to act. This publication does not indicate commitment","line_no":31}
+{"page":2,"col":1,"y":770,"x":96,"x_end":333,"height":10,"n_words":10,"text":"by the Australian Government to a particular course of action.","line_no":32}
+{"page":2,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"iii Australia’s AI Action Plan","line_no":33}
+{"page":3,"col":1,"y":58,"x":96,"x_end":392,"height":29,"n_words":2,"text":"MINISTER’S FOREWORD","line_no":34}
+{"page":3,"col":1,"y":114,"x":108,"x_end":463,"height":12,"n_words":10,"text":"Artificial intelligence (AI) presents incredible opportunities to grow our economy,","line_no":35}
+{"page":3,"col":1,"y":126,"x":108,"x_end":470,"height":12,"n_words":15,"text":"create jobs, stimulate businesses, and by doing so, can also improve our day to day","line_no":36}
+{"page":3,"col":1,"y":138,"x":108,"x_end":481,"height":12,"n_words":13,"text":"lives. Australians are already using AI every day. We’re organising our daily schedules","line_no":37}
+{"page":3,"col":1,"y":150,"x":108,"x_end":474,"height":12,"n_words":12,"text":"using voice assistants and taking recommendations on the movies we should watch.","line_no":38}
+{"page":3,"col":1,"y":162,"x":108,"x_end":456,"height":12,"n_words":13,"text":"AI helps our manufacturers create new and better products. It helps predict and","line_no":39}
+{"page":3,"col":1,"y":174,"x":108,"x_end":465,"height":12,"n_words":15,"text":"prevent the spread of bushfires. It also helps speed up our ability to diagnose and","line_no":40}
+{"page":3,"col":1,"y":186,"x":108,"x_end":248,"height":12,"n_words":5,"text":"treat diseases such as COVID-19.","line_no":41}
+{"page":3,"col":1,"y":225,"x":96,"x_end":477,"height":10,"n_words":17,"text":"It has been estimated that AI could contribute more than $20 trillion dollars to the global economy","line_no":42}
+{"page":3,"col":1,"y":236,"x":96,"x_end":472,"height":10,"n_words":20,"text":"by 2030 . To take advantage of the opportunities AI presents, it is vital that as a nation we harness","line_no":43}
+{"page":3,"col":1,"y":246,"x":96,"x_end":474,"height":10,"n_words":16,"text":"our collective capabilities, talent and resources to be both early adopters of AI, but also significant","line_no":44}
+{"page":3,"col":1,"y":257,"x":96,"x_end":277,"height":10,"n_words":7,"text":"contributors to the progress of this technology.","line_no":45}
+{"page":3,"col":1,"y":274,"x":96,"x_end":488,"height":10,"n_words":15,"text":"Australia’s AI Action Plan sets out the Australian Government’s path forward to ensure we responsibly","line_no":46}
+{"page":3,"col":1,"y":285,"x":96,"x_end":479,"height":10,"n_words":18,"text":"leverage AI to further strengthen our economy and lift the quality of life for all Australians. The new","line_no":47}
+{"page":3,"col":1,"y":296,"x":96,"x_end":479,"height":10,"n_words":16,"text":"actions in this plan build on the strong foundations the Australian Government has previously put in","line_no":48}
+{"page":3,"col":1,"y":306,"x":96,"x_end":279,"height":10,"n_words":8,"text":"place to grow our digital and broader economy.","line_no":49}
+{"page":3,"col":1,"y":323,"x":96,"x_end":484,"height":10,"n_words":17,"text":"This plan will ensure AI is used and developed to practically improve our lives, guided by appropriate","line_no":50}
+{"page":3,"col":1,"y":334,"x":96,"x_end":475,"height":10,"n_words":14,"text":"security and ethical considerations. We are committed to ensuring everyone has an opportunity to","line_no":51}
+{"page":3,"col":1,"y":345,"x":96,"x_end":482,"height":10,"n_words":14,"text":"benefit from these new technologies, and that their use and development reflects Australia’s diverse","line_no":52}
+{"page":3,"col":1,"y":356,"x":96,"x_end":140,"height":10,"n_words":1,"text":"community.","line_no":53}
+{"page":3,"col":1,"y":372,"x":96,"x_end":491,"height":10,"n_words":17,"text":"As a key part of the Australian Government’s Digital Economy Strategy, the AI Action Plan will support","line_no":54}
+{"page":3,"col":1,"y":383,"x":96,"x_end":463,"height":10,"n_words":14,"text":"businesses to enter new markets, invest in their own digital transformation, and deliver globally","line_no":55}
+{"page":3,"col":1,"y":394,"x":96,"x_end":229,"height":10,"n_words":4,"text":"competitive products and services.","line_no":56}
+{"page":3,"col":1,"y":411,"x":96,"x_end":491,"height":10,"n_words":14,"text":"This will in turn uplift businesses across the economy, boosting their productivity and competitiveness,","line_no":57}
+{"page":3,"col":1,"y":422,"x":96,"x_end":485,"height":10,"n_words":16,"text":"helping them to increase revenue and employ more Australians. To ensure those benefits can be fully","line_no":58}
+{"page":3,"col":1,"y":432,"x":96,"x_end":484,"height":10,"n_words":15,"text":"realised, there is a need for collaboration between our researchers, academics and our industries. For","line_no":59}
+{"page":3,"col":1,"y":443,"x":96,"x_end":496,"height":10,"n_words":15,"text":"that reason, it is important that many of the initiatives being pursued have increasing commercialisation","line_no":60}
+{"page":3,"col":1,"y":454,"x":96,"x_end":177,"height":10,"n_words":4,"text":"as a central principle.","line_no":61}
+{"page":3,"col":1,"y":471,"x":96,"x_end":481,"height":10,"n_words":16,"text":"Building our domestic capability in AI also ensures we are well prepared to counter national security","line_no":62}
+{"page":3,"col":1,"y":482,"x":96,"x_end":489,"height":10,"n_words":13,"text":"threats, while simultaneously supporting innovation and developing Australia’s AI expertise in areas of","line_no":63}
+{"page":3,"col":1,"y":492,"x":96,"x_end":495,"height":10,"n_words":19,"text":"competitive strength. For instance, it is clear that AI has great potential and an important part to play in","line_no":64}
+{"page":3,"col":1,"y":503,"x":96,"x_end":494,"height":10,"n_words":12,"text":"Australia’s manufacturing sector and especially for Australia’s 6 National Manufacturing Priorities under","line_no":65}
+{"page":3,"col":1,"y":514,"x":96,"x_end":497,"height":10,"n_words":16,"text":"our Modern Manufacturing Strategy. Whether it is in the areas of resources and critical minerals, medical","line_no":66}
+{"page":3,"col":1,"y":525,"x":96,"x_end":483,"height":10,"n_words":15,"text":"products, or the opportunities of space, we have already seen the enhancements to productivity and","line_no":67}
+{"page":3,"col":1,"y":536,"x":96,"x_end":401,"height":10,"n_words":13,"text":"enterprise that AI brings, and the government is intent on seeing that continue.","line_no":68}
+{"page":3,"col":1,"y":552,"x":96,"x_end":483,"height":10,"n_words":17,"text":"The AI Action Plan brings the Australian Government’s direct investment in AI to almost half a billion","line_no":69}
+{"page":3,"col":1,"y":563,"x":96,"x_end":467,"height":10,"n_words":15,"text":"dollars since 2018. The government is committed to elevating Australia to a world leading digital","line_no":70}
+{"page":3,"col":1,"y":574,"x":96,"x_end":362,"height":10,"n_words":12,"text":"economy and a global leader in the development and adoption of AI.","line_no":71}
+{"page":3,"col":1,"y":599,"x":96,"x_end":207,"height":11,"n_words":5,"text":"The Hon Christian Porter MP","line_no":72}
+{"page":3,"col":1,"y":616,"x":96,"x_end":270,"height":10,"n_words":6,"text":"Minister for Industry, Science and Technology","line_no":73}
+{"page":3,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"1 Australia’s AI Action Plan","line_no":74}
+{"page":4,"col":1,"y":58,"x":96,"x_end":233,"height":29,"n_words":1,"text":"CONTENTS","line_no":75}
+{"page":4,"col":1,"y":95,"x":96,"x_end":497,"height":15,"n_words":38,"text":"MINISTER’S FOREWORD. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 1","line_no":76}
+{"page":4,"col":1,"y":116,"x":96,"x_end":497,"height":15,"n_words":43,"text":"STRATEGIC VISION .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 3","line_no":77}
+{"page":4,"col":1,"y":137,"x":96,"x_end":497,"height":15,"n_words":34,"text":"AUSTRALIA’S AI ACTION PLAN.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 5","line_no":78}
+{"page":4,"col":1,"y":158,"x":96,"x_end":497,"height":15,"n_words":37,"text":"ACTION PLAN OVERVIEW.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 6","line_no":79}
+{"page":4,"col":1,"y":179,"x":96,"x_end":498,"height":15,"n_words":27,"text":"HOW AI IS TRANSFORMING AUSTRALIA .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 7","line_no":80}
+{"page":4,"col":1,"y":200,"x":96,"x_end":363,"height":15,"n_words":5,"text":"FOCUS ONE: DEVELOPING AND ADOPTING","line_no":81}
+{"page":4,"col":1,"y":215,"x":96,"x_end":497,"height":15,"n_words":21,"text":"AI TO TRANSFORM AUSTRALIAN BUSINESSES .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 11","line_no":82}
+{"page":4,"col":1,"y":236,"x":96,"x_end":387,"height":15,"n_words":6,"text":"FOCUS TWO: CREATING AN ENVIRONMENT TO","line_no":83}
+{"page":4,"col":1,"y":251,"x":96,"x_end":497,"height":15,"n_words":16,"text":"GROW AND ATTRACT THE WORLD’S BEST AI TALENT.  .  .  .  .  .  .  . 14","line_no":84}
+{"page":4,"col":1,"y":272,"x":96,"x_end":449,"height":15,"n_words":7,"text":"FOCUS THREE: USING CUTTING EDGE AI TECHNOLOGIES","line_no":85}
+{"page":4,"col":1,"y":287,"x":96,"x_end":498,"height":15,"n_words":17,"text":"TO SOLVE AUSTRALIA’S NATIONAL CHALLENGES. .  .  .  .  .  .  .  .  .  .  .  . 17","line_no":86}
+{"page":4,"col":1,"y":308,"x":96,"x_end":453,"height":15,"n_words":8,"text":"FOCUS FOUR: MAKING AUSTRALIA A GLOBAL LEADER IN","line_no":87}
+{"page":4,"col":1,"y":323,"x":96,"x_end":497,"height":15,"n_words":31,"text":"RESPONSIBLE AND INCLUSIVE AI . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 19","line_no":88}
+{"page":4,"col":1,"y":344,"x":96,"x_end":344,"height":15,"n_words":5,"text":"DIRECT AI 2021–22 BUDGET MEASURES:","line_no":89}
+{"page":4,"col":1,"y":359,"x":96,"x_end":497,"height":15,"n_words":27,"text":"IMPLEMENTATION AND NEXT STEPS. .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 22","line_no":90}
+{"page":4,"col":1,"y":380,"x":96,"x_end":497,"height":15,"n_words":43,"text":"REFERENCE LIST.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 27","line_no":91}
+{"page":4,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"2 Australia’s AI Action Plan","line_no":92}
+{"page":5,"col":1,"y":58,"x":96,"x_end":328,"height":29,"n_words":2,"text":"STRATEGIC VISION","line_no":93}
+{"page":5,"col":1,"y":114,"x":108,"x_end":458,"height":12,"n_words":14,"text":"Our vision is to establish Australia as a global leader in developing and adopting","line_no":94}
+{"page":5,"col":1,"y":126,"x":108,"x_end":259,"height":12,"n_words":5,"text":"trusted, secure and responsible AI.","line_no":95}
+{"page":5,"col":1,"y":165,"x":96,"x_end":465,"height":10,"n_words":16,"text":"Artificial intelligence is having an impact on how we work, live and play. AI technologies already","line_no":96}
+{"page":5,"col":1,"y":176,"x":96,"x_end":484,"height":10,"n_words":18,"text":"enable our phones and power our online searches. Farmers use AI solutions to inform how to tend to","line_no":97}
+{"page":5,"col":1,"y":186,"x":96,"x_end":479,"height":10,"n_words":16,"text":"their crops. Small businesses use AI to better understand their customers. Builders use it to monitor","line_no":98}
+{"page":5,"col":1,"y":197,"x":96,"x_end":491,"height":10,"n_words":17,"text":"compliance. AI helps us to screen for cancer, detect COVID19 and treat anxiety disorders. On a national","line_no":99}
+{"page":5,"col":1,"y":208,"x":96,"x_end":412,"height":10,"n_words":14,"text":"level, AI is keeping us safe and secure by helping counter national security threats.","line_no":100}
+{"page":5,"col":1,"y":225,"x":96,"x_end":491,"height":10,"n_words":17,"text":"This is just the beginning. We’re in the early stages of a major technological transformation. If Australia","line_no":101}
+{"page":5,"col":1,"y":236,"x":96,"x_end":462,"height":10,"n_words":12,"text":"captures the benefits of this transformation, the opportunities are immense. Innovations driven","line_no":102}
+{"page":5,"col":1,"y":246,"x":96,"x_end":470,"height":10,"n_words":17,"text":"by digital technologies, including AI, could add up to $315 billion to our economy by 2028 (Alpha","line_no":103}
+{"page":5,"col":1,"y":257,"x":96,"x_end":479,"height":10,"n_words":15,"text":"Beta 2018). AI will continue to bolster other digital technologies and elevate human knowledge and","line_no":104}
+{"page":5,"col":1,"y":268,"x":96,"x_end":488,"height":10,"n_words":18,"text":"capability to new levels. New jobs can flow from this growth, with estimates that by 2034, there could","line_no":105}
+{"page":5,"col":1,"y":279,"x":96,"x_end":331,"height":10,"n_words":9,"text":"be 1.2 million new technology jobs realised (Faethm 2020:11).","line_no":106}
+{"page":5,"col":1,"y":296,"x":96,"x_end":492,"height":10,"n_words":17,"text":"Australia is well placed to seize these opportunities and achieve our vision. Australia is already a leader","line_no":107}
+{"page":5,"col":1,"y":306,"x":96,"x_end":492,"height":10,"n_words":16,"text":"in strategic fields of AI like computer vision, deep learning, field robotics, neural networks and machine","line_no":108}
+{"page":5,"col":1,"y":317,"x":96,"x_end":471,"height":10,"n_words":15,"text":"learning. Globally, Australia is a leader in AI research with our academic publications having more","line_no":109}
+{"page":5,"col":1,"y":328,"x":96,"x_end":486,"height":10,"n_words":17,"text":"impact in terms of frequency of citation than research from many other countries (Zhang et al. 2021).","line_no":110}
+{"page":5,"col":1,"y":339,"x":96,"x_end":417,"height":10,"n_words":11,"text":"These strengths provide a solid foundation for an increasingly AI-enabled economy.","line_no":111}
+{"page":5,"col":1,"y":356,"x":96,"x_end":473,"height":10,"n_words":15,"text":"Australia also has the right whole-of-economy settings in place. We have the right foundations for","line_no":112}
+{"page":5,"col":1,"y":366,"x":96,"x_end":486,"height":10,"n_words":15,"text":"growing our digital economy. Australia has a competitive, market driven economy with free and open","line_no":113}
+{"page":5,"col":1,"y":377,"x":96,"x_end":494,"height":10,"n_words":17,"text":"trade, strong digital infrastructure and a pipeline of skills that creates the right environment for firms to","line_no":114}
+{"page":5,"col":1,"y":388,"x":96,"x_end":277,"height":10,"n_words":9,"text":"adopt AI as more products come on to market.","line_no":115}
+{"page":5,"col":1,"y":405,"x":96,"x_end":484,"height":10,"n_words":14,"text":"This suite of policies provide support for business adoption of emerging technologies. These broader","line_no":116}
+{"page":5,"col":1,"y":416,"x":96,"x_end":484,"height":10,"n_words":14,"text":"policies, whether specific or more structural, are supporting adoption of emerging technology like AI","line_no":117}
+{"page":5,"col":1,"y":426,"x":96,"x_end":140,"height":10,"n_words":2,"text":"in Australia.","line_no":118}
+{"page":5,"col":1,"y":443,"x":96,"x_end":481,"height":10,"n_words":17,"text":"The new measures announced in the 2021–22 Budget and outlined in this Action Plan build on these","line_no":119}
+{"page":5,"col":1,"y":454,"x":96,"x_end":494,"height":10,"n_words":13,"text":"existing policies by providing targeted assistance to specifically support the adoption and development","line_no":120}
+{"page":5,"col":1,"y":465,"x":96,"x_end":307,"height":10,"n_words":11,"text":"of AI in Australia, to drive a range of desired outcomes.","line_no":121}
+{"page":5,"col":1,"y":482,"x":96,"x_end":487,"height":10,"n_words":17,"text":"The time for further action is now. We are not alone in recognising the enormous economic, scientific,","line_no":122}
+{"page":5,"col":1,"y":492,"x":96,"x_end":492,"height":10,"n_words":15,"text":"social, and environmental benefits AI provides, with global investment in AI continuing to increase, and","line_no":123}
+{"page":5,"col":1,"y":503,"x":96,"x_end":477,"height":10,"n_words":16,"text":"the pace of AI product development accelerating. To capture these benefits, the AI Action Plan will","line_no":124}
+{"page":5,"col":1,"y":514,"x":96,"x_end":452,"height":10,"n_words":12,"text":"coordinate the efforts and focus of government, businesses, researchers and the community.","line_no":125}
+{"page":5,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"3 Australia’s AI Action Plan","line_no":126}
+{"page":6,"col":1,"y":223,"x":213,"x_end":391,"height":31,"n_words":3,"text":"What is artificial","line_no":127}
+{"page":6,"col":1,"y":253,"x":213,"x_end":401,"height":31,"n_words":2,"text":"intelligence (AI)?","line_no":128}
+{"page":6,"col":1,"y":292,"x":213,"x_end":442,"height":14,"n_words":7,"text":"AI is a collection of interrelated technologies","line_no":129}
+{"page":6,"col":1,"y":307,"x":213,"x_end":394,"height":14,"n_words":7,"text":"that can be used to solve problems","line_no":130}
+{"page":6,"col":1,"y":321,"x":213,"x_end":438,"height":14,"n_words":6,"text":"autonomously and perform tasks to achieve","line_no":131}
+{"page":6,"col":1,"y":335,"x":213,"x_end":435,"height":14,"n_words":8,"text":"defined objectives. In some cases, it can do","line_no":132}
+{"page":6,"col":1,"y":350,"x":213,"x_end":440,"height":14,"n_words":7,"text":"this without explicit guidance from a human","line_no":133}
+{"page":6,"col":1,"y":364,"x":213,"x_end":432,"height":14,"n_words":8,"text":"being (Hajkowicz et al. 2019:15). AI is more","line_no":134}
+{"page":6,"col":1,"y":379,"x":213,"x_end":432,"height":14,"n_words":6,"text":"than just the mathematical algorithms that","line_no":135}
+{"page":6,"col":1,"y":393,"x":213,"x_end":445,"height":14,"n_words":8,"text":"enable a computer to learn from text, images","line_no":136}
+{"page":6,"col":1,"y":407,"x":213,"x_end":446,"height":14,"n_words":9,"text":"or sounds. It is the ability for a computational","line_no":137}
+{"page":6,"col":1,"y":422,"x":213,"x_end":452,"height":14,"n_words":7,"text":"system to sense its environment, learn, predict","line_no":138}
+{"page":6,"col":1,"y":436,"x":213,"x_end":449,"height":14,"n_words":7,"text":"and take independent action to control virtual","line_no":139}
+{"page":6,"col":1,"y":451,"x":213,"x_end":343,"height":14,"n_words":3,"text":"or physical infrastructure.","line_no":140}
+{"page":6,"col":1,"y":776,"x":35,"x_end":154,"height":12,"n_words":5,"text":"Farmers use AI solutions to","line_no":141}
+{"page":6,"col":1,"y":788,"x":35,"x_end":153,"height":12,"n_words":6,"text":"inform how to tend to their","line_no":142}
+{"page":6,"col":1,"y":797,"x":35,"x_end":220,"height":12,"n_words":9,"text":"crops. 4 Image credit: Australia’s Getty AI Action Plan","line_no":143}
+{"page":7,"col":1,"y":58,"x":96,"x_end":471,"height":29,"n_words":4,"text":"AUSTRALIA’S AI ACTION PLAN","line_no":144}
+{"page":7,"col":1,"y":93,"x":96,"x_end":452,"height":10,"n_words":15,"text":"The AI Action Plan is a key feature of the Australian Government’s Digital Economy Strategy.","line_no":145}
+{"page":7,"col":1,"y":110,"x":96,"x_end":490,"height":10,"n_words":15,"text":"The Digital Economy Strategy aims to deliver on the Australian Government’s ambition for Australia to","line_no":146}
+{"page":7,"col":1,"y":120,"x":96,"x_end":490,"height":10,"n_words":15,"text":"be a leading digital economy and society by 2030. Building capability in emerging technologies within","line_no":147}
+{"page":7,"col":1,"y":131,"x":96,"x_end":235,"height":10,"n_words":7,"text":"the digital economy, such as AI, will:","line_no":148}
+{"page":7,"col":1,"y":148,"x":96,"x_end":241,"height":10,"n_words":5,"text":" drive productivity and prosperity","line_no":149}
+{"page":7,"col":1,"y":163,"x":96,"x_end":156,"height":10,"n_words":3,"text":" create jobs","line_no":150}
+{"page":7,"col":1,"y":178,"x":96,"x_end":313,"height":10,"n_words":10,"text":" enable us to solve the real-world problems of today","line_no":151}
+{"page":7,"col":1,"y":192,"x":96,"x_end":291,"height":10,"n_words":8,"text":" grow the businesses and sectors of tomorrow.","line_no":152}
+{"page":7,"col":1,"y":212,"x":96,"x_end":481,"height":10,"n_words":16,"text":"The AI Action Plan contributes to this by setting out the Australian Government’s vision for Australia","line_no":153}
+{"page":7,"col":1,"y":223,"x":96,"x_end":474,"height":10,"n_words":17,"text":"to be a global leader in developing and adopting trusted, secure and responsible AI. It outlines the","line_no":154}
+{"page":7,"col":1,"y":234,"x":96,"x_end":480,"height":10,"n_words":17,"text":"actions the government is taking to realise this vision and ensure everyone will share the benefits of","line_no":155}
+{"page":7,"col":1,"y":245,"x":96,"x_end":486,"height":10,"n_words":13,"text":"an AI-enabled economy. Taking these steps will lift our competitive capabilities, enable industry-wide","line_no":156}
+{"page":7,"col":1,"y":255,"x":96,"x_end":485,"height":10,"n_words":13,"text":"transformation and secure Australia’s future prosperity by unlocking local jobs and economic growth.","line_no":157}
+{"page":7,"col":1,"y":272,"x":96,"x_end":465,"height":10,"n_words":15,"text":"Australian Government support for AI adoption and development is not new. The AI Action Plan","line_no":158}
+{"page":7,"col":1,"y":283,"x":96,"x_end":491,"height":10,"n_words":17,"text":"represents a focusing of new and existing initiatives and policy settings, and draws together a range of","line_no":159}
+{"page":7,"col":1,"y":294,"x":96,"x_end":322,"height":10,"n_words":8,"text":"actions across government. This includes a combination of:","line_no":160}
+{"page":7,"col":1,"y":310,"x":96,"x_end":384,"height":10,"n_words":11,"text":" AI direct measures, including those announced in the 2021–22 Budget","line_no":161}
+{"page":7,"col":1,"y":325,"x":96,"x_end":494,"height":11,"n_words":18,"text":" Programs and incentives that drive the growth of technology and digital skills, where AI can be a","line_no":162}
+{"page":7,"col":1,"y":336,"x":114,"x_end":212,"height":10,"n_words":4,"text":"key or crucial component","line_no":163}
+{"page":7,"col":1,"y":351,"x":96,"x_end":495,"height":10,"n_words":13,"text":" Foundational policy settings that support business, innovation and the Australian economy, where","line_no":164}
+{"page":7,"col":1,"y":362,"x":114,"x_end":319,"height":10,"n_words":9,"text":"the benefit extends to driving the development of AI.","line_no":165}
+{"page":7,"col":1,"y":382,"x":96,"x_end":488,"height":10,"n_words":16,"text":"The development of the AI Action Plan complements the work of state and territory governments and","line_no":166}
+{"page":7,"col":1,"y":392,"x":96,"x_end":149,"height":10,"n_words":3,"text":"has drawn on:","line_no":167}
+{"page":7,"col":1,"y":409,"x":96,"x_end":317,"height":10,"n_words":9,"text":" nearly 90 public submissions to the discussion paper","line_no":168}
+{"page":7,"col":1,"y":424,"x":96,"x_end":307,"height":10,"n_words":6,"text":" multiple stakeholder workshops and consultations","line_no":169}
+{"page":7,"col":1,"y":439,"x":96,"x_end":377,"height":10,"n_words":10,"text":" insights from the government’s 2019 national AI summit (Techtonic).","line_no":170}
+{"page":7,"col":1,"y":459,"x":96,"x_end":498,"height":10,"n_words":15,"text":"It also aligns with other priority areas of government, including our Modern Manufacturing Strategy. This","line_no":171}
+{"page":7,"col":1,"y":469,"x":96,"x_end":484,"height":10,"n_words":14,"text":"strategy will see Australia be recognised as a high-quality and sustainable manufacturing nation, and","line_no":172}
+{"page":7,"col":1,"y":480,"x":96,"x_end":358,"height":10,"n_words":12,"text":"create jobs for now and future generations. It is also consistent with:","line_no":173}
+{"page":7,"col":1,"y":497,"x":96,"x_end":466,"height":10,"n_words":15,"text":" our commitment to creating a safer online world for Australians through our Cyber Security","line_no":174}
+{"page":7,"col":1,"y":508,"x":114,"x_end":169,"height":10,"n_words":2,"text":"Strategy 2020","line_no":175}
+{"page":7,"col":1,"y":523,"x":96,"x_end":366,"height":10,"n_words":13,"text":" our desire to create a high-skilled workforce for jobs of the future","line_no":176}
+{"page":7,"col":1,"y":537,"x":96,"x_end":497,"height":10,"n_words":14,"text":" the government’s commitment to provide the right incentives to businesses and innovators through","line_no":177}
+{"page":7,"col":1,"y":548,"x":114,"x_end":159,"height":10,"n_words":2,"text":"lower taxes.","line_no":178}
+{"page":7,"col":1,"y":568,"x":96,"x_end":483,"height":10,"n_words":12,"text":"Realising the Australian Government’s vision for AI will require governments, businesses, researchers","line_no":179}
+{"page":7,"col":1,"y":579,"x":96,"x_end":222,"height":10,"n_words":5,"text":"and individuals to work together.","line_no":180}
+{"page":7,"col":1,"y":600,"x":96,"x_end":307,"height":23,"n_words":4,"text":"Action plan focus areas","line_no":181}
+{"page":7,"col":1,"y":629,"x":96,"x_end":328,"height":10,"n_words":11,"text":"The AI Action Plan will be implemented under 4 focus areas.","line_no":182}
+{"page":7,"col":1,"y":646,"x":96,"x_end":475,"height":11,"n_words":15,"text":" Focus one: Developing and adopting AI to transform Australian businesses – support to help","line_no":183}
+{"page":7,"col":1,"y":657,"x":114,"x_end":467,"height":10,"n_words":13,"text":"businesses develop and adopt AI technologies to create jobs and increase their productivity","line_no":184}
+{"page":7,"col":1,"y":668,"x":114,"x_end":193,"height":10,"n_words":2,"text":"and competitiveness","line_no":185}
+{"page":7,"col":1,"y":682,"x":96,"x_end":486,"height":11,"n_words":18,"text":" Focus two: Creating an environment to grow and attract the world’s best AI talent – support to","line_no":186}
+{"page":7,"col":1,"y":693,"x":114,"x_end":382,"height":10,"n_words":10,"text":"ensure our businesses have access to world-class talent and expertise","line_no":187}
+{"page":7,"col":1,"y":708,"x":96,"x_end":497,"height":11,"n_words":15,"text":" Focus three: Using cutting edge AI technologies to solve Australia’s national challenges – support","line_no":188}
+{"page":7,"col":1,"y":719,"x":114,"x_end":471,"height":10,"n_words":12,"text":"to harness Australia’s world-leading AI research capabilities to solve national challenges, and","line_no":189}
+{"page":7,"col":1,"y":730,"x":114,"x_end":347,"height":10,"n_words":10,"text":"ensure all Australians have an opportunity to benefit from AI","line_no":190}
+{"page":7,"col":1,"y":744,"x":96,"x_end":485,"height":11,"n_words":17,"text":" Focus four: Making Australia a global leader in responsible and inclusive AI – support to ensure","line_no":191}
+{"page":7,"col":1,"y":755,"x":114,"x_end":373,"height":10,"n_words":11,"text":"AI is inclusive and technologies are built to reflect Australian values","line_no":192}
+{"page":7,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"5 Australia’s AI Action Plan","line_no":193}
+{"page":8,"col":1,"y":23,"x":50,"x_end":367,"height":29,"n_words":3,"text":"ACTION PLAN OVERVIEW","line_no":194}
+{"page":8,"col":1,"y":58,"x":50,"x_end":516,"height":12,"n_words":17,"text":"Australia’s AI Action Plan aims to establish Australia as a global leader in developing and adopting trusted,","line_no":195}
+{"page":8,"col":1,"y":70,"x":50,"x_end":165,"height":12,"n_words":4,"text":"secure and responsible AI.","line_no":196}
+{"page":8,"col":1,"y":95,"x":80,"x_end":133,"height":11,"n_words":2,"text":"FOCUS AREA","line_no":197}
+{"page":8,"col":1,"y":112,"x":80,"x_end":528,"height":9,"n_words":15,"text":"DEVELOPING AND ADOPTING AI CREATING AN ENVIRONMENT USING CUTTING EDGE AI MAKING AUSTRALIA A GLOBAL","line_no":198}
+{"page":8,"col":1,"y":120,"x":80,"x_end":525,"height":9,"n_words":15,"text":"TO TRANSFORM AUSTRALIAN TO GROW AND ATTRACT THE TECHNOLOGIES TO SOLVE LEADER IN RESPONSIBLE AND","line_no":199}
+{"page":8,"col":1,"y":128,"x":80,"x_end":469,"height":9,"n_words":9,"text":"BUSINESSES WORLD’S BEST AI TALENT AUSTRALIA’S NATIONAL INCLUSIVE AI","line_no":200}
+{"page":8,"col":1,"y":136,"x":312,"x_end":355,"height":9,"n_words":1,"text":"CHALLENGES","line_no":201}
+{"page":8,"col":1,"y":150,"x":80,"x_end":527,"height":9,"n_words":19,"text":"Establish the National AI Centre Train the next generation of Develop new AI solutions that Progress the implementation of","line_no":202}
+{"page":8,"col":1,"y":158,"x":80,"x_end":525,"height":9,"n_words":17,"text":"and 4 AI and Digital Capability industry ready AI Graduates make Australia stronger Australia’s AI Ethics Principles","line_no":203}
+{"page":8,"col":1,"y":166,"x":80,"x_end":164,"height":8,"n_words":5,"text":"Centres to drive a national","line_no":204}
+{"page":8,"col":1,"y":175,"x":80,"x_end":167,"height":8,"n_words":5,"text":"approach to AI and support","line_no":205}
+{"page":8,"col":1,"y":183,"x":80,"x_end":108,"height":8,"n_words":1,"text":"adoption","line_no":206}
+{"page":8,"col":1,"y":189,"x":58,"x_end":67,"height":39,"n_words":1,"text":"MEASURES","line_no":207}
+{"page":8,"col":1,"y":197,"x":80,"x_end":521,"height":9,"n_words":15,"text":"Catalyse the AI opportunity Australian Research Council CSIRO’s Machine Learning and Support Australia’s AI values","line_no":208}
+{"page":8,"col":1,"y":205,"x":80,"x_end":537,"height":9,"n_words":16,"text":"in our regions by funding AI projects, linkages and AI Future Science Platform internationally within international","line_no":209}
+{"page":8,"col":1,"y":213,"x":80,"x_end":449,"height":8,"n_words":14,"text":"projects tailored for regional fellowships that involve AI to turn future challenges into forums","line_no":210}
+{"page":8,"col":1,"y":221,"x":80,"x_end":410,"height":8,"n_words":8,"text":"areas of Australia opportunities to invent a better","line_no":211}
+{"page":8,"col":1,"y":229,"x":58,"x_end":366,"height":8,"n_words":4,"text":"DIRECT future through AI","line_no":212}
+{"page":8,"col":1,"y":243,"x":80,"x_end":536,"height":8,"n_words":16,"text":"Supporting industry-led AI Establishing the Centre for Funding AI-focused projects Promote the benefits of AI through","line_no":213}
+{"page":8,"col":1,"y":251,"x":80,"x_end":533,"height":8,"n_words":16,"text":"focused Cooperative Research Augmented Reasoning at the under the Medical Research engagement with business and the","line_no":214}
+{"page":8,"col":1,"y":259,"x":58,"x_end":477,"height":8,"n_words":10,"text":"AI Centres Projects University of Adelaide Future Fund Australian public","line_no":215}
+{"page":8,"col":1,"y":273,"x":312,"x_end":412,"height":9,"n_words":6,"text":"Invest in Defence AI to develop","line_no":216}
+{"page":8,"col":1,"y":281,"x":312,"x_end":398,"height":8,"n_words":3,"text":"applications for intelligence","line_no":217}
+{"page":8,"col":1,"y":290,"x":312,"x_end":409,"height":8,"n_words":5,"text":"mission data, and virtual reality","line_no":218}
+{"page":8,"col":1,"y":298,"x":312,"x_end":393,"height":8,"n_words":3,"text":"and graphics applications.","line_no":219}
+{"page":8,"col":1,"y":311,"x":80,"x_end":519,"height":9,"n_words":16,"text":"Modern Manufacturing Strategy Next Generation Emerging National Digital Health Strategy Review of the Privacy Act to","line_no":220}
+{"page":8,"col":1,"y":320,"x":54,"x_end":532,"height":8,"n_words":16,"text":"AND to help Australian manufacturing Technology Graduates Program with digital information as ensure privacy settings empower","line_no":221}
+{"page":8,"col":1,"y":328,"x":80,"x_end":533,"height":8,"n_words":18,"text":"scale-up and become more to meet advanced technology the bedrock of high quality consumers, protect their data and","line_no":222}
+{"page":8,"col":1,"y":336,"x":80,"x_end":536,"height":8,"n_words":10,"text":"competitive and resilient needs healthcare best serve the Australian economy","line_no":223}
+{"page":8,"col":1,"y":341,"x":54,"x_end":63,"height":50,"n_words":1,"text":"TECHNOLOGY","line_no":224}
+{"page":8,"col":1,"y":350,"x":80,"x_end":535,"height":8,"n_words":19,"text":"Provide advice to Australian small Digital Skills Cadetship Trial to Business Research and Setting standards for the safe and","line_no":225}
+{"page":8,"col":1,"y":358,"x":80,"x_end":522,"height":8,"n_words":16,"text":"businesses through the Digital support innovative approaches to Innovation Initiative to address transparent sharing of public","line_no":226}
+{"page":8,"col":1,"y":366,"x":80,"x_end":463,"height":8,"n_words":15,"text":"Solutions – Australian Small cadetships for digital career paths challenges faced by government sector data","line_no":227}
+{"page":8,"col":1,"y":374,"x":63,"x_end":403,"height":8,"n_words":11,"text":"SKILLS Business program Advisory Services in areas policy and service delivery","line_no":228}
+{"page":8,"col":1,"y":394,"x":54,"x_end":525,"height":9,"n_words":10,"text":"OF Digital Business-to-Business Establishment and expansion Boosting Female Founders for","line_no":229}
+{"page":8,"col":1,"y":404,"x":54,"x_end":528,"height":9,"n_words":15,"text":"GROWTH DIGITAL (B2B) Partnerships Initiative of the Cyber Security Skills startup businesses to scale their","line_no":230}
+{"page":8,"col":1,"y":412,"x":80,"x_end":533,"height":8,"n_words":14,"text":"to capitalise on the extensive Partnership Innovation Fund to startups into domestic and global","line_no":231}
+{"page":8,"col":1,"y":421,"x":80,"x_end":452,"height":8,"n_words":10,"text":"expertise, scale and service increase the quality and quantity markets","line_no":232}
+{"page":8,"col":1,"y":429,"x":80,"x_end":293,"height":8,"n_words":8,"text":"offerings provided by large of cyber security professionals,","line_no":233}
+{"page":8,"col":1,"y":437,"x":54,"x_end":297,"height":8,"n_words":16,"text":"THE corporates transformation to drive of Australia’s the digital and Strategy our broader 2020 Cyber Security","line_no":234}
+{"page":8,"col":1,"y":453,"x":54,"x_end":98,"height":19,"n_words":2,"text":"DRIVING SMEs.","line_no":235}
+{"page":8,"col":1,"y":467,"x":80,"x_end":524,"height":9,"n_words":12,"text":"Digital Foundations for The Foundation Skills for Your Boosting the Next Generation","line_no":236}
+{"page":8,"col":1,"y":475,"x":80,"x_end":527,"height":9,"n_words":15,"text":"Agriculture Strategy to address Future Program – Digital Project of Women in STEM program to","line_no":237}
+{"page":8,"col":1,"y":483,"x":80,"x_end":534,"height":8,"n_words":15,"text":"the major barriers to uptake of Rounds is prioritising projects increase diversity and support the","line_no":238}
+{"page":8,"col":1,"y":491,"x":80,"x_end":537,"height":8,"n_words":13,"text":"digital technologies with a digital skills focus next generation of women in STEM","line_no":239}
+{"page":8,"col":1,"y":505,"x":80,"x_end":539,"height":9,"n_words":17,"text":"Entrepreneurs’ Programme helps Scoping a Research Digital Atlas of Australia will Australian Data Strategy to set out","line_no":240}
+{"page":8,"col":1,"y":513,"x":80,"x_end":527,"height":8,"n_words":16,"text":"businesses innovate and grow Commercialisation Scheme allow us to draw unique insights how the Australian Government","line_no":241}
+{"page":8,"col":1,"y":521,"x":196,"x_end":537,"height":8,"n_words":14,"text":"to better translate and into the Australian economy will enhance the effective, safe and","line_no":242}
+{"page":8,"col":1,"y":530,"x":196,"x_end":524,"height":8,"n_words":9,"text":"commercialise university research secure use of data and provide","line_no":243}
+{"page":8,"col":1,"y":538,"x":427,"x_end":518,"height":8,"n_words":4,"text":"greater understanding of the","line_no":244}
+{"page":8,"col":1,"y":546,"x":427,"x_end":518,"height":8,"n_words":3,"text":"government’s policy settings","line_no":245}
+{"page":8,"col":1,"y":560,"x":80,"x_end":529,"height":8,"n_words":13,"text":"The Research and Development Actively targeting global talent The Consumer Data Right gives","line_no":246}
+{"page":8,"col":1,"y":568,"x":58,"x_end":540,"height":8,"n_words":15,"text":"SETTINGS (R&D) Tax Incentive encourages who can drive innovation through consumers more choice and control","line_no":247}
+{"page":8,"col":1,"y":576,"x":80,"x_end":530,"height":8,"n_words":17,"text":"companies to engage in R&D the Global Business and Talent about how their data is used and","line_no":248}
+{"page":8,"col":1,"y":584,"x":80,"x_end":448,"height":8,"n_words":5,"text":"benefiting Australia Attraction Taskforce shared","line_no":249}
+{"page":8,"col":1,"y":598,"x":80,"x_end":280,"height":9,"n_words":7,"text":"Tax Incentives for early The Job-Ready Graduates","line_no":250}
+{"page":8,"col":1,"y":606,"x":58,"x_end":287,"height":8,"n_words":10,"text":"POLICY stage investors in early stage package to deliver job-ready","line_no":251}
+{"page":8,"col":1,"y":614,"x":80,"x_end":281,"height":8,"n_words":6,"text":"innovation companies graduates in the disciplines","line_no":252}
+{"page":8,"col":1,"y":622,"x":196,"x_end":301,"height":8,"n_words":5,"text":"needed most, and the JobTrainer","line_no":253}
+{"page":8,"col":1,"y":630,"x":58,"x_end":284,"height":8,"n_words":10,"text":"FOUNDATIONAL Fund training is providing places in areas additional of","line_no":254}
+{"page":8,"col":1,"y":647,"x":196,"x_end":283,"height":8,"n_words":5,"text":"identified skills need for job","line_no":255}
+{"page":8,"col":1,"y":655,"x":196,"x_end":278,"height":8,"n_words":4,"text":"seekers and young people","line_no":256}
+{"page":8,"col":1,"y":668,"x":80,"x_end":290,"height":9,"n_words":7,"text":"Early Stage Venture Capital The Boosting Apprenticeship","line_no":257}
+{"page":8,"col":1,"y":677,"x":80,"x_end":298,"height":8.5,"n_words":6,"text":"Limited Partnerships (ESVCLP) Commencements wage subsidy","line_no":258}
+{"page":8,"col":1,"y":685,"x":80,"x_end":290,"height":8,"n_words":9,"text":"and Venture Capital Limited to support businesses take on","line_no":259}
+{"page":8,"col":1,"y":693,"x":80,"x_end":233,"height":8,"n_words":5,"text":"Partnerships (VCLP) to increase apprentices","line_no":260}
+{"page":8,"col":1,"y":701,"x":80,"x_end":171,"height":8,"n_words":4,"text":"venture capital investment in","line_no":261}
+{"page":8,"col":1,"y":709,"x":80,"x_end":107,"height":8,"n_words":1,"text":"Australia","line_no":262}
+{"page":8,"col":1,"y":723,"x":80,"x_end":170,"height":9,"n_words":3,"text":"Allowing self-assessment of","line_no":263}
+{"page":8,"col":1,"y":731,"x":80,"x_end":166,"height":9,"n_words":5,"text":"the effective life of certain","line_no":264}
+{"page":8,"col":1,"y":739,"x":80,"x_end":162,"height":8.5,"n_words":4,"text":"intangible assets to grow","line_no":265}
+{"page":8,"col":1,"y":747,"x":80,"x_end":186,"height":8,"n_words":4,"text":"investment in digital technologies","line_no":266}
+{"page":8,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"6 Australia’s AI Action Plan","line_no":267}
+{"page":9,"col":1,"y":58,"x":96,"x_end":433,"height":29,"n_words":4,"text":"HOW AI IS TRANSFORMING","line_no":268}
+{"page":9,"col":1,"y":84,"x":96,"x_end":239,"height":29,"n_words":1,"text":"AUSTRALIA","line_no":269}
+{"page":9,"col":1,"y":150,"x":260,"x_end":340,"height":23,"n_words":1,"text":"Logistics","line_no":270}
+{"page":9,"col":1,"y":183,"x":240,"x_end":356,"height":17,"n_words":2,"text":"Seeing Machines","line_no":271}
+{"page":9,"col":1,"y":208,"x":240,"x_end":495,"height":10,"n_words":11,"text":"Truck drivers and logistic companies are safer on our roads thanks","line_no":272}
+{"page":9,"col":1,"y":219,"x":240,"x_end":492,"height":10,"n_words":9,"text":"to Canberra-based Seeing Machines. By using computer vision to","line_no":273}
+{"page":9,"col":1,"y":229,"x":240,"x_end":486,"height":10,"n_words":10,"text":"detect fatigue and provide alerts to reduce accidents, they have","line_no":274}
+{"page":9,"col":1,"y":240,"x":240,"x_end":486,"height":10,"n_words":11,"text":"kept drivers safe for over 6.5 billion kilometres and created over","line_no":275}
+{"page":9,"col":1,"y":251,"x":240,"x_end":340,"height":10,"n_words":5,"text":"100 direct jobs since 2015.","line_no":276}
+{"page":9,"col":1,"y":259,"x":241,"x_end":249,"height":23,"n_words":1,"text":"👁🗨","line_no":277}
+{"page":9,"col":1,"y":268,"x":253,"x_end":452,"height":11,"n_words":8,"text":"IMPACT: reduced fatigue events by more than 90%","line_no":278}
+{"page":9,"col":1,"y":287,"x":96,"x_end":221,"height":9,"n_words":4,"text":"Driving monitoring system technology","line_no":279}
+{"page":9,"col":1,"y":296,"x":96,"x_end":222,"height":9,"n_words":5,"text":"developed in Australia. Image courtesy","line_no":280}
+{"page":9,"col":1,"y":305,"x":96,"x_end":157,"height":8,"n_words":3,"text":"of Seeing Machines.","line_no":281}
+{"page":9,"col":1,"y":360,"x":115,"x_end":183,"height":23,"n_words":1,"text":"Utilities","line_no":282}
+{"page":9,"col":1,"y":393,"x":96,"x_end":145,"height":17,"n_words":1,"text":"VAPAR","line_no":283}
+{"page":9,"col":1,"y":418,"x":96,"x_end":291,"height":10,"n_words":6,"text":"Sydney-based VAPAR is revolutionising how water","line_no":284}
+{"page":9,"col":1,"y":429,"x":96,"x_end":284,"height":10,"n_words":7,"text":"and sewage pipes are maintained. Its technology","line_no":285}
+{"page":9,"col":1,"y":440,"x":96,"x_end":257,"height":10,"n_words":6,"text":"solution analyses video footage from pipe","line_no":286}
+{"page":9,"col":1,"y":450,"x":96,"x_end":264,"height":10,"n_words":6,"text":"inspections to detect cracks and blockages,","line_no":287}
+{"page":9,"col":1,"y":461,"x":96,"x_end":280,"height":10,"n_words":8,"text":"an error-prone task that takes hours when done","line_no":288}
+{"page":9,"col":1,"y":472,"x":96,"x_end":132,"height":10,"n_words":1,"text":"manually.","line_no":289}
+{"page":9,"col":1,"y":481,"x":97,"x_end":105,"height":23,"n_words":1,"text":"👁🗨","line_no":290}
+{"page":9,"col":1,"y":487,"x":108,"x_end":532,"height":9,"n_words":15,"text":"IMPACT: identified 15% more defects VAPAR’s AI models process pipe inspection video footage to detect","line_no":291}
+{"page":9,"col":1,"y":496,"x":310,"x_end":544,"height":8,"n_words":14,"text":"various issues in pipes. The issues found are then used to grade the pipe’s","line_no":292}
+{"page":9,"col":1,"y":505,"x":310,"x_end":458,"height":8,"n_words":9,"text":"health on a 1-5 scale. Image courtesy of VAPAR.","line_no":293}
+{"page":9,"col":1,"y":562,"x":261,"x_end":377,"height":23,"n_words":1,"text":"Construction","line_no":294}
+{"page":9,"col":1,"y":595,"x":241,"x_end":281,"height":17,"n_words":1,"text":"Voltin","line_no":295}
+{"page":9,"col":1,"y":620,"x":241,"x_end":502,"height":10,"n_words":10,"text":"Brisbane-based Voltin is bringing a 21st century solution to building","line_no":296}
+{"page":9,"col":1,"y":631,"x":241,"x_end":522,"height":10,"n_words":8,"text":"façade inspections. Using machine learning and high-resolution cameras,","line_no":297}
+{"page":9,"col":1,"y":641,"x":241,"x_end":498,"height":10,"n_words":9,"text":"its solution is automating inspections whilst keeping workers safer,","line_no":298}
+{"page":9,"col":1,"y":652,"x":241,"x_end":452,"height":10,"n_words":7,"text":"reducing costs and speeding up accurate assessments.","line_no":299}
+{"page":9,"col":1,"y":661,"x":242,"x_end":250,"height":23,"n_words":1,"text":"👁🗨","line_no":300}
+{"page":9,"col":1,"y":669,"x":254,"x_end":374,"height":11,"n_words":5,"text":"IMPACT: reduced costs by 30%","line_no":301}
+{"page":9,"col":1,"y":701,"x":96,"x_end":190,"height":9,"n_words":4,"text":"AI algorithm assigned defect","line_no":302}
+{"page":9,"col":1,"y":710,"x":96,"x_end":221,"height":8,"n_words":5,"text":"identification. Image courtesy of Voltin.","line_no":303}
+{"page":9,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"7 Australia’s AI Action Plan","line_no":304}
+{"page":10,"col":1,"y":59,"x":115,"x_end":291,"height":23,"n_words":3,"text":"Food and beverage","line_no":305}
+{"page":10,"col":1,"y":92,"x":96,"x_end":177,"height":17,"n_words":2,"text":"Green Atlas","line_no":306}
+{"page":10,"col":1,"y":117,"x":96,"x_end":316,"height":10,"n_words":9,"text":"Green Atlas is dedicated to assisting tree-crop growers in","line_no":307}
+{"page":10,"col":1,"y":128,"x":96,"x_end":329,"height":10,"n_words":11,"text":"managing the life-cycle of each and every fruit on every tree","line_no":308}
+{"page":10,"col":1,"y":138,"x":96,"x_end":335,"height":10,"n_words":9,"text":"in their orchards. Its product, Cartographer, uses an innovative","line_no":309}
+{"page":10,"col":1,"y":149,"x":96,"x_end":323,"height":10,"n_words":9,"text":"combination of hardware and AI software that allows buds,","line_no":310}
+{"page":10,"col":1,"y":160,"x":96,"x_end":328,"height":10,"n_words":10,"text":"flowers, fruitlet and fruit counts to be quickly and accurately","line_no":311}
+{"page":10,"col":1,"y":171,"x":96,"x_end":326,"height":10,"n_words":8,"text":"mapped over entire orchards. Growers and agronomists can","line_no":312}
+{"page":10,"col":1,"y":182,"x":96,"x_end":338,"height":10,"n_words":9,"text":"access an unprecedented level of detail, unmatched by manual","line_no":313}
+{"page":10,"col":1,"y":192,"x":96,"x_end":347,"height":10,"n_words":10,"text":"methods, allowing crop management to be tailored to every tree.","line_no":314}
+{"page":10,"col":1,"y":200,"x":97,"x_end":473,"height":9,"n_words":7,"text":"👁🗨 A team of 5 Cartographers map","line_no":315}
+{"page":10,"col":1,"y":209,"x":108,"x_end":498,"height":9,"n_words":10,"text":"IMPACT: 6000x faster 15,000 hectares of almonds in 3 weeks.","line_no":316}
+{"page":10,"col":1,"y":218,"x":370,"x_end":466,"height":8,"n_words":5,"text":"Image courtesy of Green Atlas.","line_no":317}
+{"page":10,"col":1,"y":275,"x":115,"x_end":296,"height":23,"n_words":2,"text":"Emergency services","line_no":318}
+{"page":10,"col":1,"y":308,"x":96,"x_end":267,"height":17,"n_words":4,"text":"Spark by CSIRO’s Data61","line_no":319}
+{"page":10,"col":1,"y":333,"x":96,"x_end":479,"height":10,"n_words":17,"text":"Spark is a toolkit for the end-to-end processing, simulation and analysis of bushfires. The need for a","line_no":320}
+{"page":10,"col":1,"y":344,"x":96,"x_end":393,"height":10,"n_words":9,"text":"flexible and customisable bushfire prediction tool motivated its development.","line_no":321}
+{"page":10,"col":1,"y":361,"x":235,"x_end":491,"height":10,"n_words":11,"text":"Spark uses a hybrid modelling approach to predict how and where","line_no":322}
+{"page":10,"col":1,"y":371,"x":235,"x_end":497,"height":10,"n_words":12,"text":"bushfires might spread. AI plays a key role in this modelling process,","line_no":323}
+{"page":10,"col":1,"y":382,"x":235,"x_end":497,"height":10,"n_words":9,"text":"deriving fuel and vegetation information from remotely sensed data","line_no":324}
+{"page":10,"col":1,"y":393,"x":235,"x_end":488,"height":10,"n_words":11,"text":"sources. It then integrates this with weather data from the Bureau","line_no":325}
+{"page":10,"col":1,"y":404,"x":235,"x_end":483,"height":10,"n_words":10,"text":"of Metrology and physics-based modelling to develop a range of","line_no":326}
+{"page":10,"col":1,"y":415,"x":235,"x_end":280,"height":10,"n_words":1,"text":"simulations.","line_no":327}
+{"page":10,"col":1,"y":431,"x":235,"x_end":494,"height":10,"n_words":12,"text":"It was piloted in the 2019–20 bushfire season to help firefighters on","line_no":328}
+{"page":10,"col":1,"y":442,"x":235,"x_end":496,"height":10,"n_words":11,"text":"the ground, and is now being scaled for nation-wide use (Donnellan","line_no":329}
+{"page":10,"col":1,"y":453,"x":235,"x_end":258,"height":10,"n_words":1,"text":"2021).","line_no":330}
+{"page":10,"col":1,"y":461,"x":235,"x_end":243,"height":23,"n_words":1,"text":"👁🗨","line_no":331}
+{"page":10,"col":1,"y":470,"x":246,"x_end":349,"height":11,"n_words":3,"text":"IMPACT: fighting bushfires","line_no":332}
+{"page":10,"col":1,"y":504,"x":96,"x_end":329,"height":9,"n_words":15,"text":"A simulated bushfire in Spark informing users of the spread of a fire if a","line_no":333}
+{"page":10,"col":1,"y":513,"x":96,"x_end":346,"height":9,"n_words":15,"text":"wind change was to occur and the growth and speed at which it would burn.","line_no":334}
+{"page":10,"col":1,"y":522,"x":96,"x_end":217,"height":8,"n_words":7,"text":"Image courtesy of the CSIRO’s Data 61.","line_no":335}
+{"page":10,"col":1,"y":570,"x":115,"x_end":271,"height":23,"n_words":2,"text":"Medical products","line_no":336}
+{"page":10,"col":1,"y":603,"x":96,"x_end":218,"height":17,"n_words":2,"text":"Coviu PhysioROM","line_no":337}
+{"page":10,"col":1,"y":628,"x":96,"x_end":330,"height":10.5,"n_words":8,"text":"Brisbane-based digital health business, Coviu, is currently in","line_no":338}
+{"page":10,"col":1,"y":639,"x":96,"x_end":333,"height":10,"n_words":10,"text":"clinical trials for an AI-powered tool that measures a patient’s","line_no":339}
+{"page":10,"col":1,"y":649,"x":96,"x_end":347,"height":10,"n_words":10,"text":"range of motion over video telehealth systems. The tool supports","line_no":340}
+{"page":10,"col":1,"y":660,"x":96,"x_end":255,"height":10,"n_words":6,"text":"physiotherapists to free up hospital beds.","line_no":341}
+{"page":10,"col":1,"y":669,"x":97,"x_end":105,"height":23,"n_words":1,"text":"👁🗨","line_no":342}
+{"page":10,"col":1,"y":677,"x":108,"x_end":238,"height":11,"n_words":5,"text":"IMPACT: freeing up hospital beds","line_no":343}
+{"page":10,"col":1,"y":714,"x":369,"x_end":486,"height":9,"n_words":6,"text":"Recording of a patient for range-of-","line_no":344}
+{"page":10,"col":1,"y":723,"x":369,"x_end":495,"height":9,"n_words":7,"text":"motion analysis using a Webcam and a","line_no":345}
+{"page":10,"col":1,"y":732,"x":369,"x_end":492,"height":9,"n_words":6,"text":"3D motion capture system to validate","line_no":346}
+{"page":10,"col":1,"y":741,"x":369,"x_end":491,"height":8,"n_words":5,"text":"algorithm accuracy. Image courtesy of","line_no":347}
+{"page":10,"col":1,"y":750,"x":369,"x_end":388,"height":8,"n_words":1,"text":"Coviu.","line_no":348}
+{"page":10,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"8 Australia’s AI Action Plan","line_no":349}
+{"page":11,"col":1,"y":59,"x":115,"x_end":271,"height":23,"n_words":2,"text":"Human resources","line_no":350}
+{"page":11,"col":1,"y":92,"x":96,"x_end":190,"height":17,"n_words":1,"text":"SafetyCulture","line_no":351}
+{"page":11,"col":1,"y":117,"x":235,"x_end":495,"height":10,"n_words":9,"text":"SafetyCulture is the operational heartbeat of working teams around","line_no":352}
+{"page":11,"col":1,"y":128,"x":235,"x_end":491,"height":10,"n_words":9,"text":"the world. Its mobile-first operations platform leverages the power","line_no":353}
+{"page":11,"col":1,"y":138,"x":235,"x_end":470,"height":10,"n_words":9,"text":"of human observation to identify issues and opportunities for","line_no":354}
+{"page":11,"col":1,"y":149,"x":235,"x_end":487,"height":10,"n_words":9,"text":"businesses to improve every day. More than 28,000 organisations","line_no":355}
+{"page":11,"col":1,"y":160,"x":235,"x_end":487,"height":10,"n_words":10,"text":"use its flagship products, iAuditor and EdApp, to perform checks,","line_no":356}
+{"page":11,"col":1,"y":171,"x":235,"x_end":460,"height":10,"n_words":8,"text":"train staff, report issues, automate tasks and communicate","line_no":357}
+{"page":11,"col":1,"y":182,"x":235,"x_end":475,"height":10,"n_words":9,"text":"fluidly. SafetyCulture powers over 600 million checks per year,","line_no":358}
+{"page":11,"col":1,"y":192,"x":235,"x_end":482,"height":10,"n_words":9,"text":"approximately 50,000 lessons per day and millions of corrective","line_no":359}
+{"page":11,"col":1,"y":203,"x":235,"x_end":477,"height":10,"n_words":11,"text":"actions. It gives leaders visibility and workers a voice in driving","line_no":360}
+{"page":11,"col":1,"y":214,"x":235,"x_end":404,"height":10,"n_words":5,"text":"safety, quality and efficiency improvements.","line_no":361}
+{"page":11,"col":1,"y":222,"x":235,"x_end":243,"height":23,"n_words":1,"text":"👁🗨","line_no":362}
+{"page":11,"col":1,"y":231,"x":246,"x_end":404,"height":11,"n_words":7,"text":"IMPACT: more than 600 checks per year","line_no":363}
+{"page":11,"col":1,"y":259,"x":96,"x_end":220,"height":9,"n_words":5,"text":"SafetyCulture iAuditor product in use.","line_no":364}
+{"page":11,"col":1,"y":268,"x":96,"x_end":198,"height":8,"n_words":4,"text":"Image courtesy of SafetyCulture.","line_no":365}
+{"page":11,"col":1,"y":315,"x":115,"x_end":234,"height":23,"n_words":2,"text":"Clean energy","line_no":366}
+{"page":11,"col":1,"y":348,"x":96,"x_end":164,"height":17,"n_words":1,"text":"Synengco","line_no":367}
+{"page":11,"col":1,"y":373,"x":96,"x_end":490,"height":10,"n_words":13,"text":"Brisbane-based engineering business, Synengco, built a ‘digital twin’ of an infrastructure, which serves","line_no":368}
+{"page":11,"col":1,"y":384,"x":96,"x_end":477,"height":10,"n_words":15,"text":"as a real-time digital counterpart of the physical infrastructure. This digital twin allows the business","line_no":369}
+{"page":11,"col":1,"y":395,"x":96,"x_end":483,"height":10,"n_words":18,"text":"to model and evaluate the impact of major business decisions. It has deployed this solution to one of","line_no":370}
+{"page":11,"col":1,"y":405,"x":96,"x_end":375,"height":10,"n_words":11,"text":"Australia’s largest power generator to reduce costs and extend asset life.","line_no":371}
+{"page":11,"col":1,"y":414,"x":97,"x_end":105,"height":23,"n_words":1,"text":"👁🗨","line_no":372}
+{"page":11,"col":1,"y":422,"x":108,"x_end":265,"height":11,"n_words":7,"text":"IMPACT: $8 million fuel savings per year","line_no":373}
+{"page":11,"col":1,"y":441,"x":374,"x_end":477,"height":9,"n_words":7,"text":"A digital twin is an exact virtual","line_no":374}
+{"page":11,"col":1,"y":450,"x":374,"x_end":491,"height":9,"n_words":6,"text":"representation, or a virtual clone, of","line_no":375}
+{"page":11,"col":1,"y":459,"x":374,"x_end":488,"height":9,"n_words":7,"text":"a physical asset (such as a building","line_no":376}
+{"page":11,"col":1,"y":468,"x":374,"x_end":495,"height":9,"n_words":7,"text":"or power station). It is designed with","line_no":377}
+{"page":11,"col":1,"y":477,"x":374,"x_end":485,"height":9,"n_words":4,"text":"advanced modelling and analytics","line_no":378}
+{"page":11,"col":1,"y":486,"x":374,"x_end":486,"height":9,"n_words":4,"text":"capabilities, self-learning from the","line_no":379}
+{"page":11,"col":1,"y":495,"x":374,"x_end":483,"height":9,"n_words":5,"text":"actual operation. The digital twin","line_no":380}
+{"page":11,"col":1,"y":504,"x":374,"x_end":495,"height":9,"n_words":6,"text":"monitors the physical asset across its","line_no":381}
+{"page":11,"col":1,"y":513,"x":374,"x_end":496,"height":9,"n_words":6,"text":"lifecycle. It provides real-time data to","line_no":382}
+{"page":11,"col":1,"y":522,"x":374,"x_end":490,"height":9,"n_words":6,"text":"predict and prevent issues or costly","line_no":383}
+{"page":11,"col":1,"y":531,"x":374,"x_end":483,"height":9,"n_words":5,"text":"downtimes and help optimise the","line_no":384}
+{"page":11,"col":1,"y":540,"x":374,"x_end":492,"height":9,"n_words":6,"text":"lifespan of the asset. Image courtesy","line_no":385}
+{"page":11,"col":1,"y":550,"x":374,"x_end":415,"height":8,"n_words":2,"text":"of Synengco.","line_no":386}
+{"page":11,"col":1,"y":608,"x":115,"x_end":202,"height":23,"n_words":1,"text":"Recycling","line_no":387}
+{"page":11,"col":1,"y":641,"x":96,"x_end":292,"height":17,"n_words":3,"text":"Advanced Circular Polymers","line_no":388}
+{"page":11,"col":1,"y":666,"x":96,"x_end":347,"height":10,"n_words":8,"text":"Advanced Circular Polymers (ACP) runs Australia’s largest plastic","line_no":389}
+{"page":11,"col":1,"y":677,"x":96,"x_end":336,"height":10,"n_words":10,"text":"recycling facility with a massive capacity of 70,000 tonnes per","line_no":390}
+{"page":11,"col":1,"y":688,"x":96,"x_end":350,"height":10,"n_words":10,"text":"year. The recycling facility sorts the waste plastics using advanced","line_no":391}
+{"page":11,"col":1,"y":698,"x":96,"x_end":342,"height":10,"n_words":8,"text":"AI-enabled robots. ACP is also developing advanced AI-enabled","line_no":392}
+{"page":11,"col":1,"y":709,"x":96,"x_end":350,"height":10,"n_words":8,"text":"autonomous technologies needed for waste sorting, with financial","line_no":393}
+{"page":11,"col":1,"y":720,"x":96,"x_end":350,"height":10,"n_words":8,"text":"support from the Cooperative Research Centres Projects initiative,","line_no":394}
+{"page":11,"col":1,"y":731,"x":96,"x_end":239,"height":10,"n_words":6,"text":"ACP and the University of Melbourne.","line_no":395}
+{"page":11,"col":1,"y":739,"x":97,"x_end":105,"height":23,"n_words":1,"text":"👁🗨","line_no":396}
+{"page":11,"col":1,"y":748,"x":108,"x_end":347,"height":11,"n_words":7,"text":"IMPACT: AI-enabled autonomous sorting for plastic recycling","line_no":397}
+{"page":11,"col":1,"y":763,"x":368,"x_end":475,"height":9,"n_words":6,"text":"A robotic unit that helps identify","line_no":398}
+{"page":11,"col":1,"y":772,"x":368,"x_end":492,"height":9,"n_words":5,"text":"individual polymers and colour. Image","line_no":399}
+{"page":11,"col":1,"y":780,"x":368,"x_end":419,"height":8,"n_words":3,"text":"courtesy of ACP.","line_no":400}
+{"page":11,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"9 Australia’s AI Action Plan","line_no":401}
+{"page":12,"col":1,"y":59,"x":115,"x_end":230,"height":23,"n_words":1,"text":"Environment","line_no":402}
+{"page":12,"col":1,"y":92,"x":96,"x_end":312,"height":17,"n_words":4,"text":"Healthy Country AI Partnership","line_no":403}
+{"page":12,"col":1,"y":117,"x":96,"x_end":476,"height":10,"n_words":16,"text":"The Healthy Country AI partnership in Kakadu National Park is a pioneering program that is mixing","line_no":404}
+{"page":12,"col":1,"y":128,"x":96,"x_end":486,"height":10,"n_words":12,"text":"responsible AI and science with Indigenous knowledge to solve complex environmental management","line_no":405}
+{"page":12,"col":1,"y":138,"x":96,"x_end":447,"height":10,"n_words":15,"text":"problems and care for animal species and habitats. The partnership is part of the Australian","line_no":406}
+{"page":12,"col":1,"y":149,"x":96,"x_end":485,"height":10,"n_words":10,"text":"Government’s National Environmental Science Program through its Northern Australia Environmental","line_no":407}
+{"page":12,"col":1,"y":160,"x":96,"x_end":488,"height":10,"n_words":13,"text":"Resources Hub. It brings together Indigenous Traditional Owners and rangers, CSIRO, Microsoft, Parks","line_no":408}
+{"page":12,"col":1,"y":171,"x":96,"x_end":387,"height":10,"n_words":10,"text":"Australia, the University of Western Australia and Charles Darwin University.","line_no":409}
+{"page":12,"col":1,"y":188,"x":96,"x_end":476,"height":10,"n_words":14,"text":"Under the direction of Indigenous Traditional Owners and rangers, drones capture video footage in","line_no":410}
+{"page":12,"col":1,"y":198,"x":96,"x_end":486,"height":10,"n_words":14,"text":"dual World Heritage-listed Kakadu National Park. The data is collected, labelled and interpreted using","line_no":411}
+{"page":12,"col":1,"y":209,"x":96,"x_end":303,"height":10,"n_words":7,"text":"a combination of Indigenous knowledge, Microsoft AI,","line_no":412}
+{"page":12,"col":1,"y":220,"x":96,"x_end":300,"height":10,"n_words":7,"text":"data visualisation and scientific research. The models","line_no":413}
+{"page":12,"col":1,"y":231,"x":96,"x_end":298,"height":10,"n_words":9,"text":"allow rangers to regularly survey large areas that are","line_no":414}
+{"page":12,"col":1,"y":242,"x":96,"x_end":304,"height":10,"n_words":10,"text":"difficult to access and removes the need for people to","line_no":415}
+{"page":12,"col":1,"y":252,"x":96,"x_end":298,"height":10,"n_words":9,"text":"review thousands of hours of video to count animals","line_no":416}
+{"page":12,"col":1,"y":263,"x":96,"x_end":294,"height":10,"n_words":9,"text":"and identify para grass in its different states (burnt,","line_no":417}
+{"page":12,"col":1,"y":274,"x":96,"x_end":299,"height":10,"n_words":8,"text":"wet, growing, dead). Rangers can now rapidly assess","line_no":418}
+{"page":12,"col":1,"y":285,"x":96,"x_end":304,"height":10,"n_words":10,"text":"the impact of reducing para grass weed spread on the","line_no":419}
+{"page":12,"col":1,"y":296,"x":96,"x_end":296,"height":10,"n_words":6,"text":"abundance of culturally-important magpie geese on","line_no":420}
+{"page":12,"col":1,"y":306,"x":96,"x_end":298,"height":10,"n_words":8,"text":"Kakadu’s Nardab floodplain. In 2018, only 50 magpie","line_no":421}
+{"page":12,"col":1,"y":317,"x":96,"x_end":290,"height":10,"n_words":8,"text":"geese were counted. Nine months later, more than","line_no":422}
+{"page":12,"col":1,"y":328,"x":96,"x_end":236,"height":10,"n_words":6,"text":"1,800 have returned to the wetlands.","line_no":423}
+{"page":12,"col":1,"y":345,"x":96,"x_end":307,"height":10,"n_words":8,"text":"The Healthy Country AI partnership represents an end-","line_no":424}
+{"page":12,"col":1,"y":356,"x":96,"x_end":299,"height":10,"n_words":6,"text":"to-end solution to support adaptive co-management","line_no":425}
+{"page":12,"col":1,"y":366,"x":96,"x_end":304,"height":10,"n_words":7,"text":"to solve complex environmental problems, create jobs","line_no":426}
+{"page":12,"col":1,"y":377,"x":96,"x_end":267,"height":10,"n_words":7,"text":"and care for significant species and habitats.","line_no":427}
+{"page":12,"col":1,"y":386,"x":97,"x_end":105,"height":23,"n_words":1,"text":"👁🗨","line_no":428}
+{"page":12,"col":1,"y":394,"x":108,"x_end":288,"height":11,"n_words":7,"text":"IMPACT: using AI to monitor precious habitats","line_no":429}
+{"page":12,"col":1,"y":422,"x":96,"x_end":489,"height":9,"n_words":21,"text":"Magpie geese are ‘specialised feeders’ – they eat wild rice, spike rush and two other aquatic plants. But when para grass","line_no":430}
+{"page":12,"col":1,"y":431,"x":96,"x_end":483,"height":9,"n_words":22,"text":"takes over a wetland, it out-competes these plants, leaving less food and less space for the male bird to build the nest.","line_no":431}
+{"page":12,"col":1,"y":440,"x":96,"x_end":207,"height":8,"n_words":6,"text":"Image credit Rita Willaert via Flickr.","line_no":432}
+{"page":12,"col":1,"y":496,"x":115,"x_end":212,"height":23,"n_words":1,"text":"Healthcare","line_no":433}
+{"page":12,"col":1,"y":529,"x":235,"x_end":338,"height":17,"n_words":2,"text":"Project Sagasu","line_no":434}
+{"page":12,"col":1,"y":554,"x":235,"x_end":457,"height":10,"n_words":7,"text":"Fujitsu Australia, GE Healthcare, Macquarie University and","line_no":435}
+{"page":12,"col":1,"y":564,"x":235,"x_end":472,"height":10,"n_words":10,"text":"Radian Network are collaborating to develop an AI solution to","line_no":436}
+{"page":12,"col":1,"y":575,"x":235,"x_end":474,"height":10,"n_words":10,"text":"detect and monitor brain aneurysms on scans faster and more","line_no":437}
+{"page":12,"col":1,"y":586,"x":235,"x_end":465,"height":10,"n_words":7,"text":"efficiently. The collaboration brings together their individual","line_no":438}
+{"page":12,"col":1,"y":597,"x":235,"x_end":474,"height":10,"n_words":9,"text":"strengths and expertise. The project is refining the technology","line_no":439}
+{"page":12,"col":1,"y":608,"x":235,"x_end":480,"height":10,"n_words":11,"text":"to create a fully commercialised solution. It aims to better equip","line_no":440}
+{"page":12,"col":1,"y":618,"x":235,"x_end":479,"height":10,"n_words":8,"text":"radiologists to make early, potentially life-saving diagnoses and","line_no":441}
+{"page":12,"col":1,"y":629,"x":235,"x_end":473,"height":10,"n_words":10,"text":"improve the quality of life for patients with aneurysms around","line_no":442}
+{"page":12,"col":1,"y":640,"x":235,"x_end":273,"height":10,"n_words":2,"text":"the world.","line_no":443}
+{"page":12,"col":1,"y":648,"x":235,"x_end":243,"height":23,"n_words":1,"text":"👁🗨","line_no":444}
+{"page":12,"col":1,"y":657,"x":246,"x_end":448,"height":11,"n_words":8,"text":"IMPACT: working to detect brain aneurysms with AI","line_no":445}
+{"page":12,"col":1,"y":673,"x":96,"x_end":222,"height":9,"n_words":8,"text":"CT scan of the brain showing the circle","line_no":446}
+{"page":12,"col":1,"y":682,"x":96,"x_end":209,"height":8,"n_words":6,"text":"of Willis. Image courtesy of Fujistsu","line_no":447}
+{"page":12,"col":1,"y":691,"x":96,"x_end":150,"height":8,"n_words":2,"text":"Australia Limited.","line_no":448}
+{"page":12,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"10 Australia’s AI Action Plan","line_no":449}
+{"page":13,"col":1,"y":58,"x":96,"x_end":486,"height":29.5,"n_words":4,"text":"FOCUS ONE: DEVELOPING AND","line_no":450}
+{"page":13,"col":1,"y":84,"x":96,"x_end":472,"height":29,"n_words":4,"text":"ADOPTING AI TO TRANSFORM","line_no":451}
+{"page":13,"col":1,"y":110,"x":96,"x_end":420,"height":29,"n_words":2,"text":"AUSTRALIAN BUSINESSES","line_no":452}
+{"page":13,"col":1,"y":149,"x":96,"x_end":388,"height":23,"n_words":5,"text":"Creating jobs and increasing the","line_no":453}
+{"page":13,"col":1,"y":171,"x":96,"x_end":423,"height":23,"n_words":4,"text":"productivity and competitiveness of","line_no":454}
+{"page":13,"col":1,"y":192,"x":96,"x_end":289,"height":23,"n_words":2,"text":"Australian businesses","line_no":455}
+{"page":13,"col":1,"y":222,"x":96,"x_end":466,"height":10,"n_words":17,"text":"We use AI every day in products and services that help us manage businesses, make office work","line_no":456}
+{"page":13,"col":1,"y":232,"x":96,"x_end":490,"height":10,"n_words":15,"text":"productive and increase efficiencies on factory floors and farms. It enables us to introduce incremental","line_no":457}
+{"page":13,"col":1,"y":243,"x":96,"x_end":493,"height":10,"n_words":20,"text":"efficiencies into our routine tasks. But AI can do much more – AI can transform the way we do business","line_no":458}
+{"page":13,"col":1,"y":254,"x":96,"x_end":245,"height":10,"n_words":6,"text":"and lock in our future competitiveness.","line_no":459}
+{"page":13,"col":1,"y":271,"x":96,"x_end":483,"height":10,"n_words":13,"text":"AI technologies are facilitating data-driven business models (Seagate 2018) that enable businesses –","line_no":460}
+{"page":13,"col":1,"y":282,"x":96,"x_end":277,"height":10,"n_words":7,"text":"from local cafés to advanced manufacturers to:","line_no":461}
+{"page":13,"col":1,"y":298,"x":96,"x_end":275,"height":10,"n_words":6,"text":" provide customised products and services","line_no":462}
+{"page":13,"col":1,"y":313,"x":96,"x_end":267,"height":10,"n_words":7,"text":" expand into new industries and markets","line_no":463}
+{"page":13,"col":1,"y":328,"x":96,"x_end":229,"height":10,"n_words":4,"text":" enhance business efficiencies.","line_no":464}
+{"page":13,"col":1,"y":348,"x":96,"x_end":480,"height":10,"n_words":16,"text":"AI is presenting new opportunities for businesses to adopt and use AI technologies to increase their","line_no":465}
+{"page":13,"col":1,"y":359,"x":96,"x_end":496,"height":10,"n_words":12,"text":"productivity and competitiveness, and generate jobs. The Australian Computer Society (ACS) anticipate","line_no":466}
+{"page":13,"col":1,"y":369,"x":96,"x_end":490,"height":10,"n_words":18,"text":"that AI and digital innovation will create up to 1.2 million new ‘technology’ jobs across our economy by","line_no":467}
+{"page":13,"col":1,"y":380,"x":96,"x_end":487,"height":10,"n_words":18,"text":"2034 (Faethm 2020:11). Overall, ACS projects that 5.3 million new jobs may be created by 2034 in the","line_no":468}
+{"page":13,"col":1,"y":391,"x":96,"x_end":386,"height":10,"n_words":8,"text":"Australian economy due to technological advancements (Faethm 2020:10).","line_no":469}
+{"page":13,"col":1,"y":408,"x":96,"x_end":488,"height":10,"n_words":17,"text":"While 80% of industry leaders believe that AI will have a transformative impact on their business, 63%","line_no":470}
+{"page":13,"col":1,"y":419,"x":96,"x_end":474,"height":10,"n_words":13,"text":"of businesses have difficulty knowing where to start when implementing AI technologies (Seagate","line_no":471}
+{"page":13,"col":1,"y":429,"x":96,"x_end":492,"height":10,"n_words":14,"text":"2018). The Australian Government is committed to ensuring that businesses have the knowledge, tools,","line_no":472}
+{"page":13,"col":1,"y":440,"x":96,"x_end":494,"height":10,"n_words":19,"text":"talent and support to capitalise on AI’s potential. It has included a series of new measures in this Action","line_no":473}
+{"page":13,"col":1,"y":451,"x":96,"x_end":173,"height":10,"n_words":4,"text":"Plan to support this.","line_no":474}
+{"page":13,"col":1,"y":468,"x":96,"x_end":486,"height":10,"n_words":18,"text":"Our Action Plan will support those businesses starting out in AI, and it will also support our advanced","line_no":475}
+{"page":13,"col":1,"y":479,"x":96,"x_end":488,"height":10,"n_words":14,"text":"manufacturing sectors. Enabling digital technologies, such as AI, will help our manufacturers to create","line_no":476}
+{"page":13,"col":1,"y":489,"x":96,"x_end":496,"height":10,"n_words":17,"text":"entirely new products, processes and business models. The use of AI is likely to have significant benefits","line_no":477}
+{"page":13,"col":1,"y":500,"x":96,"x_end":491,"height":10,"n_words":14,"text":"to each of our 6 National Manufacturing Priorities under our Modern Manufacturing Strategy. Evidence","line_no":478}
+{"page":13,"col":1,"y":511,"x":96,"x_end":465,"height":10,"n_words":14,"text":"of AI’s application is already seen among the industries included in the manufacturing priorities.","line_no":479}
+{"page":13,"col":1,"y":528,"x":96,"x_end":495,"height":10,"n_words":16,"text":"These measures build on a range of other measures already driving adoption of technology in Australia.","line_no":480}
+{"page":13,"col":1,"y":539,"x":96,"x_end":476,"height":10,"n_words":15,"text":"These other measures include those with a technology focus, as well as broader settings, including","line_no":481}
+{"page":13,"col":1,"y":549,"x":96,"x_end":209,"height":10,"n_words":5,"text":"getting our tax settings right.","line_no":482}
+{"page":13,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"11 Australia’s AI Action Plan","line_no":483}
+{"page":14,"col":1,"y":59,"x":96,"x_end":164,"height":23,"n_words":1,"text":"Actions","line_no":484}
+{"page":14,"col":1,"y":92,"x":114,"x_end":272,"height":17,"n_words":3,"text":"AI DIRECT MEASURES","line_no":485}
+{"page":14,"col":1,"y":117,"x":96,"x_end":486,"height":10,"n_words":15,"text":"The Australian Government will provide $53.8 million to establish a National AI Centre within CSIRO’s","line_no":486}
+{"page":14,"col":1,"y":127,"x":96,"x_end":488,"height":10,"n_words":17,"text":"Data61, as well as 4 AI and Digital Capability Centres (Capability Centres). The National AI Centre will","line_no":487}
+{"page":14,"col":1,"y":138,"x":96,"x_end":488,"height":10,"n_words":15,"text":"coordinate Australia’s AI expertise and capabilities. It will also address barriers that small and medium","line_no":488}
+{"page":14,"col":1,"y":149,"x":96,"x_end":473,"height":10,"n_words":13,"text":"enterprises (SMEs) face in adopting and developing AI and emerging technologies. The Capability","line_no":489}
+{"page":14,"col":1,"y":160,"x":96,"x_end":498,"height":10,"n_words":18,"text":"Centres will help SMEs to adopt AI by providing access to cutting edge AI technology and experts. SMEs","line_no":490}
+{"page":14,"col":1,"y":171,"x":96,"x_end":486,"height":10,"n_words":16,"text":"will connect with AI practitioners, access AI tools and facilities, and benefit from services and training","line_no":491}
+{"page":14,"col":1,"y":182,"x":96,"x_end":478,"height":10,"n_words":17,"text":"to help them confidently adopt AI. This initiative will make it easier for these businesses to innovate","line_no":492}
+{"page":14,"col":1,"y":192,"x":96,"x_end":494,"height":10,"n_words":13,"text":"and remain competitive. It also complements the broad range of targeted, government-funded support","line_no":493}
+{"page":14,"col":1,"y":203,"x":96,"x_end":164,"height":10,"n_words":3,"text":"available to SMEs.","line_no":494}
+{"page":14,"col":1,"y":220,"x":96,"x_end":482,"height":10,"n_words":15,"text":"The Australian Government will provide $12 million to establish the Catalysing the AI Opportunity in","line_no":495}
+{"page":14,"col":1,"y":231,"x":96,"x_end":488,"height":10,"n_words":16,"text":"our Regions program. This program will co-fund competitive grants to deploy AI in regional areas and","line_no":496}
+{"page":14,"col":1,"y":242,"x":96,"x_end":479,"height":10,"n_words":14,"text":"support participation by diverse cohorts. These projects will help build awareness of AI applications","line_no":497}
+{"page":14,"col":1,"y":252,"x":96,"x_end":482,"height":10,"n_words":15,"text":"to regional challenges and ensure that the benefits are spread evenly around Australia. Crucially, this","line_no":498}
+{"page":14,"col":1,"y":263,"x":96,"x_end":476,"height":10,"n_words":16,"text":"program will build regional communities’ trust in AI technologies. It will ensure that the design and","line_no":499}
+{"page":14,"col":1,"y":274,"x":96,"x_end":478,"height":10,"n_words":14,"text":"implementation of responsible AI technologies reflects the values of both urban and rural Australia.","line_no":500}
+{"page":14,"col":1,"y":291,"x":96,"x_end":494,"height":10,"n_words":12,"text":"The Cooperative Research Centres Projects (CRC-P) program provides funding for short-term research","line_no":501}
+{"page":14,"col":1,"y":302,"x":96,"x_end":489,"height":10,"n_words":13,"text":"collaborations to develop new products, services or technologies (including AI). The projects facilitate","line_no":502}
+{"page":14,"col":1,"y":312,"x":96,"x_end":491,"height":10,"n_words":12,"text":"industry-research collaboration that delivers real outcomes, benefits SMEs and provides education and","line_no":503}
+{"page":14,"col":1,"y":323,"x":96,"x_end":480,"height":10,"n_words":15,"text":"training activities. Since 2018, the CRC-P program has provided $43.7 million to support 21 industry-","line_no":504}
+{"page":14,"col":1,"y":334,"x":96,"x_end":474,"height":10,"n_words":13,"text":"led AI-focussed projects. For example, the CRC-P program has helped Australian company, Seeing","line_no":505}
+{"page":14,"col":1,"y":345,"x":96,"x_end":466,"height":10,"n_words":13,"text":"Machines, in partnership with Monash University, Ron Finemore Transport and Volvo Australia to","line_no":506}
+{"page":14,"col":1,"y":356,"x":96,"x_end":483,"height":10,"n_words":13,"text":"develop computer vision technology. This technology helps prevent driver fatigue and helps monitor","line_no":507}
+{"page":14,"col":1,"y":366,"x":96,"x_end":263,"height":10,"n_words":6,"text":"drivers for the commercial transport sector.","line_no":508}
+{"page":14,"col":1,"y":387,"x":114,"x_end":451,"height":17,"n_words":6,"text":"DRIVING THE GROWTH OF TECHNOLOGY AND","line_no":509}
+{"page":14,"col":1,"y":404,"x":96,"x_end":207,"height":17,"n_words":2,"text":"DIGITAL SKILLS","line_no":510}
+{"page":14,"col":1,"y":429,"x":96,"x_end":484,"height":10,"n_words":13,"text":"The Australian Government’s $1.5 billion Modern Manufacturing Strategy is funding projects that will","line_no":511}
+{"page":14,"col":1,"y":440,"x":96,"x_end":489,"height":10,"n_words":14,"text":"transform manufacturing businesses. This strategy will help businesses to scale up, translate ideas into","line_no":512}
+{"page":14,"col":1,"y":450,"x":96,"x_end":393,"height":10,"n_words":10,"text":"commercial successes, and integrate into local and international value chains.","line_no":513}
+{"page":14,"col":1,"y":467,"x":96,"x_end":497,"height":11,"n_words":15,"text":"An expanded Digital Solutions – Australian Small Business Advisory Services will invest $12.7 million to","line_no":514}
+{"page":14,"col":1,"y":478,"x":96,"x_end":498,"height":10,"n_words":16,"text":"provide 17,000 small businesses access to high quality, low cost and independent advice to adopt digital","line_no":515}
+{"page":14,"col":1,"y":489,"x":96,"x_end":489,"height":10,"n_words":16,"text":"technologies. This measure also includes funds to conduct a pilot to provide services to select not-for-","line_no":516}
+{"page":14,"col":1,"y":500,"x":96,"x_end":172,"height":10,"n_words":2,"text":"profit organisations.","line_no":517}
+{"page":14,"col":1,"y":516,"x":96,"x_end":485,"height":10,"n_words":11,"text":"The Digital Business-to-Business (B2B) Partnerships Initiative will leverage the trusted relationships","line_no":518}
+{"page":14,"col":1,"y":527,"x":96,"x_end":466,"height":10,"n_words":16,"text":"that Australia’s corporate sector has with SMEs to promote the adoption of and access to digital","line_no":519}
+{"page":14,"col":1,"y":538,"x":96,"x_end":454,"height":10,"n_words":14,"text":"products and services. This initiative was announced as part of the Digital Economy Strategy.","line_no":520}
+{"page":14,"col":1,"y":555,"x":96,"x_end":488,"height":10,"n_words":12,"text":"The Digital Foundations for Agriculture Strategy, under the National Agricultural Innovation Agenda,","line_no":521}
+{"page":14,"col":1,"y":566,"x":96,"x_end":497,"height":10,"n_words":16,"text":"will help promote AI in Australia’s agriculture and Agtech industries. Together with the new priorities set","line_no":522}
+{"page":14,"col":1,"y":576,"x":96,"x_end":495,"height":10,"n_words":16,"text":"out in the National Agricultural Innovation Policy Statement, the strategy sets out a pathway for driving","line_no":523}
+{"page":14,"col":1,"y":587,"x":96,"x_end":378,"height":10,"n_words":9,"text":"development and widespread uptake of digital technologies including AI.","line_no":524}
+{"page":14,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"12 Australia’s AI Action Plan","line_no":525}
+{"page":15,"col":1,"y":61,"x":114,"x_end":366,"height":17,"n_words":3,"text":"FOUNDATIONAL POLICY SETTINGS","line_no":526}
+{"page":15,"col":1,"y":86,"x":96,"x_end":478,"height":10,"n_words":12,"text":"The Entrepreneurs’ Programme (EP) helps Australian businesses to grow, strengthen, innovate and","line_no":527}
+{"page":15,"col":1,"y":97,"x":96,"x_end":477,"height":10,"n_words":13,"text":"commercialise both nationally and globally. The program provides businesses with access to expert","line_no":528}
+{"page":15,"col":1,"y":107,"x":96,"x_end":473,"height":10,"n_words":16,"text":"advice and financial support that will take them to the next level, including assisting businesses to","line_no":529}
+{"page":15,"col":1,"y":118,"x":96,"x_end":491,"height":10,"n_words":12,"text":"digitise their operations. For example, FluroSat received an Accelerating Commercialisation Grant from","line_no":530}
+{"page":15,"col":1,"y":129,"x":96,"x_end":477,"height":10,"n_words":13,"text":"EP which helped it commercialise a platform. The platform combines machine learning, agricultural","line_no":531}
+{"page":15,"col":1,"y":140,"x":96,"x_end":475,"height":10,"n_words":15,"text":"modelling and remote sensing imagery (from drones, planes and satellites) to detect early signs of","line_no":532}
+{"page":15,"col":1,"y":151,"x":96,"x_end":477,"height":10,"n_words":13,"text":"plant stress. The platform is helping crop agronomists and farmers make better-informed decisions","line_no":533}
+{"page":15,"col":1,"y":161,"x":96,"x_end":233,"height":10,"n_words":6,"text":"and improve crop yields by 10–25%.","line_no":534}
+{"page":15,"col":1,"y":178,"x":96,"x_end":479,"height":10,"n_words":14,"text":"The Research and Development Tax Incentive (R&DTI) reduces R&D costs by offering generous tax","line_no":535}
+{"page":15,"col":1,"y":189,"x":96,"x_end":482,"height":10,"n_words":13,"text":"offsets for companies conducting eligible R&D activities. The program aims to encourage companies","line_no":536}
+{"page":15,"col":1,"y":200,"x":96,"x_end":484,"height":10,"n_words":16,"text":"to invest more in these activities to generate benefits for the broader Australian economy. The R&DTI","line_no":537}
+{"page":15,"col":1,"y":211,"x":96,"x_end":479,"height":10,"n_words":14,"text":"provides over $2.5 billion to over 11,000 businesses every year. The Information and Communication","line_no":538}
+{"page":15,"col":1,"y":221,"x":96,"x_end":484,"height":10,"n_words":15,"text":"Technology (ICT) field of research comprises around 40% of all R&DTI registrations across all sectors.","line_no":539}
+{"page":15,"col":1,"y":232,"x":96,"x_end":496,"height":10,"n_words":15,"text":"However, not all software development meets the requirements of the program. This has led technology","line_no":540}
+{"page":15,"col":1,"y":243,"x":96,"x_end":490,"height":10,"n_words":16,"text":"sector stakeholders to seek greater clarity around how the R&DTI applies to their activities. To address","line_no":541}
+{"page":15,"col":1,"y":254,"x":96,"x_end":467,"height":10,"n_words":12,"text":"these concerns, the Australian Government is working with technology sector representatives to","line_no":542}
+{"page":15,"col":1,"y":265,"x":96,"x_end":458,"height":10,"n_words":11,"text":"improve guidance, including through consultation on new software specific guidance material.","line_no":543}
+{"page":15,"col":1,"y":281,"x":96,"x_end":478,"height":10,"n_words":15,"text":"The Tax incentives for early stage investors provide tax concessions to investors in qualifying Early","line_no":544}
+{"page":15,"col":1,"y":292,"x":96,"x_end":480,"height":10,"n_words":14,"text":"Stage Innovation Companies. These investors will often bring business experience to the business in","line_no":545}
+{"page":15,"col":1,"y":303,"x":96,"x_end":167,"height":10,"n_words":3,"text":"addition to capital.","line_no":546}
+{"page":15,"col":1,"y":320,"x":96,"x_end":458,"height":11,"n_words":12,"text":"The Early Stage Venture Capital Limited Partnerships (ESVCLP) and Venture Capital Limited","line_no":547}
+{"page":15,"col":1,"y":330,"x":96,"x_end":463,"height":10,"n_words":12,"text":"Partnerships (VCLP) programs are designed to increase venture capital investment in Australia.","line_no":548}
+{"page":15,"col":1,"y":341,"x":96,"x_end":482,"height":10,"n_words":14,"text":"The ESVCLP program aims to increase investment in startups through Australian early stage venture","line_no":549}
+{"page":15,"col":1,"y":352,"x":96,"x_end":461,"height":10,"n_words":14,"text":"capital funds by providing tax offsets and capital gains tax exemptions on eligible investments.","line_no":550}
+{"page":15,"col":1,"y":363,"x":96,"x_end":478,"height":10,"n_words":14,"text":"The VCLP program is also aimed at increasing investment through Australia’s venture capital sector","line_no":551}
+{"page":15,"col":1,"y":374,"x":96,"x_end":316,"height":10,"n_words":8,"text":"by providing tax concessions to eligible foreign investors.","line_no":552}
+{"page":15,"col":1,"y":390,"x":96,"x_end":488,"height":11,"n_words":14,"text":"The Australian Government is also allowing taxpayers to self-assess the effective life of depreciating","line_no":553}
+{"page":15,"col":1,"y":401,"x":96,"x_end":497,"height":10,"n_words":14,"text":"intangible assets such as patents, registered designs, copyright and in-house software for tax purposes.","line_no":554}
+{"page":15,"col":1,"y":412,"x":96,"x_end":497,"height":10,"n_words":17,"text":"This change reduces the cost of investment for business and aligns the tax treatment of these intangible","line_no":555}
+{"page":15,"col":1,"y":423,"x":96,"x_end":266,"height":10,"n_words":7,"text":"assets with the treatment of tangible assets.","line_no":556}
+{"page":15,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"13 Australia’s AI Action Plan","line_no":557}
+{"page":16,"col":1,"y":58,"x":96,"x_end":438,"height":29.5,"n_words":4,"text":"FOCUS TWO: CREATING AN","line_no":558}
+{"page":16,"col":1,"y":84,"x":96,"x_end":478,"height":29,"n_words":4,"text":"ENVIRONMENT TO GROW AND","line_no":559}
+{"page":16,"col":1,"y":110,"x":96,"x_end":498,"height":29,"n_words":5,"text":"ATTRACT THE WORLD’S BEST AI","line_no":560}
+{"page":16,"col":1,"y":136,"x":96,"x_end":193,"height":29,"n_words":1,"text":"TALENT","line_no":561}
+{"page":16,"col":1,"y":175,"x":96,"x_end":463,"height":23,"n_words":5,"text":"Ensuring that Australian businesses have","line_no":562}
+{"page":16,"col":1,"y":197,"x":96,"x_end":345,"height":23,"n_words":4,"text":"access to world-class talent","line_no":563}
+{"page":16,"col":1,"y":226,"x":96,"x_end":494,"height":10,"n_words":18,"text":"Australia has produced some of the world’s finest AI minds and is an attractive destination for global AI","line_no":564}
+{"page":16,"col":1,"y":237,"x":96,"x_end":494,"height":10,"n_words":15,"text":"talent. To remain competitive and realise the benefits of an AI-economy, our workforce must constantly","line_no":565}
+{"page":16,"col":1,"y":248,"x":96,"x_end":210,"height":10,"n_words":5,"text":"retool and reskill (RMIT 2021).","line_no":566}
+{"page":16,"col":1,"y":264,"x":96,"x_end":459,"height":10,"n_words":14,"text":"Technological change is creating new types of job opportunities. From 2014 to 2019, emerging","line_no":567}
+{"page":16,"col":1,"y":275,"x":96,"x_end":464,"height":10,"n_words":16,"text":"professions associated with data and AI grew faster than other types of professions in 20 major","line_no":568}
+{"page":16,"col":1,"y":286,"x":96,"x_end":481,"height":10,"n_words":16,"text":"economies, including Australia (Figure 1). Shortage of high-end AI talent is one of the most pressing","line_no":569}
+{"page":16,"col":1,"y":297,"x":96,"x_end":476,"height":10,"n_words":13,"text":"challenges for businesses looking to deploy AI technologies (Silverpond 2019). The CSIRO’s Data61","line_no":570}
+{"page":16,"col":1,"y":308,"x":96,"x_end":498,"height":10,"n_words":17,"text":"estimates that industry will need up to 161,000 additional AI specialist workers by 2030 (Hajkowicz et al.","line_no":571}
+{"page":16,"col":1,"y":318,"x":96,"x_end":128,"height":10,"n_words":1,"text":"2019:iv).","line_no":572}
+{"page":16,"col":1,"y":335,"x":96,"x_end":467,"height":10,"n_words":13,"text":"Preparing our existing workforce and society for an AI-enabled economy requires a system-wide","line_no":573}
+{"page":16,"col":1,"y":346,"x":96,"x_end":456,"height":10,"n_words":15,"text":"approach. This is why the Australian Government is taking meaningful steps to help ensure all","line_no":574}
+{"page":16,"col":1,"y":357,"x":96,"x_end":489,"height":10,"n_words":19,"text":"Australians have the skills to engage with the digital economy and are ready for the jobs of the future.","line_no":575}
+{"page":16,"col":1,"y":368,"x":96,"x_end":482,"height":10,"n_words":13,"text":"The Australian Government’s investment starts in schools and carries through to on-the-job training,","line_no":576}
+{"page":16,"col":1,"y":378,"x":96,"x_end":485,"height":10,"n_words":18,"text":"and is being advanced through a raft of different initiatives. It recognises both the hard and soft skills","line_no":577}
+{"page":16,"col":1,"y":389,"x":96,"x_end":420,"height":10,"n_words":14,"text":"necessary to participate in a digital economy and required in the development of AI.","line_no":578}
+{"page":16,"col":1,"y":409,"x":96,"x_end":485,"height":10,"n_words":15,"text":"Figure 1: Annual growth and number of opportunities of selected professional clusters from 2014 to","line_no":579}
+{"page":16,"col":1,"y":420,"x":137,"x_end":245,"height":10,"n_words":5,"text":"2019 in 20 major economies","line_no":580}
+{"page":16,"col":1,"y":438,"x":128,"x_end":141,"height":13,"n_words":1,"text":"50","line_no":581}
+{"page":16,"col":1,"y":468,"x":233,"x_end":268,"height":8,"n_words":3,"text":"Data and AI","line_no":582}
+{"page":16,"col":1,"y":475,"x":127,"x_end":141,"height":13,"n_words":1,"text":"40","line_no":583}
+{"page":16,"col":1,"y":493,"x":234,"x_end":339,"height":8,"n_words":4,"text":"Engineering and Cloud Computing","line_no":584}
+{"page":16,"col":1,"y":511,"x":95,"x_end":363,"height":8,"n_words":6,"text":"(%) 30 Sales, Marketing and Content","line_no":585}
+{"page":16,"col":1,"y":525,"x":95,"x_end":104,"height":25,"n_words":1,"text":"Growth","line_no":586}
+{"page":16,"col":1,"y":531,"x":201,"x_end":267,"height":8,"n_words":2,"text":"Product Development","line_no":587}
+{"page":16,"col":1,"y":549,"x":95,"x_end":141,"height":18.5,"n_words":2,"text":"Annual 20","line_no":588}
+{"page":16,"col":1,"y":562,"x":226,"x_end":284,"height":8,"n_words":3,"text":"People and Culture","line_no":589}
+{"page":16,"col":1,"y":586,"x":130,"x_end":141,"height":13,"n_words":1,"text":"10","line_no":590}
+{"page":16,"col":1,"y":623,"x":134,"x_end":141,"height":13,"n_words":1,"text":"0","line_no":591}
+{"page":16,"col":1,"y":632,"x":174,"x_end":494,"height":13,"n_words":10,"text":"20 40 60 80 90 100 120 140 160 180","line_no":592}
+{"page":16,"col":1,"y":653,"x":208,"x_end":407,"height":9,"n_words":7,"text":"Number of opportunities (per 10,000 new opportunities)","line_no":593}
+{"page":16,"col":1,"y":677,"x":159,"x_end":488,"height":8,"n_words":11,"text":"Data and AI Engineering and Cloud Computing Sales, Marketing and Content","line_no":594}
+{"page":16,"col":1,"y":690,"x":159,"x_end":450,"height":8,"n_words":7,"text":"People and Culture Product Development Reference Points","line_no":595}
+{"page":16,"col":1,"y":732,"x":96,"x_end":315,"height":9,"n_words":8,"text":"Source: World Economic Forum (2020:9), used with permission.","line_no":596}
+{"page":16,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"14 Australia’s AI Action Plan","line_no":597}
+{"page":17,"col":1,"y":59,"x":96,"x_end":164,"height":23,"n_words":1,"text":"Actions","line_no":598}
+{"page":17,"col":1,"y":92,"x":114,"x_end":272,"height":17,"n_words":3,"text":"AI DIRECT MEASURES","line_no":599}
+{"page":17,"col":1,"y":117,"x":96,"x_end":488,"height":10,"n_words":14,"text":"The Next Generation AI Graduates program will provide $24.7 million to increase Australia’s specialist","line_no":600}
+{"page":17,"col":1,"y":128,"x":96,"x_end":498,"height":10,"n_words":15,"text":"AI talent through targeted scholarships. It will address industry skills shortages and train diverse cohorts","line_no":601}
+{"page":17,"col":1,"y":138,"x":96,"x_end":355,"height":10,"n_words":11,"text":"of AI students on industry projects desired and needed by industry.","line_no":602}
+{"page":17,"col":1,"y":155,"x":96,"x_end":492,"height":10,"n_words":16,"text":"Since 2018, more than $200 million has been awarded by the Australian Research Council on projects,","line_no":603}
+{"page":17,"col":1,"y":166,"x":96,"x_end":479,"height":10,"n_words":14,"text":"linkages and fellowships that involve AI. In particular, the ARC Linkage Program promotes national","line_no":604}
+{"page":17,"col":1,"y":177,"x":96,"x_end":464,"height":10,"n_words":10,"text":"and international research partnerships between researchers and business, industry, community","line_no":605}
+{"page":17,"col":1,"y":188,"x":96,"x_end":486,"height":10,"n_words":13,"text":"organisations and other publicly funded research agencies. The research projects funded through this","line_no":606}
+{"page":17,"col":1,"y":198,"x":96,"x_end":487,"height":10,"n_words":16,"text":"program encourage the transfer of skills, knowledge and ideas as a basis for securing commercial and","line_no":607}
+{"page":17,"col":1,"y":209,"x":96,"x_end":493,"height":10,"n_words":15,"text":"other benefits of research. Grant opportunities are made available through a number of schemes under","line_no":608}
+{"page":17,"col":1,"y":220,"x":96,"x_end":472,"height":10,"n_words":14,"text":"the Linkage Program. Funding is awarded to support the highest quality applied research through","line_no":609}
+{"page":17,"col":1,"y":231,"x":96,"x_end":258,"height":10,"n_words":5,"text":"national competition across all disciplines.","line_no":610}
+{"page":17,"col":1,"y":247,"x":96,"x_end":462,"height":10,"n_words":14,"text":"In October 2020, the Australian Government committed $20 million to establish the Centre for","line_no":611}
+{"page":17,"col":1,"y":258,"x":96,"x_end":478,"height":11,"n_words":13,"text":"Augmented Reasoning at the University of Adelaide. The centre will support Advanced Reasoning","line_no":612}
+{"page":17,"col":1,"y":269,"x":96,"x_end":452,"height":10,"n_words":13,"text":"research through PhD scholarships and will increase AI literacy and engagement in Australia.","line_no":613}
+{"page":17,"col":1,"y":290,"x":114,"x_end":451,"height":17,"n_words":6,"text":"DRIVING THE GROWTH OF TECHNOLOGY AND","line_no":614}
+{"page":17,"col":1,"y":307,"x":96,"x_end":207,"height":17,"n_words":2,"text":"DIGITAL SKILLS","line_no":615}
+{"page":17,"col":1,"y":331,"x":96,"x_end":494,"height":10,"n_words":14,"text":"The Next Generation Emerging Technology Graduates Program will provide $22.6 million to deliver more","line_no":616}
+{"page":17,"col":1,"y":342,"x":96,"x_end":486,"height":10,"n_words":13,"text":"than 200 competitive national scholarships in emerging technologies to meet our advanced technology","line_no":617}
+{"page":17,"col":1,"y":353,"x":96,"x_end":470,"height":10,"n_words":15,"text":"needs. This initiative will build on and complement the new Next Generation AI Graduates program.","line_no":618}
+{"page":17,"col":1,"y":370,"x":96,"x_end":493,"height":10,"n_words":16,"text":"The Digital Skills Cadetship Trial is providing $10.7 million to support innovative trials of cadetships for","line_no":619}
+{"page":17,"col":1,"y":381,"x":96,"x_end":483,"height":10,"n_words":16,"text":"digital careers to increase the number of Australians with high-level digital skills. This aims to deliver","line_no":620}
+{"page":17,"col":1,"y":392,"x":96,"x_end":467,"height":10,"n_words":16,"text":"digital skills in a more flexible and timely way through a 4–6 month cadetship comprising formal","line_no":621}
+{"page":17,"col":1,"y":402,"x":96,"x_end":224,"height":10,"n_words":4,"text":"training with on-the-job learning.","line_no":622}
+{"page":17,"col":1,"y":419,"x":96,"x_end":486,"height":10,"n_words":15,"text":"Additional funding of $43.8 million is being provided to expand the Cyber Security Skills Partnership","line_no":623}
+{"page":17,"col":1,"y":430,"x":96,"x_end":484,"height":10,"n_words":16,"text":"Innovation Fund. The fund is for industry and education providers to deliver more projects that meet","line_no":624}
+{"page":17,"col":1,"y":441,"x":96,"x_end":465,"height":10,"n_words":14,"text":"local requirements to quickly improve the quality and quantity of cyber security professionals in","line_no":625}
+{"page":17,"col":1,"y":452,"x":96,"x_end":496,"height":10,"n_words":17,"text":"Australia. The fund builds on the broader Cyber Security Strategy 2020. This strategy is creating a more","line_no":626}
+{"page":17,"col":1,"y":462,"x":96,"x_end":496,"height":10,"n_words":16,"text":"secure online world for Australians, our businesses and the essential services upon which we all depend.","line_no":627}
+{"page":17,"col":1,"y":473,"x":96,"x_end":449,"height":10,"n_words":14,"text":"It included an initial $26.5 million for the Cyber Security Skills Partnerships Innovation Fund.","line_no":628}
+{"page":17,"col":1,"y":490,"x":96,"x_end":474,"height":11,"n_words":16,"text":"The Foundation Skills for Your Future Program – Digital Project Rounds is providing $5 million to","line_no":629}
+{"page":17,"col":1,"y":501,"x":96,"x_end":473,"height":10,"n_words":15,"text":"prioritise projects with a digital skills focus to improve foundational skills for employed or recently","line_no":630}
+{"page":17,"col":1,"y":512,"x":96,"x_end":469,"height":10,"n_words":12,"text":"unemployed Australians. The program supports Australians who need flexible training in reading,","line_no":631}
+{"page":17,"col":1,"y":522,"x":96,"x_end":287,"height":10,"n_words":7,"text":"writing, maths, English language and digital skills.","line_no":632}
+{"page":17,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"15 Australia’s AI Action Plan","line_no":633}
+{"page":18,"col":1,"y":61,"x":114,"x_end":366,"height":17,"n_words":3,"text":"FOUNDATIONAL POLICY SETTINGS","line_no":634}
+{"page":18,"col":1,"y":86,"x":96,"x_end":477,"height":10,"n_words":13,"text":"The Australian Government is providing $5.8 million to scope a University Research Commercialisation","line_no":635}
+{"page":18,"col":1,"y":96,"x":96,"x_end":485,"height":10,"n_words":14,"text":"Scheme to better translate and commercialise university research outputs. The scoping study will develop","line_no":636}
+{"page":18,"col":1,"y":107,"x":96,"x_end":497,"height":10,"n_words":16,"text":"options for the establishment of the scheme, drawing on advice from universities, industry and other experts.","line_no":637}
+{"page":18,"col":1,"y":124,"x":96,"x_end":477,"height":10,"n_words":13,"text":"The Global Business and Talent Attraction Taskforce is actively targeting exceptional global talent.","line_no":638}
+{"page":18,"col":1,"y":135,"x":96,"x_end":483,"height":10,"n_words":17,"text":"This includes academics, researchers and experts at the top of their field who can drive innovation in","line_no":639}
+{"page":18,"col":1,"y":146,"x":96,"x_end":481,"height":10,"n_words":16,"text":"future-focused industries to come to Australia and develop their ideas here. The initiative aims to fill","line_no":640}
+{"page":18,"col":1,"y":157,"x":96,"x_end":482,"height":10,"n_words":16,"text":"critical skills gaps and bring new technologies, cutting edge research and development, as well as IP","line_no":641}
+{"page":18,"col":1,"y":167,"x":96,"x_end":193,"height":10,"n_words":5,"text":"and capital to our shores.","line_no":642}
+{"page":18,"col":1,"y":184,"x":96,"x_end":468,"height":10,"n_words":13,"text":"The government’s demand-driven skills system is supporting Australians to acquire the skills and","line_no":643}
+{"page":18,"col":1,"y":195,"x":96,"x_end":484,"height":10,"n_words":16,"text":"training they need to meet the needs of the modern Australian workplace. The Job Ready Graduates","line_no":644}
+{"page":18,"col":1,"y":206,"x":96,"x_end":466,"height":10,"n_words":16,"text":"package and JobTrainer Fund are ensuring Australians can skill up for their future. They are also","line_no":645}
+{"page":18,"col":1,"y":217,"x":96,"x_end":476,"height":10,"n_words":17,"text":"ensuring we build the right mix of skills needed to enable business to adopt and develop emerging","line_no":646}
+{"page":18,"col":1,"y":227,"x":96,"x_end":460,"height":10,"n_words":12,"text":"technologies. The Job-Ready Graduates package is delivering more job-ready graduates in the","line_no":647}
+{"page":18,"col":1,"y":238,"x":96,"x_end":468,"height":10,"n_words":16,"text":"disciplines and regions where they are needed most. The package is helping to drive the nation’s","line_no":648}
+{"page":18,"col":1,"y":249,"x":96,"x_end":487,"height":10,"n_words":13,"text":"economic recovery from the COVID-19 pandemic. The JobTrainer Fund is providing additional training","line_no":649}
+{"page":18,"col":1,"y":260,"x":96,"x_end":480,"height":10,"n_words":19,"text":"places in areas of identified skills need such as health, aged and disability care, IT and trades for job","line_no":650}
+{"page":18,"col":1,"y":271,"x":96,"x_end":295,"height":10,"n_words":7,"text":"seekers and young people, including school leavers.","line_no":651}
+{"page":18,"col":1,"y":287,"x":96,"x_end":477,"height":10,"n_words":11,"text":"The Boosting Apprenticeship Commencements wage subsidy is supporting businesses and Group","line_no":652}
+{"page":18,"col":1,"y":298,"x":96,"x_end":491,"height":10,"n_words":17,"text":"Training Organisations to take on new apprentices and trainees to build a pipeline of skilled workers to","line_no":653}
+{"page":18,"col":1,"y":309,"x":96,"x_end":486,"height":10,"n_words":13,"text":"support sustained economic recovery. As part of this measure, the Australian Apprenticeship Support","line_no":654}
+{"page":18,"col":1,"y":320,"x":96,"x_end":483,"height":10,"n_words":13,"text":"Network will deliver additional Gateway Service places and enhanced In-Training Support for women","line_no":655}
+{"page":18,"col":1,"y":331,"x":96,"x_end":406,"height":10,"n_words":11,"text":"interested in, or starting, an apprenticeship in a non-traditional trade occupation.","line_no":656}
+{"page":18,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"16 Australia’s AI Action Plan","line_no":657}
+{"page":19,"col":1,"y":58,"x":96,"x_end":484,"height":29.5,"n_words":4,"text":"FOCUS THREE: USING CUTTING","line_no":658}
+{"page":19,"col":1,"y":84,"x":96,"x_end":445,"height":29,"n_words":4,"text":"EDGE AI TECHNOLOGIES TO","line_no":659}
+{"page":19,"col":1,"y":110,"x":96,"x_end":486,"height":29,"n_words":3,"text":"SOLVE AUSTRALIA’S NATIONAL","line_no":660}
+{"page":19,"col":1,"y":136,"x":96,"x_end":265,"height":29,"n_words":1,"text":"CHALLENGES","line_no":661}
+{"page":19,"col":1,"y":175,"x":96,"x_end":401,"height":23,"n_words":7,"text":"Delivering the benefits of AI to all","line_no":662}
+{"page":19,"col":1,"y":197,"x":96,"x_end":196,"height":23,"n_words":1,"text":"Australians","line_no":663}
+{"page":19,"col":1,"y":226,"x":96,"x_end":491,"height":10,"n_words":14,"text":"AI-powered solutions can help overcome some of our nation’s greatest challenges. The CSIRO’s Data61","line_no":664}
+{"page":19,"col":1,"y":237,"x":96,"x_end":482,"height":10,"n_words":15,"text":"outlined how AI can help lower energy costs, improve health outcomes and protect our environment","line_no":665}
+{"page":19,"col":1,"y":248,"x":96,"x_end":465,"height":10,"n_words":16,"text":"(Hajkowicz et al. 2019). New measures in this action plan will help to unlock these opportunities.","line_no":666}
+{"page":19,"col":1,"y":264,"x":96,"x_end":491,"height":10,"n_words":13,"text":"We have strong foundations to support our AI ambition. Australia possesses world-leading capabilities","line_no":667}
+{"page":19,"col":1,"y":275,"x":96,"x_end":480,"height":10,"n_words":18,"text":"in AI research. As shown on Figure 3, Australian AI publications are being cited more than the world","line_no":668}
+{"page":19,"col":1,"y":286,"x":96,"x_end":486,"height":10,"n_words":13,"text":"average. We can leverage our world-leading capabilities to build competitive advantage. The CSIRO’s","line_no":669}
+{"page":19,"col":1,"y":297,"x":96,"x_end":465,"height":10,"n_words":13,"text":"Data61 enables collaboration between a global network of partners in government, industry and","line_no":670}
+{"page":19,"col":1,"y":308,"x":96,"x_end":363,"height":10,"n_words":11,"text":"academia with an applied R&D focus in data science and engineering.","line_no":671}
+{"page":19,"col":1,"y":324,"x":96,"x_end":477,"height":10,"n_words":13,"text":"The Australian Government is committed to supporting a respected and coordinated AI ecosystem.","line_no":672}
+{"page":19,"col":1,"y":335,"x":96,"x_end":482,"height":10,"n_words":14,"text":"One that can translate Australia’s capabilities and strengths into real-world solutions and create new","line_no":673}
+{"page":19,"col":1,"y":346,"x":96,"x_end":469,"height":10,"n_words":11,"text":"opportunities for commercialisation and export (Industry Innovation and Science Australia 2021).","line_no":674}
+{"page":19,"col":1,"y":357,"x":96,"x_end":481,"height":10,"n_words":17,"text":"Australia is already a leader in AI research, placing third in the world (following Singapore and Hong","line_no":675}
+{"page":19,"col":1,"y":368,"x":96,"x_end":491,"height":10,"n_words":12,"text":"Kong, respectively) according to peer-reviewed AI publications, when citation impact is field-weighted","line_no":676}
+{"page":19,"col":1,"y":378,"x":96,"x_end":477,"height":10,"n_words":16,"text":"(Figure 3; Zhang et al. 2021:24). A coordinated AI system will help Australia realise this competitive","line_no":677}
+{"page":19,"col":1,"y":389,"x":96,"x_end":448,"height":10,"n_words":14,"text":"advantage, and turn that into commercial ideas, economic growth, jobs, and a better world.","line_no":678}
+{"page":19,"col":1,"y":409,"x":96,"x_end":328,"height":10,"n_words":9,"text":"Figure 2: Comparison of AI publications citations by country","line_no":679}
+{"page":19,"col":1,"y":427,"x":126,"x_end":420,"height":11,"n_words":7,"text":"Peer-Reviewed AI Publications Field-Weighted Citation Impact and","line_no":680}
+{"page":19,"col":1,"y":438,"x":126,"x_end":429,"height":11,"n_words":7,"text":"Number of Academic-Corporate Peer-Reviewed AI Publications, 2019","line_no":681}
+{"page":19,"col":1,"y":467,"x":108,"x_end":114,"height":19,"n_words":1,"text":"(FWCI)","line_no":682}
+{"page":19,"col":1,"y":476,"x":133,"x_end":138,"height":11,"n_words":1,"text":"3","line_no":683}
+{"page":19,"col":1,"y":488,"x":108,"x_end":114,"height":18,"n_words":1,"text":"Impact","line_no":684}
+{"page":19,"col":1,"y":501,"x":108,"x_end":332,"height":6,"n_words":4,"text":"Citation Singapore Hong Kong","line_no":685}
+{"page":19,"col":1,"y":516,"x":259,"x_end":333,"height":6,"n_words":2,"text":"Australia Switzerland","line_no":686}
+{"page":19,"col":1,"y":524,"x":108,"x_end":436,"height":6,"n_words":14,"text":"Field-Weighted 2 Iran Malaysia Netherlands Italy Canada South Germany Korea United Kingdom United States","line_no":687}
+{"page":19,"col":1,"y":552,"x":281,"x_end":412,"height":6,"n_words":4,"text":"Spain France European Union","line_no":688}
+{"page":19,"col":1,"y":567,"x":108,"x_end":401,"height":6,"n_words":6,"text":"Publications 1 Turkey Taiwan Japan China","line_no":689}
+{"page":19,"col":1,"y":583,"x":159,"x_end":293,"height":6,"n_words":4,"text":"Indonesia Russia Brazil India","line_no":690}
+{"page":19,"col":1,"y":607,"x":108,"x_end":114,"height":5,"n_words":1,"text":"AI","line_no":691}
+{"page":19,"col":1,"y":615,"x":108,"x_end":114,"height":39,"n_words":1,"text":"Peer-Reviewed","line_no":692}
+{"page":19,"col":1,"y":628,"x":132,"x_end":138,"height":11,"n_words":1,"text":"0","line_no":693}
+{"page":19,"col":1,"y":638,"x":138,"x_end":421,"height":11,"n_words":9,"text":"5 10 20 50 100 200 500 1000 2000","line_no":694}
+{"page":19,"col":1,"y":661,"x":186,"x_end":386,"height":6,"n_words":8,"text":"Number of Academic-Corporate Peer-Reviewed AI Publications (Log Scale)","line_no":695}
+{"page":19,"col":1,"y":677,"x":96,"x_end":490,"height":9,"n_words":18,"text":"A Field-Weighted Citation Impact (FWCI) greater than one shows that publications have been cited more than the world","line_no":696}
+{"page":19,"col":1,"y":686,"x":96,"x_end":492,"height":9,"n_words":19,"text":"average for similar publications and provides a useful way to determine the prestige and quality of a researcher’s citation","line_no":697}
+{"page":19,"col":1,"y":695,"x":96,"x_end":139,"height":9,"n_words":1,"text":"performance.","line_no":698}
+{"page":19,"col":1,"y":714,"x":96,"x_end":264,"height":9,"n_words":8,"text":"Source: Zhang et al. (2021:24), used with permission","line_no":699}
+{"page":19,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"17 Australia’s AI Action Plan","line_no":700}
+{"page":20,"col":1,"y":59,"x":96,"x_end":164,"height":23,"n_words":1,"text":"Actions","line_no":701}
+{"page":20,"col":1,"y":92,"x":114,"x_end":272,"height":17,"n_words":3,"text":"AI DIRECT MEASURES","line_no":702}
+{"page":20,"col":1,"y":117,"x":96,"x_end":487,"height":10,"n_words":16,"text":"The Australian Government will provide $33.7 million to establish the AI Solutions to Build a Stronger","line_no":703}
+{"page":20,"col":1,"y":127,"x":96,"x_end":490,"height":10,"n_words":15,"text":"Australia program. This program will work in partnership with industry to leverage private expertise to","line_no":704}
+{"page":20,"col":1,"y":138,"x":96,"x_end":495,"height":10,"n_words":14,"text":"solve national challenges. We will jointly develop and deploy AI-enabled solutions to address economic,","line_no":705}
+{"page":20,"col":1,"y":149,"x":96,"x_end":387,"height":10,"n_words":9,"text":"health, social, infrastructure and environmental challenges of national scale.","line_no":706}
+{"page":20,"col":1,"y":166,"x":96,"x_end":475,"height":10,"n_words":15,"text":"The CSIRO’s Machine Learning and AI Future Science Platform is exploring questions such as how","line_no":707}
+{"page":20,"col":1,"y":177,"x":96,"x_end":464,"height":10,"n_words":15,"text":"we can provide explainable AI for decision-making to protect the Great Barrier Reef. The Future","line_no":708}
+{"page":20,"col":1,"y":188,"x":96,"x_end":486,"height":10,"n_words":15,"text":"Science Platforms are an investment in frontier science that underpin innovation with the potential to","line_no":709}
+{"page":20,"col":1,"y":198,"x":96,"x_end":483,"height":10,"n_words":13,"text":"help reinvent and create new industries for Australia. These multidisciplinary investments are turning","line_no":710}
+{"page":20,"col":1,"y":209,"x":96,"x_end":488,"height":10,"n_words":12,"text":"challenges into opportunities where innovative science and technology is breaking through seemingly","line_no":711}
+{"page":20,"col":1,"y":220,"x":96,"x_end":375,"height":10,"n_words":8,"text":"impossible problems to improve Australia’s prosperity and sustainability.","line_no":712}
+{"page":20,"col":1,"y":237,"x":96,"x_end":476,"height":10,"n_words":13,"text":"The Medical Research Future Fund (MRFF) is a long-term investment supporting Australian health","line_no":713}
+{"page":20,"col":1,"y":248,"x":96,"x_end":472,"height":10,"n_words":15,"text":"and medical research. The MRFF aims to transform health and medical research and innovation to","line_no":714}
+{"page":20,"col":1,"y":258,"x":96,"x_end":492,"height":10,"n_words":15,"text":"improve lives, build the economy and contribute to health system sustainability. Through the MRFF, the","line_no":715}
+{"page":20,"col":1,"y":269,"x":96,"x_end":485,"height":10,"n_words":13,"text":"Australian Government awarded $19 million in transformative medical research projects using AI. This","line_no":716}
+{"page":20,"col":1,"y":280,"x":96,"x_end":208,"height":10,"n_words":5,"text":"included projects using AI to:","line_no":717}
+{"page":20,"col":1,"y":297,"x":96,"x_end":303,"height":10,"n_words":7,"text":" improve mental health treatments for Australians","line_no":718}
+{"page":20,"col":1,"y":312,"x":96,"x_end":386,"height":10,"n_words":10,"text":" understand and optimise treatments for stress, anxiety and depression","line_no":719}
+{"page":20,"col":1,"y":326,"x":96,"x_end":494,"height":10,"n_words":16,"text":" understand the vital interventions or components of therapies and why they are effective for some","line_no":720}
+{"page":20,"col":1,"y":337,"x":114,"x_end":206,"height":10,"n_words":4,"text":"patients and not others.","line_no":721}
+{"page":20,"col":1,"y":357,"x":96,"x_end":466,"height":10,"n_words":16,"text":"Invest in Defence AI – The Department of Defence is coordinating research and investment in AI","line_no":722}
+{"page":20,"col":1,"y":368,"x":96,"x_end":477,"height":10,"n_words":14,"text":"capabilities to strengthen capability across the information and cyber, maritime, air, space and land","line_no":723}
+{"page":20,"col":1,"y":379,"x":96,"x_end":489,"height":10,"n_words":15,"text":"domains. This includes a $10 million initiative to support Australian industry to develop AI applications","line_no":724}
+{"page":20,"col":1,"y":389,"x":96,"x_end":379,"height":10,"n_words":10,"text":"for intelligence mission data, and virtual reality and graphics applications.","line_no":725}
+{"page":20,"col":1,"y":410,"x":114,"x_end":451,"height":17,"n_words":6,"text":"DRIVING THE GROWTH OF TECHNOLOGY AND","line_no":726}
+{"page":20,"col":1,"y":427,"x":96,"x_end":207,"height":17,"n_words":2,"text":"DIGITAL SKILLS","line_no":727}
+{"page":20,"col":1,"y":452,"x":96,"x_end":496,"height":10,"n_words":16,"text":"The National Digital Health Strategy sets the direction for the digital health system. It supports national","line_no":728}
+{"page":20,"col":1,"y":463,"x":96,"x_end":482,"height":10,"n_words":11,"text":"coordination, investment and collaboration in national health information and systems development.","line_no":729}
+{"page":20,"col":1,"y":473,"x":96,"x_end":488,"height":10,"n_words":19,"text":"The aim of the strategy is to achieve better health for all Australians. This will be enabled by seamless,","line_no":730}
+{"page":20,"col":1,"y":484,"x":96,"x_end":497,"height":10,"n_words":17,"text":"safe, secure digital health services and technologies that provide a range of innovative, easy to use tools","line_no":731}
+{"page":20,"col":1,"y":495,"x":96,"x_end":218,"height":10,"n_words":5,"text":"for both patients and providers.","line_no":732}
+{"page":20,"col":1,"y":512,"x":96,"x_end":462,"height":10,"n_words":13,"text":"The Business Research and Innovation Initiative (BRII) aims to drive innovation that addresses","line_no":733}
+{"page":20,"col":1,"y":523,"x":96,"x_end":473,"height":10,"n_words":14,"text":"Australian Government policy and service delivery challenges, with the help of startups and SMEs.","line_no":734}
+{"page":20,"col":1,"y":533,"x":96,"x_end":487,"height":10,"n_words":15,"text":"The BRII challenges are set by different government agencies and have covered topics ranging across","line_no":735}
+{"page":20,"col":1,"y":544,"x":96,"x_end":334,"height":10,"n_words":8,"text":"biosecurity, child protection, water markets and policy design.","line_no":736}
+{"page":20,"col":1,"y":565,"x":114,"x_end":366,"height":17,"n_words":3,"text":"FOUNDATIONAL POLICY SETTINGS","line_no":737}
+{"page":20,"col":1,"y":590,"x":96,"x_end":484,"height":10,"n_words":16,"text":"The Digital Atlas of Australia will bring together crucial datasets, allowing us to draw unique insights","line_no":738}
+{"page":20,"col":1,"y":601,"x":96,"x_end":481,"height":10,"n_words":13,"text":"into the Australian economy. By combining a range of sources including infrastructure, environment,","line_no":739}
+{"page":20,"col":1,"y":611,"x":96,"x_end":459,"height":10,"n_words":13,"text":"health and employment datasets, this national platform will facilitate new, detailed analyses of","line_no":740}
+{"page":20,"col":1,"y":622,"x":96,"x_end":195,"height":10,"n_words":2,"text":"Australia’s demographics.","line_no":741}
+{"page":20,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"18 Australia’s AI Action Plan","line_no":742}
+{"page":21,"col":1,"y":58,"x":96,"x_end":377,"height":30,"n_words":3,"text":"FOCUS FOUR: MAKING","line_no":743}
+{"page":21,"col":1,"y":84,"x":96,"x_end":377,"height":29,"n_words":3,"text":"AUSTRALIA A GLOBAL","line_no":744}
+{"page":21,"col":1,"y":110,"x":96,"x_end":475,"height":29,"n_words":4,"text":"LEADER IN RESPONSIBLE AND","line_no":745}
+{"page":21,"col":1,"y":136,"x":96,"x_end":260,"height":29,"n_words":2,"text":"INCLUSIVE AI","line_no":746}
+{"page":21,"col":1,"y":175,"x":96,"x_end":483,"height":23,"n_words":10,"text":"AI needs to be built to reflect the values of","line_no":747}
+{"page":21,"col":1,"y":197,"x":96,"x_end":328,"height":23,"n_words":3,"text":"the Australian community","line_no":748}
+{"page":21,"col":1,"y":226,"x":96,"x_end":492,"height":10,"n_words":18,"text":"The Australian Government recognises that to reap the benefits of AI it is vital that all Australians, from","line_no":749}
+{"page":21,"col":1,"y":237,"x":96,"x_end":476,"height":10,"n_words":17,"text":"businesses to consumers, have trust in the technology. Australians need to be able to trust that the","line_no":750}
+{"page":21,"col":1,"y":248,"x":96,"x_end":498,"height":10,"n_words":16,"text":"technology will be used responsibly and safely, and that AI promotes and improves inclusivity. As shown","line_no":751}
+{"page":21,"col":1,"y":258,"x":96,"x_end":477,"height":10,"n_words":17,"text":"in Figure 3, while public acceptance of AI is trending positively, there is still a significant proportion","line_no":752}
+{"page":21,"col":1,"y":269,"x":96,"x_end":478,"height":10,"n_words":15,"text":"of Australians who are hesitant about these new technologies (Lockey et al. 2020). Unless negative","line_no":753}
+{"page":21,"col":1,"y":280,"x":96,"x_end":486,"height":10,"n_words":18,"text":"outcomes are minimised, lack of trust in AI technology will continue to be a major barrier to adopting","line_no":754}
+{"page":21,"col":1,"y":291,"x":96,"x_end":159,"height":10,"n_words":3,"text":"and applying AI.","line_no":755}
+{"page":21,"col":1,"y":308,"x":96,"x_end":497,"height":10,"n_words":15,"text":"The Australian Government released the AI Ethics Framework in 2019 to guide businesses and governments","line_no":756}
+{"page":21,"col":1,"y":318,"x":96,"x_end":446,"height":10,"n_words":14,"text":"developing and implementing AI in Australia. The framework includes 8 AI ethics principles to:","line_no":757}
+{"page":21,"col":1,"y":335,"x":96,"x_end":300,"height":10,"n_words":10,"text":" help reduce the risk of negative impacts from AI","line_no":758}
+{"page":21,"col":1,"y":350,"x":96,"x_end":365,"height":10,"n_words":12,"text":" ensure the use of AI is supported by good governance standards.","line_no":759}
+{"page":21,"col":1,"y":370,"x":96,"x_end":482,"height":10,"n_words":18,"text":"The AI Ethics Framework affirms our commitment to the OECD Principles on AI – to promote AI that","line_no":760}
+{"page":21,"col":1,"y":381,"x":96,"x_end":489,"height":10,"n_words":16,"text":"is innovative, trustworthy and that respects human rights and democratic values. The release of the AI","line_no":761}
+{"page":21,"col":1,"y":391,"x":96,"x_end":484,"height":10,"n_words":15,"text":"Ethics Framework also reflects our decision to become a founding member of the Global Partnership","line_no":762}
+{"page":21,"col":1,"y":402,"x":96,"x_end":483,"height":10,"n_words":12,"text":"on Artificial Intelligence (GPAI). Widespread adoption of the framework’s principles among business,","line_no":763}
+{"page":21,"col":1,"y":413,"x":96,"x_end":311,"height":10,"n_words":9,"text":"government and academia will build trust in AI systems.","line_no":764}
+{"page":21,"col":1,"y":430,"x":96,"x_end":481,"height":10,"n_words":15,"text":"Government can also support businesses, consumers and the broader public to have the confidence to","line_no":765}
+{"page":21,"col":1,"y":441,"x":96,"x_end":498,"height":10,"n_words":17,"text":"actively participate in the digital economy. It can do this by providing regulation that is clear, proportionate","line_no":766}
+{"page":21,"col":1,"y":451,"x":96,"x_end":486,"height":10,"n_words":14,"text":"and fit-for-purpose. The Australian Government is undertaking a range of initiatives that review existing","line_no":767}
+{"page":21,"col":1,"y":462,"x":96,"x_end":443,"height":10,"n_words":14,"text":"regulations and develop meaningful guidance on the sharing and use of data. These include:","line_no":768}
+{"page":21,"col":1,"y":479,"x":96,"x_end":486,"height":10,"n_words":18,"text":" reviewing the Privacy Act 1988 to ensure that it is fit-for-purpose in the context of more personal","line_no":769}
+{"page":21,"col":1,"y":490,"x":114,"x_end":347,"height":10,"n_words":7,"text":"information about individuals being captured and processed","line_no":770}
+{"page":21,"col":1,"y":505,"x":96,"x_end":476,"height":10,"n_words":14,"text":" delivering the forthcoming Australian Data Strategy to set out the government’s objectives on","line_no":771}
+{"page":21,"col":1,"y":515,"x":114,"x_end":324,"height":10,"n_words":9,"text":"enabling safe and secure data use across the economy","line_no":772}
+{"page":21,"col":1,"y":530,"x":96,"x_end":484,"height":10,"n_words":16,"text":" setting standards for the safe and transparent sharing of public sector data, as authorised under","line_no":773}
+{"page":21,"col":1,"y":541,"x":114,"x_end":298,"height":10,"n_words":7,"text":"the Data Availability and Transparency Bill 2020.","line_no":774}
+{"page":21,"col":1,"y":561,"x":96,"x_end":486,"height":10,"n_words":13,"text":"The National Cabinet also agreed to develop an intergovernmental data-sharing agreement to ensure","line_no":775}
+{"page":21,"col":1,"y":572,"x":96,"x_end":470,"height":10,"n_words":15,"text":"jurisdictions can capitalise on the value of public data to achieve better outcomes for Australians.","line_no":776}
+{"page":21,"col":1,"y":588,"x":96,"x_end":468,"height":10,"n_words":14,"text":"The government will also consider the recently completed report of the Australian Human Rights","line_no":777}
+{"page":21,"col":1,"y":599,"x":96,"x_end":477,"height":10,"n_words":13,"text":"Commission into Human Rights and Technology, which considered the human rights implications of","line_no":778}
+{"page":21,"col":1,"y":610,"x":96,"x_end":158,"height":10,"n_words":2,"text":"new technology.","line_no":779}
+{"page":21,"col":1,"y":627,"x":96,"x_end":489,"height":10,"n_words":20,"text":"To be a global leader in AI, it is also important that all Australians have the opportunity to be involved.","line_no":780}
+{"page":21,"col":1,"y":638,"x":96,"x_end":477,"height":10,"n_words":15,"text":"The Australian Government recognises the need for this effort to be inclusive. For example, women","line_no":781}
+{"page":21,"col":1,"y":648,"x":96,"x_end":498,"height":10,"n_words":18,"text":"made up just 19% of domestic ICT enrolments in 2019 (DESE 2020). A diverse and inclusive AI workforce","line_no":782}
+{"page":21,"col":1,"y":659,"x":96,"x_end":488,"height":10,"n_words":16,"text":"will mean that Australia is better able to benefit from varied approaches to problem solving (UNESCO","line_no":783}
+{"page":21,"col":1,"y":670,"x":96,"x_end":494,"height":10,"n_words":17,"text":"2020). It will promote Australia as a destination for responsible and ethical AI. As such, the government","line_no":784}
+{"page":21,"col":1,"y":681,"x":96,"x_end":477,"height":10,"n_words":15,"text":"continues to promote avenues to increase the diversity and representation in the AI workforce. The","line_no":785}
+{"page":21,"col":1,"y":692,"x":96,"x_end":490,"height":10,"n_words":13,"text":"government’s Next Generation Women in STEM measure will provide scholarships for women studying","line_no":786}
+{"page":21,"col":1,"y":702,"x":96,"x_end":491,"height":10,"n_words":15,"text":"STEM courses, including AI. This measure builds on other initiatives the government has undertaken to","line_no":787}
+{"page":21,"col":1,"y":713,"x":96,"x_end":355,"height":10,"n_words":10,"text":"increase the proportion of women in STEM professions and studies.","line_no":788}
+{"page":21,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"19 Australia’s AI Action Plan","line_no":789}
+{"page":22,"col":1,"y":61,"x":96,"x_end":474,"height":10,"n_words":15,"text":"Australia’s trade links with neighbouring countries are a major factor in our economic success, and","line_no":790}
+{"page":22,"col":1,"y":72,"x":96,"x_end":484,"height":10,"n_words":13,"text":"there are rapidly increasing digital export opportunities in the region. International cooperation plays","line_no":791}
+{"page":22,"col":1,"y":83,"x":96,"x_end":495,"height":10,"n_words":17,"text":"an important role in shaping technology standards, norms and ethics in line with our values. Building on","line_no":792}
+{"page":22,"col":1,"y":93,"x":96,"x_end":485,"height":10,"n_words":14,"text":"partnerships and collaborations will help grow international trust in Australian AI products. These will","line_no":793}
+{"page":22,"col":1,"y":104,"x":96,"x_end":471,"height":10,"n_words":13,"text":"also ensure our interests are supported through our involvement in international standard setting.","line_no":794}
+{"page":22,"col":1,"y":121,"x":96,"x_end":487,"height":10,"n_words":20,"text":"This leadership will ensure that as we develop our AI capability, it will align with our values. It will also","line_no":795}
+{"page":22,"col":1,"y":132,"x":96,"x_end":322,"height":10,"n_words":8,"text":"ensure all Australians share the opportunities and benefits.","line_no":796}
+{"page":22,"col":1,"y":151,"x":96,"x_end":172,"height":10,"n_words":5,"text":"Figure 3: Trust in AI","line_no":797}
+{"page":22,"col":1,"y":172,"x":114,"x_end":126,"height":11,"n_words":1,"text":"60","line_no":798}
+{"page":22,"col":1,"y":187,"x":115,"x_end":126,"height":11,"n_words":1,"text":"50","line_no":799}
+{"page":22,"col":1,"y":202,"x":114,"x_end":126,"height":11,"n_words":1,"text":"40","line_no":800}
+{"page":22,"col":1,"y":217,"x":93,"x_end":126,"height":11.5,"n_words":2,"text":"% 30","line_no":801}
+{"page":22,"col":1,"y":233,"x":115,"x_end":126,"height":11,"n_words":1,"text":"20","line_no":802}
+{"page":22,"col":1,"y":248,"x":115,"x_end":125,"height":11,"n_words":1,"text":"10","line_no":803}
+{"page":22,"col":1,"y":263,"x":117,"x_end":123,"height":11,"n_words":1,"text":"0","line_no":804}
+{"page":22,"col":1,"y":272,"x":172,"x_end":491,"height":11,"n_words":5,"text":"Reject Tolerate Accept Approve Embrace","line_no":805}
+{"page":22,"col":1,"y":288,"x":294,"x_end":369,"height":11,"n_words":3,"text":"Acceptance of AI","line_no":806}
+{"page":22,"col":1,"y":308,"x":116,"x_end":128,"height":11,"n_words":1,"text":"40","line_no":807}
+{"page":22,"col":1,"y":325,"x":116,"x_end":127,"height":11,"n_words":1,"text":"30","line_no":808}
+{"page":22,"col":1,"y":338,"x":93,"x_end":127,"height":11.5,"n_words":2,"text":"% 20","line_no":809}
+{"page":22,"col":1,"y":358,"x":117,"x_end":127,"height":11,"n_words":1,"text":"10","line_no":810}
+{"page":22,"col":1,"y":375,"x":119,"x_end":125,"height":11,"n_words":1,"text":"0","line_no":811}
+{"page":22,"col":1,"y":387,"x":159,"x_end":490,"height":9,"n_words":13,"text":"Risks are much Risks are slightly Benefits and Benefits are Benefits - are","line_no":812}
+{"page":22,"col":1,"y":396,"x":157,"x_end":492,"height":9,"n_words":13,"text":"greater than the greater than the risks are about slightly greater much greater","line_no":813}
+{"page":22,"col":1,"y":404,"x":172,"x_end":487,"height":9,"n_words":7,"text":"benefits benefits equal than risks than risks","line_no":814}
+{"page":22,"col":1,"y":423,"x":246,"x_end":442,"height":11,"n_words":8,"text":"Perceived balance of risks and benefits of AI","line_no":815}
+{"page":22,"col":1,"y":450,"x":96,"x_end":259,"height":9,"n_words":8,"text":"Source: Lockey et al. (2020), used with permission.","line_no":816}
+{"page":22,"col":1,"y":488,"x":96,"x_end":164,"height":23,"n_words":1,"text":"Actions","line_no":817}
+{"page":22,"col":1,"y":521,"x":114,"x_end":272,"height":17,"n_words":3,"text":"AI DIRECT MEASURES","line_no":818}
+{"page":22,"col":1,"y":545,"x":96,"x_end":496,"height":11,"n_words":14,"text":"Progress the implementation of Australia’s AI Ethics Principles – Some Australian Public Service (APS)","line_no":819}
+{"page":22,"col":1,"y":556,"x":96,"x_end":486,"height":10,"n_words":15,"text":"agencies are already considering the AI ethics principles when applying AI. In addition, the Australian","line_no":820}
+{"page":22,"col":1,"y":567,"x":96,"x_end":491,"height":10,"n_words":17,"text":"Government will publish case studies from its pilot of the principles with industry. The case studies will","line_no":821}
+{"page":22,"col":1,"y":578,"x":96,"x_end":488,"height":10,"n_words":17,"text":"share lessons learnt to help other businesses to apply the principles and to inspire more businesses to","line_no":822}
+{"page":22,"col":1,"y":589,"x":96,"x_end":488,"height":10,"n_words":15,"text":"do this. The businesses that participated in the pilot were Commonwealth Bank of Australia, Flamingo","line_no":823}
+{"page":22,"col":1,"y":600,"x":96,"x_end":404,"height":10,"n_words":11,"text":"AI, Insurance Australia Group, Microsoft, the National Australia Bank and Telstra.","line_no":824}
+{"page":22,"col":1,"y":615,"x":96,"x_end":482,"height":11,"n_words":13,"text":"Continue to support Australia’s AI values internationally – The Australian Government will continue","line_no":825}
+{"page":22,"col":1,"y":626,"x":96,"x_end":489,"height":10,"n_words":13,"text":"to ensure that Australia is represented internationally in multilateral and multi-stakeholder forums and","line_no":826}
+{"page":22,"col":1,"y":637,"x":96,"x_end":189,"height":10,"n_words":3,"text":"processes. This includes:","line_no":827}
+{"page":22,"col":1,"y":653,"x":96,"x_end":337,"height":10,"n_words":10,"text":" our representation on the Global Partnership on AI (GPAI)","line_no":828}
+{"page":22,"col":1,"y":668,"x":96,"x_end":180,"height":10,"n_words":3,"text":" standards setting","line_no":829}
+{"page":22,"col":1,"y":682,"x":96,"x_end":493,"height":10,"n_words":13,"text":" through our wider implementation of the International Cyber and Critical Technology Engagement","line_no":830}
+{"page":22,"col":1,"y":693,"x":114,"x_end":148,"height":10,"n_words":1,"text":"Strategy.","line_no":831}
+{"page":22,"col":1,"y":710,"x":96,"x_end":492,"height":10,"n_words":15,"text":"These processes can shape global standards, including ethical principles and frameworks on AI in ways","line_no":832}
+{"page":22,"col":1,"y":721,"x":96,"x_end":256,"height":10,"n_words":6,"text":"that are consistent with Australian values.","line_no":833}
+{"page":22,"col":1,"y":736,"x":96,"x_end":449,"height":11,"n_words":14,"text":"Promote the benefits of AI through engagement with business and the Australian public –","line_no":834}
+{"page":22,"col":1,"y":747,"x":96,"x_end":472,"height":10,"n_words":13,"text":"The Australian Government will continue to engage and have transparent and open conversations","line_no":835}
+{"page":22,"col":1,"y":758,"x":96,"x_end":490,"height":10,"n_words":17,"text":"around the use of AI. Forums, such as Techtonic, will provide mechanisms where the benefits and uses","line_no":836}
+{"page":22,"col":1,"y":769,"x":96,"x_end":229,"height":10,"n_words":7,"text":"of AI can be promoted and shared.","line_no":837}
+{"page":22,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"20 Australia’s AI Action Plan","line_no":838}
+{"page":23,"col":1,"y":61,"x":114,"x_end":451,"height":17,"n_words":6,"text":"DRIVING THE GROWTH OF TECHNOLOGY AND","line_no":839}
+{"page":23,"col":1,"y":78,"x":96,"x_end":207,"height":17,"n_words":2,"text":"DIGITAL SKILLS","line_no":840}
+{"page":23,"col":1,"y":103,"x":96,"x_end":487,"height":10,"n_words":17,"text":"The review of the Privacy Act 1988 will ensure that its privacy settings empower consumers to protect","line_no":841}
+{"page":23,"col":1,"y":113,"x":96,"x_end":485,"height":10,"n_words":17,"text":"their data and best serve the Australian economy. The review is part of the government’s response to","line_no":842}
+{"page":23,"col":1,"y":124,"x":96,"x_end":491,"height":10,"n_words":13,"text":"the Australian Competition and Consumer Commission’s Digital Platforms Inquiry. The review seeks to:","line_no":843}
+{"page":23,"col":1,"y":140,"x":96,"x_end":299,"height":10,"n_words":9,"text":" bring Australia’s privacy laws into the digital era","line_no":844}
+{"page":23,"col":1,"y":155,"x":96,"x_end":289,"height":10,"n_words":6,"text":" strengthen privacy protections for individuals","line_no":845}
+{"page":23,"col":1,"y":170,"x":96,"x_end":402,"height":10,"n_words":9,"text":" streamline compliance for businesses working across international borders.","line_no":846}
+{"page":23,"col":1,"y":186,"x":96,"x_end":486,"height":10,"n_words":16,"text":"The appropriate settings for the safe and transparent sharing of public sector data will be established","line_no":847}
+{"page":23,"col":1,"y":197,"x":96,"x_end":497,"height":10,"n_words":16,"text":"and authorised under the Data Availability and Transparency (DAT) Bill 2020. The DAT Bill will modernise","line_no":848}
+{"page":23,"col":1,"y":208,"x":96,"x_end":484,"height":10,"n_words":16,"text":"government data sharing and use. It will improve how the Australian Government shares and uses its","line_no":849}
+{"page":23,"col":1,"y":219,"x":96,"x_end":493,"height":10,"n_words":14,"text":"data to benefit Australians through more effective policies, programs, and improve service delivery and","line_no":850}
+{"page":23,"col":1,"y":230,"x":96,"x_end":487,"height":10,"n_words":15,"text":"research outcomes. The DAT Bill will also enable greater sharing of government data with researchers","line_no":851}
+{"page":23,"col":1,"y":240,"x":96,"x_end":497,"height":10,"n_words":14,"text":"and businesses for the purposes of improving policy, program and research and development outcomes.","line_no":852}
+{"page":23,"col":1,"y":256,"x":96,"x_end":488,"height":10,"n_words":15,"text":"The Boosting Female Founders Initiative supports startups founded by women to grow and scale into","line_no":853}
+{"page":23,"col":1,"y":267,"x":96,"x_end":477,"height":10,"n_words":15,"text":"domestic and global markets by providing access to early stage capital. The program also provides","line_no":854}
+{"page":23,"col":1,"y":278,"x":96,"x_end":491,"height":10,"n_words":16,"text":"expert mentoring and advice to applicants. This in turn boosts the economy by increasing the diversity","line_no":855}
+{"page":23,"col":1,"y":289,"x":96,"x_end":172,"height":10,"n_words":3,"text":"of startup founders.","line_no":856}
+{"page":23,"col":1,"y":304,"x":96,"x_end":495,"height":10,"n_words":17,"text":"The Boosting the Next Generation of Women in STEM program is providing $42.4 million to support up","line_no":857}
+{"page":23,"col":1,"y":315,"x":96,"x_end":498,"height":10,"n_words":13,"text":"to 500 industry co-funded scholarships for women in science, technology, engineering and mathematics","line_no":858}
+{"page":23,"col":1,"y":326,"x":96,"x_end":495,"height":10,"n_words":12,"text":"(STEM) disciplines. Women are significantly underrepresented in STEM education. The scholarships will:","line_no":859}
+{"page":23,"col":1,"y":342,"x":96,"x_end":467,"height":10,"n_words":13,"text":" support women to build the cross-cutting and multi-disciplinary skillsets sought by industry","line_no":860}
+{"page":23,"col":1,"y":357,"x":96,"x_end":302,"height":10,"n_words":9,"text":" foster the next wave of mentors and role-models","line_no":861}
+{"page":23,"col":1,"y":371,"x":96,"x_end":321,"height":10,"n_words":9,"text":" support women to re-tool and re-enter the workforce.","line_no":862}
+{"page":23,"col":1,"y":395,"x":114,"x_end":366,"height":17,"n_words":3,"text":"FOUNDATIONAL POLICY SETTINGS","line_no":863}
+{"page":23,"col":1,"y":420,"x":96,"x_end":482,"height":10,"n_words":14,"text":"The Australian Data Strategy will outline a clear vision for maximising data-driven innovation across","line_no":864}
+{"page":23,"col":1,"y":431,"x":96,"x_end":479,"height":10,"n_words":14,"text":"the economy by improving access to data, data sharing arrangements, data asset management and","line_no":865}
+{"page":23,"col":1,"y":442,"x":96,"x_end":497,"height":10,"n_words":14,"text":"strengthening collaboration on data. This will provide greater access to uniquely Australian datasets and","line_no":866}
+{"page":23,"col":1,"y":452,"x":96,"x_end":384,"height":10,"n_words":12,"text":"ensure that AI technologies are optimised for use in the Australian context.","line_no":867}
+{"page":23,"col":1,"y":468,"x":96,"x_end":492,"height":10,"n_words":16,"text":"The Consumer Data Right gives consumers greater access to and control over their data. By improving","line_no":868}
+{"page":23,"col":1,"y":479,"x":96,"x_end":483,"height":10,"n_words":13,"text":"consumers’ ability to compare and switch between products and services, it encourages competition","line_no":869}
+{"page":23,"col":1,"y":490,"x":96,"x_end":284,"height":10,"n_words":6,"text":"between service providers and drives innovation.","line_no":870}
+{"page":23,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"21 Australia’s AI Action Plan","line_no":871}
+{"page":24,"col":1,"y":475,"x":96,"x_end":439,"height":30,"n_words":4,"text":"DIRECT AI 2021–22 BUDGET","line_no":872}
+{"page":24,"col":1,"y":501,"x":96,"x_end":469,"height":29.5,"n_words":2,"text":"MEASURES: IMPLEMENTATION","line_no":873}
+{"page":24,"col":1,"y":527,"x":96,"x_end":313,"height":29,"n_words":3,"text":"AND NEXT STEPS","line_no":874}
+{"page":24,"col":1,"y":562,"x":96,"x_end":486,"height":10,"n_words":14,"text":"The AI Action Plan includes a targeted $124.1 million Australian Government investment to strengthen","line_no":875}
+{"page":24,"col":1,"y":573,"x":96,"x_end":344,"height":10,"n_words":8,"text":"Australian leadership in developing and adopting responsible AI.","line_no":876}
+{"page":24,"col":1,"y":589,"x":96,"x_end":492,"height":10,"n_words":12,"text":"It leverages our competitive strengths, drives technological transformation and economic growth while","line_no":877}
+{"page":24,"col":1,"y":600,"x":96,"x_end":487,"height":10,"n_words":16,"text":"ensuring all Australians have an opportunity to benefit from AI. This will increase the productivity and","line_no":878}
+{"page":24,"col":1,"y":611,"x":96,"x_end":386,"height":10,"n_words":9,"text":"competitiveness of Australian businesses and create new, high-paying jobs.","line_no":879}
+{"page":24,"col":1,"y":628,"x":96,"x_end":478,"height":10,"n_words":16,"text":"The plan will support Australian businesses to operate at the digital frontier, enter new markets and","line_no":880}
+{"page":24,"col":1,"y":639,"x":96,"x_end":468,"height":10,"n_words":16,"text":"scale their operations. Globally, it will help position Australia to be a leading digital economy and","line_no":881}
+{"page":24,"col":1,"y":649,"x":96,"x_end":160,"height":10,"n_words":3,"text":"society by 2030.","line_no":882}
+{"page":24,"col":1,"y":666,"x":96,"x_end":476,"height":10,"n_words":14,"text":"Our future pathways for success will depend on government, industry, researchers and civil society","line_no":883}
+{"page":24,"col":1,"y":677,"x":96,"x_end":483,"height":10,"n_words":15,"text":"working together across the ecosystem. Where possible, we will measure our progress and report on","line_no":884}
+{"page":24,"col":1,"y":688,"x":96,"x_end":268,"height":10,"n_words":7,"text":"implementation of the action plan each year.","line_no":885}
+{"page":24,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"22 Australia’s AI Action Plan","line_no":886}
+{"page":25,"col":1,"y":59,"x":96,"x_end":431,"height":23,"n_words":4,"text":"National Artificial Intelligence Centre","line_no":887}
+{"page":25,"col":1,"y":88,"x":96,"x_end":457,"height":10,"n_words":12,"text":"Establishing the National AI Centre alongside 4 Digital Capability Centres (Capability Centres)","line_no":888}
+{"page":25,"col":1,"y":99,"x":96,"x_end":462,"height":10,"n_words":16,"text":"will lay the foundations for an Australian AI and digital ecosystem. These centres will help drive","line_no":889}
+{"page":25,"col":1,"y":110,"x":96,"x_end":467,"height":10,"n_words":14,"text":"business adoption and the use of transformative AI technologies to improve productivity and lift","line_no":890}
+{"page":25,"col":1,"y":120,"x":96,"x_end":160,"height":10,"n_words":1,"text":"competitiveness.","line_no":891}
+{"page":25,"col":1,"y":137,"x":96,"x_end":491,"height":10,"n_words":14,"text":"The National AI Centre (within CSIRO’s Data61) will coordinate Australia’s AI expertise and capabilities.","line_no":892}
+{"page":25,"col":1,"y":148,"x":96,"x_end":462,"height":10,"n_words":15,"text":"It will address barriers that SMEs face in adopting and developing AI and emerging technology.","line_no":893}
+{"page":25,"col":1,"y":159,"x":96,"x_end":171,"height":10,"n_words":4,"text":"The centre will also:","line_no":894}
+{"page":25,"col":1,"y":176,"x":96,"x_end":443,"height":10,"n_words":14,"text":" support projects that lift AI business capability to use cutting edge technology across","line_no":895}
+{"page":25,"col":1,"y":186,"x":114,"x_end":175,"height":10,"n_words":2,"text":"multiple sectors","line_no":896}
+{"page":25,"col":1,"y":201,"x":96,"x_end":411,"height":10,"n_words":10,"text":" foster collaboration between industry and researchers and attract investment","line_no":897}
+{"page":25,"col":1,"y":216,"x":96,"x_end":441,"height":10,"n_words":16,"text":" work across the entire AI ecosystem to ensure that activities delivered by each of the","line_no":898}
+{"page":25,"col":1,"y":227,"x":114,"x_end":278,"height":10,"n_words":5,"text":"Capability Centres are strategically aligned","line_no":899}
+{"page":25,"col":1,"y":247,"x":96,"x_end":458,"height":10,"n_words":14,"text":"Four Capability Centres will be appointed through an open competitive process that will focus","line_no":900}
+{"page":25,"col":1,"y":257,"x":96,"x_end":494,"height":10,"n_words":15,"text":"on specific applications of AI, such as robotics or AI-assisted manufacturing. These centres will provide:","line_no":901}
+{"page":25,"col":1,"y":274,"x":96,"x_end":470,"height":10,"n_words":16,"text":" a ‘front door’ for SMEs looking for talent, knowledge and the tools to adopt transformational","line_no":902}
+{"page":25,"col":1,"y":285,"x":114,"x_end":174,"height":10,"n_words":2,"text":"AI technologies","line_no":903}
+{"page":25,"col":1,"y":300,"x":96,"x_end":411,"height":10,"n_words":13,"text":" access to advice and training to help SMEs confidently adopt AI technologies","line_no":904}
+{"page":25,"col":1,"y":315,"x":96,"x_end":434,"height":10,"n_words":15,"text":" links with the required AI expertise to identify business needs and connect SMEs to","line_no":905}
+{"page":25,"col":1,"y":325,"x":114,"x_end":191,"height":10,"n_words":2,"text":"leading researchers.","line_no":906}
+{"page":25,"col":1,"y":345,"x":96,"x_end":461,"height":10,"n_words":15,"text":"A key focus of this measure will be increasing commercialisation of Australia’s AI expertise and","line_no":907}
+{"page":25,"col":1,"y":356,"x":96,"x_end":478,"height":10,"n_words":11,"text":"capabilities. This will require collaboration between research organisations, businesses and industry","line_no":908}
+{"page":25,"col":1,"y":367,"x":96,"x_end":240,"height":10,"n_words":6,"text":"to create a thriving digital ecosystem.","line_no":909}
+{"page":25,"col":1,"y":384,"x":96,"x_end":331,"height":10,"n_words":10,"text":"The program will be open for applications in coming months.","line_no":910}
+{"page":25,"col":1,"y":425,"x":193,"x_end":482,"height":17,"n_words":6,"text":"Implementation timeline – new AI Actions","line_no":911}
+{"page":25,"col":1,"y":450,"x":193,"x_end":251,"height":15,"n_words":1,"text":"2021–2022","line_no":912}
+{"page":25,"col":1,"y":468,"x":193,"x_end":320,"height":10,"n_words":5,"text":" National AI Centre launched","line_no":913}
+{"page":25,"col":1,"y":483,"x":193,"x_end":439,"height":10,"n_words":9,"text":" Open competitive process to establish 4 Capability Centres","line_no":914}
+{"page":25,"col":1,"y":498,"x":193,"x_end":339,"height":10,"n_words":5,"text":" Four Capability Centres launched","line_no":915}
+{"page":25,"col":1,"y":565,"x":193,"x_end":307,"height":17,"n_words":3,"text":"Signs of success","line_no":916}
+{"page":25,"col":1,"y":590,"x":193,"x_end":383,"height":15,"n_words":2,"text":"Action Action","line_no":917}
+{"page":25,"col":1,"y":608,"x":193,"x_end":492,"height":10,"n_words":10,"text":" National Artificial Intelligence  AI and Digital Capability Centres","line_no":918}
+{"page":25,"col":1,"y":619,"x":211,"x_end":407,"height":15,"n_words":3,"text":"Centre Focus Area","line_no":919}
+{"page":25,"col":1,"y":634,"x":193,"x_end":251,"height":15,"n_words":2,"text":"Focus Area","line_no":920}
+{"page":25,"col":1,"y":641,"x":349,"x_end":485,"height":10,"n_words":6,"text":" Developing and adopting AI to","line_no":921}
+{"page":25,"col":1,"y":652,"x":193,"x_end":489,"height":10,"n_words":9,"text":" Developing and adopting AI to transform Australian businesses","line_no":922}
+{"page":25,"col":1,"y":663,"x":211,"x_end":433,"height":12.5,"n_words":6,"text":"transform Australian businesses Signs of success","line_no":923}
+{"page":25,"col":1,"y":678,"x":193,"x_end":277,"height":15,"n_words":3,"text":"Signs of success","line_no":924}
+{"page":25,"col":1,"y":685,"x":349,"x_end":474,"height":10,"n_words":4,"text":" Australian businesses adopt,","line_no":925}
+{"page":25,"col":1,"y":696,"x":193,"x_end":484,"height":10,"n_words":12,"text":" We have the foundations for a adapt, develop and export safe","line_no":926}
+{"page":25,"col":1,"y":707,"x":211,"x_end":471,"height":10,"n_words":8,"text":"strong and connected Australian and secure AI technologies,","line_no":927}
+{"page":25,"col":1,"y":718,"x":211,"x_end":478,"height":10,"n_words":8,"text":"AI and digital ecosystem, which lifting productivity, increasing","line_no":928}
+{"page":25,"col":1,"y":729,"x":211,"x_end":473,"height":10,"n_words":6,"text":"accelerates the development and commercialisation, boosting","line_no":929}
+{"page":25,"col":1,"y":739,"x":211,"x_end":497,"height":10,"n_words":8,"text":"adoption of transformative AI competitiveness and creating jobs.","line_no":930}
+{"page":25,"col":1,"y":750,"x":211,"x_end":307,"height":10,"n_words":3,"text":"technologies in Australia.","line_no":931}
+{"page":25,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"23 Australia’s AI Action Plan","line_no":932}
+{"page":26,"col":1,"y":59,"x":96,"x_end":495,"height":23,"n_words":7,"text":"Catalysing the AI Opportunity in our Regions","line_no":933}
+{"page":26,"col":1,"y":88,"x":96,"x_end":479,"height":10,"n_words":15,"text":"The Catalysing the AI Opportunity in our Regions grants program will incentivise AI practitioners to","line_no":934}
+{"page":26,"col":1,"y":99,"x":96,"x_end":492,"height":10,"n_words":13,"text":"engage with regional businesses to develop AI solutions for regional problems. Providing opportunities","line_no":935}
+{"page":26,"col":1,"y":110,"x":96,"x_end":479,"height":10,"n_words":16,"text":"to build greater awareness of the benefits of AI throughout regional communities is a step towards:","line_no":936}
+{"page":26,"col":1,"y":126,"x":96,"x_end":324,"height":10,"n_words":8,"text":" supporting trusted, safe and secure online interactions","line_no":937}
+{"page":26,"col":1,"y":141,"x":96,"x_end":357,"height":10,"n_words":9,"text":" increasing the regional opportunities that AI technologies offer.","line_no":938}
+{"page":26,"col":1,"y":161,"x":96,"x_end":490,"height":10,"n_words":15,"text":"This measure will support businesses that operate in regional Australia. It can potentially benefit those","line_no":939}
+{"page":26,"col":1,"y":172,"x":96,"x_end":487,"height":10,"n_words":14,"text":"in key manufacturing industries, such as those included in the National Manufacturing Priorities under","line_no":940}
+{"page":26,"col":1,"y":183,"x":96,"x_end":235,"height":10,"n_words":4,"text":"our Modern Manufacturing Strategy.","line_no":941}
+{"page":26,"col":1,"y":199,"x":96,"x_end":485,"height":10,"n_words":17,"text":"The program will consist of 3 rounds with up to 12 co-funded competitive grants per round, delivered","line_no":942}
+{"page":26,"col":1,"y":210,"x":96,"x_end":482,"height":10,"n_words":15,"text":"on a rolling basis every 12 months. Successful applicants will receive competitive, cofunded grants of","line_no":943}
+{"page":26,"col":1,"y":221,"x":96,"x_end":493,"height":10,"n_words":17,"text":"$250,000 to $1,000,000. Joint applicants will be invited to apply – for example, a joint application with","line_no":944}
+{"page":26,"col":1,"y":232,"x":96,"x_end":485,"height":10,"n_words":12,"text":"regional businesses and research institution partners. Applicants can include universities and publicly","line_no":945}
+{"page":26,"col":1,"y":243,"x":96,"x_end":487,"height":10,"n_words":12,"text":"funded research bodies, technology companies and regional businesses, including SMEs and startups.","line_no":946}
+{"page":26,"col":1,"y":290,"x":201,"x_end":490,"height":17,"n_words":6,"text":"Implementation timeline – new AI Actions","line_no":947}
+{"page":26,"col":1,"y":315,"x":201,"x_end":245,"height":15,"n_words":1,"text":"2021–22","line_no":948}
+{"page":26,"col":1,"y":333,"x":201,"x_end":487,"height":10,"n_words":13,"text":" First round of grants for Catalysing the AI Opportunity in our Regions","line_no":949}
+{"page":26,"col":1,"y":344,"x":219,"x_end":277,"height":10,"n_words":2,"text":"program opens","line_no":950}
+{"page":26,"col":1,"y":359,"x":201,"x_end":247,"height":15,"n_words":1,"text":"2022–23","line_no":951}
+{"page":26,"col":1,"y":377,"x":201,"x_end":464,"height":10,"n_words":12,"text":" Second round of grants for Catalysing the AI Opportunity in our","line_no":952}
+{"page":26,"col":1,"y":388,"x":219,"x_end":311,"height":10,"n_words":3,"text":"Regions program opens","line_no":953}
+{"page":26,"col":1,"y":403,"x":201,"x_end":247,"height":15,"n_words":1,"text":"2023–24","line_no":954}
+{"page":26,"col":1,"y":421,"x":201,"x_end":455,"height":10,"n_words":12,"text":" Third round of grants for Catalysing the AI Opportunity in our","line_no":955}
+{"page":26,"col":1,"y":432,"x":219,"x_end":311,"height":10,"n_words":3,"text":"Regions program opens","line_no":956}
+{"page":26,"col":1,"y":484,"x":201,"x_end":314,"height":17,"n_words":3,"text":"Signs of success","line_no":957}
+{"page":26,"col":1,"y":510,"x":201,"x_end":235,"height":15,"n_words":1,"text":"Action","line_no":958}
+{"page":26,"col":1,"y":528,"x":201,"x_end":392,"height":10,"n_words":8,"text":" Catalysing the AI Opportunity in our Regions","line_no":959}
+{"page":26,"col":1,"y":543,"x":201,"x_end":258,"height":15,"n_words":2,"text":"Focus Area","line_no":960}
+{"page":26,"col":1,"y":561,"x":201,"x_end":462,"height":10,"n_words":9,"text":" Developing and adopting AI to transform Australian businesses","line_no":961}
+{"page":26,"col":1,"y":576,"x":201,"x_end":285,"height":15,"n_words":3,"text":"Signs of success","line_no":962}
+{"page":26,"col":1,"y":594,"x":201,"x_end":466,"height":10,"n_words":9,"text":" Australian regional businesses adopt, adapt, develop and export","line_no":963}
+{"page":26,"col":1,"y":605,"x":219,"x_end":460,"height":10,"n_words":8,"text":"safe and secure AI technologies, lifting productivity, increasing","line_no":964}
+{"page":26,"col":1,"y":616,"x":219,"x_end":464,"height":10,"n_words":6,"text":"commercialisation, boosting competitiveness and creating jobs.","line_no":965}
+{"page":26,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"24 Australia’s AI Action Plan","line_no":966}
+{"page":27,"col":1,"y":59,"x":96,"x_end":366,"height":23,"n_words":4,"text":"Next Generation AI Graduates","line_no":967}
+{"page":27,"col":1,"y":88,"x":96,"x_end":484,"height":10,"n_words":15,"text":"The Next Generation AI Graduates Program will attract and train at least 234 home-grown, job-ready","line_no":968}
+{"page":27,"col":1,"y":99,"x":96,"x_end":312,"height":10,"n_words":6,"text":"AI specialists through competitive national scholarships.","line_no":969}
+{"page":27,"col":1,"y":116,"x":96,"x_end":462,"height":10,"n_words":14,"text":"The scholarships will be co-funded with universities and industry to support students to pursue","line_no":970}
+{"page":27,"col":1,"y":126,"x":96,"x_end":463,"height":10,"n_words":12,"text":"an Australian Qualifications Framework (AQF) Levels 8 (Honours) to 10 (Doctoral) qualification.","line_no":971}
+{"page":27,"col":1,"y":137,"x":96,"x_end":487,"height":10,"n_words":14,"text":"Students will also participate in tailored training and professional development to build job-ready and","line_no":972}
+{"page":27,"col":1,"y":148,"x":96,"x_end":494,"height":10,"n_words":14,"text":"complementary skills. These graduates will help backfill the shortage of AI specialists, which businesses","line_no":973}
+{"page":27,"col":1,"y":159,"x":96,"x_end":414,"height":10,"n_words":12,"text":"report as the most pressing challenge to adapting and developing AI technologies.","line_no":974}
+{"page":27,"col":1,"y":176,"x":96,"x_end":478,"height":10,"n_words":14,"text":"The Next Generation AI Graduate program is designed so that cohorts of high-performing students","line_no":975}
+{"page":27,"col":1,"y":186,"x":96,"x_end":472,"height":10,"n_words":11,"text":"undertake industry-focused research projects and placements to build real-world experience. This","line_no":976}
+{"page":27,"col":1,"y":197,"x":96,"x_end":479,"height":10,"n_words":12,"text":"will bridge the research-industry divide by focusing research on industry-specific topics, translating","line_no":977}
+{"page":27,"col":1,"y":208,"x":96,"x_end":488,"height":10,"n_words":13,"text":"research directly into industry and developing students with industry-ready experience. This would be","line_no":978}
+{"page":27,"col":1,"y":219,"x":96,"x_end":489,"height":10,"n_words":14,"text":"expected to include experience in key sectors where Australia has a comparative advantage, including","line_no":979}
+{"page":27,"col":1,"y":230,"x":96,"x_end":411,"height":10,"n_words":10,"text":"the 6 National Manufacturing Priorities under the Modern Manufacturing Strategy.","line_no":980}
+{"page":27,"col":1,"y":246,"x":96,"x_end":470,"height":10,"n_words":16,"text":"In addition to the AI Action Plan initiatives, a further investment in the Next Generation Emerging","line_no":981}
+{"page":27,"col":1,"y":257,"x":96,"x_end":472,"height":10,"n_words":13,"text":"Technology Graduates Program will attract and train a further 234 specialists through competitive","line_no":982}
+{"page":27,"col":1,"y":268,"x":96,"x_end":480,"height":10,"n_words":14,"text":"national scholarships. The specialists will be in other emerging technologies, such as robotics, cyber","line_no":983}
+{"page":27,"col":1,"y":279,"x":96,"x_end":293,"height":10,"n_words":6,"text":"security, quantum computing, blockchain and data.","line_no":984}
+{"page":27,"col":1,"y":296,"x":96,"x_end":490,"height":10,"n_words":17,"text":"By increasing the supply of job-ready AI specialists, business will be better placed to adopt, adapt and","line_no":985}
+{"page":27,"col":1,"y":306,"x":96,"x_end":454,"height":10,"n_words":14,"text":"deploy new and emerging technologies. Access to this pipeline of home-grown AI talent will:","line_no":986}
+{"page":27,"col":1,"y":323,"x":96,"x_end":327,"height":10,"n_words":8,"text":" help drive the competitiveness of Australian businesses","line_no":987}
+{"page":27,"col":1,"y":338,"x":96,"x_end":393,"height":10,"n_words":14,"text":" ensure local talent is available to fill high-skilled AI jobs here in Australia.","line_no":988}
+{"page":27,"col":1,"y":358,"x":96,"x_end":498,"height":10,"n_words":15,"text":"This complements efforts of the Global Business and Talent Attraction Taskforce to generate quality jobs","line_no":989}
+{"page":27,"col":1,"y":369,"x":96,"x_end":419,"height":10,"n_words":14,"text":"for Australians and work with businesses to build clusters of skills in priority sectors.","line_no":990}
+{"page":27,"col":1,"y":385,"x":96,"x_end":476,"height":10,"n_words":15,"text":"CSIRO will deliver the Next Generation AI Graduate program. It will work with universities, industry","line_no":991}
+{"page":27,"col":1,"y":396,"x":96,"x_end":491,"height":10,"n_words":14,"text":"partners and other stakeholders in the development and implementation of this measure. The measure","line_no":992}
+{"page":27,"col":1,"y":407,"x":96,"x_end":496,"height":10,"n_words":14,"text":"will include mechanisms that best ensure Australia retains students onshore following the completion of","line_no":993}
+{"page":27,"col":1,"y":418,"x":96,"x_end":145,"height":10,"n_words":2,"text":"their studies.","line_no":994}
+{"page":27,"col":1,"y":440,"x":190,"x_end":476,"height":17,"n_words":6,"text":"Implementation timeline – new AI actions","line_no":995}
+{"page":27,"col":1,"y":465,"x":190,"x_end":233,"height":15,"n_words":1,"text":"2021–22","line_no":996}
+{"page":27,"col":1,"y":483,"x":190,"x_end":454,"height":10,"n_words":8,"text":" Engagement with industry partners, universities and stakeholders","line_no":997}
+{"page":27,"col":1,"y":498,"x":190,"x_end":521,"height":10,"n_words":13,"text":" First round of cohorts under the Next Generation AI Graduates Program commence","line_no":998}
+{"page":27,"col":1,"y":513,"x":190,"x_end":235,"height":15,"n_words":1,"text":"2022–23","line_no":999}
+{"page":27,"col":1,"y":531,"x":190,"x_end":533,"height":10,"n_words":13,"text":" Second round of cohorts under the Next Generation AI Graduates Program commence","line_no":1000}
+{"page":27,"col":1,"y":546,"x":189,"x_end":524,"height":10,"n_words":13,"text":" Third round of cohorts under the Next Generation AI Graduates Program commence","line_no":1001}
+{"page":27,"col":1,"y":561,"x":189,"x_end":234,"height":15,"n_words":1,"text":"2023–24","line_no":1002}
+{"page":27,"col":1,"y":579,"x":189,"x_end":530,"height":10,"n_words":13,"text":" Fourth round of cohorts under the Next Generation AI Graduates Program commence","line_no":1003}
+{"page":27,"col":1,"y":594,"x":189,"x_end":522,"height":10,"n_words":13,"text":" Fifth round of cohorts under the Next Generation AI Graduates Program commence","line_no":1004}
+{"page":27,"col":1,"y":629,"x":189,"x_end":303,"height":17,"n_words":3,"text":"Signs of success","line_no":1005}
+{"page":27,"col":1,"y":655,"x":189,"x_end":223,"height":15,"n_words":1,"text":"Action","line_no":1006}
+{"page":27,"col":1,"y":673,"x":189,"x_end":358,"height":10,"n_words":6,"text":" Next Generation AI Graduates program","line_no":1007}
+{"page":27,"col":1,"y":688,"x":189,"x_end":246,"height":15,"n_words":2,"text":"Focus area","line_no":1008}
+{"page":27,"col":1,"y":706,"x":189,"x_end":479,"height":10,"n_words":13,"text":" Creating an environment to grow and attract the world’s best AI talent","line_no":1009}
+{"page":27,"col":1,"y":721,"x":189,"x_end":273,"height":15,"n_words":3,"text":"Signs of success","line_no":1010}
+{"page":27,"col":1,"y":739,"x":189,"x_end":372,"height":10,"n_words":10,"text":" There is a skilled AI talent pool in Australia.","line_no":1011}
+{"page":27,"col":1,"y":754,"x":189,"x_end":523,"height":10,"n_words":14,"text":" Australians possess the skills and capabilities to benefit from and participate in an","line_no":1012}
+{"page":27,"col":1,"y":765,"x":207,"x_end":459,"height":10,"n_words":9,"text":"AI-enabled society, making our lives better and more prosperous.","line_no":1013}
+{"page":27,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"25 Australia’s AI Action Plan","line_no":1014}
+{"page":28,"col":1,"y":59,"x":96,"x_end":463,"height":23,"n_words":7,"text":"AI Solutions to build a stronger Australia","line_no":1015}
+{"page":28,"col":1,"y":88,"x":96,"x_end":485,"height":10,"n_words":16,"text":"AI Solutions to Build a Stronger Australia will support businesses to partner with government to pilot","line_no":1016}
+{"page":28,"col":1,"y":99,"x":96,"x_end":478,"height":10,"n_words":13,"text":"AI projects that address challenges of national significance. These businesses will develop AI-based","line_no":1017}
+{"page":28,"col":1,"y":110,"x":96,"x_end":495,"height":10,"n_words":16,"text":"solutions to these challenges that will lead to job creation, economic recovery and other social benefits.","line_no":1018}
+{"page":28,"col":1,"y":126,"x":96,"x_end":473,"height":10,"n_words":14,"text":"Challenges will focus on areas of AI specialisation identified in the Artificial Intelligence Roadmap,","line_no":1019}
+{"page":28,"col":1,"y":137,"x":96,"x_end":447,"height":10,"n_words":12,"text":"National Science and Research Priorities, CSIRO Missions, and areas supporting the Modern","line_no":1020}
+{"page":28,"col":1,"y":148,"x":96,"x_end":496,"height":10,"n_words":13,"text":"Manufacturing Strategy. These challenges will combine private sector expertise and government data to","line_no":1021}
+{"page":28,"col":1,"y":160,"x":96,"x_end":335,"height":10,"n_words":9,"text":"solve challenges that tangibly improve the lives of Australians.","line_no":1022}
+{"page":28,"col":1,"y":177,"x":96,"x_end":496,"height":10,"n_words":20,"text":"This initiative will also provide a pathway to enable agencies to procure the AI solution at the end of the","line_no":1023}
+{"page":28,"col":1,"y":188,"x":96,"x_end":485,"height":10,"n_words":14,"text":"pilot to address the national challenge. Participating businesses will retain the intellectual property of","line_no":1024}
+{"page":28,"col":1,"y":198,"x":96,"x_end":405,"height":10,"n_words":11,"text":"their solutions, providing them with an opportunity to commercialise their work.","line_no":1025}
+{"page":28,"col":1,"y":215,"x":96,"x_end":491,"height":10,"n_words":15,"text":"This measure will be delivered through a challenge-based competitive grants process. In each round of","line_no":1026}
+{"page":28,"col":1,"y":226,"x":96,"x_end":492,"height":10,"n_words":16,"text":"the program, challenges will be put forward by the Australian Government. Those that believe they can","line_no":1027}
+{"page":28,"col":1,"y":237,"x":96,"x_end":490,"height":10,"n_words":17,"text":"provide a solution to the challenge will have the opportunity to submit a proposal for consideration by","line_no":1028}
+{"page":28,"col":1,"y":248,"x":96,"x_end":489,"height":10,"n_words":16,"text":"government. It will be expected that any grantees will abide by Australian principles and legislation on","line_no":1029}
+{"page":28,"col":1,"y":258,"x":96,"x_end":488,"height":10,"n_words":14,"text":"privacy, data sharing and other relevant requirements. Grantees are also expected to adopt Australia’s","line_no":1030}
+{"page":28,"col":1,"y":269,"x":96,"x_end":237,"height":10,"n_words":6,"text":"AI Ethics Principles in their solutions.","line_no":1031}
+{"page":28,"col":1,"y":286,"x":96,"x_end":477,"height":10,"n_words":13,"text":"Developing AI-based solutions will also provide an opportunity to demonstrate the application and","line_no":1032}
+{"page":28,"col":1,"y":297,"x":96,"x_end":403,"height":10,"n_words":10,"text":"potential of AI technologies, encouraging greater adoption across the economy.","line_no":1033}
+{"page":28,"col":1,"y":339,"x":193,"x_end":480,"height":17,"n_words":6,"text":"Implementation timeline – new AI actions","line_no":1034}
+{"page":28,"col":1,"y":364,"x":193,"x_end":237,"height":15,"n_words":1,"text":"2021–22","line_no":1035}
+{"page":28,"col":1,"y":382,"x":193,"x_end":463,"height":10,"n_words":13,"text":" First round of grants for AI Solutions to Build a Stronger Australia","line_no":1036}
+{"page":28,"col":1,"y":393,"x":211,"x_end":270,"height":10,"n_words":2,"text":"program opens","line_no":1037}
+{"page":28,"col":1,"y":408,"x":193,"x_end":239,"height":15,"n_words":1,"text":"2022–23","line_no":1038}
+{"page":28,"col":1,"y":426,"x":193,"x_end":474,"height":10,"n_words":13,"text":" Second round of grants for AI Solutions to Build a Stronger Australia","line_no":1039}
+{"page":28,"col":1,"y":437,"x":211,"x_end":270,"height":10,"n_words":2,"text":"program opens","line_no":1040}
+{"page":28,"col":1,"y":489,"x":193,"x_end":306,"height":17,"n_words":3,"text":"Signs of success","line_no":1041}
+{"page":28,"col":1,"y":515,"x":193,"x_end":227,"height":15,"n_words":1,"text":"Action","line_no":1042}
+{"page":28,"col":1,"y":533,"x":193,"x_end":366,"height":10,"n_words":8,"text":" AI Solutions to build a stronger Australia","line_no":1043}
+{"page":28,"col":1,"y":548,"x":193,"x_end":250,"height":15,"n_words":2,"text":"Focus area","line_no":1044}
+{"page":28,"col":1,"y":566,"x":193,"x_end":497,"height":10,"n_words":11,"text":" Using cutting edge AI technologies to solve Australia’s national challenges","line_no":1045}
+{"page":28,"col":1,"y":581,"x":193,"x_end":277,"height":15,"n_words":3,"text":"Signs of success","line_no":1046}
+{"page":28,"col":1,"y":599,"x":193,"x_end":497,"height":10,"n_words":11,"text":" Australian businesses and researchers collaborate to develop and apply AI","line_no":1047}
+{"page":28,"col":1,"y":610,"x":211,"x_end":293,"height":10,"n_words":3,"text":"to national problems.","line_no":1048}
+{"page":28,"col":1,"y":625,"x":193,"x_end":489,"height":10,"n_words":11,"text":" Australian Government fosters adoption of trusted AI as a ‘first-adopter’","line_no":1049}
+{"page":28,"col":1,"y":635,"x":211,"x_end":470,"height":10,"n_words":8,"text":"procurer, standard-setter and exemplar of ethical development and","line_no":1050}
+{"page":28,"col":1,"y":646,"x":211,"x_end":247,"height":10,"n_words":3,"text":"use of AI.","line_no":1051}
+{"page":28,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"26 Australia’s AI Action Plan","line_no":1052}
+{"page":29,"col":1,"y":58,"x":96,"x_end":306,"height":29,"n_words":2,"text":"REFERENCE LIST","line_no":1053}
+{"page":29,"col":1,"y":93,"x":96,"x_end":464,"height":10,"n_words":12,"text":"AlphaBeta Advisors (2018) Digital Innovation: Australia’s $315b opportunity, report to the CSIRO","line_no":1054}
+{"page":29,"col":1,"y":104,"x":96,"x_end":459,"height":10,"n_words":10,"text":"(Commonwealth Scientific and Industrial Research Organisation) Data 61, AlphaBeta, accessed","line_no":1055}
+{"page":29,"col":1,"y":114,"x":96,"x_end":143,"height":10,"n_words":3,"text":"8 April 2021.","line_no":1056}
+{"page":29,"col":1,"y":131,"x":96,"x_end":469,"height":10,"n_words":13,"text":"DESE (Department of Education, Skills and Employment) (2020) ‘Enrolment Count by Gender by","line_no":1057}
+{"page":29,"col":1,"y":142,"x":96,"x_end":483,"height":10,"n_words":13,"text":"Citizenship Category by Field of Education’ [Data cube], Higher Education Statistics uCube, accessed","line_no":1058}
+{"page":29,"col":1,"y":153,"x":96,"x_end":152,"height":10,"n_words":3,"text":"day Nov 2020.","line_no":1059}
+{"page":29,"col":1,"y":170,"x":96,"x_end":476,"height":10,"n_words":17,"text":"Donnellan A (4 February 2021) ‘New version of Spark to be used nation-wide to model and predict","line_no":1060}
+{"page":29,"col":1,"y":180,"x":96,"x_end":330,"height":10,"n_words":8,"text":"bushfires’, Algorithm, CSIRO Data61, accessed 10 March 2021.","line_no":1061}
+{"page":29,"col":1,"y":197,"x":96,"x_end":459,"height":10,"n_words":13,"text":"Faethm (2020) Technology Impacts on the Australian Workforce, report to the ACS (Australian","line_no":1062}
+{"page":29,"col":1,"y":208,"x":96,"x_end":291,"height":10,"n_words":7,"text":"Computer Society), Faethm, accessed 8 April 2021.","line_no":1063}
+{"page":29,"col":1,"y":225,"x":96,"x_end":491,"height":10,"n_words":21,"text":"Hajkowicz S A, Karimi S, Wark T, Chen C, Evans M, Rens N, Dawson D, Charlton A, Brennan T, Moffatt C,","line_no":1064}
+{"page":29,"col":1,"y":236,"x":96,"x_end":473,"height":10,"n_words":15,"text":"Srikumar S and Tong K J (2019) Artificial Intelligence: Solving problems, growing the economy and","line_no":1065}
+{"page":29,"col":1,"y":246,"x":96,"x_end":478,"height":10,"n_words":15,"text":"improving our quality of life, CSIRO Data61 and the Department of Industry, Innovation and Science,","line_no":1066}
+{"page":29,"col":1,"y":257,"x":96,"x_end":273,"height":10,"n_words":6,"text":"Australian Government, accessed 8 April 2021.","line_no":1067}
+{"page":29,"col":1,"y":274,"x":96,"x_end":474,"height":10,"n_words":12,"text":"IISA (Industry Innovation and Science Australia) (2021) Driving effective Government investment in","line_no":1068}
+{"page":29,"col":1,"y":285,"x":96,"x_end":425,"height":10,"n_words":11,"text":"innovation, science and research, IISA, Australian Government, accessed 5 March 2021.","line_no":1069}
+{"page":29,"col":1,"y":302,"x":96,"x_end":475,"height":10,"n_words":15,"text":"Lockey S, Gillespie N and Curtis C. (October 2020) Trust in Artificial Intelligence: Australian Insights","line_no":1070}
+{"page":29,"col":1,"y":312,"x":96,"x_end":399,"height":10,"n_words":9,"text":"2020, The University of Queensland and KPMG Australia, doi:10.14264/b32f129.","line_no":1071}
+{"page":29,"col":1,"y":329,"x":96,"x_end":493,"height":10,"n_words":15,"text":"RMIT (Royal Melbourne Institute of Technology) (2021) Ready, Set, Upskill: Effective training for the jobs","line_no":1072}
+{"page":29,"col":1,"y":340,"x":96,"x_end":305,"height":10,"n_words":8,"text":"of tomorrow, RMIT Online, accessed 20 February 2021.","line_no":1073}
+{"page":29,"col":1,"y":357,"x":96,"x_end":479,"height":10,"n_words":11,"text":"Seagate (2018) Data Pulse: maximising the potential of artificial intelligence, datapulse.seagate.com,","line_no":1074}
+{"page":29,"col":1,"y":368,"x":96,"x_end":180,"height":10,"n_words":4,"text":"accessed 8 April 2021.","line_no":1075}
+{"page":29,"col":1,"y":384,"x":96,"x_end":492,"height":10,"n_words":14,"text":"Silverpond (2019) Australia’s AI Ecosystem 2019 [PDF 2.25MB], Silverpond Ltd., accessed 20 April 2021.","line_no":1076}
+{"page":29,"col":1,"y":401,"x":96,"x_end":495,"height":10,"n_words":11,"text":"UNESCO (United Nations Educational, Scientific and Cultural Organization) (2020) Artificial Intelligence","line_no":1077}
+{"page":29,"col":1,"y":412,"x":96,"x_end":474,"height":10,"n_words":14,"text":"and Gender Equality: Key findings of UNESCO’s Global Dialogue, UNECSO, accessed 10 March 2021.","line_no":1078}
+{"page":29,"col":1,"y":429,"x":96,"x_end":457,"height":10,"n_words":13,"text":"World Economic Forum (2020) Jobs of Tomorrow: Mapping Opportunity in the New Economy,","line_no":1079}
+{"page":29,"col":1,"y":440,"x":96,"x_end":280,"height":10,"n_words":7,"text":"World Economic Forum, accessed 27 April 2021.","line_no":1080}
+{"page":29,"col":1,"y":456,"x":96,"x_end":476,"height":10,"n_words":18,"text":"Zhang D, Mishra S, Brynjolfsson E, Etchemendy J, Ganguli, D, Grosz B, Lyons T, Manyika J, Niebles J","line_no":1081}
+{"page":29,"col":1,"y":467,"x":96,"x_end":482,"height":10,"n_words":19,"text":"Sellitto M, Shoham Y, Clark J and Perrault R. (March 2021). The AI Index 2021 Annual Report, AI Index","line_no":1082}
+{"page":29,"col":1,"y":478,"x":96,"x_end":421,"height":10,"n_words":9,"text":"Steering Committee, Human-Centered AI Institute, Stanford University, Stanford, CA.","line_no":1083}
+{"page":29,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"27 Australia’s AI Action Plan","line_no":1084}
+{"page":30,"col":1,"y":742,"x":81,"x_end":371,"height":24,"n_words":1,"text":"industry.gov.au/ai-action-plan","line_no":1085}
+{"page":30,"col":1,"y":797,"x":63,"x_end":220,"height":12,"n_words":5,"text":"28 Australia’s AI Action Plan","line_no":1086}

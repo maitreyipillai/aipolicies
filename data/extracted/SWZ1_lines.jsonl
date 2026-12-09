@@ -1,0 +1,379 @@
+{"page":1,"col":1,"y":33,"x":298,"x_end":354,"height":7,"n_words":2,"text":"Federal Council","line_no":1}
+{"page":1,"col":1,"y":176,"x":85,"x_end":433,"height":19,"n_words":4,"text":"Guidelines on Artificial Intelligence","line_no":2}
+{"page":1,"col":1,"y":201,"x":85,"x_end":298,"height":19,"n_words":3,"text":"for the Confederation","line_no":3}
+{"page":1,"col":1,"y":249,"x":85,"x_end":493,"height":19,"n_words":8,"text":"General frame of reference on the use of","line_no":4}
+{"page":1,"col":1,"y":273,"x":85,"x_end":385,"height":19,"n_words":4,"text":"artificial intelligence within the","line_no":5}
+{"page":1,"col":1,"y":297,"x":85,"x_end":309,"height":19,"n_words":2,"text":"Federal Administration","line_no":6}
+{"page":2,"col":1,"y":36,"x":85,"x_end":288,"height":7,"n_words":7,"text":"Guidelines on Artificial Intelligence for the Confederation","line_no":7}
+{"page":2,"col":1,"y":61,"x":85,"x_end":223,"height":11,"n_words":4,"text":"1 Context and basics","line_no":8}
+{"page":2,"col":1,"y":80,"x":85,"x_end":537,"height":10,"n_words":16,"text":"Based on the ‘Challenges of Artificial Intelligence’ published on 13 December 2019 1 , the Fed-","line_no":9}
+{"page":2,"col":1,"y":94,"x":85,"x_end":538,"height":10,"n_words":14,"text":"eral Council issued a mandate to the Federal Department of Economic Affairs, Education and","line_no":10}
+{"page":2,"col":1,"y":107,"x":85,"x_end":523,"height":10,"n_words":13,"text":"Research (EAER) to work with the Federal Department of the Environment, Transport, En-","line_no":11}
+{"page":2,"col":1,"y":120,"x":85,"x_end":538,"height":10,"n_words":12,"text":"ergy and Communications (DETEC) and the Interdepartmental Working Group on Artificial In-","line_no":12}
+{"page":2,"col":1,"y":133,"x":85,"x_end":523,"height":10,"n_words":12,"text":"telligence to prepare strategic guidelines to address the challenges of artificial intelli-","line_no":13}
+{"page":2,"col":1,"y":146,"x":85,"x_end":220,"height":10,"n_words":5,"text":"gence (AI) at federal level.","line_no":14}
+{"page":2,"col":1,"y":172,"x":85,"x_end":541,"height":10,"n_words":15,"text":"As a basic technology, AI is a key component of the ongoing digitalisation process taking","line_no":15}
+{"page":2,"col":1,"y":185,"x":85,"x_end":541,"height":10,"n_words":12,"text":"place at governmental, economic and social levels. The Federal Council considers artificial","line_no":16}
+{"page":2,"col":1,"y":198,"x":85,"x_end":540,"height":10,"n_words":14,"text":"intelligence to be a pivotal factor in the digital transformation, offering considerable potential for","line_no":17}
+{"page":2,"col":1,"y":211,"x":85,"x_end":540,"height":10,"n_words":11,"text":"innovation and growth. Accordingly, favourable regulatory conditions for AI applications are","line_no":18}
+{"page":2,"col":1,"y":224,"x":85,"x_end":541,"height":10,"n_words":13,"text":"crucial. However, AI also creates specific challenges, which include the risk of data-based","line_no":19}
+{"page":2,"col":1,"y":237,"x":85,"x_end":540,"height":10,"n_words":14,"text":"discrimination in AI decisions and the inadequate traceability of results. The protection of pri-","line_no":20}
+{"page":2,"col":1,"y":251,"x":85,"x_end":243,"height":10,"n_words":7,"text":"vacy in AI must also be ensured.","line_no":21}
+{"page":2,"col":1,"y":276,"x":85,"x_end":540,"height":10,"n_words":13,"text":"AI is an important means of furthering the Federal Council's digital transformation objectives","line_no":22}
+{"page":2,"col":1,"y":288,"x":85,"x_end":540,"height":10,"n_words":15,"text":"and is at the heart of development of digital infrastructures for the Federal Administration. 2","line_no":23}
+{"page":2,"col":1,"y":302,"x":85,"x_end":541,"height":10,"n_words":17,"text":"These guidelines serve as a general frame of reference on the use of AI within the Federal","line_no":24}
+{"page":2,"col":1,"y":315,"x":85,"x_end":540,"height":10,"n_words":14,"text":"Administration and help to ensure a coherent policy. They are intended to provide guidance","line_no":25}
+{"page":2,"col":1,"y":328,"x":85,"x_end":541,"height":10,"n_words":14,"text":"on the following specific contexts to federal agencies and external partners entrusted with gov-","line_no":26}
+{"page":2,"col":1,"y":341,"x":85,"x_end":165,"height":10,"n_words":2,"text":"ernmental tasks:","line_no":27}
+{"page":2,"col":1,"y":367,"x":102,"x_end":540,"height":10,"n_words":12,"text":" When developing sectoral AI strategies aimed at achieving coherent AI-relevant federal","line_no":28}
+{"page":2,"col":1,"y":380,"x":120,"x_end":151,"height":10,"n_words":1,"text":"policy;","line_no":29}
+{"page":2,"col":1,"y":399,"x":102,"x_end":541,"height":10,"n_words":14,"text":" When introducing or adapting specific regulations for all sectors affected by AI applica-","line_no":30}
+{"page":2,"col":1,"y":412,"x":120,"x_end":146,"height":10,"n_words":1,"text":"tions;","line_no":31}
+{"page":2,"col":1,"y":432,"x":102,"x_end":478,"height":10,"n_words":11,"text":" When developing and using AI systems within the Federal Administration;","line_no":32}
+{"page":2,"col":1,"y":451,"x":102,"x_end":452,"height":10,"n_words":11,"text":" When helping to shape the international regulatory framework on AI.","line_no":33}
+{"page":2,"col":1,"y":476,"x":85,"x_end":541,"height":10,"n_words":11,"text":"The Digital Switzerland Strategy adopted in September 2020 includes overarching coordi-","line_no":34}
+{"page":2,"col":1,"y":489,"x":85,"x_end":540,"height":10,"n_words":14,"text":"nated action achieved through adoption of guidelines on government action in the area of","line_no":35}
+{"page":2,"col":1,"y":502,"x":85,"x_end":541,"height":10,"n_words":13,"text":"digitalisation. The strategy is intended to facilitate structural change through the digital trans-","line_no":36}
+{"page":2,"col":1,"y":515,"x":85,"x_end":541,"height":10,"n_words":13,"text":"formation, to actively exploit opportunities and adequately address risks. In addition, the strat-","line_no":37}
+{"page":2,"col":1,"y":528,"x":85,"x_end":540,"height":10,"n_words":17,"text":"egy will be updated at regular intervals. The principles laid down in this strategy also apply as","line_no":38}
+{"page":2,"col":1,"y":541,"x":85,"x_end":541,"height":10,"n_words":18,"text":"a frame of reference for the use of AI. Another document that was used to develop the AI","line_no":39}
+{"page":2,"col":1,"y":554,"x":85,"x_end":541,"height":10,"n_words":13,"text":"guidelines is the Digital Foreign Policy Strategy for 2021-2024. Adopted in November 2020,","line_no":40}
+{"page":2,"col":1,"y":567,"x":85,"x_end":541,"height":10,"n_words":13,"text":"this strategy paper presents the conceptual foundations for helping to shape international gov-","line_no":41}
+{"page":2,"col":1,"y":580,"x":85,"x_end":258,"height":10,"n_words":6,"text":"ernance in the area of digitalisation.","line_no":42}
+{"page":2,"col":1,"y":606,"x":85,"x_end":541,"height":10,"n_words":16,"text":"Chapter 2 of the present document contains seven basic guidelines on the use of AI. Chapter","line_no":43}
+{"page":2,"col":1,"y":619,"x":85,"x_end":412,"height":10,"n_words":11,"text":"3 sets out how subsequent development of AI should be monitored.","line_no":44}
+{"page":2,"col":1,"y":645,"x":85,"x_end":540,"height":10,"n_words":15,"text":"The areas of education, science and innovation are very important when it comes to ensuring","line_no":45}
+{"page":2,"col":1,"y":658,"x":85,"x_end":541,"height":10,"n_words":16,"text":"the availability of the expertise needed to harness the innovation and growth potential of AI and","line_no":46}
+{"page":2,"col":1,"y":671,"x":85,"x_end":540,"height":10,"n_words":12,"text":"to address environmental and societal challenges. Specific guidelines for these policy areas","line_no":47}
+{"page":2,"col":1,"y":684,"x":85,"x_end":541,"height":10,"n_words":16,"text":"are therefore presented in Annex 1. In addition, it is worth mentioning that the existing legal","line_no":48}
+{"page":2,"col":1,"y":697,"x":85,"x_end":541,"height":10,"n_words":14,"text":"framework fully applies to AI applications having an impact on society. Explanations are given","line_no":49}
+{"page":2,"col":1,"y":710,"x":85,"x_end":139,"height":10,"n_words":3,"text":"in Annex 2.","line_no":50}
+{"page":2,"col":1,"y":753,"x":85,"x_end":524,"height":8,"n_words":16,"text":"1 Report of the interdepartmental working group on artificial intelligence to the Federal Council (2019): ‘Chal-","line_no":51}
+{"page":2,"col":1,"y":764,"x":92,"x_end":215,"height":8,"n_words":4,"text":"lenges of Artificial Intelligence’.","line_no":52}
+{"page":2,"col":1,"y":776,"x":85,"x_end":524,"height":8,"n_words":16,"text":"2 Federal Council (2019) ‘Vision of the Digital Transformation within the Federal Administration and the Devel-","line_no":53}
+{"page":2,"col":1,"y":788,"x":92,"x_end":566,"height":8,"n_words":5,"text":"opment of Digital Infrastructures’. 2/11","line_no":54}
+{"page":3,"col":1,"y":36,"x":85,"x_end":288,"height":7,"n_words":7,"text":"Guidelines on Artificial Intelligence for the Confederation","line_no":55}
+{"page":3,"col":1,"y":61,"x":85,"x_end":267,"height":11,"n_words":7,"text":"2 Guidelines on the use of AI","line_no":56}
+{"page":3,"col":1,"y":81,"x":85,"x_end":541,"height":10,"n_words":18,"text":"In Switzerland, the legal basis applying to the use of AI is provided both at national and inter-","line_no":57}
+{"page":3,"col":1,"y":94,"x":85,"x_end":541,"height":10,"n_words":15,"text":"national level, in particular the Federal Constitution of 18 April 1999 of the Swiss Confederation","line_no":58}
+{"page":3,"col":1,"y":107,"x":85,"x_end":541,"height":10,"n_words":14,"text":"(Cst, SR 101) and the standards set forth in the European Convention on Human","line_no":59}
+{"page":3,"col":1,"y":120,"x":85,"x_end":541,"height":10,"n_words":13,"text":"Rights (ECHR). In addition, the following guidelines must be observed when approaching AI.","line_no":60}
+{"page":3,"col":1,"y":133,"x":85,"x_end":540,"height":10,"n_words":15,"text":"These guidelines apply to varying degrees depending on the context in which the AI application","line_no":61}
+{"page":3,"col":1,"y":147,"x":85,"x_end":147,"height":10,"n_words":6,"text":"is to be use : 3","line_no":62}
+{"page":3,"col":1,"y":172,"x":85,"x_end":250,"height":10,"n_words":5,"text":"Guideline 1: Putting people first","line_no":63}
+{"page":3,"col":1,"y":198,"x":85,"x_end":541,"height":10,"n_words":16,"text":"When developing and using AI, the dignity and well-being of the individual as well as the","line_no":64}
+{"page":3,"col":1,"y":211,"x":85,"x_end":541,"height":10,"n_words":11,"text":"common good should be paramount. Self-determination should be preserved: people should","line_no":65}
+{"page":3,"col":1,"y":224,"x":85,"x_end":541,"height":10,"n_words":16,"text":"be able to take part in political and social life in a self-responsible and autonomous manner.","line_no":66}
+{"page":3,"col":1,"y":237,"x":85,"x_end":540,"height":10,"n_words":18,"text":"The use of AI should help to improve the quality of people's life and to sustainably develop our","line_no":67}
+{"page":3,"col":1,"y":250,"x":85,"x_end":541,"height":10,"n_words":14,"text":"society from a social, political, economic and environmental standpoint. In this context, the use","line_no":68}
+{"page":3,"col":1,"y":263,"x":85,"x_end":541,"height":10,"n_words":15,"text":"of AI should create equal opportunities for people and encourage and facilitate their access to","line_no":69}
+{"page":3,"col":1,"y":276,"x":85,"x_end":295,"height":10,"n_words":5,"text":"education, goods, services and technology.","line_no":70}
+{"page":3,"col":1,"y":302,"x":85,"x_end":541,"height":10,"n_words":14,"text":"The protection of fundamental rights is particularly important in the use of AI. Fundamental","line_no":71}
+{"page":3,"col":1,"y":315,"x":85,"x_end":541,"height":10,"n_words":17,"text":"rights and ethical considerations must also be an inherent feature in the design and use of AI","line_no":72}
+{"page":3,"col":1,"y":328,"x":85,"x_end":541,"height":10,"n_words":15,"text":"(‘ethics by design’). AI applications that are likely to affect fundamental rights should be accom-","line_no":73}
+{"page":3,"col":1,"y":341,"x":85,"x_end":541,"height":10,"n_words":12,"text":"panied by an impact assessment, continuous monitoring and appropriate safeguards and con-","line_no":74}
+{"page":3,"col":1,"y":353,"x":85,"x_end":341,"height":10,"n_words":9,"text":"trols, especially in the case of self-learning systems. 4","line_no":75}
+{"page":3,"col":1,"y":380,"x":85,"x_end":541,"height":10,"n_words":12,"text":"Thus, individuals, groups and genders must be protected from discrimination and stigmatisa-","line_no":76}
+{"page":3,"col":1,"y":393,"x":85,"x_end":541,"height":10,"n_words":14,"text":"tion. To this end, adequate technical and organisational safeguards and controls must be pro-","line_no":77}
+{"page":3,"col":1,"y":406,"x":85,"x_end":541,"height":10,"n_words":12,"text":"vided. Moreover, well-balanced, high-quality data must be used or suitable compensatory safe-","line_no":78}
+{"page":3,"col":1,"y":420,"x":85,"x_end":223,"height":10,"n_words":6,"text":"guards must be put in place.","line_no":79}
+{"page":3,"col":1,"y":445,"x":85,"x_end":540,"height":10,"n_words":16,"text":"AI technologies used by the Confederation must be designed in such a way that privacy is","line_no":80}
+{"page":3,"col":1,"y":458,"x":85,"x_end":540,"height":10,"n_words":14,"text":"protected by default and data protection provisions are always complied with (see also An-","line_no":81}
+{"page":3,"col":1,"y":471,"x":85,"x_end":117,"height":10,"n_words":2,"text":"nex 2).","line_no":82}
+{"page":3,"col":1,"y":502,"x":85,"x_end":485,"height":10,"n_words":11,"text":"Guideline 2: Regulatory conditions for the development and application of AI","line_no":83}
+{"page":3,"col":1,"y":528,"x":85,"x_end":541,"height":10,"n_words":14,"text":"The Confederation must continue to ensure the best possible regulatory conditions so that the","line_no":84}
+{"page":3,"col":1,"y":541,"x":85,"x_end":541,"height":10,"n_words":14,"text":"opportunities offered by AI can be exploited. Switzerland should continue its efforts to become","line_no":85}
+{"page":3,"col":1,"y":554,"x":85,"x_end":541,"height":10,"n_words":15,"text":"an innovative leader in the area of AI research, development and application and remain an","line_no":86}
+{"page":3,"col":1,"y":567,"x":85,"x_end":541,"height":10,"n_words":14,"text":"appealing location for companies specialised in this field. AI should help to ensure high-quality","line_no":87}
+{"page":3,"col":1,"y":580,"x":85,"x_end":541,"height":10,"n_words":12,"text":"living standards based on sustainable development principles. Here, the 2030 Agenda should","line_no":88}
+{"page":3,"col":1,"y":593,"x":85,"x_end":540,"height":10,"n_words":18,"text":"serve as the general frame of reference. In order to be able to achieve all of these different","line_no":89}
+{"page":3,"col":1,"y":606,"x":85,"x_end":347,"height":10,"n_words":7,"text":"objectives, a balanced regulatory approach is needed.","line_no":90}
+{"page":3,"col":1,"y":680,"x":85,"x_end":436,"height":8,"n_words":18,"text":"3 The guidelines draw on the work of the OECD, the Council of Europe and the EU, see:","line_no":91}
+{"page":3,"col":1,"y":691,"x":92,"x_end":264,"height":8,"n_words":8,"text":"- ‘OECD Principles on AI’, May 2019 (LINK)","line_no":92}
+{"page":3,"col":1,"y":702,"x":92,"x_end":514,"height":8,"n_words":18,"text":"- ‘Recommendation of the Committee of Ministers of the Council of Europe on the human rights impacts of","line_no":93}
+{"page":3,"col":1,"y":712,"x":92,"x_end":247,"height":8,"n_words":5,"text":"algorithmic systems’, April 2020 (LINK)","line_no":94}
+{"page":3,"col":1,"y":722,"x":92,"x_end":502,"height":8,"n_words":16,"text":"- ‘White Paper on Artificial Intelligence - A European Approach to Excellence and Trust’, February 2020","line_no":95}
+{"page":3,"col":1,"y":733,"x":92,"x_end":120,"height":8,"n_words":1,"text":"(LINK),","line_no":96}
+{"page":3,"col":1,"y":743,"x":92,"x_end":516,"height":8,"n_words":16,"text":"- ‘Ethics Guidelines for Trustworthy AI’ by the Independent and High-Level Expert Group on AI, established","line_no":97}
+{"page":3,"col":1,"y":754,"x":92,"x_end":287,"height":8,"n_words":7,"text":"by the European Commission, June 2018 (LINK).","line_no":98}
+{"page":3,"col":1,"y":766,"x":85,"x_end":524,"height":8,"n_words":16,"text":"4 For the impact assessment, existing instruments such as the Regulatory Impact Assessment (RIA) (LINK), the","line_no":99}
+{"page":3,"col":1,"y":777,"x":92,"x_end":524,"height":8,"n_words":16,"text":"Equality Impact Assessment {LINK} and the Data Protection Impact Assessment provided for in the new Data","line_no":100}
+{"page":3,"col":1,"y":788,"x":92,"x_end":566,"height":8,"n_words":13,"text":"Protection Act (FADP) should all be used as the frame of reference. 3/11","line_no":101}
+{"page":4,"col":1,"y":36,"x":85,"x_end":288,"height":7,"n_words":7,"text":"Guidelines on Artificial Intelligence for the Confederation","line_no":102}
+{"page":4,"col":1,"y":61,"x":85,"x_end":541,"height":10,"n_words":11,"text":"The continuation of technology-neutral regulation by the federal government provides lee-","line_no":103}
+{"page":4,"col":1,"y":75,"x":85,"x_end":541,"height":10,"n_words":15,"text":"way for innovation. At the same time, it also ensures a democratically legitimised and respon-","line_no":104}
+{"page":4,"col":1,"y":88,"x":85,"x_end":541,"height":10,"n_words":14,"text":"sible application of new technologies, maintains a high level of legal certainty and bolsters","line_no":105}
+{"page":4,"col":1,"y":101,"x":85,"x_end":540,"height":10,"n_words":15,"text":"Switzerland's good reputation as a location for research and innovation. All of these are suc-","line_no":106}
+{"page":4,"col":1,"y":114,"x":85,"x_end":540,"height":10,"n_words":14,"text":"cess factors for Switzerland's positioning in the area of AI. Such regulatory conditions have","line_no":107}
+{"page":4,"col":1,"y":127,"x":85,"x_end":541,"height":10,"n_words":15,"text":"proven effective in the past and allow Switzerland to seize the opportunities offered by this","line_no":108}
+{"page":4,"col":1,"y":140,"x":85,"x_end":541,"height":10,"n_words":13,"text":"enabling technology. Moreover, they enable Switzerland to use its good starting position to","line_no":109}
+{"page":4,"col":1,"y":153,"x":85,"x_end":232,"height":10,"n_words":3,"text":"successfully use technologies.","line_no":110}
+{"page":4,"col":1,"y":178,"x":85,"x_end":541,"height":10,"n_words":16,"text":"With AI, too, the decision on the choice of specific technologies should be left to business","line_no":111}
+{"page":4,"col":1,"y":192,"x":85,"x_end":541,"height":10,"n_words":15,"text":"and science stakeholders. The role of policymakers is to create the necessary freedom of action","line_no":112}
+{"page":4,"col":1,"y":205,"x":85,"x_end":541,"height":10,"n_words":14,"text":"for these stakeholders while at the same time establishing the necessary framework and limi-","line_no":113}
+{"page":4,"col":1,"y":218,"x":85,"x_end":120,"height":10,"n_words":1,"text":"tations.","line_no":114}
+{"page":4,"col":1,"y":243,"x":85,"x_end":541,"height":10,"n_words":14,"text":"Education, research and innovation are a key foundation of Switzerland's high level of com-","line_no":115}
+{"page":4,"col":1,"y":257,"x":85,"x_end":541,"height":10,"n_words":14,"text":"petitiveness. Competences in these areas must be strengthened with a view to exploiting the","line_no":116}
+{"page":4,"col":1,"y":270,"x":85,"x_end":540,"height":10,"n_words":13,"text":"application and innovation potential of AI. Where possible, obstacles to research and innovation","line_no":117}
+{"page":4,"col":1,"y":282,"x":85,"x_end":541,"height":10,"n_words":16,"text":"should be lowered to pave the way for responsible development of AI. 5 Innovations should be","line_no":118}
+{"page":4,"col":1,"y":296,"x":85,"x_end":540,"height":10,"n_words":13,"text":"encouraged within the framework of the established innovation promotion bodies and be driven","line_no":119}
+{"page":4,"col":1,"y":309,"x":85,"x_end":255,"height":10,"n_words":5,"text":"by the proven ‘bottom-up’ principle.","line_no":120}
+{"page":4,"col":1,"y":334,"x":85,"x_end":540,"height":10,"n_words":13,"text":"AI offers the potential for economic growth, prosperity, security and employment as well","line_no":121}
+{"page":4,"col":1,"y":348,"x":85,"x_end":541,"height":10,"n_words":13,"text":"as for reduction of the ecological footprint and energy consumption and this potential","line_no":122}
+{"page":4,"col":1,"y":361,"x":85,"x_end":541,"height":10,"n_words":13,"text":"should be optimally exploited. The economy should have sufficient room for efficiency gains","line_no":123}
+{"page":4,"col":1,"y":374,"x":85,"x_end":540,"height":10,"n_words":13,"text":"and for the development of new business models. Moreover, regulatory conditions for digital","line_no":124}
+{"page":4,"col":1,"y":387,"x":85,"x_end":540,"height":10,"n_words":15,"text":"solutions should be designed in such a way that does not hinder innovations and contributes","line_no":125}
+{"page":4,"col":1,"y":400,"x":85,"x_end":376,"height":10,"n_words":8,"text":"both to greater value creation and sustainable development.","line_no":126}
+{"page":4,"col":1,"y":431,"x":85,"x_end":382,"height":10,"n_words":6,"text":"Guideline 3: Transparency, traceability and explainability","line_no":127}
+{"page":4,"col":1,"y":456,"x":85,"x_end":540,"height":10,"n_words":11,"text":"Transparency, traceability and explainability are basic requirements for trustworthy AI. AI-","line_no":128}
+{"page":4,"col":1,"y":470,"x":85,"x_end":541,"height":10,"n_words":13,"text":"based decision-making and interaction with AI systems should be clearly recognisable as such.","line_no":129}
+{"page":4,"col":1,"y":483,"x":85,"x_end":541,"height":10,"n_words":14,"text":"In order to guarantee compliance with other principles and fundamental human rights, the func-","line_no":130}
+{"page":4,"col":1,"y":496,"x":85,"x_end":541,"height":10,"n_words":16,"text":"tioning of AI and its purpose should be disclosed in a responsible and legally compliant manner.","line_no":131}
+{"page":4,"col":1,"y":509,"x":85,"x_end":541,"height":10,"n_words":17,"text":"In addition, the data sets used for the training or development of AI should be disclosed within","line_no":132}
+{"page":4,"col":1,"y":522,"x":85,"x_end":541,"height":10,"n_words":12,"text":"the framework of legal obligations in order to enable monitoring. Decision-making processes","line_no":133}
+{"page":4,"col":1,"y":535,"x":85,"x_end":540,"height":10,"n_words":18,"text":"based on AI should be designed in such a way that ensures that they are traceable for directly","line_no":134}
+{"page":4,"col":1,"y":548,"x":85,"x_end":540,"height":10,"n_words":16,"text":"and indirectly affected persons and the mode of action must also be verifiable for experts. This","line_no":135}
+{"page":4,"col":1,"y":561,"x":85,"x_end":540,"height":10,"n_words":15,"text":"applies in particular to processes that may lead to ethically questionable AI decisions. It must","line_no":136}
+{"page":4,"col":1,"y":574,"x":85,"x_end":511,"height":10,"n_words":14,"text":"be taken into account that for some AI methods, traceability is a fundamental challenge.","line_no":137}
+{"page":4,"col":1,"y":600,"x":85,"x_end":541,"height":10,"n_words":17,"text":"The data policy must strike a balance between the protection of privacy and the use of data.","line_no":138}
+{"page":4,"col":1,"y":613,"x":85,"x_end":541,"height":10,"n_words":16,"text":"It should work towards ensuring that data used for AI applications are of sufficient quality and","line_no":139}
+{"page":4,"col":1,"y":626,"x":85,"x_end":540,"height":10,"n_words":16,"text":"are documented. This includes the collection and use of data for a specific purpose (‘fit for","line_no":140}
+{"page":4,"col":1,"y":639,"x":85,"x_end":541,"height":10,"n_words":12,"text":"purpose’) in accordance with ethical standards and, in particular, ensuring the interoperability","line_no":141}
+{"page":4,"col":1,"y":652,"x":85,"x_end":541,"height":10,"n_words":14,"text":"of data systems. The Data Protection Act also includes a provision requiring transparency in","line_no":142}
+{"page":4,"col":1,"y":665,"x":85,"x_end":341,"height":10,"n_words":8,"text":"connection with automated decisions (cf. Annex 2 II).","line_no":143}
+{"page":4,"col":1,"y":776,"x":85,"x_end":523,"height":8,"n_words":19,"text":"5 The specific guidelines for the policy areas of education and science serve as a basis for improving social","line_no":144}
+{"page":4,"col":1,"y":788,"x":92,"x_end":566,"height":8,"n_words":11,"text":"responsibility in those areas. These are presented in Annex 1. 4/11","line_no":145}
+{"page":5,"col":1,"y":36,"x":85,"x_end":288,"height":7,"n_words":7,"text":"Guidelines on Artificial Intelligence for the Confederation","line_no":146}
+{"page":5,"col":1,"y":62,"x":85,"x_end":226,"height":10,"n_words":3,"text":"Guideline 4: Accountability","line_no":147}
+{"page":5,"col":1,"y":88,"x":85,"x_end":540,"height":10,"n_words":17,"text":"In order to be able to clarify and establish responsibilities in the event of damage, an accident","line_no":148}
+{"page":5,"col":1,"y":100,"x":85,"x_end":541,"height":10,"n_words":19,"text":"or a violation of the law, liability must be clearly defined when using AI. It must not be pos-","line_no":149}
+{"page":5,"col":1,"y":114,"x":85,"x_end":297,"height":10,"n_words":6,"text":"sible to delegate responsibility to machines.","line_no":150}
+{"page":5,"col":1,"y":145,"x":85,"x_end":184,"height":10,"n_words":3,"text":"Guideline 5: Safety","line_no":151}
+{"page":5,"col":1,"y":171,"x":85,"x_end":541,"height":10,"n_words":17,"text":"AI systems must be designed to be safe, robust and resilient in order to have a positive","line_no":152}
+{"page":5,"col":1,"y":184,"x":85,"x_end":540,"height":10,"n_words":15,"text":"impact on people and the environment. They must not be vulnerable to misuse or misapplica-","line_no":153}
+{"page":5,"col":1,"y":197,"x":85,"x_end":540,"height":10,"n_words":14,"text":"tion. Appropriate safeguards must also be in place to prevent serious misuse. Where appropri-","line_no":154}
+{"page":5,"col":1,"y":210,"x":85,"x_end":541,"height":10,"n_words":13,"text":"ate, decentralised networked AI systems should be relied upon. By adequately tracking and","line_no":155}
+{"page":5,"col":1,"y":223,"x":85,"x_end":541,"height":10,"n_words":17,"text":"assessing the impact of the use of AI, the risks for individuals, society, the economy and the","line_no":156}
+{"page":5,"col":1,"y":235,"x":85,"x_end":484,"height":10,"n_words":14,"text":"environment can be identified at an early stage and either eliminated or mitigated. 6","line_no":157}
+{"page":5,"col":1,"y":267,"x":85,"x_end":306,"height":10,"n_words":6,"text":"Guideline 6: Actively shape AI governance","line_no":158}
+{"page":5,"col":1,"y":292,"x":85,"x_end":540,"height":10,"n_words":15,"text":"As a highly developed and interconnected country, Switzerland feels that it is important to ac-","line_no":159}
+{"page":5,"col":1,"y":306,"x":85,"x_end":541,"height":10,"n_words":15,"text":"tively shape global AI governance. It should therefore continue to be involved in the relevant","line_no":160}
+{"page":5,"col":1,"y":319,"x":85,"x_end":541,"height":10,"n_words":13,"text":"international organisations and processes, such as the UN, OECD, ITU, UNESCO, Council of","line_no":161}
+{"page":5,"col":1,"y":332,"x":85,"x_end":540,"height":10,"n_words":15,"text":"Europe and Partnership for Peace (PfP). This is especially important when it comes to devel-","line_no":162}
+{"page":5,"col":1,"y":345,"x":85,"x_end":541,"height":10,"n_words":17,"text":"oping global standards and norms on the use of AI. At the same time, Switzerland must also","line_no":163}
+{"page":5,"col":1,"y":358,"x":85,"x_end":541,"height":10,"n_words":13,"text":"monitor developments taking place within the EU and NATO. Switzerland should contribute to","line_no":164}
+{"page":5,"col":1,"y":371,"x":85,"x_end":541,"height":10,"n_words":16,"text":"such developments in line with its own interests and values. In particular, it should work to","line_no":165}
+{"page":5,"col":1,"y":384,"x":85,"x_end":541,"height":10,"n_words":16,"text":"ensure that existing obligations and standards - namely in the areas of human rights and re-","line_no":166}
+{"page":5,"col":1,"y":396,"x":85,"x_end":540,"height":10,"n_words":16,"text":"sponsible corporate governance 7 - are also taken into account at international level in the de-","line_no":167}
+{"page":5,"col":1,"y":410,"x":85,"x_end":206,"height":10,"n_words":5,"text":"velopment and use of AI.","line_no":168}
+{"page":5,"col":1,"y":441,"x":85,"x_end":456,"height":10,"n_words":9,"text":"Guideline 7: Involve all relevant national and international stakeholders","line_no":169}
+{"page":5,"col":1,"y":466,"x":85,"x_end":540,"height":10,"n_words":15,"text":"In the debates on AI governance, Switzerland should work to ensure that all relevant stake-","line_no":170}
+{"page":5,"col":1,"y":480,"x":85,"x_end":540,"height":10,"n_words":13,"text":"holders are included in the political decision-making processes. This means not just na-","line_no":171}
+{"page":5,"col":1,"y":493,"x":85,"x_end":541,"height":10,"n_words":14,"text":"tional governments but also the private sector, civil society and technical and scientific experts","line_no":172}
+{"page":5,"col":1,"y":506,"x":85,"x_end":541,"height":10,"n_words":13,"text":"from all over the world (including from developing countries). These stakeholders must also","line_no":173}
+{"page":5,"col":1,"y":519,"x":85,"x_end":540,"height":10,"n_words":16,"text":"effectively be held accountable for how they use AI. In line with its foreign policy priorities,","line_no":174}
+{"page":5,"col":1,"y":532,"x":85,"x_end":541,"height":10,"n_words":10,"text":"Switzerland also supports networking and cross-sectoral cooperation between stakeholders on","line_no":175}
+{"page":5,"col":1,"y":545,"x":85,"x_end":540,"height":10,"n_words":18,"text":"to topic of AI. The aim is to strengthen Geneva’s position as the centre for digital AI governance.","line_no":176}
+{"page":5,"col":1,"y":721,"x":85,"x_end":523,"height":8,"n_words":17,"text":"6 In particular, national strategies for critical infrastructure protection (CIP) (LINK) and for the protection of Swit-","line_no":177}
+{"page":5,"col":1,"y":733,"x":92,"x_end":498,"height":8,"n_words":16,"text":"zerland against cyber risks (NCS) (LINK) must be taken into account in risk and vulnerability analyses.","line_no":178}
+{"page":5,"col":1,"y":748,"x":85,"x_end":524,"height":8,"n_words":15,"text":"7 The main international standards on responsible corporate governance are the United Nations Guiding Princi-","line_no":179}
+{"page":5,"col":1,"y":762,"x":92,"x_end":524,"height":8,"n_words":15,"text":"ples on Business and Human Rights (UNGPs), the OECD Guidelines for Multinational Enterprises and the","line_no":180}
+{"page":5,"col":1,"y":775,"x":92,"x_end":464,"height":8,"n_words":11,"text":"ILO Tripartite Declaration of Principles concerning Multinational Enterprises and Social Policy.","line_no":181}
+{"page":5,"col":1,"y":789,"x":553,"x_end":566,"height":6,"n_words":1,"text":"5/11","line_no":182}
+{"page":6,"col":1,"y":36,"x":85,"x_end":288,"height":7,"n_words":7,"text":"Guidelines on Artificial Intelligence for the Confederation","line_no":183}
+{"page":6,"col":1,"y":61,"x":85,"x_end":261,"height":11,"n_words":5,"text":"3 Monitoring advances in AI","line_no":184}
+{"page":6,"col":1,"y":81,"x":85,"x_end":541,"height":10,"n_words":13,"text":"Given the strong technological dynamics, advances in AI should be closely and continuously","line_no":185}
+{"page":6,"col":1,"y":93,"x":85,"x_end":540,"height":10,"n_words":15,"text":"monitored and intensified where necessary. 8 This should be done within the framework of sec-","line_no":186}
+{"page":6,"col":1,"y":107,"x":85,"x_end":541,"height":10,"n_words":13,"text":"toral policy under the responsibility of the respective federal agencies. To ensure coherence,","line_no":187}
+{"page":6,"col":1,"y":120,"x":85,"x_end":540,"height":10,"n_words":17,"text":"the present guidelines should serve as the frame of reference. It is also important for all stake-","line_no":188}
+{"page":6,"col":1,"y":133,"x":85,"x_end":541,"height":10,"n_words":13,"text":"holders to maintain dialogue and to share information and knowledge on the challenges","line_no":189}
+{"page":6,"col":1,"y":147,"x":85,"x_end":528,"height":10,"n_words":15,"text":"that specifically affect the given sector as well as on the various AI-related measures taken.","line_no":190}
+{"page":6,"col":1,"y":172,"x":85,"x_end":540,"height":10,"n_words":15,"text":"Given the global dimension of AI, dialogue is conducted at both national and international level,","line_no":191}
+{"page":6,"col":1,"y":185,"x":85,"x_end":541,"height":10,"n_words":13,"text":"particularly in international forums in which Switzerland is also represented. These forums pro-","line_no":192}
+{"page":6,"col":1,"y":198,"x":85,"x_end":540,"height":10,"n_words":14,"text":"vide an important framework when it comes to shaping and guiding fundamental issues sur-","line_no":193}
+{"page":6,"col":1,"y":212,"x":85,"x_end":522,"height":10,"n_words":12,"text":"rounding the subsequent development and use of AI and ensuring appropriate monitoring.","line_no":194}
+{"page":6,"col":1,"y":237,"x":85,"x_end":540,"height":10,"n_words":12,"text":"These guidelines must also remain relevant and applicable to the latest developments.","line_no":195}
+{"page":6,"col":1,"y":250,"x":85,"x_end":541,"height":10,"n_words":14,"text":"Regular assessment of application of these guidelines and any adjustments made must be in","line_no":196}
+{"page":6,"col":1,"y":263,"x":85,"x_end":541,"height":10,"n_words":14,"text":"alignment with the Digital Switzerland Strategy and the Digital Foreign Policy Strategy for 2021-","line_no":197}
+{"page":6,"col":1,"y":276,"x":85,"x_end":112,"height":10,"n_words":1,"text":"2024.","line_no":198}
+{"page":6,"col":1,"y":766,"x":85,"x_end":524,"height":8,"n_words":16,"text":"8 The ‘Challenges of Artificial Intelligence’ report published in December 2019 provides a detailed overview of","line_no":199}
+{"page":6,"col":1,"y":777,"x":92,"x_end":524,"height":8,"n_words":18,"text":"the policy areas where the various federal agencies are already doing this. It also presents the specific chal-","line_no":200}
+{"page":6,"col":1,"y":788,"x":92,"x_end":566,"height":8,"n_words":10,"text":"lenges and technical issues that they are already addressing. 6/11","line_no":201}
+{"page":7,"col":1,"y":36,"x":85,"x_end":288,"height":7,"n_words":7,"text":"Guidelines on Artificial Intelligence for the Confederation","line_no":202}
+{"page":7,"col":1,"y":61,"x":85,"x_end":526,"height":10,"n_words":12,"text":"Annex 1: Specific Guidelines for the policy area Education, Research and Innovation","line_no":203}
+{"page":7,"col":1,"y":87,"x":85,"x_end":541,"height":10,"n_words":16,"text":"The essential conditions for the successful use of AI include the acquisition of digital skills within","line_no":204}
+{"page":7,"col":1,"y":100,"x":85,"x_end":336,"height":10,"n_words":7,"text":"the context of education, science and innovation.","line_no":205}
+{"page":7,"col":1,"y":126,"x":85,"x_end":541,"height":10,"n_words":13,"text":"AI offers tremendous opportunities when it comes to improving teaching and learning pro-","line_no":206}
+{"page":7,"col":1,"y":138,"x":85,"x_end":541,"height":10,"n_words":18,"text":"cesses. At the same time, there are certain skills that citizens must have in order to live and","line_no":207}
+{"page":7,"col":1,"y":152,"x":85,"x_end":541,"height":10,"n_words":14,"text":"work in an AI-driven digitalised society. The education system must ensure that everyone in","line_no":208}
+{"page":7,"col":1,"y":165,"x":85,"x_end":541,"height":10,"n_words":14,"text":"society acquires basic digital skills while offering scope for more advanced AI specialist training","line_no":209}
+{"page":7,"col":1,"y":178,"x":85,"x_end":275,"height":10,"n_words":7,"text":"in such things as AI system production.","line_no":210}
+{"page":7,"col":1,"y":204,"x":85,"x_end":540,"height":10,"n_words":18,"text":"Science has a key role to play in ensuring that AI applications develop in a manner that best","line_no":211}
+{"page":7,"col":1,"y":217,"x":85,"x_end":541,"height":10,"n_words":14,"text":"serves the interests of society and sustainable development. First of all, science provides the","line_no":212}
+{"page":7,"col":1,"y":229,"x":85,"x_end":541,"height":10,"n_words":13,"text":"foundations for the further development of AI technologies, for which there is intense","line_no":213}
+{"page":7,"col":1,"y":243,"x":85,"x_end":541,"height":10,"n_words":12,"text":"global competition. In addition, scientists conduct research on AI applications, thereby enabling","line_no":214}
+{"page":7,"col":1,"y":256,"x":85,"x_end":540,"height":10,"n_words":16,"text":"AI to be used to address major social challenges. And finally, any risks and problems associ-","line_no":215}
+{"page":7,"col":1,"y":269,"x":85,"x_end":477,"height":10,"n_words":15,"text":"ated with AI can be prevented or mitigated on the basis of new scientific findings.","line_no":216}
+{"page":7,"col":1,"y":295,"x":85,"x_end":541,"height":10,"n_words":16,"text":"In order to optimally exploit the opportunities offered by AI and to establish Switzerland as a","line_no":217}
+{"page":7,"col":1,"y":307,"x":85,"x_end":540,"height":10,"n_words":11,"text":"leading location for AI research, development and applications, competences in education,","line_no":218}
+{"page":7,"col":1,"y":321,"x":85,"x_end":541,"height":10,"n_words":13,"text":"research and innovation must on par with developments and must be further improved.","line_no":219}
+{"page":7,"col":1,"y":334,"x":85,"x_end":540,"height":10,"n_words":15,"text":"This will require close adherence to the federal policy on technology and innovation, which has","line_no":220}
+{"page":7,"col":1,"y":347,"x":85,"x_end":442,"height":10,"n_words":11,"text":"thus far proven effective for the dynamic technological development of AI:","line_no":221}
+{"page":7,"col":1,"y":372,"x":102,"x_end":331,"height":10,"n_words":5,"text":" Basically a technology-neutral approach","line_no":222}
+{"page":7,"col":1,"y":391,"x":120,"x_end":540,"height":10,"n_words":12,"text":"The Confederation does not specify which technologies should be used in education,","line_no":223}
+{"page":7,"col":1,"y":404,"x":120,"x_end":540,"height":10,"n_words":11,"text":"science and industry and largely refrains from promoting specific technologies. Policy-","line_no":224}
+{"page":7,"col":1,"y":417,"x":120,"x_end":540,"height":10,"n_words":12,"text":"makers should ensure that regulatory conditions enable new technologies to develop in","line_no":225}
+{"page":7,"col":1,"y":430,"x":120,"x_end":540,"height":10,"n_words":14,"text":"an optimal and innovation-friendly manner. Such openness on the part of the state to-","line_no":226}
+{"page":7,"col":1,"y":443,"x":120,"x_end":541,"height":10,"n_words":14,"text":"wards new technologies allows the potential of new ideas and innovations to be opti-","line_no":227}
+{"page":7,"col":1,"y":456,"x":120,"x_end":540,"height":10,"n_words":11,"text":"mally exploited. In order to encourage transparency, traceability and explainability, pref-","line_no":228}
+{"page":7,"col":1,"y":469,"x":120,"x_end":541,"height":10,"n_words":14,"text":"erence should be given to open AI systems wherever possible; this applies in particular","line_no":229}
+{"page":7,"col":1,"y":482,"x":120,"x_end":331,"height":10,"n_words":7,"text":"to AI applications in education and science.","line_no":230}
+{"page":7,"col":1,"y":513,"x":102,"x_end":228,"height":10,"n_words":3,"text":" Bottom-up approach","line_no":231}
+{"page":7,"col":1,"y":532,"x":120,"x_end":540,"height":10,"n_words":14,"text":"The decision on the choice of specific technologies is left to individual stakeholders in","line_no":232}
+{"page":7,"col":1,"y":545,"x":120,"x_end":541,"height":10,"n_words":13,"text":"the education, science and business spheres. The role of policymakers is to provide","line_no":233}
+{"page":7,"col":1,"y":558,"x":120,"x_end":541,"height":10,"n_words":12,"text":"these stakeholders with the necessary freedom of action and favourable conditions. A","line_no":234}
+{"page":7,"col":1,"y":571,"x":120,"x_end":540,"height":10,"n_words":12,"text":"high degree of autonomy of the stakeholders combined with competition between them","line_no":235}
+{"page":7,"col":1,"y":584,"x":120,"x_end":288,"height":10,"n_words":3,"text":"ensures stakeholder responsibility.","line_no":236}
+{"page":7,"col":1,"y":615,"x":85,"x_end":540,"height":10,"n_words":15,"text":"In order for science and education to make the greatest possible contribution to societal well-","line_no":237}
+{"page":7,"col":1,"y":628,"x":85,"x_end":541,"height":10,"n_words":16,"text":"being, research into AI applications should also take into account the full range of societal and","line_no":238}
+{"page":7,"col":1,"y":641,"x":85,"x_end":537,"height":10,"n_words":14,"text":"environmental impacts. Here are some of the main considerations to be taken into account:","line_no":239}
+{"page":7,"col":1,"y":667,"x":102,"x_end":278,"height":10,"n_words":5,"text":" Basics of artificial intelligence","line_no":240}
+{"page":7,"col":1,"y":686,"x":120,"x_end":540,"height":10,"n_words":13,"text":"The core methodological elements of AI must be open as this fundamentally changes","line_no":241}
+{"page":7,"col":1,"y":699,"x":120,"x_end":541,"height":10,"n_words":13,"text":"the scope and possible applications of these technologies both from a quantitative and","line_no":242}
+{"page":7,"col":1,"y":712,"x":120,"x_end":541,"height":10,"n_words":11,"text":"qualitative standpoing. It is therefore essential that the methodological foundations also","line_no":243}
+{"page":7,"col":1,"y":725,"x":120,"x_end":324,"height":10,"n_words":7,"text":"be expanded in parallel to AI applications.","line_no":244}
+{"page":7,"col":1,"y":789,"x":553,"x_end":566,"height":6,"n_words":1,"text":"7/11","line_no":245}
+{"page":8,"col":1,"y":36,"x":85,"x_end":288,"height":7,"n_words":7,"text":"Guidelines on Artificial Intelligence for the Confederation","line_no":246}
+{"page":8,"col":1,"y":62,"x":102,"x_end":341,"height":10,"n_words":8,"text":" Ethical, legal and social norms and values","line_no":247}
+{"page":8,"col":1,"y":81,"x":120,"x_end":540,"height":10,"n_words":14,"text":"Science should help to ensure that AI research takes into account societal and environ-","line_no":248}
+{"page":8,"col":1,"y":94,"x":120,"x_end":541,"height":10,"n_words":15,"text":"mental impacts and that the design and application of AI systems take into account legal","line_no":249}
+{"page":8,"col":1,"y":107,"x":120,"x_end":406,"height":10,"n_words":10,"text":"norms as well as ethical and societal demands and values.","line_no":250}
+{"page":8,"col":1,"y":138,"x":102,"x_end":313,"height":10,"n_words":6,"text":" Cooperation between humans and AI","line_no":251}
+{"page":8,"col":1,"y":157,"x":120,"x_end":541,"height":10,"n_words":14,"text":"Science and education should improve our understanding of AI in a way that allows","line_no":252}
+{"page":8,"col":1,"y":170,"x":120,"x_end":541,"height":10,"n_words":14,"text":"humans to successfully use AI in a way that complements and enhances their activities","line_no":253}
+{"page":8,"col":1,"y":183,"x":120,"x_end":168,"height":10,"n_words":2,"text":"and skills.","line_no":254}
+{"page":8,"col":1,"y":215,"x":102,"x_end":209,"height":10,"n_words":4,"text":" Acceptance of AI","line_no":255}
+{"page":8,"col":1,"y":234,"x":120,"x_end":541,"height":10,"n_words":11,"text":"Science should encourage greater public awareness of AI, including opportunities and","line_no":256}
+{"page":8,"col":1,"y":247,"x":120,"x_end":541,"height":10,"n_words":14,"text":"risks associated with the application of AI. This should be achieved through active dia-","line_no":257}
+{"page":8,"col":1,"y":260,"x":120,"x_end":504,"height":10,"n_words":13,"text":"logue with society and through training (particularly in the area of data literacy).","line_no":258}
+{"page":8,"col":1,"y":291,"x":85,"x_end":540,"height":10,"n_words":14,"text":"AI-related challenges that exist in this context should be addressed by research and education","line_no":259}
+{"page":8,"col":1,"y":304,"x":85,"x_end":541,"height":10,"n_words":15,"text":"institutions in their area of responsibility. In particular, this means that the relevant bodies and","line_no":260}
+{"page":8,"col":1,"y":317,"x":85,"x_end":541,"height":10,"n_words":15,"text":"higher education institutions should establish guidelines on how AI should be used in the given","line_no":261}
+{"page":8,"col":1,"y":330,"x":85,"x_end":540,"height":10,"n_words":13,"text":"area of research and education. Moreover, research priorities should be set and adequate","line_no":262}
+{"page":8,"col":1,"y":343,"x":85,"x_end":394,"height":10,"n_words":8,"text":"funding should be allocated to corresponding research projects.","line_no":263}
+{"page":8,"col":1,"y":789,"x":553,"x_end":566,"height":6,"n_words":1,"text":"8/11","line_no":264}
+{"page":9,"col":1,"y":36,"x":85,"x_end":288,"height":7,"n_words":7,"text":"Guidelines on Artificial Intelligence for the Confederation","line_no":265}
+{"page":9,"col":1,"y":61,"x":85,"x_end":357,"height":10,"n_words":8,"text":"Annex 2: Applicability of the applicable legal system","line_no":266}
+{"page":9,"col":1,"y":87,"x":85,"x_end":256,"height":10,"n_words":4,"text":"I. Generally applicable standards","line_no":267}
+{"page":9,"col":1,"y":112,"x":85,"x_end":541,"height":10,"n_words":15,"text":"AI develops within a pre-existing legal framework that also applies to it. This legal framework","line_no":268}
+{"page":9,"col":1,"y":125,"x":85,"x_end":541,"height":10,"n_words":13,"text":"is comprised of both international and national standards. This appendix presents some im-","line_no":269}
+{"page":9,"col":1,"y":138,"x":85,"x_end":540,"height":10,"n_words":13,"text":"portant legal instruments whose technology-neutral provisions also apply to AI. One section is","line_no":270}
+{"page":9,"col":1,"y":151,"x":85,"x_end":540,"height":10,"n_words":14,"text":"specifically dedicated to the new Data Protection Act, which provides for special measures for","line_no":271}
+{"page":9,"col":1,"y":164,"x":85,"x_end":270,"height":10,"n_words":7,"text":"AI. The following list is not exhaustive.","line_no":272}
+{"page":9,"col":1,"y":189,"x":102,"x_end":321,"height":10,"n_words":6,"text":" Fundamental rights and human rights:","line_no":273}
+{"page":9,"col":1,"y":208,"x":120,"x_end":541,"height":10,"n_words":13,"text":"Fundamental rights must be respected throughout the legal system. They are listed in","line_no":274}
+{"page":9,"col":1,"y":221,"x":120,"x_end":541,"height":10,"n_words":15,"text":"Articles 7 ff. of the Federal Constitution (Cst, SR 101). International law such as the","line_no":275}
+{"page":9,"col":1,"y":234,"x":120,"x_end":541,"height":10,"n_words":12,"text":"European Convention on Human Rights (ECHR; SR 0.101) and the International Cov-","line_no":276}
+{"page":9,"col":1,"y":247,"x":120,"x_end":540,"height":10,"n_words":12,"text":"enant on Civil and Political Rights (SR 0.103.2) provide analogous guarantees. Funda-","line_no":277}
+{"page":9,"col":1,"y":260,"x":120,"x_end":540,"height":10,"n_words":13,"text":"mental rights must be applied throughout the legal system (Art. 35 Cst). Furthermore,","line_no":278}
+{"page":9,"col":1,"y":273,"x":120,"x_end":541,"height":10,"n_words":14,"text":"any restriction of fundamental rights must comply with the requirements of Article 36 of","line_no":279}
+{"page":9,"col":1,"y":286,"x":120,"x_end":540,"height":10,"n_words":10,"text":"the Federal Constitution. Compliance with the principles of international humanitarian","line_no":280}
+{"page":9,"col":1,"y":299,"x":120,"x_end":540,"height":10,"n_words":13,"text":"law must be ensured at all times. Thus, conformity with international humanitarian law","line_no":281}
+{"page":9,"col":1,"y":312,"x":120,"x_end":384,"height":10,"n_words":9,"text":"must be ensured in the development of new weapons.","line_no":282}
+{"page":9,"col":1,"y":343,"x":102,"x_end":300,"height":10,"n_words":5,"text":" Protection of intellectual property:","line_no":283}
+{"page":9,"col":1,"y":362,"x":120,"x_end":540,"height":10,"n_words":15,"text":"The area of intellectual property is also important for AI, especially in the processing or","line_no":284}
+{"page":9,"col":1,"y":375,"x":120,"x_end":540,"height":10,"n_words":16,"text":"use of data protected by copyright. Here it is important to take into account the Patent","line_no":285}
+{"page":9,"col":1,"y":388,"x":120,"x_end":540,"height":10,"n_words":14,"text":"Act (PatA; SR 232.14), the Copyright Act (CopA; SR 231.1) and various legal provisions","line_no":286}
+{"page":9,"col":1,"y":401,"x":120,"x_end":204,"height":10,"n_words":3,"text":"on trade secrecy.","line_no":287}
+{"page":9,"col":1,"y":433,"x":102,"x_end":255,"height":10,"n_words":5,"text":" Civil and criminal liability:","line_no":288}
+{"page":9,"col":1,"y":452,"x":120,"x_end":541,"height":10,"n_words":16,"text":"Since robots do not have legal personality, a natural or legal person is liable for dam-","line_no":289}
+{"page":9,"col":1,"y":465,"x":120,"x_end":540,"height":10,"n_words":16,"text":"ages caused by AI if the conditions for liability are met. For example, traffic accidents or","line_no":290}
+{"page":9,"col":1,"y":478,"x":120,"x_end":541,"height":10,"n_words":15,"text":"medical errors can constitute liability cases that can be attributed to the use of AI-based","line_no":291}
+{"page":9,"col":1,"y":491,"x":120,"x_end":540,"height":10,"n_words":14,"text":"software. The Swiss Code of Obligations (CO; SR 220), the Swiss Criminal Code (SCC;","line_no":292}
+{"page":9,"col":1,"y":504,"x":120,"x_end":540,"height":10,"n_words":14,"text":"SR 311.0) or the Product Liability Act (PLA; SR 221.112.944), among others, apply in","line_no":293}
+{"page":9,"col":1,"y":517,"x":120,"x_end":174,"height":10,"n_words":2,"text":"this regard.","line_no":294}
+{"page":9,"col":1,"y":548,"x":102,"x_end":273,"height":10,"n_words":4,"text":" Prohibition of discrimination:","line_no":295}
+{"page":9,"col":1,"y":567,"x":120,"x_end":541,"height":10,"n_words":13,"text":"The provisions on the prohibition of discrimination and the promotion of equality natu-","line_no":296}
+{"page":9,"col":1,"y":580,"x":120,"x_end":540,"height":10,"n_words":17,"text":"rally also apply to AI. In particular, Articles 8 paragraphs 2 and 3 of the Federal Consti-","line_no":297}
+{"page":9,"col":1,"y":593,"x":120,"x_end":540,"height":10,"n_words":13,"text":"tution, the Gender Equality Act (GEA; SR 151.1), the Disability Discrimination Act (DDA;","line_no":298}
+{"page":9,"col":1,"y":606,"x":120,"x_end":541,"height":10,"n_words":17,"text":"SR 151.3), Articles 28 and seq. of the Swiss Civil Code (SCC; SR 210) on the protection","line_no":299}
+{"page":9,"col":1,"y":619,"x":120,"x_end":541,"height":10,"n_words":12,"text":"of personal privacy, the International Covenant on Economic, Social and Cultural Rights","line_no":300}
+{"page":9,"col":1,"y":632,"x":120,"x_end":540,"height":10,"n_words":13,"text":"(SR 0.103.1), the International Convention on the Elimination of All Forms of Racial","line_no":301}
+{"page":9,"col":1,"y":645,"x":120,"x_end":540,"height":10,"n_words":13,"text":"Discrimination (SR 0.104) and the Convention on the Rights of Persons with Disabilities","line_no":302}
+{"page":9,"col":1,"y":658,"x":120,"x_end":245,"height":10,"n_words":6,"text":"(SR 0.109) all apply to AI.","line_no":303}
+{"page":9,"col":1,"y":690,"x":102,"x_end":200,"height":10,"n_words":3,"text":" Product safety:","line_no":304}
+{"page":9,"col":1,"y":709,"x":120,"x_end":541,"height":10,"n_words":14,"text":"The Product Safety Act (ProdSA; SR 930.11) provides for product safety and the com-","line_no":305}
+{"page":9,"col":1,"y":722,"x":120,"x_end":541,"height":10,"n_words":13,"text":"mercial or professional placing of products on the market. ProdSA protects the safety","line_no":306}
+{"page":9,"col":1,"y":735,"x":120,"x_end":540,"height":10,"n_words":15,"text":"and health of users and third parties, but does not protect privacy. Networked toys are","line_no":307}
+{"page":9,"col":1,"y":748,"x":120,"x_end":541,"height":10,"n_words":13,"text":"subject to the provisions of FDHA’s Toy Safety Ordinance (ToySO; SR 817.023.11) as","line_no":308}
+{"page":9,"col":1,"y":761,"x":120,"x_end":541,"height":10,"n_words":11,"text":"the main legislative instrument. ToySO only contains requirements regarding the health","line_no":309}
+{"page":9,"col":1,"y":774,"x":120,"x_end":524,"height":10,"n_words":13,"text":"protection of consumers. The risks associated with the digital networking of a toy","line_no":310}
+{"page":9,"col":1,"y":789,"x":553,"x_end":566,"height":6,"n_words":1,"text":"9/11","line_no":311}
+{"page":10,"col":1,"y":36,"x":85,"x_end":288,"height":7,"n_words":7,"text":"Guidelines on Artificial Intelligence for the Confederation","line_no":312}
+{"page":10,"col":1,"y":62,"x":120,"x_end":541,"height":10,"n_words":16,"text":"are not covered by this ordinance. For risks relating to data protection or privacy in toys,","line_no":313}
+{"page":10,"col":1,"y":75,"x":120,"x_end":273,"height":10,"n_words":5,"text":"the Data Protection Act applies.","line_no":314}
+{"page":10,"col":1,"y":105,"x":85,"x_end":224,"height":10,"n_words":5,"text":"II. New Data Protection Act","line_no":315}
+{"page":10,"col":1,"y":131,"x":85,"x_end":541,"height":10,"n_words":14,"text":"Data protection legislation and in particular the revised Data Protection Act (FADP; SR 235.1)","line_no":316}
+{"page":10,"col":1,"y":144,"x":85,"x_end":540,"height":10,"n_words":18,"text":"play a key role in the AI sector. The revised FADP, which was adopted in the 2020 autumn","line_no":317}
+{"page":10,"col":1,"y":157,"x":85,"x_end":469,"height":10,"n_words":13,"text":"session, provides for various measures that could have a specific impact on AI:","line_no":318}
+{"page":10,"col":1,"y":182,"x":102,"x_end":223,"height":10,"n_words":4,"text":" The term ‘profiling’:","line_no":319}
+{"page":10,"col":1,"y":201,"x":120,"x_end":541,"height":10,"n_words":13,"text":"The new Data Protection Act defines profiling as ‘any automated processing of personal","line_no":320}
+{"page":10,"col":1,"y":214,"x":120,"x_end":541,"height":10,"n_words":15,"text":"data to evaluate certain characteristic traits of a natural person, in particular for the pur-","line_no":321}
+{"page":10,"col":1,"y":227,"x":120,"x_end":541,"height":10,"n_words":13,"text":"pose of analysing or predicting aspects of that natural person's work performance, eco-","line_no":322}
+{"page":10,"col":1,"y":240,"x":120,"x_end":540,"height":10,"n_words":9,"text":"nomic situation, health, personal preferences, interests, reliability, behaviour, location","line_no":323}
+{"page":10,"col":1,"y":253,"x":120,"x_end":541,"height":10,"n_words":16,"text":"or change of location’ (Art. 5 let. f of the revised FADP). Profiling requires certain safe-","line_no":324}
+{"page":10,"col":1,"y":266,"x":120,"x_end":541,"height":10,"n_words":18,"text":"guards to be put in place (in particular the need for a formal legal basis, see Art. 34","line_no":325}
+{"page":10,"col":1,"y":279,"x":120,"x_end":541,"height":10,"n_words":16,"text":"para. 2 let. b of the revised FADP). The Swiss Parliament has also introduced a new","line_no":326}
+{"page":10,"col":1,"y":292,"x":120,"x_end":541,"height":10,"n_words":14,"text":"legal definition for ‘high-risk profiling’ in Art. 5(g). However, this term is mostly relevant","line_no":327}
+{"page":10,"col":1,"y":305,"x":120,"x_end":541,"height":10,"n_words":16,"text":"within the context of private law. The requirement of that a formal legal basis exist on","line_no":328}
+{"page":10,"col":1,"y":318,"x":120,"x_end":540,"height":10,"n_words":13,"text":"profiling by federal bodies has remained unchanged in the Federal Council's draft for","line_no":329}
+{"page":10,"col":1,"y":331,"x":120,"x_end":209,"height":10,"n_words":3,"text":"the revised FADP.","line_no":330}
+{"page":10,"col":1,"y":362,"x":102,"x_end":265,"height":10,"n_words":5,"text":" Genetic and biometric data:","line_no":331}
+{"page":10,"col":1,"y":381,"x":120,"x_end":541,"height":10,"n_words":15,"text":"Genetic and biometric data that uniquely identify a natural person are now part of the","line_no":332}
+{"page":10,"col":1,"y":394,"x":120,"x_end":541,"height":10,"n_words":12,"text":"catalogue of particularly sensitive personal data. This has consequences for AI applica-","line_no":333}
+{"page":10,"col":1,"y":407,"x":120,"x_end":541,"height":10,"n_words":12,"text":"tions that use technologies such as facial recognition. Certain requirements also apply","line_no":334}
+{"page":10,"col":1,"y":420,"x":120,"x_end":541,"height":10,"n_words":14,"text":"to the processing of particularly sensitive personal data (in particular the need for a","line_no":335}
+{"page":10,"col":1,"y":433,"x":120,"x_end":431,"height":10,"n_words":14,"text":"formal legal basis, cf. Art. 34 para. 2 let. a of the revised FADP).","line_no":336}
+{"page":10,"col":1,"y":465,"x":102,"x_end":540,"height":10,"n_words":14,"text":" Use of technology to protect privacy and default settings aimed at protecting pri-","line_no":337}
+{"page":10,"col":1,"y":478,"x":120,"x_end":366,"height":10,"n_words":8,"text":"vacy (‘privacy by design’ / ‘privacy by default’):","line_no":338}
+{"page":10,"col":1,"y":497,"x":120,"x_end":541,"height":10,"n_words":15,"text":"The party responsible is required to design data processing in such a way that technical","line_no":339}
+{"page":10,"col":1,"y":510,"x":120,"x_end":540,"height":10,"n_words":12,"text":"and organisation aspects are in compliance with data protection regulations. This must","line_no":340}
+{"page":10,"col":1,"y":523,"x":120,"x_end":419,"height":10,"n_words":12,"text":"be done from the planning stage (Art. 7 of the revised FADP).","line_no":341}
+{"page":10,"col":1,"y":554,"x":102,"x_end":370,"height":10,"n_words":7,"text":" Requirement to conduct an impact assessment:","line_no":342}
+{"page":10,"col":1,"y":573,"x":120,"x_end":541,"height":10,"n_words":13,"text":"The party responsible must prepare a data protection impact assessment in advance if","line_no":343}
+{"page":10,"col":1,"y":586,"x":120,"x_end":541,"height":10,"n_words":13,"text":"a planned processing operation poses considerable risk to the personal privacy or fun-","line_no":344}
+{"page":10,"col":1,"y":599,"x":120,"x_end":541,"height":10,"n_words":15,"text":"damental rights of a natural person. Considerable risk exists in particular in the case of","line_no":345}
+{"page":10,"col":1,"y":612,"x":120,"x_end":541,"height":10,"n_words":13,"text":"extensive processing of sensitive personal data or if extensive public areas are system-","line_no":346}
+{"page":10,"col":1,"y":625,"x":120,"x_end":353,"height":10,"n_words":8,"text":"atically monitored (Art. 22 of the revised FADP).","line_no":347}
+{"page":10,"col":1,"y":657,"x":102,"x_end":541,"height":10,"n_words":16,"text":" Duty to provide information in the case of an automated decision (Art. 21 and 25","line_no":348}
+{"page":10,"col":1,"y":669,"x":120,"x_end":296,"height":10,"n_words":8,"text":"para. 2 let. f of the revised FADP):","line_no":349}
+{"page":10,"col":1,"y":689,"x":120,"x_end":541,"height":10,"n_words":14,"text":"The party responsible shall inform the data subject of any decision based solely on","line_no":350}
+{"page":10,"col":1,"y":702,"x":120,"x_end":541,"height":10,"n_words":13,"text":"automated processing when said decisions has a legal consequence for the data sub-","line_no":351}
+{"page":10,"col":1,"y":715,"x":120,"x_end":541,"height":10,"n_words":17,"text":"ject or significantly affects him or her. In addition, the data subject has the right to ex-","line_no":352}
+{"page":10,"col":1,"y":728,"x":120,"x_end":540,"height":10,"n_words":16,"text":"press his or her stance on the decision and may request that the decision be reviewed","line_no":353}
+{"page":10,"col":1,"y":741,"x":120,"x_end":541,"height":10,"n_words":15,"text":"by a natural person. These measures do not apply if the data subject has expressly","line_no":354}
+{"page":10,"col":1,"y":754,"x":120,"x_end":541,"height":10,"n_words":15,"text":"consented to the decision being automated or if the decision is directly related to the","line_no":355}
+{"page":10,"col":1,"y":767,"x":120,"x_end":541,"height":10,"n_words":14,"text":"awarding or performance of a contract between the party responsible and the data sub-","line_no":356}
+{"page":10,"col":1,"y":780,"x":120,"x_end":523,"height":10,"n_words":14,"text":"ject and the data subject’s request has been granted. If the automated decision is","line_no":357}
+{"page":10,"col":1,"y":789,"x":549,"x_end":566,"height":6,"n_words":1,"text":"10/11","line_no":358}
+{"page":11,"col":1,"y":36,"x":85,"x_end":288,"height":7,"n_words":7,"text":"Guidelines on Artificial Intelligence for the Confederation","line_no":359}
+{"page":11,"col":1,"y":62,"x":120,"x_end":541,"height":10,"n_words":16,"text":"made by a federal agency, it must mark the decision accordingly. The right of the data","line_no":360}
+{"page":11,"col":1,"y":75,"x":120,"x_end":541,"height":10,"n_words":16,"text":"subject to express his or her stance on the automated decision and to request that the","line_no":361}
+{"page":11,"col":1,"y":88,"x":120,"x_end":540,"height":10,"n_words":15,"text":"given automated decision be reviewed by a natural person does not apply if the person","line_no":362}
+{"page":11,"col":1,"y":101,"x":120,"x_end":541,"height":10,"n_words":17,"text":"is not required to be heard prior to the decision pursuant to Article 30 paragraph 2 of","line_no":363}
+{"page":11,"col":1,"y":114,"x":120,"x_end":540,"height":10,"n_words":13,"text":"the Administrative Procedure Act (APA, SR 172.021) or pursuant to another federal act.","line_no":364}
+{"page":11,"col":1,"y":127,"x":120,"x_end":541,"height":10,"n_words":15,"text":"When exercising his or her right to information, the data subject shall in particular be","line_no":365}
+{"page":11,"col":1,"y":140,"x":120,"x_end":541,"height":10,"n_words":15,"text":"notified of the existence of any automated decision and the logic on which that decision","line_no":366}
+{"page":11,"col":1,"y":153,"x":120,"x_end":164,"height":10,"n_words":2,"text":"is based.","line_no":367}
+{"page":11,"col":1,"y":184,"x":102,"x_end":273,"height":10,"n_words":7,"text":" Need for a formal legal basis:","line_no":368}
+{"page":11,"col":1,"y":203,"x":120,"x_end":540,"height":10,"n_words":17,"text":"Federal agencies may only process personal data if there is a legal basis to do so (Art.","line_no":369}
+{"page":11,"col":1,"y":216,"x":120,"x_end":540,"height":10,"n_words":17,"text":"34 of revised FADP). A legal basis in the formal sense is required in the following cases:","line_no":370}
+{"page":11,"col":1,"y":235,"x":138,"x_end":451,"height":10,"n_words":10,"text":"- When particularly sensitive personal data is to be processed;","line_no":371}
+{"page":11,"col":1,"y":254,"x":138,"x_end":382,"height":10,"n_words":9,"text":"- When the activity at hand qualifies as profiling;","line_no":372}
+{"page":11,"col":1,"y":273,"x":138,"x_end":541,"height":10,"n_words":14,"text":"- When the purpose of data processing or data processing method used may se-","line_no":373}
+{"page":11,"col":1,"y":286,"x":156,"x_end":541,"height":10,"n_words":13,"text":"riously undermine the fundamental rights of the data subject. This could be the","line_no":374}
+{"page":11,"col":1,"y":299,"x":156,"x_end":540,"height":10,"n_words":14,"text":"case, for instance of an automated decision. In this latter case, a legal basis","line_no":375}
+{"page":11,"col":1,"y":312,"x":156,"x_end":541,"height":10,"n_words":15,"text":"would still be required even if no profiling takes place and even if no particularly","line_no":376}
+{"page":11,"col":1,"y":325,"x":156,"x_end":298,"height":10,"n_words":4,"text":"sensitive data are processed.","line_no":377}
+{"page":11,"col":1,"y":344,"x":121,"x_end":305,"height":10,"n_words":5,"text":"Article 34(3) regulates the exceptions.","line_no":378}
+{"page":11,"col":1,"y":789,"x":549,"x_end":566,"height":6,"n_words":1,"text":"11/11","line_no":379}

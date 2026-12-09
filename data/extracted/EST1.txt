@@ -1,0 +1,398 @@
+<<<PAGE 1>>>
+Estonia’s National AI Strategy – Government of the Republic of Estonia – July 2019
+Estonia’s national artificial intelligence strategy 2019-2021
+July 2019
+In May 2019, an expert group led by Ministry of Economic Affairs and Communications
+(MKM) and Government Office presented proposals on advancing the take-up of
+artificial intelligence (AI) in Estonia aka for Estonia’s national AI strategy (hereinafter:
+strategy) 1 .
+This current strategy has been prepared based on these proposals, as a plan on how to
+implement the expert group’s recommendations. It was adopted at Cabinet meeting on
+25 July 2019.
+The strategy is a sum of actions that Estonian government will take to advance the take-
+up of AI in both private and public sector, to increase the relevant skills and research and
+development (R&D) base as well as to develop the legal environment. This strategy is
+also Estonian national AI strategy in the European Union’s coordinated AI action plan
+context, synchronised with and supporting relevant EU-level activities.
+A steering group led by MKM and consisting of representatives of government agencies
+and key stakeholders will coordinate and monitor the implementation of this strategy,
+including discuss and plan for additional actions upon need. Once a year, an overview of
+implementation of the strategy will be presented to e-Estonia Council (the governmental
+committee overseeing digital society development).
+The budget allocation of action items in the strategy represents existing funding for
+activities, not potential needs. In future years, the strategy implementation overview will
+also include in retrospect any additional funds directed to support of AI activities under
+existing funding mechanisms, if such contribution depends on applications and cannot
+be determined in advance (e.g. funding measure is not targeted directly at AI activities
+but the latter are potentially eligible). According to the current strategy and based on
+existing knowledge, Estonian government will invest at least 10M euros in 2019-2021 to
+implementation of AI strategy in its different directions.
+Agency in charge of AI strategy steering: Government CIO Office, Ministry of Economic
+Affairs and Communications (contact: kratt@mkm.ee)
+1 See the report of expert group at https://www.kratid.ee/in-english
+1
+
+<<<PAGE 2>>>
+Estonia’s National AI Strategy – Government of the Republic of Estonia – July 2019
+Expert group proposals and existing Action item Responsible Deadline Budget 3
+measures agency 2
+1. A DVANCING THE UPTAKE OF AI IN PUBLIC SECTOR IN E STONIA
+Existing measures and activities:
+1.1. Organising events for government - Carrying out events together with MKM Ongoing activity ---
+agencies to introduce ideas and existing AI different government agencies
+solutions and to identify use-cases
+1.2. Facilitating development and - Brainstorming sessions for MKM Ongoing activity ---
+preparation of AI projects by agencies generating and mapping AI
+application possibilities
+- Project development advice
+- Matchmaking (e.g. with potential
+private sector or other partners)
+- Advice on funding opportunities
+1.3. R&D project under RITA programme 4 - Consortium partner has been MKM / HTM - Project initiated in Budget for
+to finance research on implementation of selected in July 2019 September 2019 2019-2021 is
+automatic AI-based decision-making - Project initiated in September - End of the project 805 260 €
+support in Estonian state institutions 2019 December 2021
+1.4. Developing data governance - Supervising data stewards in STAT / MKM Ongoing activity ---
+agencies
+- Development of data governance
+tools
+- Development of legal space (upon
+need)
+1.5. Consent management pilot project - Carrying out a pilot project MKM - By June 2020 a pilot Depending on
+project to be carried out the pilot project
+outcome
+1.6. Develop principles for responsible use - Drafting a proposal for responsible JM - December 2019 ---
+of data use of data (principles) submission to Cabinet
+meeting
+1.7. Increasing the availability of open data - Continuing the development open MKM Ongoing activity ---
+data portal
+- Project to support both the open
+data demand and publishing
+2 Abbreviations: EAS – Enterprise Estonia, HITSA – Information Technology Foundation for Education, HTM – Ministry of Education and Research, JM – Ministry of Justice, MKM – Ministry of Economic Affairs and Communications, STAT –
+Statistics Estonia
+3 ’---’ marks action item which will not need additional or targeted budget, or it is not possible to distinguish such costs from rest of activity’s budget
+4 See https://www.etag.ee/en/funding/programmes/rita/
+2
+
+<<<PAGE 3>>>
+Estonia’s National AI Strategy – Government of the Republic of Estonia – July 2019
+Expert group proposals and existing Action item Responsible Deadline Budget 3
+measures agency 2
+Additional activities and measures:
+1.8. Introducing the topic within the senior - Inputs to new training courses and MKM Ongoing activity ---
+management trainings offered by the sessions
+Government Office
+1.9. Launching and arranging meetings of a - The first network meeting took MKM Ongoing activity ---
+public sector data science and AI thematic place in June 2019
+network, where public sector institutions - Coordination activities / organising
+share experiences and concerns and meetings at least quarterly
+discuss common goals and initiatives
+1.10. Developing and providing training on - Developing the concept of training MKM - September 2019 Depending on
+"Why is data science necessary?" for module/session (aim is to start with the the concept
+managers and chief specialists in public training in the first
+sector institutions (will include AI topics). quarter of 2020)
+1.11. Creating and publishing guidance - Developing road map for materials MKM - Prepare a road map by ---
+materials for launching and evaluating AI to be created and published September 2019
+projects as well as for generating ideas - Publishing materials according to - According to road map
+(including responsible development and road map
+sustainable management of AI solutions,
+methodology for impact assessment, etc)
+1.12. Ordering an online course to raise - Preparations to commission the MKM - Launch no later than 2020-21: up to
+public awareness of AI online course April 2020 300k euros
+- Launching the course
+1.13. Disseminating success stories and role - Continuing the development and MKM Ongoing activity ---
+models, creating a website displaying the upkeep of kratid.ee website
+live or ongoing AI projects with short
+descriptions and contacts – continued
+from current kratid.ee website
+1.14. Organizing the spread of knowledge - Inputs to agendas of meetings MKM Ongoing activity ---
+and exchange of experience - to introduce - Making presentations at meetings
+the possibilities and examples of AI in
+different networks and formats
+1.15. Creating Chief Data Officer positions, - Preparations to apply for funding MKM - February 2020 budget Depending on
+at least at ministerial level from state budget strategy proposal submitted for state budget
+state budget strategy strategy
+decisions
+3
+
+<<<PAGE 4>>>
+Estonia’s National AI Strategy – Government of the Republic of Estonia – July 2019
+Expert group proposals and existing Action item Responsible Deadline Budget 3
+measures agency 2
+1.16. Conducting practical training sessions - Developing the guidelines MKM - September 2019 Depending on
+on procurement/commissioning for AI - Developing a trainings program - September 2019 the concept
+projects and disseminating good practices. - Starting with trainings - Depending on the
+Considering the development of guidelines. concept
+1.17. Ensuring flexible and sufficient funding - Funding opportunities exist for MKM - Ongoing work Total budget of
+opportunities for pilot projects within 2019/2020 within Structural Funds AI projects will
+funding measures for digital government measures - government agenices depend on
+development (including after current EU can apply for funding on an ongoing funding
+Structural Funds period), including for AI basis applications
+projects that have a higher than average - Preparing new funding measures - November 2020 (est. total at
+failure rate possibility for 2021+ period least 500k
+euros for 2019-
+2020)
+1.18. Upon evaluation of fundincg - Review of evaluation criteria MKM - November 2019 ---
+applications for IT development,
+considering the possibility of awarding
+additional credits to projects, which are
+strategically important (including, for
+example, focussed on uptake of AI). This
+would stimulate prioritisation of relevant
+development projects among and
+alongside other IT works.
+1.19. Ordering and making available and - Preparing road map on core MKM - September 2019 Will be carried
+reusable AI core components - the core component development out under the
+components can be further "trained" by the - Carry out the development of core - According to roadmap current funding
+subsequent institutions on the basis of their components in collaboration with instruments –
+data and needs, and thus reused in their other government agencies, exact budget
+field without duplicating development according to the roadmap will depend on
+the applications
+and projects
+1.20. Creating technological sandboxes for - Preparing the sandbox concept MKM - February 2020 Depending on
+testing and developing public sector AI and relevant action plan the action plan
+applications, to accelerate their
+deployment
+1.21. Considering joint procurements to - Legal analysis on possibilities for MKM - November 2019 ---
+make the resource of development joint procurements
+partners available to public authorities that
+4
+
+<<<PAGE 5>>>
+Estonia’s National AI Strategy – Government of the Republic of Estonia – July 2019
+Expert group proposals and existing Action item Responsible Deadline Budget 3
+measures agency 2
+launch AI projects, without the need for - Depending on the analysis,
+excessive additional public procurement on planning additional steps
+their own
+1.22. Considering the development and - Analysis on common requirements MKM - February 2021 ---
+offering of shared IT infrastructure to make and development road map
+data processing and other infrastructure
+available to public authorities for more
+cost-effective, larger-scale and faster
+development. This can be done, for
+example, on the basis of the national cloud
+and / or the Estonian computing center.
+1.23. Making it a condition of funding for IT - Review of the evaluation criteria MKM - November 2019 ---
+development projects that AI uptake
+should be planned as ongoing
+development, not a one-off project
+1.24. Making technical requirements for - Preparing new requirements for MKM - November 2020 ---
+sustainability a condition for funding the 2021+ funding measures.
+development of AI solutions. Guidelines
+could be developed and conditions set by
+MKM.
+1.25. In co-operation between STAT and - Developing the concept and plan MKM / STAT - January 2020 Depending on
+MKM, launching deep dive workshops on for workshops the concept
+data governance, which will help the
+agencies to compile a data catalogue,
+organize metadata and obtain an initial
+assessment of data quality, along with
+receiving proposals for development.
+1.26. Creating a support measure for - Preparations to apply for funding MKM - February 2020 budget Depending on
+financing the conduct of data audits in from state budget strategy proposal submitted for state budget
+state agencies. state budget strategy strategy
+decisions
+1.27. One of the conditions for financing - Crafting out new requirements MKM - March 2020 ---
+development should become the - Introducing the new requirements - November 2020
+requirement of "AI eligibility" for each new for 2021+ funding measures
+IT development: in the information system
+created or updated as a result of the
+development, the data must be created in
+5
+
+<<<PAGE 6>>>
+Estonia’s National AI Strategy – Government of the Republic of Estonia – July 2019
+Expert group proposals and existing Action item Responsible Deadline Budget 3
+measures agency 2
+such a way that it can be applied in future
+AI projects. There is also a need for
+appropriate information and guidance
+materials.
+1.28. Evaluating and improving the quality - Upgrading the semantic MKM - December 2020 ---
+of data, upgrading the semantic interoperability framework
+interoperability framework so that it would
+meet today's and future needs - including,
+in particular, those of AI development
+1.29. Monitoring EU initiatives aimed at - Participation in the EU coordinated MKM Ongoing activity ---
+development of a common data AI action plan high-level group work
+infrastructure and common data platforms, - Participation in information sharing
+to engage with useful iniatitives early on for EU level initiatives
+and to join them upon suitability - it would
+open up broader access to datasets for
+different Estonian stakeholders.
+1.30. Developing the #BürokrattAI concept - Developing the concept MKM - December 2019 Depending on
+for interoperability of public sector AI - Conducting the pilot project - September 2020 the concept
+solutions as well as shared AI interface for
+citizens for use of public services
+2. A DVANCING THE UPTAKE OF AI IN PRIVATE SECTOR IN E STONIA
+Existing measures and activities:
+2.1. Existing funding measures to support - Introducing to companies the EAS / MKM - Ongoing activity The total
+creation of AI-based products and existing funding opportunities within budget of AI
+solutions 5 : current measures projects will
+- Innovation vouchers - Expanding the current funding - January 2020: update depend on
+- Development vouchers measures to make AI uptake and of funding criteria upon applications
+- Product development grants development eligible (e.g. for need
+Norway grants)
+2.2. The technology competence centre One of the competence centres EAS Ongoing activity 2019-21:
+programme of EAS is a support measure under the programme specialises in Up to 3M euros
+aimed at motivating companies to create machine learning and data science,
+innovative products and cooperate with incl. creating AI solutions (STACC).
+research institutions.
+5 See https://www.eas.ee/teenused/?lang=en
+6
+
+<<<PAGE 7>>>
+Estonia’s National AI Strategy – Government of the Republic of Estonia – July 2019
+Expert group proposals and existing Action item Responsible Deadline Budget 3
+measures agency 2
+Activity: direct and support STACC
+activities
+Additional activities and measures:
+2.3. Appointing an organisation to lead the - Preparing the concept of Estonian MKM, in - January 2020 Depending on
+development of AI field and systematically AI digital innovation hub (DIH) collaboration state budget
+raise awareness on AI in Estonia, or - Preparing the relevant funding with HTM - March 2020 state strategy
+establish one if necessary. proposal for State Budget Strategy budget strategy proposal decisions
+2021-24
+2.4. Preserve and update kratid.ee wesite, Ongoing maintenance of kratid.ee MKM Ongoing activity ---
+where entrepreneurs could find practical site until the organisation mentioned
+information on realising AI projects in 2.3 starts operation
+2.5. Ordering an online course to raise - Preparations to commission the MKM - Launch no later than 2020-21: up to
+public awareness of AI. online course April 2020 300k euros
+- Launching the course (sama as
+action 1.12)
+2.6. Development and implementation of a - Creating the concept for training MKM / EAS - April 2020 To be specified
+training programme for the application of programme depending on
+artificial intelligence aimed at business - Launching the training programme - Depending on the the concept
+leaders and ambitious companies with a concept
+potential of introducing AI solutions
+2.7. Expanding the existing digitalisation - Upgrading the guidelines EAS / MKM - December 2019 --- (done within
+support measures of EAS so that AI topics - Training the diagnostic experts - Beginning from January the existing
+are added as opportunities to the good 2020 measures)
+practice guidelines of the digital diagnostics
+measure.
+2.8. Launching a renewed governmental - Implementation of the existing EAS / MKM - Ongoing activity The total
+support measure for the digitalisation of digitalisation support measure budget of AI
+companies, with a budget of 50 million - Preparing new funding measures - November 2020 projects will
+euros in 2019–2021, to boost faster and for 2021+ period depend on
+more vigorous digitalisation (including by applications
+use of AI) of selected economic sectors
+2.9. Digitalisation should be supported also - Preparing new funding measures MKM - November 2020 ---
+in companies in wholesale and retail trade, for 2021+ period
+transport and storage, and construction et
+al. sectors.
+7
+
+<<<PAGE 8>>>
+Estonia’s National AI Strategy – Government of the Republic of Estonia – July 2019
+Expert group proposals and existing Action item Responsible Deadline Budget 3
+measures agency 2
+2.10. Organising an innovation competition: - Preparing the relevant funding MKM - March 2020 state Depending on
+the government could grant up to 10 proposal for State Budget Strategy budget strategy proposal state budget
+supports with a budget of approximately 2021-24 strategy
+100k euros to explore possibilities for decisions
+creating AI based on governmental
+datasets
+2.11. Supporting the pilot projects of AI - Right now, this is eligible under MKM - Ongoing activity The total
+product development with up to 50,000 development voucher and product budget of AI
+euros per project. Goal should be to get at development grant funding projects will
+least 40 pilot projects. The main objective measures (until funding lasts) depend on
+of the measure is to gain easier access to - Preparing new funding measures - November 2020 new applications
+the funding of AI product development on for 2021+ period measures ready
+TRL levels 4–6
+2.12. Supporting the projects of AI-based - Right now, this is eligible under MKM - Ongoing activity The total
+product development with up to 200,000 development voucher and product budget of AI
+euros per project. Goal should be to get at development grant funding projects will
+least 20 projects. The main objective of the measures (until funding lasts) depend on
+measure is to gain easier access to the - Preparing new funding measures - November 2020 new applications
+funding of AI product development on TRL for 2021+ period measures ready
+levels 5–7.
+3. DEVELOPING AI R&D AND EDUCATION IN E STONIA
+Existing measures and activities:
+3.1. Funding measure to support ICT-area In 2018-2022, three relevant HTM Ongoing activity (incl. 1,5M EUR
+research, under the IT Academy research groups are funded: AI and annual review) annually (500k
+programme machine learning; data science and euros per
+big data, robot-human cooperation research group)
+3.2. Commissioning a specialised Master of Based on the tender and contract, MKM - By September 2020 2020: 233k
+Science study programme in field of Data University of Tartu will train at least curriculum should be euros, then
+Science, including artificial intelligence 50 Master’s students between developed and teaching 764k euros for
+2020-2023 should start the period
+2022-2023
+Additional activities and measures:
+3.3. Invest significantly in the addition of - Preparing the budget proposals for HTM / HITSA - February 2020 state Depending on
+ICT professionals, including by: state budget strategy and for budget strategy and state budget
+strategy and
+8
+
+<<<PAGE 9>>>
+Estonia’s National AI Strategy – Government of the Republic of Estonia – July 2019
+Expert group proposals and existing Action item Responsible Deadline Budget 3
+measures agency 2
+- hiring 8 highly qualified lecturers to cover funding measures under 2021+ EU 2021+ SF funding structural funds
+also the need to teach AI horizontally for Structural Funds programmes proposals programme
+students from other disciplines, - Crafting the 2021+ strategy for IT - January 2020 IT decisions
+- increasing specialization and Academy Academy strategy
+corresponding learning opportunities for AI proposal ready
+in Master's level studies (the goal should be
+to have at least 50 Master’s students
+specializing in AI after two years);
+- increasing the specialization and
+corresponding learning opportunities for
+doctoral students (the goal should be to
+have at least 20 doctoral students
+specializing in AI in two years)
+3.4. Supporting the development of Supporting the development and HITSA - September 2019 a new The total
+elective courses about AI in postgraduate offering of AI courses within the IT funding round opens budget of AI
+studies in other than ICT disciplines Academy development projects’ - February 2020 a new projects will
+funding measure funding round opens depend on
+applications
+3.5. Including the topic of AI in the digital Upgrade of Progetiger curriculum HITSA No later than December ---
+skills curriculum in general education and study materials 2020
+schools, with the aim of giving students an
+overview of the technologies and
+capabilities of AI
+3.6. Guaranteeing the continuation of - Right now, no additional action is HTM, in Ongoing activity The total
+applied research funding in the period necessary until the existing funding collaboration budget of AI
+2019-2022, increasing relevant private runs out with MKM projects will
+sector awareness on the funding - Marketing and information depend on
+opportunities activities to raise companies’ applications
+awareness, incl by thematic
+seminars etc
+3.7. Creating organisational capacity to To be solved with the following activity
+actively offer companies applied research
+partnerships, incl by monitoring of
+technological development and “selling”
+companies technological development
+projects, finding suitable funding means for
+the projects and leading the preparation of
+9
+
+<<<PAGE 10>>>
+Estonia’s National AI Strategy – Government of the Republic of Estonia – July 2019
+Expert group proposals and existing Action item Responsible Deadline Budget 3
+measures agency 2
+project applications, matchmaking the
+companies with suitable R&D institutions,
+supporting in intellectual property matters.
+3.8. Launching a Digital Innovation Hub in - Preparing the concept of Estonian MKM, in - January 2020 Depending on
+artificial intelligence in Estonia in an AI digital innovation hub (DIH) collaboration state budget
+accelerated way, aka before the opening of - Preparing the relevant funding with HTM - March 2020 strategy
+EU grants under Digital Europe proposal for State Budget Strategy decisions
+Programme 2021-24
+3.9. Estonia should actively join EuroHPC - Estonia joined in June 2019 the HTM Ongoing activity 2021-26: total
+projects to make high-performance Finnish CSC coordinated LUMI pre- 2M euros
+computing capacity available to R&D exascale supercomputer (i.e. 333k euros
+institutions and companies. consortium, which will grant access annually)
+until 2025 to Europe’s biggest
+computing resource – through
+Estonian Scientific Computing
+Infrastructure (Estonian HPC
+competence centre)
+4. D EVELOPING LEGAL ENVIRONMENT FOR UPTAKE OF AI
+Additional activities and measures:
+4.1. There is no need for fundamental Preparing the legislation bill for JM June 2020 draft --
+changes to the basics of the legal system, enabling uptake of AI legislation submitted to
+but there are some changes in different (so-called “kratt-law” package) parliament
+laws to be made.
+10
+

@@ -1,0 +1,318 @@
+<<<PAGE 1>>>
+National approach to
+artificial intelligence
+
+<<<PAGE 2>>>
+Illustrations: Itziar Castany Ramirez
+Production: Ministry of Enterprise and Innovation
+Article no: N2018.36
+
+<<<PAGE 3>>>
+Contents
+National approach to artificial intelligence 4
+Education and training 6
+Research 7
+Innovation and use 8
+Framework and infrastructure 10
+
+<<<PAGE 4>>>
+National approach to
+artificial intelligence
+Sweden aims to be the world le- Against this background, the Go- new services, streamline industrial
+ader in harnessing the opportuni- vernment has identified the need production, develop new pharma-
+ties offered by digital transforma- to develop a national approach ceutical products and shorten pro-
+tion. By international standards, to AI in Sweden. The purpose of cessing times.
+Sweden is in the vanguard. Many this document is to identify an
+countries have high ambitions overall direction for AI-related Although AI is rapidly evolving,
+for their digital development and work in Sweden and lay the foun- this does not mean that the be-
+Sweden must work hard to ad- dation for future priorities. nefits of AI will automatically
+vance and strengthen its efforts. be realised in Sweden. For AI to
+If Sweden succeeds, there will AI has the potential to contribu- best contribute to strengthened
+be considerable scope to develop te significant benefits in a variety Swedish competitiveness and en-
+Swedish competitiveness and wel- of areas through increased econo- hanced welfare, Sweden must cre-
+fare. One rapidly evolving field mic growth, and solutions to en- ate the enabling conditions.
+of digital technology is artifici- vironmental and social challeng-
+al intelligence (AI). 1 AI is a broad es. According to some studies, the It is important that Sweden can
+field that encompasses many tech- use of AI has great potential to manage the challenges associated
+nologies, not least machine lear- increase economic growth. 2 Ex- with AI. AI will affect how people
+ning and deep learning. What amples of the contributions that work, when some tasks can be au-
+distinguishes AI from other auto- AI can make are already evident: tomated and new tasks emerge.
+mation methods is the ability of AI can help to better identify di- There may be unintended or unfo-
+AI technology to learn and beco- seases, lower energy consumption, reseen consequences of using AI
+me smarter over time. reduce traffic accidents, create as a result of biased or manipula-
+ted data, lack of transparency, mi-
+suse or hostile use. This may lead
+1 general, There is however, no one single, AI refers clear-cut to intelligence or generally demonstrated accepted definition by machines. of artificial Vinnova intelligence, (Sweden’s but innovation many definitions. agency) (2018) In to nancial discrimination, damage and loss consequences of trust, fi-
+(Artificiell intelligens i svenskt näringsliv och samhälle. (Artificial intelligence in Swedish business and society). Inte- for the functioning of democracy.
+rim report 12 February 2018, Reg. no 2017-05616. For these reasons, it is important
+2 Vinnova (Sweden’s innovation agency) (2018) Artificiell intelligens i svenskt näringsliv och samhälle. (Artificial intelli- for Sweden to work actively on the
+gence in Swedish business and society). Interim report 12 February 2018, Reg. no 2017-05616. issues that AI is already raising.
+4 National approach to artificial intelligence
+
+<<<PAGE 5>>>
+The countries that succeed in har-
+nessing and realising the benefits
+of AI while managing the risks in
+a responsible manner will have a
+great competitive advantage inter-
+nationally. Furthermore, AI has
+considerable potential to contri-
+bute to a more effective and re-
+levant public sector. This is why
+the Government’s goal is to make ” The Government’s goal
+Sweden a leader in harnessing
+the opportunities that the use of is to make Sweden a
+AI can offer, with the aim of st- leader in harnessing the
+rengthening competitiveness. Sweden’s welfare and opportunities that the
+use of AI can offer, with
+The goal is closely linked to the the aim of strengthening
+digital ted by the transformation Riksdag and goal comple- adop- Sweden’s welfare and
+ments the Government’s Digital competitiveness.”
+Strategy.
+Key conditions for realising
+the potential of AI
+For Swedish society to realise the
+potential of AI, a number of con- The active promotion of AI app- such as self-driving vehicles or
+ditions play a particularly impor- lications in public sector activi- AI applications in health care. In
+tant role. These conditions are ties can play a significant role in AI applications, ethical, safety
+summarised in Figure 1. how the public sector succeeds in and security considerations can-
+responding to major social chal- not be an afterthought; they must
+Sweden needs to develop its long- lenges of the future. Public stake- be an integral part of the early
+term supply of knowledge and ex- holders should therefore actively design stage.
+pertise in the field of AI if it wants support AI applications by ma-
+to reap the benefits of AI. The king relevant data available and If Sweden can strengthen these
+need for relevant knowledge of AI creating national digital infra- conditions, it will be well placed
+must be met through education structure, taking security and in- to offer an internationally att-
+and training, continuing educa- tegrity issues into account. ractive working environment for
+tion and research. Innovation and business, researchers and others
+use initiatives are also needed to A cross-cutting theme should be interested in AI research, develop-
+promote early application projects. sustainable AI, meaning that AI ment and use.
+Sweden also needs to ensure access applications should be ethical,
+to data and infrastructure, such as safe, secure, reliable and trans- The purpose of this national app-
+computational capacity, in addition parent. This applies in particu- roach is to identify some of the
+to appropriate national, European lar to critical systems and systems most important conditions for
+and international frameworks. that may affect the physical world, societal stakeholders to mana-
+ge together in relation to AI. For
+Figure 1. Key conditions for use of AI in Sweden. Sweden to reap the benefits of AI,
+Education and training Research Innovation and use all volved; state, sectors municipalities, this of is society not an must county issue be that coun- in- the
+cils, academia or private compa-
+Framework and infrastructure nies can deal with on their own.
+National approach to artificial intelligence 5
+
+<<<PAGE 6>>>
+Education and training
+The Government’s assessment is that
+• Swedish higher education institutions need to provide a sufficient
+number of people with AI education and training, particularly in
+continuing and further education for professionals with a university
+degree or equivalent.
+• Sweden needs a strong AI component in non-technical programmes
+to create the conditions for broad and responsible application of the
+technology.
+• Sweden needs a strong link between research, higher education and
+innovation in the field of AI.
+It is essential that a sufficient grammes in particular are highly Increasingly rapid technological
+number of people have the skills relevant in this initial phase of and societal development will re-
+required to develop and use AI work. However, the many uses of quire a very strong relationship
+technology if the whole of Sweden AI justify a wider interdisciplina- between research, higher educa-
+is to benefit from AI. AI know- ry perspective on the program- tion and innovation in AI.
+ledge and expertise must be av- mes that are included. Interdis-
+ailable throughout society – in ciplinary knowledge is crucial in
+large and small businesses, in mu- ensuring ethical, safe, secure and
+nicipalities, county councils and sustainable use of AI. Relevant AI
+government agencies. Using the knowledge is not only essential
+same broad approach, Sweden for technical experts but also for
+also needs to enhance cyber se- leaders, managers and other pro-
+curity expertise. Today, there is a fessionals who interact with tech-
+shortage of people with AI exper- nology.
+tise both in Sweden and around
+the world, resulting in stiff inter- The rapid development of AI cre-
+national competition for qualified ates an increased need for lifelong
+people. As the use of AI increa- learning. Opportunities for rele-
+ses, the shortage of expertise is vant continuing and further edu-
+likely to become more and more cation for practising professionals
+tangible. If broader use of AI is are therefore necessary. According
+to become a reality, it is essential to Vinnova’s (Sweden’s innovation
+that Sweden educates and trains a agency) assessments, there is a par-
+sufficient number of people in the ticularly large need, in the short
+field. term, for continuing and further
+AI education for people with a
+Sweden’s higher education institu- university degree. Closer colla-
+tions are already developing their boration between several societal
+educational offer to meet the di- actors is needed to address this.
+gital challenge. Engineering pro-
+6 National approach to artificial intelligence
+
+<<<PAGE 7>>>
+Research
+The Government’s assessment is that
+• Sweden needs both strong basic research and strong applied resear-
+ch in AI to ensure knowledge and skills supply in the field.
+• Sweden needs strong relations with leading international AI research
+environments.
+• Sweden needs strong collaboration between business, the public
+sector and research in AI.
+• Sweden needs to exploit the synergies between civil research and
+defence research from a total defence perspective.
+Strong research in AI is essential Foundation (KAW) also announ- al opportunities for coordination
+for Sweden to realise the oppor- ced that it would donate SEK 1 between civil research and defen-
+tunities the technology creates. billion to AI research. This repre- ce research, including cybersecu-
+Strong basic research creates new sents a significant contribution to rity and autonomous systems, that
+knowledge that applied research Swedish research in this field. should be seized.
+can build on to solve specific pro-
+blems, for example. It is impor- Both the public and private se- Most of the world’s leading AI
+tant that both basic research and ctors are very interested in har- research is conducted beyond
+applied research, closely linked to- nessing and commercialising new Sweden’s borders. If Sweden is
+gether, are conducted in Sweden research findings on AI. Inno- to be at the forefront of AI rese-
+to strengthen Swedish skills supp- vative AI research will be able to arch, it is important to maintain
+ly and competitiveness. contribute to exports, enhanced and develop cooperation with
+public services and new jobs. At research environments in other
+AI and machine learning research the same time, it is important that countries. The EU plays a major
+is technologically advanced and AI systems are carefully designed role in Swedish research, not least
+specialised, and increasingly in- to prevent them from doing harm. through the EU Framework Pro-
+volves multiple disciplines. Inter- It is therefore important that com- gramme for Research and Inno-
+nationally, major investments are panies and public institutions vation.
+being made in AI research, collaborate with relevant acade-
+especially in the United States and mic environments, for example
+China. In Sweden, a large share through joint projects or staff ex-
+of the central government rese- changes. It is also important to
+arch appropriations goes to basic promote the development of AI
+research that is related in vary- by linking it to the skills availa-
+ing degrees to AI, such as compu- ble in Sweden around large-scale
+ter science and mathematics, and computations with high-perfor-
+primarily conducted at the tech- mance computing.
+nology-focused higher education
+institutions. In November 2017, AI is also a growing field in de-
+the Knut and Alice Wallenberg fence research. There are potenti-
+National approach to artificial intelligence 7
+
+<<<PAGE 8>>>
+Innovation and use
+The Government’s assessment is that
+• Sweden needs pilot projects, testbeds and environments for deve-
+lopment of AI applications in the public and private sectors, that can
+contribute to the use of AI evolving in a safe, secure and responsible
+manner.
+• Sweden needs to continue to develop efforts to prevent and manage
+the risks associated with AI.
+• Sweden needs to develop partnerships and collaborations on the use
+of AI applications with other countries, especially within the EU.
+The opportunities that AI offers AI also entails risks. These may in- The potential benefits of AI can
+only create value when the techno- clude new types of intelligent cy- be enormous in both the pri-
+logy is widely used in the private ber-attacks or manipulated data that vate and public sector, even if it is
+and public sectors. Companies in can have serious consequences. AI difficult to quantify them today.
+all industries could develop their may also lower the thresholds for Public sector innovation projects
+competitiveness with the help of attacks against democratic practices where AI tools are adapted and
+AI. Most companies will also need such as through disinformation. used, and where skills enhance-
+to decide on their approach to AI ment takes place, can have a signi-
+as its impact on businesses and in- The risks associated with AI are ficant impact on the effectiveness
+dustries will be profound. There is not only technical but also ethi- and quality of activities.
+great potential in the public sector cal, particularly with regard to
+to develop activities and public ser- applications in the public sector. Sweden’s public sector has an al-
+vices in the citizens’ interest with The use of AI algorithms must be most unique volume of high qu-
+the help of AI. It is therefore in transparent and comprehensible. ality data, which is often a prere-
+Sweden’s interest to stimulate inno- The use of AI requires account quisite for AI applications and if
+vative applications and use of AI in to be taken of moral and legal iss- properly managed can contribute
+society in various ways. ues, and presents challenges rela- to creating considerable benefits.
+ted to rule of law procedures and Examples of AI applications are
+Pilot projects, testbeds and other the automation of agency deci- already emerging from governme-
+specialised testing environments sions. A widely discussed ethical nt agencies, county councils and
+are among the tools that may be issue is how an autonomous ve- municipalities. There can therefore
+important in accelerating the in- hicle should reason and act if, in be added value in harnessing these
+troduction of new AI technology an emergency, it is forced to choo- new opportunities for developing
+in an ethical, safe, secure and sus- se between two outcomes, both of and providing public services in
+tainable manner. Through pro- which mean that people might be different parts of the public sector.
+jects to develop new AI applica- injured. Sweden can take the lead
+tions, research findings can be put in ethical, safe, secure and sustai- Sweden is a small country with
+to practical use, adapted to real nable use of AI by actively wor- a small domestic market. At the
+conditions, evaluated and made king on this issue nationally and same time, many countries are in-
+more widely available. promoting it internationally. vesting heavily in AI. Sweden will
+8 National approach to artificial intelligence
+
+<<<PAGE 9>>>
+therefore need to develop part-
+nerships with prominent players
+in other countries. In this context,
+the EU is an important arena.
+However, international coopera-
+tion must consider national secu-
+rity interests and the division of
+competences between the EU and
+its Member States.
+National approach to artificial intelligence 9
+
+<<<PAGE 10>>>
+Framework and infrastructure
+The Government’s assessment is that
+• Sweden needs to develop rules, standards, norms and ethical
+principles to guide ethical and sustainable AI and the use of AI.
+• Sweden needs to push for Swedish and international standards and
+regulations that promote the use of AI and prevent risks.
+• Sweden needs to continuously review the need for digital
+infrastructure to harness the opportunities that AI can provide.
+• Sweden needs to continue the work on making data available to
+serve as infrastructure for AI use in areas where it adds value.
+• Sweden needs to continue to play an active role in the EU’s efforts
+to promote digitisation and reap the benefits that the use of AI can
+bring.
+In light of the societal transforma- duce usable data. Risks may arise lies from 25 May 2018, provides
+tion that AI entails, it is important in the form of incorrect or other- strong privacy protection in per-
+to work for a coherent and strate- wise undesirable outcomes if data sonal data processing and for this
+gic AI policy that aims to create is of low quality, for example as a reason is an important part of the
+a safe, secure and favourable cli- result of registration errors, sys- AI framework. How different sta-
+mate for digitisation and harnes- tematic (intentional and uninten- keholders are able to implement
+sing the opportunities of AI. The tional) errors in data collection, the GDPR in their respective acti-
+development and use of AI need source selection or data label- vities will play a major role in how
+to be guided by norms and ethi- ling. Appropriate frameworks of well Sweden is able to manage
+cal principles aimed at harnessing principles, norms, standards and both the benefits and risks of AI.
+the benefits while minimising the rules are therefore important pre-
+risks to both society and individu- requisites if Sweden is to realise In such a rapidly evolving field
+als. This is not only a matter for the benefits of AI in society. Such of technology as AI, guidelines
+researchers and engineers but for frameworks must balance funda- and standards will be needed at
+a wide range of professions. mental needs for privacy, ethics, an early stage to guide both pri-
+trust and social protection with vate and public stakeholders. AI
+Access to data is the lifeblood of access to the data needed to reali- standards have the potential to
+AI and a crucial part of the in- se the potential of AI. promote technical, semantic, legal
+frastructure. As societies become and other forms of interoperabili-
+increasingly digital, a growing vo- Regulatory frameworks at Euro- ty both within and between com-
+lume of data is available in digital pean and international level, for panies and public institutions, and
+form. This includes manually and example cross-border data trans- to contribute to greater clarity for
+automatically collected data, such fer rules, are also important. The users and consumers.
+as data from sensors. Extensive EU’s General Data Protection
+efforts are often required to pro- Regulation (GDPR), 3 which app- Different types of infrastructure
+are also important for the deve-
+lopment and use of AI. For ex-
+3 Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of ample, certain parts of AI deve-
+natural persons with regard to the processing of personal data and on the free movement of such data, and repea- lopment require access to large
+ling Directive 95/46/EC (General Data Protection Regulation). volumes of data and extensive
+10 National approach to artificial intelligence
+
+<<<PAGE 11>>>
+computational capacity. Sweden’s
+supercomputer resources at
+Swedish higher education institu-
+tions that are collected under the
+Swedish National Infrastructure
+for Computing (SNIC) are an im-
+portant resource in this context.
+Many of the regulatory fra-
+meworks and guidelines that
+Sweden must take into account
+come from the EU. If Sweden is
+to be able to benefit from initiati-
+ves taken within EU frameworks,
+it is important that structures and
+expertise are in place. Sweden the-
+refore needs to take part in the Eu-
+ropean AI debate and play an ac-
+tive role in EU efforts to reap the
+benefits that use of AI can bring.
+National approach to artificial intelligence 11
+
+<<<PAGE 12>>>
+Government Offices, Sweden
+Switchboard: +46 8-405 10 00
+Streetaddress: Ministry of Enterprise and Innovation,
+Mäster Samuelsgatan 70, Stockholm
+www.government.se
+

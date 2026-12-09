@@ -1,0 +1,618 @@
+<<<PAGE 1>>>
+New Zealand’s Strategy
+for Artificial Intelligence:
+Investing with confidence
+Accelerating Private Sector AI
+Adoption and Innovation
+JULY 2025
+
+<<<PAGE 2>>>
+Ministry of Business, Innovation and Employment (MBIE)
+Hīkina Whakatutuki – Lifting to make successful
+MBIE develops and delivers policy, services, advice and regulation to support
+economic growth and the prosperity and wellbeing of New Zealanders.
+More information
+Information, examples and answers to your questions about the topics covered here can be found
+on our website: mbie.govt.nz
+Disclaimer
+This document is a guide only. It should not be used as a substitute for legislation or legal advice.
+The Ministry of Business, Innovation and Employment is not responsible for the results of any
+actions taken on the basis of information in this document, or for any errors or omissions.
+ISBN (online): 978-1-991316-78-3 ISBN (print): 978-1-991316-79-0
+JULY 2025
+Use of Artificial Intelligence in this material
+MBIE has used AI to develop aspects of this Strategy in line with the Government Chief Digital Officer’s
+Responsible AI Guidance for the Public Service: GenAI, including with human oversight of any generated
+material. AI was used for some aspects of content ideation. MBIE is a signatory of the Algorithm Charter
+for Aotearoa; a commitment to use algorithms in a fair, ethical, and transparent way.
+©Crown Copyright
+The material contained in this report is subject to Crown copyright protection unless otherwise indicated. The Crown copyright protected
+material may be reproduced free of charge in any format or media without requiring specific permission. This is subject to the material being
+reproduced accurately and not being used in a derogatory manner or in a misleading context. Where the material is being published or issued
+to others, the source and copyright status should be acknowledged. The permission to reproduce Crown copyright protected material does not
+extend to any material in this report that is identified as being the copyright of a third party. Authorisation to reproduce such material should be
+obtained from the copyright holders.
+
+<<<PAGE 3>>>
+Contents
+Minister’s Foreword. ......................................................................................................2
+1. Understanding AI’s Unique Characteristics..............................................................4
+2. Why New Zealand Needs an AI Strategy...................................................................5
+3. New Zealand’s State of Play......................................................................................6
+4. Uptake Focus: New Zealand’s Strategic Approach...................................................9
+5. Addressing Barriers to AI Uptake in New Zealand.................................................. 10
+6. International Collaboration and Investment.......................................................... 14
+7. Leveraging New Zealand’s Science, Innovation and Technology System. ........... 15
+8. Conclusion. .............................................................................................................. 17
+References.................................................................................................................... 19
+New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 1
+
+<<<PAGE 4>>>
+Minister’s Foreword
+Artificial intelligence (AI) represents one of the most significant technological
+opportunities of our time. For New Zealand, embracing AI is not merely an option,
+it is essential for maintaining our competitiveness, attracting global talent, and
+delivering the productivity gains our economy needs to thrive.
+The Government’s flagship economic This strategy complements the work being
+approach, Going for Growth, recognises the undertaken by Hon Judith Collins KC, Minister
+transformative potential of AI. This strategy for Digitising Government, who is driving
+outlines the Government’s commitment to adoption of AI within the public sector.
+creating an environment where New Zealand
+businesses can adopt and innovate with AI Together, these initiatives will position
+technologies with confidence. We are signalling New Zealand as a leader in responsible AI
+our unwavering support for private sector adoption, demonstrating effective use of this
+investment in AI. The economic potential is transformative technology by a small, advanced
+extraordinary; industry research suggests that economy.
+adopting generative AI alone could add $76 The Government aims to encourage investment
+billion to the New Zealand economy by 2038, or in AI adoption by reducing uncertainty,
+over 15% of our GDP (Microsoft, 2024). removing unintended and unwanted barriers
+Until now, New Zealand was the only OECD to AI in legislation, and providing clear
+country that had not published an AI strategy, guidance on responsible AI innovation within
+and most New Zealand organisations are still New Zealand’s existing legal framework. This
+early in their exploration and adoption of AI. The strategy confirms New Zealand’s adoption of
+time has come for New Zealand to get moving the OECD’s AI Principles, aligning our approach
+on AI. The Government wants local businesses with international best practice and confirms
+to invest with confidence in this transformative New Zealand’s commitment to innovation,
+technology, and so the strategic approach we transparency, and human rights.
+have taken is deliberately focused on practical My message to our business community is:
+adoption rather than high-end development. invest with confidence in AI. The Government
+New Zealand’s strength lies in being smart wants greater use of AI in business and stands
+adopters, tailoring this powerful technology ready to support your AI journey through
+to solve our unique challenges in agriculture, guidance, and policies that enable rather than
+healthcare, education, and beyond. We will constrain innovation.
+leverage AI to enhance our existing competitive
+advantages whilst building the capability to
+create niche solutions that reflect our values
+and circumstances.
+2 New Zealand's Strategy for Artificial Intelligence: Investing with Confidence
+
+<<<PAGE 5>>>
+To our international partners: New Zealand
+offers a stable, forward-thinking environment
+for AI development and testing, backed by
+strong governance and a commitment to
+responsible innovation.
+This strategy document was written with
+the assistance of AI. This demonstrates
+our commitment to ’walk the talk’ on AI
+while maintaining appropriate safeguards
+for sensitive information. This reflects our
+commitment to transparent and responsible use
+of AI in government. The future is AI-powered.
+New Zealand is ready for it.
+Hon Dr Shane Reti,
+Minister of Science,
+Innovation & Technology
+New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 3
+
+<<<PAGE 6>>>
+1
+Understanding AI’s Unique Characteristics
+Artificial Intelligence (AI) is reshaping the business landscape by enabling
+new forms of value creation, efficiency, and innovation. Unlike traditional
+software tools, AI can learn from data, adapt to new information, and generate
+outputs including text, images, code, and more. This makes it not just a tool for
+automation, but an adaptive resource for creativity, strategy, and execution.
+Generative AI expands the scope of what
+businesses can achieve. It accelerates content OECD definitions:
+creation, enhances customer engagement • Artificial Intelligence refers to a
+through personalisation at scale, and supports machine-based system’s ability to infer
+rapid prototyping of ideas and solutions. These from inputs and generate outputs for
+capabilities reduce time-to-market, lower explicit or implicit objectives. Different
+operational barriers, and create new revenue types of AI systems vary in their levels of
+opportunities. autonomy and adaptiveness.
+More broadly, AI enables organisations to • Generative AI is a type of AI system that
+operate with greater intelligence, helping can create or generate new content
+them to make faster, more informed decisions, such as text, images, video and music
+optimising complex systems, and uncovering based off models and patterns detected
+patterns that drive strategic advantage. It in existing datasets.
+enhances productivity not just by doing
+more, but by enabling better insights,
+better experiences, and better outcomes.
+As AI continues to evolve, it is becoming a
+foundational capability for businesses seeking
+to lead in a digital, data-rich economy.
+4 New Zealand's Strategy for Artificial Intelligence: Investing with Confidence
+
+<<<PAGE 7>>>
+2
+Why New Zealand Needs an AI Strategy
+AI is reshaping economies, industries, and societies at an unprecedented pace.
+For New Zealand, the choice is clear. Either we embrace AI or risk being left behind.
+This strategy sets out why government support for AI is not just beneficial for our
+nation’s prosperity – it is essential.
+Government’s Role in Building Transforming Industries and Enhancing
+Confidence Productivity
+The Government supports AI adoption in • AI offers unprecedented opportunities to
+the private sector by creating the conditions enhance productivity across New Zealand’s
+necessary for investment and success from key economic sectors.
+AI. This means reducing uncertainty with a • In agriculture, AI-powered precision farming
+commitment to stable policy, to proactively techniques can optimise crop yields, whilst
+remove unintended and unwanted barriers also helping to reduce environmental impact.
+to AI use, and clear regulatory guidance for • In healthcare, AI diagnostic tools can improve
+businesses to harness AI with confidence. patient outcomes and administrative tools
+When businesses understand the rules of the can free up busy clinicians’ time to focus on
+game and trust that government settings will patients, whilst also reducing cost.
+remain stable and supportive, they are more • In education, AI tutoring systems can provide
+likely to invest in AI adoption (Harris, 2025). personalised learning experiences that can
+help to improve student achievement.
+Government support can significantly influence
+private sector AI adoption. Countries with clear • In business, AI can process vast amounts of
+AI strategies and supportive policy frameworks data to generate insights that were previously
+consistently outperform those with fragmented impossible; automate routine tasks that free
+or restrictive approaches (Denford et al., up human workers for higher-value activities;
+2023). The Government’s signal of support and create entirely new products and services
+acts as a catalyst for increased social licence, that generate additional revenue streams.
+encouraging not just local investment but also
+attracting international capital and expertise.
+New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 5
+
+<<<PAGE 8>>>
+3
+New Zealand’s State of Play
+A Flourishing AI Ecosystem Growing Adoption Rates
+New Zealand has a growing AI ecosystem, New Zealand’s AI adoption trajectory shows
+with many organisations already delivering promise but requires acceleration.
+innovative and world leading solutions in
+both the domestic and international markets. Larger businesses are seeing the value of AI
+New Zealand’s leading AI peak body, the and are investing accordingly. A 2024 Datacom
+AI Forum New Zealand, has grown to over survey revealed that 67% of larger New Zealand
+230 member organisations, providing a businesses now utilise some form of AI,
+collaborative platform for sharing experiences, representing a substantial increase from 48%
+challenges, and solutions. in 2023, suggesting New Zealand is catching up
+rapidly (Datacom, 2024).
+The AI Forum’s Aoteoroa AI Summit brings
+together hundreds of attendees each year, However, a gap is emerging with respect to
+including internationally recognised thought Small and Medium Enterprises (SMEs); a survey
+leaders, researchers, policymakers, and undertaken by NZIER and Spark in 2024 revealed
+innovators, to explore global best practices, that 68% of SMEs have no plans to evaluate or
+facilitate knowledge sharing and showcase invest in AI technology (Spark New Zealand,
+New Zealand’s extensive AI capabilities. 2024), and that the depth of AI integration
+remains limited.
+New Zealand’s AI uptake currently lags
+comparator countries. For example, only 38%
+of Australian SMEs reported that they were not
+planning to adopt AI (Department of Industry,
+Science and Resources, 2025). This strategy
+aims to raise awareness of how AI can give
+New Zealand businesses a competitive edge and
+drive adoption across the private sector.
+6 New Zealand's Strategy for Artificial Intelligence: Investing with Confidence
+
+<<<PAGE 9>>>
+New Zealand firms are driving AI innovation
+Tourism
+NIWA has partnered with a commercial whale watching business in Kaikōura to
+give the best possible experience for tourists. Through AI, and with the combined
+power of NIWA forecasting and historical data on whale appearances, sailing
+predictions can be made and communicated to customers. This technology could
+be scaled up to other New Zealand weather-dependent tourism operators.
+Indigenous Language Preservation: Healthcare:
+• Te Hiku Media, an award-winning charitable • Toku was founded by Dr Ehsan Vaghefi and
+media and technology organisation, created Dr David Squirrell in 2019. It developed AI to
+an AI-powered automatic speech recognition analyse eye exam scans, which can identify
+model which can transcribe te reo Māori health conditions such as cardiovascular
+with 92% accuracy, to global acclaim. and kidney disease. Toku is used in clinical
+Te Hiku Media uses this model to run Kaituhi, settings in New Zealand, Australia, the US,
+an automatic bilingual transcription service. and the UK.
+Their work has inspired other indigenous • Formus Labs, founded by Dr Ju Zhang
+communities around the world to explore and Prof. Thor Besier in 2016, developed
+using AI to preserve and share cultural software to make it easier for orthopaedic
+knowledge. surgeons to plan for and execute successful
+• KIWA Digital is a globally recognised, operations. It created the world’s first AI-
+Indigenous-owned media tech company automated 3D planner for joint replacement
+leveraging advanced technologies to uplift and surgeries, significantly speeding up the
+support voices from cultures around the world, pre-operative process by creating
+bringing diverse peoples together. Rooted in personalised surgical plans.
+Māori values of trust, respect, and kaitiakitanga, • Alimetry was established in 2019 by Prof.
+KIWA maintains strong collaborations with iwi Greg O’Grady and Dr Armen Gharibans and
+and international Indigenous partners. KIWA’s is focussed on supporting clinicians in the
+flagship “VoiceQ” AI-supported software, care of patients with gastric conditions. It
+enables over 900 language codes, enhancing developed a non-invasive wearable device
+media localisation for prominent projects that measures the electrical activity produced
+including Netflix hits like Squid Games and by the gut. It then uses AI to isolate and
+Disney’s Moana. Recognising the importance analyse this activity to deliver useful insights
+of Indigenous data sovereignty, KIWA has now to clinicians to aid in the diagnosis and
+launched “CultureQ”, a novel SaaS application treatment of patients.
+that enables Indigenous groups to revitalise
+their language and culture at scale.
+New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 7
+
+<<<PAGE 10>>>
+Land use
+Lynker Analytics uses AI to capture building outlines across New Zealand from
+publicly owned aerial imagery, supplying Land Information New Zealand with
+a national database that is open and available to all. This database influences
+regional and national decisions, including in the building consenting process,
+monitoring building and land use changes, risk modelling and locating buildings
+in an emergency.
+Agriculture: • Aimer Farming provides farmers with an
+• Halter, founded by Waikato entrepreneur advanced pastoral AI platform and operating
+Craig Piggott, is a New Zealand based agritech system, AIMER, to help optimise on farm
+company, that continues to make headlines productivity, profit, and environmental
+for its innovative use of AI in transforming performance. Through a smartphone-based
+livestock management. Halter has carved pasture measurement tool, AIMER Vision,
+out a niche in the agricultural sector by AI is used to estimate pasture mass from
+integrating AI with wearable technology 5 second videos even while offline. This
+for dairy and beef farming. Halter, with the smartphone technology, combined with
+conclusion of its latest capital raise, is now proprietary paddock digital twins, saves
+a ’unicorn’ worth USD1bn. farmers 3-4 hours labour each week and
+removes the need for expensive hardware
+such as plate meters, or tow behind devices.
+AIMER then analyses the farm’s overall feed
+situation, and provides insights and foresight
+to optimise pasture use and supplement
+feeding, and auto generates grazing and
+supplement plans for each mob of cattle –
+something farmers had to do manually
+before or via complicated spreadsheets.
+8 New Zealand's Strategy for Artificial Intelligence: Investing with Confidence
+
+<<<PAGE 11>>>
+4
+Uptake Focus: New Zealand’s Strategic
+Approach
+This strategy deliberately emphasises AI adoption and application rather than
+foundational AI development, reflecting both economic reality and strategic
+opportunity for New Zealand’s context.
+Economic Rationale for Adoption Focus We can develop expertise in AI governance,
+ethics, and application that positions us as
+Foundational AI model development requires thought leaders in responsible AI use. We
+enormous capital investments, often hundreds can create niche applications that leverage
+of millions of dollars, and access to global-scale our unique advantages such as agricultural
+datasets that are predominantly controlled by expertise, and healthcare innovation, whilst
+large technology companies. The economics of building on global AI foundations.
+AI development exhibit strong network effects
+and economies of scale that structurally favour Government’s Enabling Role
+larger economies and corporations.
+The Government’s role in this approach
+New Zealand’s competitive advantage lies is to reduce barriers to adoption, provide
+not in competing with Google, OpenAI, or clear regulatory guidance, build necessary
+other foundational model developers, but in capabilities, and ensure that adoption occurs
+becoming sophisticated adopters who can responsibly.
+quickly identify, adapt, and deploy AI solutions
+to local challenges. This approach allows Leveraging AI Science, Innovation and
+New Zealand businesses to access cutting-edge
+AI capabilities without bearing the full cost of Technology Strengths
+development whilst focusing resources on areas An adoption focus does not preclude
+where we can add unique value. New Zealand from developing AI or contributing
+to global AI development through research
+Strategic Benefits of the institutions, innovative applications, or
+Adoption Approach specialised solutions. New Zealand already
+has pockets of expertise, and the Government
+By prioritising adoption, New Zealand is working to ensure that this expertise brings
+can achieve several strategic objectives benefits for all New Zealanders.
+more effectively than through attempting
+foundational development. We can more rapidly
+realise productivity benefits across the economy
+without waiting for local AI development to
+mature.
+New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 9
+
+<<<PAGE 12>>>
+5
+Addressing Barriers to AI Uptake in
+New Zealand
+Understanding and overcoming the obstacles preventing broader AI adoption
+is essential for unlocking the benefits that AI offers. Research and stakeholder
+consultation have identified several interconnected barriers for which the
+Government is delivering a coordinated response.
+Barrier: Regulatory uncertainty
+Some businesses perceive uncertainty about how existing laws apply to AI applications and what additional
+compliance requirements may emerge. These businesses may adopt a cautious approach to AI implementation
+until regulatory clarity improves.
+Action: Commitment to stable and enabling policy
+New Zealand is taking a light-touch and principles-based approach to AI policy. New Zealand has existing
+regulatory frameworks (e.g., privacy, consumer protection, human rights) which are largely principles-based
+and technology-neutral. These frameworks can be updated as and when needed to enable AI innovation, and to
+address new risks and unintended interactions with legislation. This agile approach gives clarity to businesses
+whilst ensuring New Zealand can respond to new technological developments.
+New Zealand is a signatory to the OECD AI Principles as the foundational international framework for AI
+governance. These principles, agreed by 42 countries, provide comprehensive guidance for responsible AI
+development and deployment.
+OECD AI Policy Recommendations OECD AI Values-based Principles
+1. Investing in AI research and development 1. Inclusive growth, sustainable development
+2. Fostering an inclusive AI-enabling ecosystem and well-being
+3. Shaping an enabling interoperable governance 2. Human rights and democratic values, including
+and policy environment for AI fairness and privacy
+4. Building human capacity and preparing for 3. Transparency and explainability
+labour market transformation 4. Robustness, security and safety
+5. International co-operation for trustworthy AI 5. Accountability
+The adoption of these principles does not require additional regulatory overlay beyond existing law.
+Instead, it provides guidance for how existing legal frameworks should apply to AI applications.
+10 New Zealand's Strategy for Artificial Intelligence: Investing with Confidence
+
+<<<PAGE 13>>>
+Barrier: Perceived complexity, ethics, and risk
+Businesses have raised concerns about AI technical complexity and perceive a need for AI expertise that they
+do not currently have. Others express concerns about privacy, security, and ethical implications of AI adoption
+(Datacom, 2024). Privacy concerns particularly affect businesses handling sensitive customer information,
+whilst security concerns focus on both data protection and the integrity of AI-driven business processes. Ethical
+considerations include ensuring AI systems do not perpetuate or amplify existing biases and maintaining human
+oversight of critical decisions.
+Action: Government support to demystify AI for business
+As a companion document to this Strategy, the Ministry of Business, Innovation and Employment has published
+Responsible AI Guidance for Businesses. This guidance provides advice for implementing AI whilst managing risks
+and meeting regulatory obligations. This guidance covers a range of AI considerations, including cybersecurity,
+privacy, and intellectual property that businesses can integrate into their processes and functions to get the most
+out of this technology.
+Barrier: Lack of understanding and perceived value
+A frequently cited barrier to AI adoption is insufficient understanding of AI’s potential applications and benefits.
+One survey found that while 97% of workers had heard of AI, only 34% could clearly explain what it is (Verian,
+2024). This knowledge gap is particularly pronounced among SMEs, where decision-makers may understand AI
+conceptually, but struggle to identify specific applications relevant to their business context.
+The problem extends beyond simple awareness to questions of perceived value. Many businesses that
+understand AI’s general capabilities remain uncertain about the return on investment for their specific
+circumstances. This uncertainty is compounded by media coverage that often emphasises dystopian scenarios,
+AI misuse, or focuses on displacement rather than augmentation of human capabilities.
+Action: Publishing New Zealand’s first AI Strategy
+The Government is directly addressing this barrier through the development and publication of this Strategy.
+Exposure to AI builds workers’ understanding of, and capabilities with, this technology. This Strategy aims to
+raise awareness and understanding of AI, to spur interest and experimentation, and ultimately lift AI capabilities
+across the economy.
+New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 11
+
+<<<PAGE 14>>>
+Barrier: Lack of AI skills
+New Zealand faces a shortage of AI expertise across several domains. The 2024 Datacom State of AI Index:
+AI Attitudes in NZ survey identified skills shortage as a major barrier for respondents, with 43% of non-users
+specifically citing lack of expertise as their main reason for not adopting AI.
+The skills gap operates at multiple levels: technical specialists who can implement and maintain AI systems,
+managers who understand how to integrate AI into business processes, executives who can develop AI
+strategies aligned with business objectives, and workers who know how to use AI productively and responsibly.
+New Zealand’s small population intensifies competition for AI talent with global markets, particularly given the
+mobility of highly skilled technology workers.
+Action: Building kiwi capacity
+New Zealand’s universities are helping to build a future-ready workforce. Programmes like the University of
+Auckland’s Software Engineering degree and Victoria University of Wellington’s Master of AI offer specialised
+training in machine learning and AI applications. Other tertiary institutions also provide AI-related courses at
+various levels. Budget 2025 allocated significant funding that will support this growth: $213 million for tuition
+and training subsidies, $64 million for STEM and priority areas, and $111 million to support enrolments and Youth
+Guarantee students, helping young people transition into higher-level study or employment.
+Businesses and government agencies are also investing in more immediate workforce capability. Companies like
+Spark NZ and Microsoft are offering training to boost AI literacy, and reports such as Datacom’s State of AI Index
+help us to better understand sector-specific skills gaps. Additionally, the Ministry of Business, Innovation and
+Employment is supporting Business Mentors New Zealand to upskill their Mentors, and Growth Advisors from the
+Regional Business Partner Network, to help businesses get ready for AI. Together, Business Mentors New Zealand
+and the Regional Business Partner Network supports over 5,000 businesses annually across New Zealand.
+In the public sector, initiatives led by the Government Chief Digital Officer include AI masterclasses for
+leaders and foundational courses for public servants, reflecting a strong commitment to integrating AI across
+government operations.
+12 New Zealand's Strategy for Artificial Intelligence: Investing with Confidence
+
+<<<PAGE 15>>>
+CASE STUDY 1
+Leading by example in the Public Service
+Public Service Strategic Approach to AI
+The Minister for Digitising Government, Hon Judith Collins KC, is updating the work programme to
+advance the use of AI in the Public Service. It will seek to further build capabilities and address risks and
+barriers to uptake in the Public Service, leveraging the 2025 survey on AI in the Public Service.
+AI Use in in this AI strategy
+MBIE officials used AI for research and drafting in the development of the AI strategy, in line with the
+Government Chief Digital Officer’s Responsible AI Guidance for the Public Service: GenAI, in a manner that
+is safe, transparent, and human-supervised. The reason for taking this approach was to leverage the ca-
+pabilities of AI whilst demonstrating the Government’s commitment to practical use of this technology.
+The research phase employed AI to review literature, survey findings, and consider international best
+practice. During drafting, AI was used to generate ideas and to enhance readability. Human oversight
+was used throughout, with reviews and validations carried out by officials.
+CASE STUDY 2
+New Zealand’s Approach to AI and Cultural Intellectual Property
+Māori communities in New Zealand view AI with both interest and concern. While AI offers opportunities
+to amplify mātauranga Māori and Māori data - both considered taonga - it also raises risks of misap-
+propriation and loss of data sovereignty, especially when cultural knowledge is used to train AI models
+without consent. Protecting Māori cultural IP is important not only for cultural integrity but also for
+national prosperity.
+To address this, Te Puni Kōkiri is exploring ways to support the appropriate use of cultural IP and pre-
+vent commercial misappropriation. The Centre for Data Ethics and Innovation has published guidance
+regarding the use of Māori data.
+In parallel, public submissions to Manatū Taonga’s 2024 Amplify strategy highlighted the need to protect
+New Zealand’s creative and cultural sectors from AI-related threats such as data scraping, bias reinforce-
+ment, and violations of data sovereignty. These concerns are shaping how New Zealand navigates AI’s
+impact on intellectual property. Norms on AI and intellectual property are being formed internationally,
+informed by litigation and ongoing discussions in global fora. New Zealand will actively monitor interna-
+tional developments in this space.
+New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 13
+
+<<<PAGE 16>>>
+6
+International Collaboration and Investment
+New Zealand will continue to engage in the most important global fora on AI
+governance to influence the responsible development of AI, working closely with
+partner governments, international organisations, industry, standards bodies,
+and academic institutions. Consistent with the OECD AI Principles, New Zealand is
+committed to promoting innovative and trustworthy AI, reaffirming international
+law, human rights, and democratic values, and ensuring it takes a multi-
+stakeholder approach to international AI efforts.
+New Zealand will focus on international These changes include:
+initiatives that align with national interests • Establishing Invest New Zealand, the
+and are likely to have a real-world impact by Government’s one-stop-shop and problem
+improving lives, growing economies, improving solver for investors. This entity will proactively
+global security, or protecting people from identify high-impact opportunities including
+harmful or negligent AI use. The Government in AI, cut through red tape, and connect
+actively pursues international partnerships that investors to drive growth. It is tasked with
+enhance New Zealand’s AI capabilities whilst attracting FDI to drive economic growth,
+attracting investment and expertise: create high-paying jobs, and enhance
+• Singapore-New Zealand AI for Healthy New Zealand’s global competitiveness.
+Ageing Initiative: This $12 million joint • Reforming the Overseas Investment Act
+research programme demonstrates how 2005 to speed up decisions and provide more
+international collaboration can address confidence to investors, while protecting
+shared challenges whilst building local New Zealand’s national interests.
+capabilities. The initiative focuses on AI • Changing the Active Investor Plus Visa to
+solutions for neurological and mental health provide a pathway for experienced, skilled
+conditions in aging populations. investors to help grow New Zealand’s
+• Digital Nations Network: New Zealand economy. The changes, which took effect on
+will chair the 2027 Digital Nations meeting, 1 April 2025, are designed to make this visa
+which provides an opportunity to showcase more attractive by simplifying the categories
+AI leadership whilst learning from the world’s and expanding the scope of acceptable
+most digitally advanced countries. investments.
+Enhancing international connectedness Together, these initiatives position New Zealand
+for AI investment and innovation as an attractive destination for AI investment
+As part of its focus on economic growth and whilst ensuring that international collaboration
+development, the Government has recently contributes to domestic capability building
+announced changes to attract more Foreign rather than creating dependency.
+Direct Investment (FDI).
+14 New Zealand's Strategy for Artificial Intelligence: Investing with Confidence
+
+<<<PAGE 17>>>
+7
+Leveraging New Zealand’s Science,
+Innovation and Technology System
+As well as focussing on adoption of AI in the public and private sectors,
+New Zealand will lean into its strengths in the Science, Innovation and Technology
+(SI&T) system with respect to AI development. New Zealand has a longstanding
+track record in this area; in 1996 the University of Waikato released WEKA, an
+open-source tool for machine learning and data mining. WEKA is still in use
+today, despite being one of the oldest available machine learning systems. It is
+referenced in over 25,000 research and science publications.
+Changes to the Science, Innovation This investment into advanced tech aims to
+and Technology System boost high-tech exports and generate high
+value jobs. The Government has already taken
+The Government is focussed on creating a the first step with a $71m investment into a
+more dynamic SI&T system that can respond new advanced technology science platform
+to priorities, keep pace with technological hosted by the Robinson Research Institute. This
+advances, and help grow the economy. In platform aims to grow New Zealand’s high-tech
+January 2025, it announced the most significant exports based on cryogenics, superconductors,
+reset of New Zealand’s SI&T system in more than magnets and processed materials.
+30 years.
+The Government has also announced plans to
+As part of reshaping New Zealand’s Crown introduce a national policy for the management
+Research Institutes, a new advanced technology of IP in universities and PROs, which will help
+public research organisation (PRO) will be bring new technologies, including AI, to market.
+created to deliver research, capability and
+commercial outreach, including on AI.
+New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 15
+
+<<<PAGE 18>>>
+Putting investments to work in science, innovation and technology
+Each year, $1.2b of government funding is • Strengthening international collaborations to
+invested in the SI&T system. The Government is benefit New Zealand’s economy, environment
+considering how to optimise these investments and society, via the Catalyst Fund, which sets
+to deliver greater value for all New Zealanders. A AI as one of six research priority areas for the
+range of mechanisms will provide opportunities 2024-2028 period.
+for researchers to develop and apply AI, • Supporting businesses and other
+addressing priorities set by the Prime Minister’s organisations to innovate, through the
+new Science Innovation and Technology Research and Development Tax Incentive
+Advisory Council, including: (RDTI), which offers a tax credit of 15% on
+• Supporting research to enable New Zealand’s eligible expenditure. Already, the total
+scientists to explore novel use cases for AI estimated spend of AI-related projects since
+technologies applied to priority research such 2019, based on approved RDTI projects, sits at
+as biomedical sciences, quantum physics and $611m.
+environmental monitoring, via the Marsden
+Fund – New Zealand’s premier fund for
+investigator research.
+16 New Zealand's Strategy for Artificial Intelligence: Investing with Confidence
+
+<<<PAGE 19>>>
+8
+Conclusion
+New Zealand stands at a pivotal moment in the global AI revolution. The evidence
+is becoming clear: countries that embrace AI proactively will enjoy significant
+competitive advantages while those that hesitate risk being left behind.
+This strategy positions New Zealand to capture Our goal is an environment where businesses
+the extraordinary opportunities that AI can invest in AI with confidence. Our adoption
+presents while managing risks responsibly and of OECD AI Principles provides the ethical
+maintaining our commitment to human-centred framework for responsible development
+values. that aligns with other OECD countries.
+Our commitment to update legislation
+The Government’s comprehensive support for and regulatory tools where new risks and
+AI adoption is more than a policy preference unintended interactions with AI arise will
+– it is an economic necessity. The cost of ensure New Zealand law keeps pace with rapid
+inaction may exceed the investment required technological advancements.
+for effective AI adoption. Our approach,
+which focuses on practical uptake rather than The Government aims to lead by example
+foundational model development, leverages by using AI to improve public services whilst
+New Zealand’s strengths while acknowledging demonstrating responsible governance
+where economies of scale may give larger practices that the private sector can emulate.
+countries an advantage in specialisation. Our investment in education, research,
+and international partnerships provide the
+In this document, we have identified the foundation for AI adoption in coming decades.
+barriers that are preventing AI adoption in the
+private sector and have committed to reduce or This strategy is the beginning not the end of
+remove those barriers where the government New Zealand’s AI journey. Success requires
+has influence. Our goal is to remove barriers government, businesses, academia and civil
+to AI adoption wherever possible. Ultimately, society to work together. We encourage all
+however, it is up to businesses, not government, stakeholders to engage actively with this AI
+to see the opportunity that AI presents for them strategy, get involved in AI events and build
+and to invest accordingly. and contribute expertise and to identify
+opportunities. This will help foster the
+innovation and dissemination of new ideas that
+will put New Zealand at the forefront of this
+exciting new technology.
+New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 17
+
+<<<PAGE 20>>>
+To businesses considering AI adoption: the
+Government stands ready to support your
+journey through guidance and stable policy
+settings that reward innovation. To international
+investors: New Zealand offers a sophisticated
+market, skilled workforce, and governance
+framework that makes it an ideal location for AI
+deployment and development. To our research
+community: your work on AI applications,
+ethics, and governance contributes directly to
+national prosperity and global knowledge.
+The future is AI-powered. New Zealand is ready
+to lead in showing how a small advanced
+economy can harness transformative
+technologies for the benefit of all citizens.
+Together, we will build an AI ecosystem that
+reflects New Zealand’s values, leverages our
+unique advantages, and delivers prosperity for
+generations to come.
+Our commitment is clear: New Zealand will be
+a confident, capable, and responsible player
+in the global AI economy.
+18 New Zealand's Strategy for Artificial Intelligence: Investing with Confidence
+
+<<<PAGE 21>>>
+References
+Datacom. (2024). State of AI Index: AI attitudes in Harris, L. (2025, June 4). Regulating artificial
+New Zealand 2024. https://datacom.com/nz/en/ intelligence: U.S. and international approaches
+solutions/experience/insights/state-of-ai-index- and considerations for Congress (CRS Report
+ai-attitudes. No. R48555). Congressional Research Service.
+https://www.congress.gov/crs_external_
+Denford, J. S., Dawson, G. S., & Desouza, K. products/R/PDF/R48555/R48555.2.pdf
+C. (2023, December 13). A cluster analysis of
+national AI strategies. Brookings. https://www. Microsoft. (2024, August). New Zealand’s
+brookings.edu/articles/a-cluster-analysis-of- generative AI opportunity. https://msftstories.
+national-ai-strategies/. thesourcemediaassets.com/sites/433/2024/08/
+New-Zealands-Generative-AI-Opportunity.pdf
+Department of Industry, Science and Resources.
+(2025, June 4). AI Adoption Tracker. https:// Spark New Zealand. (2024, September 18). 68%
+www.industry.gov.au/publications/ai-adoption- of New Zealand’s small and medium businesses
+tracker. have no plans to adopt AI. Scoop. https://www.
+scoop.co.nz/stories/BU2409/S00285/68-of-new-
+Google. (2025, January 22). AI adoption in zealands-small-and-medium-businesses-have-
+Australia: New survey reveals increased use & no-plans-to-adopt-ai.htm.
+belief in potential. https://blog.google/intl/
+en-au/company-news/ai-adoption-in-australia- Verian. (2024). Future of jobs report – Stage 2: The
+new-survey-reveals-increased-use-belief-in- worker survey. Ministry of Business, Innovation
+potential/. and Employment. https://www.mbie.govt.nz/
+assets/future-of-jobs-report-stage-2-the-worker-
+survey-2024-verian.pdf.
+New Zealand's Strategy for Artificial Intelligence: Investing with Confidence 19
+
+<<<PAGE 22>>>
+AOG 11770
+

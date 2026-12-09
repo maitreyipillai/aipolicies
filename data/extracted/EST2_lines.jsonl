@@ -1,0 +1,718 @@
+{"page":1,"col":1,"y":247,"x":105,"x_end":735,"height":19,"n_words":10,"text":"Estonia’s National Artificial Intelligence Strategy or Kratt Strategy for 2022–2023","line_no":1}
+{"page":1,"col":1,"y":508,"x":283,"x_end":558,"height":10,"n_words":7,"text":"Ministry of Economic Affairs and Communications 2021","line_no":2}
+{"page":2,"col":1,"y":73,"x":111,"x_end":156,"height":10,"n_words":1,"text":"Contents","line_no":3}
+{"page":2,"col":1,"y":127,"x":111,"x_end":765,"height":10,"n_words":2,"text":"Introduction.................................................................................................................................................................................................... 3","line_no":4}
+{"page":2,"col":1,"y":146,"x":111,"x_end":765,"height":10,"n_words":6,"text":"AI Strategy for 2022–2023 ............................................................................................................................................................................ 6","line_no":5}
+{"page":2,"col":1,"y":165,"x":123,"x_end":765,"height":10,"n_words":3,"text":"Public sector............................................................................................................................................................................................... 6","line_no":6}
+{"page":2,"col":1,"y":184,"x":123,"x_end":765,"height":10,"n_words":6,"text":"Public sector based activities ..................................................................................................................................................................... 9","line_no":7}
+{"page":2,"col":1,"y":202,"x":123,"x_end":765,"height":10,"n_words":4,"text":"Private sector ........................................................................................................................................................................................... 19","line_no":8}
+{"page":2,"col":1,"y":221,"x":123,"x_end":765,"height":10,"n_words":6,"text":"Private sector based activities .................................................................................................................................................................. 21","line_no":9}
+{"page":2,"col":1,"y":240,"x":123,"x_end":765,"height":10,"n_words":5,"text":"R&D and education ................................................................................................................................................................................. 28","line_no":10}
+{"page":2,"col":1,"y":259,"x":123,"x_end":765,"height":10,"n_words":6,"text":"R&D and education-based activities ....................................................................................................................................................... 29","line_no":11}
+{"page":2,"col":1,"y":278,"x":123,"x_end":765,"height":10,"n_words":6,"text":"Data as an enabler .................................................................................................................................................................................... 35","line_no":12}
+{"page":2,"col":1,"y":294,"x":123,"x_end":765,"height":13,"n_words":8,"text":"‘Data as an enabler’ based activities ........................................................................................................................................................ 36","line_no":13}
+{"page":2,"col":1,"y":315,"x":123,"x_end":765,"height":10,"n_words":4,"text":"Legal framework ...................................................................................................................................................................................... 39","line_no":14}
+{"page":2,"col":1,"y":334,"x":123,"x_end":765,"height":10,"n_words":8,"text":"Activities based on the legal framework ................................................................................................................................................. 40","line_no":15}
+{"page":2,"col":1,"y":535,"x":417,"x_end":423,"height":10,"n_words":1,"text":"2","line_no":16}
+{"page":3,"col":1,"y":77,"x":90,"x_end":187,"height":19,"n_words":1,"text":"Introduction","line_no":17}
+{"page":3,"col":1,"y":108,"x":90,"x_end":764,"height":13,"n_words":17,"text":"This Artificial Intelligence Strategy is a continuation of Estonia’s previous national artificial intelligence strategy implemented in the","line_no":18}
+{"page":3,"col":1,"y":132,"x":90,"x_end":764,"height":10,"n_words":22,"text":"period of 2019–2021. While at the time of the preparation of the 2019–2021 Artificial Intelligence Strategy, the development of the field was","line_no":19}
+{"page":3,"col":1,"y":152,"x":90,"x_end":764,"height":10,"n_words":24,"text":"slow and the public sector was just starting to implement its first projects, the use of artificial intelligence (AI) has now become an essential","line_no":20}
+{"page":3,"col":1,"y":173,"x":90,"x_end":764,"height":10,"n_words":25,"text":"and unavoidable part of the development of the digital state. While in 2018, four AI projects had been carried out by four public sector bodies,","line_no":21}
+{"page":3,"col":1,"y":194,"x":90,"x_end":764,"height":10,"n_words":21,"text":"today more than 80 AI projects have been carried out, more than 40 organisations have been involved, and several open-source AI","line_no":22}
+{"page":3,"col":1,"y":215,"x":90,"x_end":764,"height":10,"n_words":19,"text":"components have been published, allowing easier implementation by both the private and public sector. In order to achieve the","line_no":23}
+{"page":3,"col":1,"y":235,"x":90,"x_end":764,"height":10,"n_words":20,"text":"objectives, support was provided to the authorities in the development of AI solutions, a cooperation network was launched, training was","line_no":24}
+{"page":3,"col":1,"y":256,"x":90,"x_end":764,"height":10,"n_words":24,"text":"provided, and the area of data management and open data was further developed. At the same time, there were no AI-specific activities in the","line_no":25}
+{"page":3,"col":1,"y":274,"x":90,"x_end":764,"height":10,"n_words":22,"text":"private sector, except for some support for the digitisation and robotisation of services more generally. On the R&D side, the IT Academy’s","line_no":26}
+{"page":3,"col":1,"y":297,"x":90,"x_end":764,"height":10,"n_words":20,"text":"research action, which also includes AI topics, had already been launched, and the Ministry of Education and Research (MER) had","line_no":27}
+{"page":3,"col":1,"y":318,"x":90,"x_end":764,"height":10,"n_words":19,"text":"strategically been supporting the development of Estonian language technology since 2006. In the area of shaping the legal framework,","line_no":28}
+{"page":3,"col":1,"y":336,"x":90,"x_end":764,"height":10,"n_words":27,"text":"the 2019–2021 AI Strategy aimed to develop a set of ‘AI laws’ to enable the deployment of AI. As part of this, an intention to develop a","line_no":29}
+{"page":3,"col":1,"y":359,"x":90,"x_end":764,"height":10,"n_words":21,"text":"regulatory framework on the effects of algorithmic systems was drafted with the aim of identifying possible changes to existing law to","line_no":30}
+{"page":3,"col":1,"y":380,"x":90,"x_end":764,"height":10,"n_words":20,"text":"accommodate the introduction of AI. Since, after the development of the intention document, the European Union launched an initiative to","line_no":31}
+{"page":3,"col":1,"y":401,"x":90,"x_end":764,"height":10,"n_words":18,"text":"create a harmonised EU-wide regulation on AI, the legislative activity was redirected towards specific problems that require regulatory","line_no":32}
+{"page":3,"col":1,"y":421,"x":90,"x_end":720,"height":10,"n_words":19,"text":"intervention independently of the EU action. The budget for the 2019–2021 AI Strategy activities was around 10 million euros.","line_no":33}
+{"page":3,"col":1,"y":454,"x":90,"x_end":763,"height":10,"n_words":23,"text":"The current AI Strategy provides an overview of the activities planned to increase the use of AI in Estonia and thereby increase the","line_no":34}
+{"page":3,"col":1,"y":474,"x":90,"x_end":765,"height":10,"n_words":22,"text":"user-friendliness and accessibility of e-services and the efficiency of the state. In doing so, the AI Strategy includes actions to ensure that","line_no":35}
+{"page":3,"col":1,"y":495,"x":90,"x_end":765,"height":10,"n_words":21,"text":"the principles of human-centred and trustworthy AI are followed. The strategy addresses the introduction of AI solutions in both the public","line_no":36}
+{"page":3,"col":1,"y":535,"x":417,"x_end":423,"height":10,"n_words":1,"text":"3","line_no":37}
+{"page":4,"col":1,"y":79,"x":90,"x_end":764,"height":10,"n_words":22,"text":"and private sector and in education and research, as well as the necessary legislative amendments for 2022–2023, and is largely a continuation","line_no":38}
+{"page":4,"col":1,"y":100,"x":90,"x_end":764,"height":10,"n_words":24,"text":"of the 2019–2021 strategy. The main objective of the public sector activities is, on the one hand, to support the creation of a base","line_no":39}
+{"page":4,"col":1,"y":120,"x":90,"x_end":764,"height":10,"n_words":24,"text":"capacity for the deployment of AI solutions in those public sector bodies that have not yet deployed any AI solutions and, on the other","line_no":40}
+{"page":4,"col":1,"y":141,"x":90,"x_end":764,"height":10,"n_words":22,"text":"hand, to consolidate and empower those bodies that already have basic AI deployment skills but have not yet used them. In addition,","line_no":41}
+{"page":4,"col":1,"y":159,"x":90,"x_end":764,"height":10,"n_words":23,"text":"‘data as an enabler’ is a new stand-alone focus area in this AI Strategy, which aims to support more broadly data findability, reusability,","line_no":42}
+{"page":4,"col":1,"y":183,"x":90,"x_end":764,"height":10,"n_words":23,"text":"as well as data quality assurance in both the private and public sector. Private sector activities will focus on raising awareness of the","line_no":43}
+{"page":4,"col":1,"y":203,"x":90,"x_end":764,"height":10,"n_words":23,"text":"potential of AI to add value to businesses and on providing support to those capable companies already willing to develop and test AI-based","line_no":44}
+{"page":4,"col":1,"y":224,"x":90,"x_end":765,"height":10,"n_words":20,"text":"solutions. From the perspective of education and R&D, there will be a stronger focus on developing competences and skills, continued","line_no":45}
+{"page":4,"col":1,"y":245,"x":90,"x_end":533,"height":10,"n_words":13,"text":"support for AI R&D, and Estonia will have access to world-class supercomputing resources.","line_no":46}
+{"page":4,"col":1,"y":277,"x":90,"x_end":764,"height":10,"n_words":21,"text":"The AI Strategy was set up under the management of the Ministry of Economic Affairs and Communications (MEAC), in cooperation with","line_no":47}
+{"page":4,"col":1,"y":297,"x":90,"x_end":764,"height":10,"n_words":21,"text":"the Ministry of Justice (MJ), and the Ministry of Education and Research (MER). The AI Strategy was supplemented and provided with","line_no":48}
+{"page":4,"col":1,"y":318,"x":90,"x_end":764,"height":10,"n_words":18,"text":"feedback by the rest of the ministries and the main partner organisations (Estonian Association of Information Technology and","line_no":49}
+{"page":4,"col":1,"y":339,"x":90,"x_end":764,"height":10,"n_words":14,"text":"Telecommunications, universities, private companies, sub-agencies of the ministries, AI-based consortia of companies and universities,","line_no":50}
+{"page":4,"col":1,"y":359,"x":90,"x_end":764,"height":10,"n_words":24,"text":"science parks, etc.). The strategy has been established for two years to allow for the necessary response to such a rapidly evolving area. The","line_no":51}
+{"page":4,"col":1,"y":380,"x":90,"x_end":764,"height":10,"n_words":23,"text":"AI Strategy is an action plan that contributes to the implementation of a number of courses of action arising from several national development","line_no":52}
+{"page":4,"col":1,"y":401,"x":90,"x_end":764,"height":10,"n_words":15,"text":"plans (including Estonia's Digital Agenda 2030, Research and Development, Innovation and Entrepreneurship Strategy 2035, Education","line_no":53}
+{"page":4,"col":1,"y":421,"x":90,"x_end":764,"height":10,"n_words":23,"text":"Strategy 2035, etc.). The implementation of the strategy will be managed and monitored on an ongoing basis by a steering group chaired by","line_no":54}
+{"page":4,"col":1,"y":442,"x":90,"x_end":764,"height":10,"n_words":20,"text":"the MEAC and composed of representatives of public authorities and key partners; it also discusses and plans additional activities, as","line_no":55}
+{"page":4,"col":1,"y":463,"x":90,"x_end":764,"height":10,"n_words":23,"text":"necessary. Once a year, the implementation of the strategy will be reported to the steering group of the Estonia's Digital Agenda and the","line_no":56}
+{"page":4,"col":1,"y":535,"x":417,"x_end":423,"height":10,"n_words":1,"text":"4","line_no":57}
+{"page":5,"col":1,"y":79,"x":90,"x_end":765,"height":10,"n_words":19,"text":"steering committee of the Research and Development, Innovation and Entrepreneurship Strategy. At the end of the AI Strategy duration","line_no":58}
+{"page":5,"col":1,"y":100,"x":90,"x_end":489,"height":10,"n_words":14,"text":"period, an analysis of the activities undertaken, and their results will be carried out.","line_no":59}
+{"page":5,"col":1,"y":132,"x":90,"x_end":764,"height":10,"n_words":22,"text":"The financial volume of activities included in the strategy reflects the available funding (i.e., covered by the national budget) for the different","line_no":60}
+{"page":5,"col":1,"y":152,"x":90,"x_end":764,"height":10,"n_words":21,"text":"activities, not the needs. In accordance with this strategy, Estonia will contribute at least EUR 20 million from 2022–2023 to the","line_no":61}
+{"page":5,"col":1,"y":173,"x":90,"x_end":764,"height":10,"n_words":20,"text":"implementation of the AI Strategy in different focus areas. This will be accompanied by measures to support digitisation more generally","line_no":62}
+{"page":5,"col":1,"y":194,"x":90,"x_end":765,"height":10,"n_words":26,"text":"in the amount of EUR 100 million, under which, among other things, it will be possible to apply for funding on a competitive basis for AI-","line_no":63}
+{"page":5,"col":1,"y":215,"x":90,"x_end":176,"height":10,"n_words":2,"text":"related initiatives.","line_no":64}
+{"page":5,"col":1,"y":244,"x":90,"x_end":764,"height":10,"n_words":23,"text":"This AI Strategy for 2022–2023 is Estonia’s National AI strategy in the sense of the Coordinated Plan on Artificial Intelligence of the European","line_no":65}
+{"page":5,"col":1,"y":267,"x":90,"x_end":123,"height":10,"n_words":1,"text":"Union.","line_no":66}
+{"page":5,"col":1,"y":535,"x":417,"x_end":423,"height":10,"n_words":1,"text":"5","line_no":67}
+{"page":6,"col":1,"y":77,"x":90,"x_end":292,"height":19,"n_words":4,"text":"AI Strategy for 2022–2023","line_no":68}
+{"page":6,"col":1,"y":111,"x":90,"x_end":170,"height":12,"n_words":2,"text":"Public Sector","line_no":69}
+{"page":6,"col":1,"y":138,"x":90,"x_end":143,"height":10,"n_words":1,"text":"Overview:","line_no":70}
+{"page":6,"col":1,"y":157,"x":90,"x_end":764,"height":13,"n_words":19,"text":"When the drafting of Estonia’s National Artificial Intelligence Strategy was started in 2018, public sector organisations had little experience","line_no":71}
+{"page":6,"col":1,"y":180,"x":90,"x_end":764,"height":10,"n_words":22,"text":"with the implementation of AI solutions, initially limiting themselves to a few projects. Therefore, the aim of the 2019–2021 AI Strategy was","line_no":72}
+{"page":6,"col":1,"y":201,"x":90,"x_end":764,"height":10,"n_words":23,"text":"to establish the necessary base capacity for AI deployment, gain initial experience, and decide on future actions and targets. In line with the","line_no":73}
+{"page":6,"col":1,"y":221,"x":90,"x_end":764,"height":10,"n_words":22,"text":"objectives of the strategy, the aim was to measure its implementation by the following key performance indicators (the target levels for the","line_no":74}
+{"page":6,"col":1,"y":242,"x":90,"x_end":262,"height":10,"n_words":7,"text":"indicators were as of 31 July 2021):","line_no":75}
+{"page":6,"col":1,"y":263,"x":108,"x_end":458,"height":10,"n_words":13,"text":"1. Number of AI solutions deployed in the public sector: 50, baseline: 4","line_no":76}
+{"page":6,"col":1,"y":283,"x":108,"x_end":531,"height":10,"n_words":14,"text":"2. Number of public sector institutions that have deployed AI solutions: 25, baseline: 4","line_no":77}
+{"page":6,"col":1,"y":304,"x":108,"x_end":436,"height":10,"n_words":10,"text":"3. Number of open-source AI components published: 5, baseline: 0","line_no":78}
+{"page":6,"col":1,"y":325,"x":90,"x_end":764,"height":10,"n_words":23,"text":"By now, Estonian public sector organisations have gained extensive experience in the use of AI solutions. In the public sector, more than 80","line_no":79}
+{"page":6,"col":1,"y":345,"x":90,"x_end":764,"height":10,"n_words":20,"text":"AI projects have been carried out, more than 40 organisations have been involved, and several open-source AI components have been","line_no":80}
+{"page":6,"col":1,"y":366,"x":90,"x_end":764,"height":10,"n_words":22,"text":"published to facilitate implementation in both the private and public sector. This is illustrated by the current state of implementation of the","line_no":81}
+{"page":6,"col":1,"y":387,"x":90,"x_end":335,"height":10,"n_words":9,"text":"indicators of the strategy (as of 1 November 2021):","line_no":82}
+{"page":6,"col":1,"y":408,"x":108,"x_end":400,"height":10,"n_words":11,"text":"1. Number of AI solutions deployed in the public sector: 80","line_no":83}
+{"page":6,"col":1,"y":428,"x":108,"x_end":473,"height":10,"n_words":12,"text":"2. Number of public sector institutions that have deployed AI solutions: 40","line_no":84}
+{"page":6,"col":1,"y":449,"x":108,"x_end":379,"height":10,"n_words":8,"text":"3. Number of open-source AI components published: 7","line_no":85}
+{"page":6,"col":1,"y":470,"x":90,"x_end":727,"height":10,"n_words":21,"text":"As the implementation of AI solutions has been wide-ranging and involved many public sector bodies, the preparation of the new AI","line_no":86}
+{"page":6,"col":1,"y":490,"x":90,"x_end":696,"height":10,"n_words":18,"text":"Strategy involved the involvement of almost 50 stakeholders and mapping of existing solutions, challenges, and targets for the","line_no":87}
+{"page":6,"col":1,"y":535,"x":417,"x_end":423,"height":10,"n_words":1,"text":"6","line_no":88}
+{"page":7,"col":1,"y":79,"x":90,"x_end":759,"height":10,"n_words":19,"text":"implementation of AI solutions and possible measures to support implementation. The following were identified by the organisations as the","line_no":89}
+{"page":7,"col":1,"y":100,"x":90,"x_end":300,"height":10,"n_words":6,"text":"main challenges and the resulting solutions:","line_no":90}
+{"page":7,"col":1,"y":170,"x":97,"x_end":674,"height":10,"n_words":2,"text":"Challenges Solutions","line_no":91}
+{"page":7,"col":1,"y":189,"x":97,"x_end":765,"height":10,"n_words":22,"text":"1. Expectations from the business side of the application of AI solutions cannot be met with today’s level of 1. Competence and","line_no":92}
+{"page":7,"col":1,"y":212,"x":97,"x_end":677,"height":10,"n_words":2,"text":"technology; capability;","line_no":93}
+{"page":7,"col":1,"y":233,"x":97,"x_end":765,"height":10,"n_words":16,"text":"2. There is a lack of IT support, resources, and commitment to projects; 1. Competence and","line_no":94}
+{"page":7,"col":1,"y":254,"x":627,"x_end":677,"height":10,"n_words":1,"text":"capability;","line_no":95}
+{"page":7,"col":1,"y":275,"x":627,"x_end":680,"height":10,"n_words":2,"text":"2. Support;","line_no":96}
+{"page":7,"col":1,"y":296,"x":97,"x_end":680,"height":10,"n_words":16,"text":"3. Public authorities do not have sufficient support for the development, deployment, and subsequent 1. Support;","line_no":97}
+{"page":7,"col":1,"y":317,"x":97,"x_end":236,"height":10,"n_words":4,"text":"management of AI solutions;","line_no":98}
+{"page":7,"col":1,"y":338,"x":97,"x_end":765,"height":10,"n_words":17,"text":"4. There is a lack of overview of measures and initiatives to support implementation; 1. Competence and","line_no":99}
+{"page":7,"col":1,"y":358,"x":627,"x_end":677,"height":10,"n_words":1,"text":"capability;","line_no":100}
+{"page":7,"col":1,"y":380,"x":97,"x_end":765,"height":10,"n_words":20,"text":"5. Organisations lack the competence and experience to assess the quality of data and how to pre-process 1. Competence and","line_no":101}
+{"page":7,"col":1,"y":400,"x":97,"x_end":677,"height":10,"n_words":2,"text":"data; capability;","line_no":102}
+{"page":7,"col":1,"y":421,"x":627,"x_end":730,"height":10,"n_words":5,"text":"2. Data as an enabler;","line_no":103}
+{"page":7,"col":1,"y":442,"x":97,"x_end":765,"height":10,"n_words":23,"text":"6. There is a lack of detailed overview of the solutions, tools, and co-developments that have been made, and 1. Central solutions and","line_no":104}
+{"page":7,"col":1,"y":463,"x":97,"x_end":677,"height":10,"n_words":7,"text":"the same solutions are being developed; initiatives;","line_no":105}
+{"page":7,"col":1,"y":484,"x":97,"x_end":730,"height":10,"n_words":22,"text":"7. There is a lack of legal certainty about the processing of data, which delays project implementation; 1. Data as an enabler;","line_no":106}
+{"page":7,"col":1,"y":505,"x":627,"x_end":736,"height":10,"n_words":3,"text":"2. Legislative drafting;","line_no":107}
+{"page":7,"col":1,"y":535,"x":417,"x_end":423,"height":10,"n_words":1,"text":"7","line_no":108}
+{"page":8,"col":1,"y":74,"x":97,"x_end":765,"height":10,"n_words":21,"text":"8. Not being able to see how to implement AI in the existing information systems and business processes. 1. Competence and","line_no":109}
+{"page":8,"col":1,"y":95,"x":627,"x_end":677,"height":10,"n_words":1,"text":"capability;","line_no":110}
+{"page":8,"col":1,"y":115,"x":627,"x_end":680,"height":10,"n_words":2,"text":"2. Support.","line_no":111}
+{"page":8,"col":1,"y":188,"x":90,"x_end":764,"height":10,"n_words":16,"text":"The aforementioned activities are further sub-divided into public-sector based actions and horizontal private-public cross-cutting actions, the","line_no":112}
+{"page":8,"col":1,"y":206,"x":90,"x_end":497,"height":13,"n_words":15,"text":"latter of which are separately identified in the ‘data as an enabler’ block of activities.","line_no":113}
+{"page":8,"col":1,"y":241,"x":90,"x_end":193,"height":10,"n_words":2,"text":"Strategic objectives:","line_no":114}
+{"page":8,"col":1,"y":261,"x":90,"x_end":765,"height":10,"n_words":27,"text":"Based on the current state of play, the main objective of the strategy in the public sector is, on the one hand, to support the baseline capacity","line_no":115}
+{"page":8,"col":1,"y":282,"x":90,"x_end":764,"height":10,"n_words":24,"text":"for the deployment of AI solutions in institutions that have not yet deployed AI and, on the other hand, to consolidate and empower institutions","line_no":116}
+{"page":8,"col":1,"y":303,"x":90,"x_end":765,"height":10,"n_words":24,"text":"that already have the baseline in place today but have not deployed AI systematically. The aim is to apply AI solutions to improve those","line_no":117}
+{"page":8,"col":1,"y":323,"x":90,"x_end":764,"height":10,"n_words":23,"text":"digital services that are used most and have the biggest impact. In addition, the aim is to introduce human-centred and trustworthy AI principles","line_no":118}
+{"page":8,"col":1,"y":344,"x":90,"x_end":764,"height":10,"n_words":24,"text":"in the development and implementation of AI solutions in Estonia. In line with the approach provided in the strategy, the aim is to measure","line_no":119}
+{"page":8,"col":1,"y":365,"x":90,"x_end":709,"height":10,"n_words":20,"text":"its implementation by the following key performance indicators (the target levels for the indicators as of 31 December 2023 are):","line_no":120}
+{"page":8,"col":1,"y":385,"x":108,"x_end":470,"height":10,"n_words":13,"text":"1. Number of AI solutions deployed in the public sector: 130, baseline: 80","line_no":121}
+{"page":8,"col":1,"y":406,"x":108,"x_end":490,"height":10,"n_words":15,"text":"2. Ten of the most used digital services have an AI component: 10, baseline: 0","line_no":122}
+{"page":8,"col":1,"y":427,"x":108,"x_end":537,"height":10,"n_words":14,"text":"3. Number of public sector institutions that have deployed AI solutions: 60, baseline: 40","line_no":123}
+{"page":8,"col":1,"y":448,"x":108,"x_end":570,"height":10,"n_words":14,"text":"4. Number of open-source AI components, source code, and binaries published: 40, baseline: 6","line_no":124}
+{"page":8,"col":1,"y":468,"x":108,"x_end":692,"height":10,"n_words":18,"text":"5. Number of public sector institutions that have deployed the AI-based virtual assistant called Bürokratt: 10, baseline: 0","line_no":125}
+{"page":8,"col":1,"y":489,"x":108,"x_end":638,"height":10,"n_words":16,"text":"6. Number of public services provided through the AI-based virtual assistant called Bürokratt: 15, baseline: 0","line_no":126}
+{"page":8,"col":1,"y":535,"x":417,"x_end":423,"height":10,"n_words":1,"text":"8","line_no":127}
+{"page":9,"col":1,"y":79,"x":108,"x_end":429,"height":10,"n_words":9,"text":"7. Speech recognition accuracy in Estonian: 91%, baseline: ~85%","line_no":128}
+{"page":9,"col":1,"y":100,"x":108,"x_end":311,"height":10,"n_words":6,"text":"8. Number of training participants: 1,400","line_no":129}
+{"page":9,"col":1,"y":193,"x":76,"x_end":254,"height":12,"n_words":4,"text":"Public Sector Based Activities","line_no":130}
+{"page":9,"col":1,"y":253,"x":76,"x_end":215,"height":10,"n_words":3,"text":"Competence and capability","line_no":131}
+{"page":9,"col":1,"y":274,"x":76,"x_end":756,"height":10,"n_words":5,"text":"Activity Result Responsible Term Budget","line_no":132}
+{"page":9,"col":1,"y":295,"x":542,"x_end":585,"height":10,"n_words":1,"text":"authority","line_no":133}
+{"page":9,"col":1,"y":316,"x":76,"x_end":733,"height":10,"n_words":23,"text":"1.2 Organisation of a data The aim of the data protection panel is to support the MEAC / DPI - March 2022 ---","line_no":134}
+{"page":9,"col":1,"y":336,"x":76,"x_end":654,"height":10,"n_words":16,"text":"protection panel under the lawful and legitimate processing of personal data on the / MJ concept","line_no":135}
+{"page":9,"col":1,"y":357,"x":76,"x_end":678,"height":10,"n_words":17,"text":"auspices of the MEAC and with one hand, and to help find solutions to problems that development","line_no":136}
+{"page":9,"col":1,"y":378,"x":76,"x_end":708,"height":10,"n_words":19,"text":"the involvement of the Data arise on the other. The data protection panel will allow (target 2022 II half","line_no":137}
+{"page":9,"col":1,"y":399,"x":76,"x_end":652,"height":10,"n_words":13,"text":"Protection Inspectorate (DPI), and authorities to share experiences and concerns and discuss launch)","line_no":138}
+{"page":9,"col":1,"y":419,"x":76,"x_end":705,"height":10,"n_words":8,"text":"the MJ common objectives and initiatives. Ongoing activities","line_no":139}
+{"page":9,"col":1,"y":440,"x":253,"x_end":675,"height":10,"n_words":5,"text":"Activities planned: in the future","line_no":140}
+{"page":9,"col":1,"y":461,"x":253,"x_end":426,"height":10,"n_words":8,"text":"- March 2022 will see the first panel","line_no":141}
+{"page":9,"col":1,"y":482,"x":253,"x_end":505,"height":10,"n_words":9,"text":"- Coordination of the activities of the data protection","line_no":142}
+{"page":9,"col":1,"y":502,"x":253,"x_end":278,"height":10,"n_words":1,"text":"panel","line_no":143}
+{"page":9,"col":1,"y":535,"x":417,"x_end":423,"height":10,"n_words":1,"text":"9","line_no":144}
+{"page":10,"col":1,"y":71,"x":76,"x_end":745,"height":10,"n_words":15,"text":"1.3 Commissioning systemic ‘data Making data-driven decisions and processing data MEAC - April 2022 EUR","line_no":145}
+{"page":10,"col":1,"y":92,"x":76,"x_end":761,"height":10,"n_words":16,"text":"literacy’ training and outreach to requires basic data literacy. The aim of the training concept 260,000","line_no":146}
+{"page":10,"col":1,"y":115,"x":76,"x_end":678,"height":10,"n_words":16,"text":"raise wider awareness courses is to raise the level of data literacy in the public development","line_no":147}
+{"page":10,"col":1,"y":136,"x":253,"x_end":708,"height":10,"n_words":9,"text":"sector among different target groups. (target 2022 II half","line_no":148}
+{"page":10,"col":1,"y":157,"x":253,"x_end":652,"height":10,"n_words":3,"text":"Activities planned: launch)","line_no":149}
+{"page":10,"col":1,"y":177,"x":253,"x_end":364,"height":10,"n_words":3,"text":"- Concept development","line_no":150}
+{"page":10,"col":1,"y":198,"x":253,"x_end":455,"height":10,"n_words":5,"text":"- Commissioning training and information","line_no":151}
+{"page":10,"col":1,"y":216,"x":253,"x_end":436,"height":13,"n_words":6,"text":"- Disclosure of ‘data literacy’ material","line_no":152}
+{"page":10,"col":1,"y":240,"x":76,"x_end":745,"height":10,"n_words":16,"text":"1.4 Provision of centralised The establishment of practical training courses and MEAC / MJ 31/12/2023 EUR","line_no":153}
+{"page":10,"col":1,"y":261,"x":76,"x_end":755,"height":10,"n_words":13,"text":"training and guidance to guides will aim to raise awareness of sustainable 80,000","line_no":154}
+{"page":10,"col":1,"y":281,"x":76,"x_end":518,"height":10,"n_words":7,"text":"contractors, specialists, implementation, procurement, and project management","line_no":155}
+{"page":10,"col":1,"y":302,"x":76,"x_end":516,"height":10,"n_words":14,"text":"developers, and managers of AI of projects with an AI component, and thereby support","line_no":156}
+{"page":10,"col":1,"y":323,"x":76,"x_end":478,"height":10,"n_words":5,"text":"projects the implementation, deployment, management,","line_no":157}
+{"page":10,"col":1,"y":343,"x":253,"x_end":516,"height":10,"n_words":6,"text":"awareness of cybersecurity requirements, awareness of","line_no":158}
+{"page":10,"col":1,"y":364,"x":253,"x_end":515,"height":10,"n_words":6,"text":"implementation, dissemination of results, and benefits.","line_no":159}
+{"page":10,"col":1,"y":385,"x":253,"x_end":344,"height":10,"n_words":2,"text":"Activities planned:","line_no":160}
+{"page":10,"col":1,"y":406,"x":253,"x_end":493,"height":10,"n_words":8,"text":"- Setting up of role-based competency models and","line_no":161}
+{"page":10,"col":1,"y":426,"x":253,"x_end":352,"height":10,"n_words":2,"text":"training programmes","line_no":162}
+{"page":10,"col":1,"y":447,"x":253,"x_end":529,"height":10,"n_words":11,"text":"- Setting up a roadmap of training courses and updating it","line_no":163}
+{"page":10,"col":1,"y":468,"x":253,"x_end":480,"height":10,"n_words":8,"text":"on an ongoing basis according to user feedback","line_no":164}
+{"page":10,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"10","line_no":165}
+{"page":11,"col":1,"y":74,"x":253,"x_end":494,"height":10,"n_words":7,"text":"- Ongoing commissioning and delivery of training","line_no":166}
+{"page":11,"col":1,"y":95,"x":253,"x_end":288,"height":10,"n_words":1,"text":"courses","line_no":167}
+{"page":11,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"11","line_no":168}
+{"page":12,"col":1,"y":74,"x":76,"x_end":238,"height":10,"n_words":4,"text":"Central solutions and initiatives","line_no":169}
+{"page":12,"col":1,"y":95,"x":76,"x_end":740,"height":10,"n_words":5,"text":"Activity Result Responsible Term Budget","line_no":170}
+{"page":12,"col":1,"y":116,"x":497,"x_end":540,"height":10,"n_words":1,"text":"authority","line_no":171}
+{"page":12,"col":1,"y":137,"x":76,"x_end":729,"height":10,"n_words":17,"text":"1.5 Development and The aim of Bürokratt is to enable virtual assistants MEAC / Ongoing activity EUR","line_no":172}
+{"page":12,"col":1,"y":158,"x":76,"x_end":754,"height":10,"n_words":16,"text":"implementation of the AI-based to use public services and interact with the state, Information System 6,300,000","line_no":173}
+{"page":12,"col":1,"y":178,"x":76,"x_end":574,"height":10,"n_words":12,"text":"virtual assistant called thereby radically simplifying the way people do Authority (ISA)","line_no":174}
+{"page":12,"col":1,"y":199,"x":76,"x_end":352,"height":10,"n_words":5,"text":"Bürokratt business with the state.","line_no":175}
+{"page":12,"col":1,"y":220,"x":242,"x_end":333,"height":10,"n_words":2,"text":"Activities planned:","line_no":176}
+{"page":12,"col":1,"y":240,"x":242,"x_end":470,"height":10,"n_words":7,"text":"- Development and implementation of the basic","line_no":177}
+{"page":12,"col":1,"y":261,"x":242,"x_end":476,"height":10,"n_words":7,"text":"platform of Bürokratt in institutions according to","line_no":178}
+{"page":12,"col":1,"y":282,"x":242,"x_end":366,"height":10,"n_words":3,"text":"the development roadmap","line_no":179}
+{"page":12,"col":1,"y":303,"x":76,"x_end":747,"height":10,"n_words":21,"text":"1.6 Development of the concept The use of privacy-enhancing technologies aims MEAC / ISA / MJ - 2022 II half Emerges","line_no":180}
+{"page":12,"col":1,"y":324,"x":76,"x_end":746,"height":10,"n_words":17,"text":"of privacy-enhancing to ensure that data is processed responsibly and in (target 2023 I half from the","line_no":181}
+{"page":12,"col":1,"y":344,"x":76,"x_end":743,"height":10,"n_words":11,"text":"technologies accordance with data protection principles, carry out the first concept","line_no":182}
+{"page":12,"col":1,"y":365,"x":242,"x_end":646,"height":10,"n_words":7,"text":"including in the implementation of AI. projects)","line_no":183}
+{"page":12,"col":1,"y":386,"x":242,"x_end":333,"height":10,"n_words":2,"text":"Activities planned:","line_no":184}
+{"page":12,"col":1,"y":407,"x":242,"x_end":450,"height":10,"n_words":6,"text":"- Concept development in cooperation with","line_no":185}
+{"page":12,"col":1,"y":427,"x":242,"x_end":369,"height":10,"n_words":4,"text":"private and public partners","line_no":186}
+{"page":12,"col":1,"y":448,"x":242,"x_end":482,"height":10,"n_words":8,"text":"- Implementation of projects based on the concept","line_no":187}
+{"page":12,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"12","line_no":188}
+{"page":13,"col":1,"y":74,"x":76,"x_end":747,"height":10,"n_words":19,"text":"1.7 Agreement and In order to support the implementation of human- MEAC / MJ - 2022 II half Emerges","line_no":189}
+{"page":13,"col":1,"y":95,"x":76,"x_end":746,"height":10,"n_words":15,"text":"implementation of the centric and trustworthy AI solutions in public (target 2023 II from the","line_no":190}
+{"page":13,"col":1,"y":115,"x":76,"x_end":743,"height":10,"n_words":16,"text":"activities, role allocation, and sector bodies, it is necessary to provide support to half launch) concept","line_no":191}
+{"page":13,"col":1,"y":136,"x":76,"x_end":451,"height":10,"n_words":11,"text":"concept of a data competence institutions. Among other things, support to","line_no":192}
+{"page":13,"col":1,"y":157,"x":76,"x_end":461,"height":10,"n_words":10,"text":"centre to support the institutions would include the development of","line_no":193}
+{"page":13,"col":1,"y":177,"x":76,"x_end":452,"height":10,"n_words":8,"text":"development and guidelines and assessment models to ensure","line_no":194}
+{"page":13,"col":1,"y":198,"x":76,"x_end":465,"height":10,"n_words":11,"text":"implementation of AI trustworthy AI, the validation of use cases, the","line_no":195}
+{"page":13,"col":1,"y":219,"x":242,"x_end":465,"height":10,"n_words":7,"text":"assessment of data quality and availability, the","line_no":196}
+{"page":13,"col":1,"y":239,"x":242,"x_end":460,"height":10,"n_words":7,"text":"provision of support for data preparation, and","line_no":197}
+{"page":13,"col":1,"y":260,"x":242,"x_end":465,"height":10,"n_words":8,"text":"carrying out analyses. It is highly unlikely that","line_no":198}
+{"page":13,"col":1,"y":281,"x":242,"x_end":483,"height":10,"n_words":7,"text":"such competences could emerge in all institutions.","line_no":199}
+{"page":13,"col":1,"y":302,"x":242,"x_end":333,"height":10,"n_words":2,"text":"Activities planned:","line_no":200}
+{"page":13,"col":1,"y":322,"x":242,"x_end":438,"height":10,"n_words":8,"text":"- Development of the concept of the data","line_no":201}
+{"page":13,"col":1,"y":343,"x":242,"x_end":458,"height":10,"n_words":7,"text":"competence centre and agreement on the role","line_no":202}
+{"page":13,"col":1,"y":364,"x":242,"x_end":289,"height":10,"n_words":1,"text":"allocation","line_no":203}
+{"page":13,"col":1,"y":385,"x":76,"x_end":729,"height":10,"n_words":19,"text":"1.8 Development and provision The aim is to start developing a common MEAC / Estonian - September 2023 EUR","line_no":204}
+{"page":13,"col":1,"y":406,"x":76,"x_end":745,"height":10,"n_words":18,"text":"of common infrastructure based infrastructure on the basis of the Government IT Centre / MER - Development 400,000","line_no":205}
+{"page":13,"col":1,"y":426,"x":76,"x_end":671,"height":10,"n_words":13,"text":"on the Government Cloud Cloud, so that the necessary computing resources and provision","line_no":206}
+{"page":13,"col":1,"y":447,"x":242,"x_end":682,"height":10,"n_words":9,"text":"and infrastructure are available for the according to the","line_no":207}
+{"page":13,"col":1,"y":468,"x":242,"x_end":646,"height":10,"n_words":8,"text":"development of AI, thus avoiding duplication of roadmap","line_no":208}
+{"page":13,"col":1,"y":488,"x":242,"x_end":302,"height":10,"n_words":1,"text":"investments.","line_no":209}
+{"page":13,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"13","line_no":210}
+{"page":14,"col":1,"y":74,"x":242,"x_end":333,"height":10,"n_words":2,"text":"Activities planned:","line_no":211}
+{"page":14,"col":1,"y":95,"x":242,"x_end":356,"height":10,"n_words":5,"text":"- Creation of a roadmap","line_no":212}
+{"page":14,"col":1,"y":116,"x":76,"x_end":733,"height":10,"n_words":21,"text":"1.9 Ordering and making The purpose of ordering and managing the open- MEAC / ISA / - February 2022 To be","line_no":213}
+{"page":14,"col":1,"y":136,"x":76,"x_end":761,"height":10,"n_words":17,"text":"available machine-learning and source AI components, binaries, and Estonian IT Centre - According to the specified in","line_no":214}
+{"page":14,"col":1,"y":157,"x":76,"x_end":720,"height":10,"n_words":15,"text":"language technology-based microservices is to simplify the implementation of / Institute of the roadmap the","line_no":215}
+{"page":14,"col":1,"y":178,"x":76,"x_end":747,"height":10,"n_words":13,"text":"open-source AI components, AI and avoid duplicate developments. This will Estonian Language roadmap","line_no":216}
+{"page":14,"col":1,"y":199,"x":76,"x_end":559,"height":10,"n_words":14,"text":"binaries, and microservices make it easier for public and private stakeholders, (IEL) / MER","line_no":217}
+{"page":14,"col":1,"y":219,"x":242,"x_end":474,"height":10,"n_words":9,"text":"as well as citizens, to implement and develop AI","line_no":218}
+{"page":14,"col":1,"y":240,"x":242,"x_end":455,"height":10,"n_words":6,"text":"solutions according to their needs. Activities","line_no":219}
+{"page":14,"col":1,"y":261,"x":242,"x_end":283,"height":10,"n_words":1,"text":"planned:","line_no":220}
+{"page":14,"col":1,"y":281,"x":242,"x_end":356,"height":10,"n_words":5,"text":"- Creation of a roadmap","line_no":221}
+{"page":14,"col":1,"y":302,"x":242,"x_end":475,"height":10,"n_words":6,"text":"- Launching development projects in partnership","line_no":222}
+{"page":14,"col":1,"y":323,"x":242,"x_end":455,"height":10,"n_words":7,"text":"with public authorities and the private sector","line_no":223}
+{"page":14,"col":1,"y":343,"x":242,"x_end":363,"height":10,"n_words":4,"text":"according to the roadmap","line_no":224}
+{"page":14,"col":1,"y":407,"x":76,"x_end":163,"height":10,"n_words":2,"text":"Supporting work","line_no":225}
+{"page":14,"col":1,"y":428,"x":76,"x_end":687,"height":10,"n_words":5,"text":"Activity Result Responsible Term Budget","line_no":226}
+{"page":14,"col":1,"y":448,"x":492,"x_end":535,"height":10,"n_words":1,"text":"authority","line_no":227}
+{"page":14,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"14","line_no":228}
+{"page":15,"col":1,"y":74,"x":76,"x_end":738,"height":10,"n_words":21,"text":"1.10 Improvement of the In order to better plan the follow-up activities and MEAC - 2022 II half Emerges from the","line_no":229}
+{"page":15,"col":1,"y":95,"x":76,"x_end":690,"height":10,"n_words":18,"text":"data science competence and set targets, it is necessary to assess the data science (target 2023 I concept","line_no":230}
+{"page":15,"col":1,"y":115,"x":76,"x_end":638,"height":10,"n_words":11,"text":"capacity of institutions competence and capacity of institutions. half carry out)","line_no":231}
+{"page":15,"col":1,"y":136,"x":229,"x_end":320,"height":10,"n_words":2,"text":"Activities planned:","line_no":232}
+{"page":15,"col":1,"y":154,"x":229,"x_end":474,"height":13,"n_words":8,"text":"- Development of an analysis to assess institutions’","line_no":233}
+{"page":15,"col":1,"y":177,"x":229,"x_end":464,"height":10,"n_words":6,"text":"data science competence, capacity, structure, and","line_no":234}
+{"page":15,"col":1,"y":198,"x":229,"x_end":318,"height":10,"n_words":4,"text":"ways to improve it","line_no":235}
+{"page":15,"col":1,"y":219,"x":229,"x_end":476,"height":10,"n_words":9,"text":"- Development of a maturity model for data science","line_no":236}
+{"page":15,"col":1,"y":240,"x":76,"x_end":719,"height":10,"n_words":19,"text":"1.11 Provision of ongoing The aim is to support institutions in the planning of MEAC / 31/12/2023 EUR 300,000","line_no":237}
+{"page":15,"col":1,"y":261,"x":76,"x_end":617,"height":10,"n_words":16,"text":"support for the launch, AI projects and validation of ideas, and to provide Statistics - Ongoing","line_no":238}
+{"page":15,"col":1,"y":281,"x":76,"x_end":605,"height":10,"n_words":11,"text":"implementation, and technical support. The result is accelerated project Estonia activity","line_no":239}
+{"page":15,"col":1,"y":302,"x":76,"x_end":451,"height":10,"n_words":9,"text":"management of AI projects development and better preparation. Activities","line_no":240}
+{"page":15,"col":1,"y":323,"x":229,"x_end":270,"height":10,"n_words":1,"text":"planned:","line_no":241}
+{"page":15,"col":1,"y":343,"x":229,"x_end":388,"height":10,"n_words":5,"text":"- Setting up brainstorming events","line_no":242}
+{"page":15,"col":1,"y":364,"x":229,"x_end":471,"height":10,"n_words":7,"text":"- Mapping of business processes and opportunities","line_no":243}
+{"page":15,"col":1,"y":385,"x":229,"x_end":441,"height":10,"n_words":8,"text":"- Provision of advice and support for project","line_no":244}
+{"page":15,"col":1,"y":406,"x":229,"x_end":412,"height":10,"n_words":4,"text":"planning and procurement preparation","line_no":245}
+{"page":15,"col":1,"y":426,"x":229,"x_end":383,"height":10,"n_words":5,"text":"- Setting up in-depth workshops","line_no":246}
+{"page":15,"col":1,"y":447,"x":229,"x_end":457,"height":10,"n_words":7,"text":"- Setting up hackathons and innovation contests","line_no":247}
+{"page":15,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"15","line_no":248}
+{"page":16,"col":1,"y":74,"x":229,"x_end":463,"height":10,"n_words":8,"text":"- In-depth AI workshops to help institutions map","line_no":249}
+{"page":16,"col":1,"y":95,"x":229,"x_end":470,"height":10,"n_words":9,"text":"use cases and provide an initial assessment of data","line_no":250}
+{"page":16,"col":1,"y":115,"x":229,"x_end":436,"height":10,"n_words":5,"text":"quality, with suggestions for improvements","line_no":251}
+{"page":16,"col":1,"y":136,"x":229,"x_end":373,"height":10,"n_words":5,"text":"- Bringing the parties together","line_no":252}
+{"page":16,"col":1,"y":157,"x":229,"x_end":344,"height":10,"n_words":3,"text":"- Mentoring programme","line_no":253}
+{"page":16,"col":1,"y":177,"x":229,"x_end":333,"height":10,"n_words":4,"text":"- Advice on financing","line_no":254}
+{"page":16,"col":1,"y":198,"x":229,"x_end":475,"height":10,"n_words":10,"text":"- Impact assessments of the projects, such as how it","line_no":255}
+{"page":16,"col":1,"y":219,"x":229,"x_end":420,"height":10,"n_words":7,"text":"contributes to the number of lives saved","line_no":256}
+{"page":16,"col":1,"y":237,"x":76,"x_end":664,"height":10,"n_words":18,"text":"1.12 Development and The aim of the ‘data protection sandbox’ framework MEAC / MJ / - February ---","line_no":257}
+{"page":16,"col":1,"y":258,"x":76,"x_end":593,"height":10,"n_words":16,"text":"provision of the ‘data is to facilitate the introduction of AI in the public DPI 2022","line_no":258}
+{"page":16,"col":1,"y":279,"x":76,"x_end":617,"height":10,"n_words":10,"text":"protection sandbox’ sector (taking into account copyrights, data - Ongoing","line_no":259}
+{"page":16,"col":1,"y":302,"x":76,"x_end":605,"height":10,"n_words":9,"text":"framework protection, and other requirements) by enabling the activity","line_no":260}
+{"page":16,"col":1,"y":323,"x":229,"x_end":471,"height":10,"n_words":7,"text":"testing of solutions and providing support, thereby","line_no":261}
+{"page":16,"col":1,"y":343,"x":229,"x_end":425,"height":10,"n_words":5,"text":"accelerating the development of projects.","line_no":262}
+{"page":16,"col":1,"y":364,"x":229,"x_end":320,"height":10,"n_words":2,"text":"Activities planned:","line_no":263}
+{"page":16,"col":1,"y":385,"x":229,"x_end":440,"height":10,"n_words":7,"text":"- Development and provision of the concept","line_no":264}
+{"page":16,"col":1,"y":403,"x":229,"x_end":433,"height":13,"n_words":8,"text":"- Coordination of the activities of the ‘data","line_no":265}
+{"page":16,"col":1,"y":424,"x":229,"x_end":324,"height":13,"n_words":2,"text":"protection sandbox’","line_no":266}
+{"page":16,"col":1,"y":445,"x":76,"x_end":664,"height":10,"n_words":18,"text":"1.13 Development of In order to maintain and increase society’s MEAC / MJ / 2022 II half ---","line_no":267}
+{"page":16,"col":1,"y":468,"x":76,"x_end":511,"height":10,"n_words":14,"text":"requirements and measures confidence in the use of AI and to mitigate the DPI","line_no":268}
+{"page":16,"col":1,"y":489,"x":76,"x_end":450,"height":10,"n_words":11,"text":"to support the development potential risks associated with its use, policies","line_no":269}
+{"page":16,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"16","line_no":270}
+{"page":17,"col":1,"y":74,"x":76,"x_end":473,"height":10,"n_words":10,"text":"and use of human-centred should be developed, and appropriate requirements","line_no":271}
+{"page":17,"col":1,"y":95,"x":76,"x_end":462,"height":10,"n_words":11,"text":"and reliable AI solutions and measures implemented. For example, as one","line_no":272}
+{"page":17,"col":1,"y":115,"x":229,"x_end":450,"height":10,"n_words":6,"text":"concrete relevant measure for transparent data","line_no":273}
+{"page":17,"col":1,"y":136,"x":229,"x_end":449,"height":10,"n_words":7,"text":"processing, a requirement to implement a data","line_no":274}
+{"page":17,"col":1,"y":157,"x":229,"x_end":368,"height":10,"n_words":4,"text":"monitor could be introduced.","line_no":275}
+{"page":17,"col":1,"y":177,"x":229,"x_end":320,"height":10,"n_words":2,"text":"Activities planned:","line_no":276}
+{"page":17,"col":1,"y":198,"x":229,"x_end":460,"height":10,"n_words":7,"text":"- Analysis of legal, organisational, and technical","line_no":277}
+{"page":17,"col":1,"y":219,"x":229,"x_end":448,"height":10,"n_words":7,"text":"options to ensure transparent and reliable data","line_no":278}
+{"page":17,"col":1,"y":239,"x":229,"x_end":280,"height":10,"n_words":1,"text":"processing","line_no":279}
+{"page":17,"col":1,"y":260,"x":229,"x_end":433,"height":10,"n_words":7,"text":"- Improvement of the legal framework and","line_no":280}
+{"page":17,"col":1,"y":281,"x":229,"x_end":476,"height":10,"n_words":6,"text":"establishment of requirements to ensure transparent","line_no":281}
+{"page":17,"col":1,"y":302,"x":229,"x_end":362,"height":10,"n_words":4,"text":"and reliable data processing","line_no":282}
+{"page":17,"col":1,"y":322,"x":229,"x_end":450,"height":10,"n_words":7,"text":"- Development of a fundamental rights impact","line_no":283}
+{"page":17,"col":1,"y":343,"x":229,"x_end":445,"height":10,"n_words":6,"text":"assessment model and guidance materials for","line_no":284}
+{"page":17,"col":1,"y":364,"x":229,"x_end":477,"height":10,"n_words":7,"text":"assessing and mitigating risks to fundamental rights","line_no":285}
+{"page":17,"col":1,"y":384,"x":229,"x_end":388,"height":10,"n_words":7,"text":"in the development and use of AI","line_no":286}
+{"page":17,"col":1,"y":405,"x":229,"x_end":454,"height":10,"n_words":8,"text":"- Development of a new data protection impact","line_no":287}
+{"page":17,"col":1,"y":426,"x":229,"x_end":474,"height":10,"n_words":7,"text":"assessment model and guidance materials and their","line_no":288}
+{"page":17,"col":1,"y":446,"x":229,"x_end":420,"height":10,"n_words":5,"text":"introduction in public sector institutions","line_no":289}
+{"page":17,"col":1,"y":468,"x":76,"x_end":738,"height":10,"n_words":18,"text":"1.14 Raising of institutional In order to ensure human-centred and trustworthy MJ 2023 I half Emerges from the","line_no":290}
+{"page":17,"col":1,"y":488,"x":76,"x_end":690,"height":10,"n_words":14,"text":"awareness of the AI solutions, there is a need to raise awareness of concept","line_no":291}
+{"page":17,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"17","line_no":292}
+{"page":18,"col":1,"y":74,"x":76,"x_end":467,"height":10,"n_words":10,"text":"development and use of the principles and requirements of human-centred","line_no":293}
+{"page":18,"col":1,"y":95,"x":76,"x_end":472,"height":10,"n_words":11,"text":"human-centred and reliable and trustworthy AI, including the potential risks to","line_no":294}
+{"page":18,"col":1,"y":115,"x":76,"x_end":472,"height":10,"n_words":10,"text":"AI solutions fundamental rights that may be associated with the","line_no":295}
+{"page":18,"col":1,"y":136,"x":229,"x_end":462,"height":10,"n_words":7,"text":"development and deployment of AI and possible","line_no":296}
+{"page":18,"col":1,"y":157,"x":229,"x_end":328,"height":10,"n_words":2,"text":"mitigation measures.","line_no":297}
+{"page":18,"col":1,"y":177,"x":229,"x_end":320,"height":10,"n_words":2,"text":"Activities planned:","line_no":298}
+{"page":18,"col":1,"y":198,"x":229,"x_end":396,"height":10,"n_words":5,"text":"- Providing training for institutions","line_no":299}
+{"page":18,"col":1,"y":219,"x":76,"x_end":752,"height":10,"n_words":19,"text":"1.15 Ensuring flexible and To ensure that funding measures provide flexible MEAC 2022 II half To be determined on","line_no":300}
+{"page":18,"col":1,"y":240,"x":76,"x_end":725,"height":10,"n_words":12,"text":"adequate funding and adequate funding opportunities for the the basis of EU","line_no":301}
+{"page":18,"col":1,"y":261,"x":76,"x_end":747,"height":10,"n_words":12,"text":"opportunities for the implementation and introduction of data science structural funds and","line_no":302}
+{"page":18,"col":1,"y":281,"x":76,"x_end":731,"height":10,"n_words":6,"text":"implementation and uptake projects. national funding","line_no":303}
+{"page":18,"col":1,"y":302,"x":76,"x_end":744,"height":10,"n_words":9,"text":"of data science projects Activities planned: applications for the","line_no":304}
+{"page":18,"col":1,"y":323,"x":229,"x_end":716,"height":10,"n_words":9,"text":"- Preparation and development of funding measures 2021+ period","line_no":305}
+{"page":18,"col":1,"y":343,"x":229,"x_end":409,"height":10,"n_words":8,"text":"in the context of the new SF planning","line_no":306}
+{"page":18,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"18","line_no":307}
+{"page":19,"col":1,"y":80,"x":90,"x_end":175,"height":12,"n_words":2,"text":"Private Sector","line_no":308}
+{"page":19,"col":1,"y":106,"x":90,"x_end":143,"height":10,"n_words":1,"text":"Overview:","line_no":309}
+{"page":19,"col":1,"y":127,"x":90,"x_end":765,"height":10,"n_words":16,"text":"The Estonian Research and Development, Innovation and Entrepreneurship Strategy 2035 (R&D&I 2035) establishes increasing the R&D","line_no":310}
+{"page":19,"col":1,"y":148,"x":90,"x_end":764,"height":10,"n_words":20,"text":"and innovation capacity of enterprises as one of its objectives. Among other things, rapid changes in technology, digitisation, and the","line_no":311}
+{"page":19,"col":1,"y":168,"x":90,"x_end":764,"height":10,"n_words":19,"text":"development of AI are increasing the need for research, development, and innovation (R&D&I) and opening up new opportunities for","line_no":312}
+{"page":19,"col":1,"y":189,"x":90,"x_end":764,"height":10,"n_words":17,"text":"entrepreneurship. AI and robotics technologies allow companies to streamline in-house processes and supply chain operations, increase the","line_no":313}
+{"page":19,"col":1,"y":210,"x":90,"x_end":764,"height":10,"n_words":21,"text":"added value of products and services, and ultimately improve their overall competitiveness. One of the focus areas of R&D&I involves digital","line_no":314}
+{"page":19,"col":1,"y":231,"x":90,"x_end":232,"height":10,"n_words":6,"text":"solutions in every area of life.","line_no":315}
+{"page":19,"col":1,"y":251,"x":90,"x_end":764,"height":10,"n_words":26,"text":"While in the period 2019–2021, there were no specific activities in the private sector in the field of AI at the MEAC, with the exception of","line_no":316}
+{"page":19,"col":1,"y":272,"x":90,"x_end":764,"height":10,"n_words":21,"text":"grants and services for digitalisation and robotisation, and the preparation of the AIRE centre, then, taking into account the needs and","line_no":317}
+{"page":19,"col":1,"y":293,"x":90,"x_end":764,"height":10,"n_words":21,"text":"challenges identified in the R&D&I, in the coming years, private sector-driven activities on data and AI solutions will focus on raising","line_no":318}
+{"page":19,"col":1,"y":313,"x":90,"x_end":764,"height":10,"n_words":17,"text":"awareness, developing skills, improving competences, and developing AI solutions. AIRE, the centre for robotics and artificial intelligence,","line_no":319}
+{"page":19,"col":1,"y":334,"x":90,"x_end":764,"height":10,"n_words":22,"text":"will create an ecosystem and develop an international network in order to support industry in the development and deployment of AI and","line_no":320}
+{"page":19,"col":1,"y":355,"x":90,"x_end":764,"height":10,"n_words":20,"text":"robotics solutions. Awareness-raising activities in the private sector are planned in 2022, primarily through AIRE. In 2022, the MEAC and","line_no":321}
+{"page":19,"col":1,"y":376,"x":90,"x_end":654,"height":10,"n_words":19,"text":"the joint agency of Enterprise Estonia (EE) and KredEx will develop a new policy intervention with the SF measures.","line_no":322}
+{"page":19,"col":1,"y":396,"x":90,"x_end":764,"height":10,"n_words":21,"text":"Tehnopol Science and Business Park (which is also a member of the consortium) will design development marathons and an accelerator based","line_no":323}
+{"page":19,"col":1,"y":417,"x":90,"x_end":764,"height":10,"n_words":21,"text":"on its experience and will support large-scale pilot projects based on business needs. In 2022, the Economic Development Department of the","line_no":324}
+{"page":19,"col":1,"y":438,"x":90,"x_end":764,"height":10,"n_words":25,"text":"MEAC plans to map the needs and challenges of companies in the use of AI solutions even more precisely, and to analyse the best practices","line_no":325}
+{"page":19,"col":1,"y":458,"x":90,"x_end":473,"height":10,"n_words":13,"text":"of other countries and the possibilities of adapting them to the Estonian context.","line_no":326}
+{"page":19,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"19","line_no":327}
+{"page":20,"col":1,"y":79,"x":90,"x_end":764,"height":10,"n_words":21,"text":"In addition to AI-specific activities, the joint EE/KredEx agency has launched or is planning to launch support measures and activities for","line_no":328}
+{"page":20,"col":1,"y":100,"x":90,"x_end":764,"height":10,"n_words":17,"text":"which AI-focused projects can apply/participate in, such as: applied research programme, support for product development, innovation and","line_no":329}
+{"page":20,"col":1,"y":120,"x":90,"x_end":516,"height":10,"n_words":9,"text":"development shares, business development programme, digitisation grants and activities.","line_no":330}
+{"page":20,"col":1,"y":152,"x":90,"x_end":193,"height":10,"n_words":2,"text":"Strategic objectives:","line_no":331}
+{"page":20,"col":1,"y":173,"x":90,"x_end":675,"height":10,"n_words":21,"text":"The key performance indicators for the private sector are (the target levels for the indicators as of 31 December 2023 are):","line_no":332}
+{"page":20,"col":1,"y":194,"x":108,"x_end":765,"height":10,"n_words":18,"text":"1. Number of companies participating in digital maturity assessments (number of assessments, assessed by the AIRE EDIH network","line_no":333}
+{"page":20,"col":1,"y":215,"x":126,"x_end":289,"height":10,"n_words":6,"text":"once a year, partly recurrent): 180","line_no":334}
+{"page":20,"col":1,"y":235,"x":108,"x_end":493,"height":10,"n_words":13,"text":"2. Assessment of the feasibility of AI and robotics solutions in enterprises: 150","line_no":335}
+{"page":20,"col":1,"y":256,"x":108,"x_end":482,"height":10,"n_words":14,"text":"3. Number of demo projects carried out in AI and robotics: 27 demo projects","line_no":336}
+{"page":20,"col":1,"y":274,"x":108,"x_end":624,"height":13,"n_words":15,"text":"4. Number of AIRE EDIH network companies’ employees who have participated in training sessions: 450","line_no":337}
+{"page":20,"col":1,"y":297,"x":108,"x_end":477,"height":10,"n_words":11,"text":"5. Supporting the development of AI-based pilot projects: 6–8 pilot projects","line_no":338}
+{"page":20,"col":1,"y":318,"x":108,"x_end":474,"height":10,"n_words":12,"text":"6. Number of teams that have completed the AI accelerator programme: 10","line_no":339}
+{"page":20,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"20","line_no":340}
+{"page":21,"col":1,"y":74,"x":76,"x_end":260,"height":12,"n_words":4,"text":"Private Sector Based Activities","line_no":341}
+{"page":21,"col":1,"y":111,"x":76,"x_end":570,"height":10,"n_words":16,"text":"To develop a comprehensive policy intervention to support greater use of AI in the private sector","line_no":342}
+{"page":21,"col":1,"y":132,"x":76,"x_end":764,"height":10,"n_words":5,"text":"Activity Result Responsible Term Budget","line_no":343}
+{"page":21,"col":1,"y":153,"x":598,"x_end":641,"height":10,"n_words":1,"text":"authority","line_no":344}
+{"page":21,"col":1,"y":174,"x":76,"x_end":741,"height":10,"n_words":19,"text":"Mapping: business needs and challenges The MEAC has an overview of the challenges, and the policy MEAC Q4 ---","line_no":345}
+{"page":21,"col":1,"y":194,"x":76,"x_end":711,"height":10,"n_words":17,"text":"in developing and deploying AI instruments to address them are either in place or in the 2022","line_no":346}
+{"page":21,"col":1,"y":215,"x":76,"x_end":358,"height":10,"n_words":3,"text":"solutions. planning stage.","line_no":347}
+{"page":21,"col":1,"y":236,"x":76,"x_end":741,"height":10,"n_words":18,"text":"Mapping: best policy practices from The MEAC has an overview of best practices in other MEAC Q4 ---","line_no":348}
+{"page":21,"col":1,"y":257,"x":76,"x_end":711,"height":10,"n_words":4,"text":"other countries countries. 2022","line_no":349}
+{"page":21,"col":1,"y":299,"x":76,"x_end":328,"height":10,"n_words":9,"text":"To establish a national centre for AI and robotics","line_no":350}
+{"page":21,"col":1,"y":321,"x":76,"x_end":647,"height":10,"n_words":5,"text":"Activity Result Responsible Term Budget","line_no":351}
+{"page":21,"col":1,"y":341,"x":484,"x_end":527,"height":10,"n_words":1,"text":"authority","line_no":352}
+{"page":21,"col":1,"y":363,"x":76,"x_end":399,"height":10,"n_words":8,"text":"Preparatory activities of the Estonian EDIH AIRE consortium:","line_no":353}
+{"page":21,"col":1,"y":384,"x":76,"x_end":679,"height":10,"n_words":16,"text":"Development and provision Businesses have an overview of their level of Estonian EDIH Q1 EUR 499,450","line_no":354}
+{"page":21,"col":1,"y":404,"x":76,"x_end":599,"height":10,"n_words":17,"text":"of the service to assess the digital maturity and have mapped out their capacity AIRE (currently 2022","line_no":355}
+{"page":21,"col":1,"y":425,"x":76,"x_end":561,"height":10,"n_words":14,"text":"digital maturity of to implement robotics and AI solutions in the near being launched)","line_no":356}
+{"page":21,"col":1,"y":446,"x":76,"x_end":473,"height":10,"n_words":10,"text":"businesses future (3-year perspective). As of 31 March 2022, a","line_no":357}
+{"page":21,"col":1,"y":467,"x":225,"x_end":424,"height":10,"n_words":7,"text":"total of 50 companies have been mapped.","line_no":358}
+{"page":21,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"21","line_no":359}
+{"page":22,"col":1,"y":74,"x":76,"x_end":463,"height":10,"n_words":12,"text":"Provision of AI and robotics Industrial companies have become more aware of","line_no":360}
+{"page":22,"col":1,"y":95,"x":76,"x_end":433,"height":10,"n_words":12,"text":"training for businesses the use of AI and robotics solutions and the","line_no":361}
+{"page":22,"col":1,"y":116,"x":225,"x_end":443,"height":10,"n_words":7,"text":"funding opportunities. A total of five training","line_no":362}
+{"page":22,"col":1,"y":136,"x":225,"x_end":464,"height":10,"n_words":10,"text":"sessions will be carried out, the first two of which","line_no":363}
+{"page":22,"col":1,"y":157,"x":225,"x_end":471,"height":10,"n_words":9,"text":"will focus on analysing the feasibility of robotics at","line_no":364}
+{"page":22,"col":1,"y":178,"x":225,"x_end":450,"height":10,"n_words":6,"text":"enterprise level (including robot selection, data","line_no":365}
+{"page":22,"col":1,"y":198,"x":225,"x_end":469,"height":10,"n_words":10,"text":"validation and the role of AI in robotics, Return on","line_no":366}
+{"page":22,"col":1,"y":219,"x":225,"x_end":444,"height":10,"n_words":5,"text":"Investment (ROI) calculation). Three training","line_no":367}
+{"page":22,"col":1,"y":240,"x":225,"x_end":444,"height":10,"n_words":9,"text":"sessions are planned for 2022 with a focus on","line_no":368}
+{"page":22,"col":1,"y":260,"x":225,"x_end":426,"height":10,"n_words":7,"text":"showcasing good examples of using AI in","line_no":369}
+{"page":22,"col":1,"y":281,"x":225,"x_end":267,"height":10,"n_words":1,"text":"industry.","line_no":370}
+{"page":22,"col":1,"y":303,"x":76,"x_end":428,"height":10,"n_words":9,"text":"Provision of one-to-one AIRE has mapped industrial companies to","line_no":371}
+{"page":22,"col":1,"y":324,"x":76,"x_end":423,"height":10,"n_words":10,"text":"consultancy to industrial participate in AI and robotics (test before","line_no":372}
+{"page":22,"col":1,"y":344,"x":76,"x_end":454,"height":10,"n_words":8,"text":"companies to kick-start investing) experiments. Business awareness has","line_no":373}
+{"page":22,"col":1,"y":365,"x":76,"x_end":451,"height":10,"n_words":10,"text":"digitisation and increased. A total of 25 companies will receive","line_no":374}
+{"page":22,"col":1,"y":386,"x":76,"x_end":463,"height":10,"n_words":12,"text":"development projects in the initial expert consultation on the potential of their","line_no":375}
+{"page":22,"col":1,"y":406,"x":76,"x_end":450,"height":10,"n_words":12,"text":"fields of AI and robotics business strategy to develop and implement AI","line_no":376}
+{"page":22,"col":1,"y":427,"x":225,"x_end":423,"height":10,"n_words":6,"text":"solutions (initial assessment 16 hours per","line_no":377}
+{"page":22,"col":1,"y":448,"x":225,"x_end":275,"height":10,"n_words":1,"text":"company).","line_no":378}
+{"page":22,"col":1,"y":469,"x":76,"x_end":438,"height":10,"n_words":10,"text":"Advising companies on The awareness of companies of national and","line_no":379}
+{"page":22,"col":1,"y":490,"x":76,"x_end":464,"height":10,"n_words":12,"text":"access to finance for AI and European-level measures has increased. Based on","line_no":380}
+{"page":22,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"22","line_no":381}
+{"page":23,"col":1,"y":74,"x":76,"x_end":457,"height":10,"n_words":10,"text":"robotics development AIRE experts, a roadmap for 2022–2023 will be","line_no":382}
+{"page":23,"col":1,"y":95,"x":76,"x_end":471,"height":10,"n_words":11,"text":"projects created with a focus on funding for AI and robotics","line_no":383}
+{"page":23,"col":1,"y":116,"x":225,"x_end":419,"height":10,"n_words":5,"text":"innovation (structural funds, EC grants).","line_no":384}
+{"page":23,"col":1,"y":137,"x":76,"x_end":435,"height":10,"n_words":10,"text":"Preparation and launch of Six AIRE demonstration projects have been","line_no":385}
+{"page":23,"col":1,"y":158,"x":76,"x_end":455,"height":10,"n_words":11,"text":"AI and robotics experiments launched to test innovative solutions in industry","line_no":386}
+{"page":23,"col":1,"y":179,"x":76,"x_end":418,"height":10,"n_words":8,"text":"/ demo projects and hospitals (horizontal piloting sector:","line_no":387}
+{"page":23,"col":1,"y":199,"x":225,"x_end":281,"height":10,"n_words":1,"text":"healthcare).","line_no":388}
+{"page":23,"col":1,"y":221,"x":76,"x_end":444,"height":10,"n_words":12,"text":"Organisation of AIRE clubs Five AIRE clubs are organised to develop the","line_no":389}
+{"page":23,"col":1,"y":242,"x":225,"x_end":456,"height":10,"n_words":5,"text":"network (funders, researchers, experts, industry,","line_no":390}
+{"page":23,"col":1,"y":262,"x":225,"x_end":428,"height":10,"n_words":5,"text":"robot importers, telecom companies, etc.).","line_no":391}
+{"page":23,"col":1,"y":284,"x":76,"x_end":439,"height":10,"n_words":9,"text":"EDIH application Preparation of the final EDIH application by","line_no":392}
+{"page":23,"col":1,"y":305,"x":76,"x_end":314,"height":10,"n_words":4,"text":"preparation 22 February 2022.","line_no":393}
+{"page":23,"col":1,"y":324,"x":76,"x_end":763,"height":13,"n_words":17,"text":"If Estonia’s EDIH application receives a positive funding decision, AIRE will Budget EUR 1 million per year","line_no":394}
+{"page":23,"col":1,"y":347,"x":76,"x_end":702,"height":10,"n_words":11,"text":"continue with the activities listed above from 2022–2028. from the European","line_no":395}
+{"page":23,"col":1,"y":368,"x":613,"x_end":745,"height":10,"n_words":3,"text":"Commission, EUR 400,000","line_no":396}
+{"page":23,"col":1,"y":388,"x":613,"x_end":726,"height":10,"n_words":4,"text":"from the Estonian State","line_no":397}
+{"page":23,"col":1,"y":409,"x":613,"x_end":748,"height":10,"n_words":4,"text":"(MEAC), and EUR 600,000","line_no":398}
+{"page":23,"col":1,"y":430,"x":613,"x_end":717,"height":10,"n_words":3,"text":"co-financing from the","line_no":399}
+{"page":23,"col":1,"y":451,"x":613,"x_end":669,"height":10,"n_words":1,"text":"consortium.","line_no":400}
+{"page":23,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"23","line_no":401}
+{"page":24,"col":1,"y":95,"x":76,"x_end":348,"height":10,"n_words":7,"text":"To support AI-based developments and pilot projects","line_no":402}
+{"page":24,"col":1,"y":116,"x":76,"x_end":728,"height":10,"n_words":5,"text":"Activity Result Responsible Term Budget","line_no":403}
+{"page":24,"col":1,"y":136,"x":575,"x_end":618,"height":10,"n_words":1,"text":"authority","line_no":404}
+{"page":24,"col":1,"y":158,"x":76,"x_end":273,"height":10,"n_words":4,"text":"AI development programme activities:","line_no":405}
+{"page":24,"col":1,"y":179,"x":76,"x_end":750,"height":10,"n_words":13,"text":"Organisation of development marathons (bootcamps) AI solution providers and Tehnopol Q1 About EUR","line_no":406}
+{"page":24,"col":1,"y":200,"x":432,"x_end":733,"height":10,"n_words":8,"text":"users have developed pilot Science and 2023 170,000","line_no":407}
+{"page":24,"col":1,"y":220,"x":432,"x_end":617,"height":10,"n_words":5,"text":"project ideas in intensive Business","line_no":408}
+{"page":24,"col":1,"y":241,"x":432,"x_end":596,"height":10,"n_words":3,"text":"development marathons Park","line_no":409}
+{"page":24,"col":1,"y":262,"x":432,"x_end":540,"height":10,"n_words":4,"text":"(up to 100 participants","line_no":410}
+{"page":24,"col":1,"y":282,"x":432,"x_end":528,"height":10,"n_words":5,"text":"create up to 20 joint","line_no":411}
+{"page":24,"col":1,"y":303,"x":432,"x_end":473,"height":10,"n_words":1,"text":"projects)","line_no":412}
+{"page":24,"col":1,"y":324,"x":76,"x_end":511,"height":10,"n_words":9,"text":"Organisation of accelerator programme (training modules: product Companies have","line_no":413}
+{"page":24,"col":1,"y":345,"x":76,"x_end":560,"height":10,"n_words":10,"text":"development and prototyping, business development, information participated in a six-month","line_no":414}
+{"page":24,"col":1,"y":366,"x":76,"x_end":556,"height":10,"n_words":12,"text":"security and data protection, customer case validation, team building, AI technology accelerator","line_no":415}
+{"page":24,"col":1,"y":387,"x":76,"x_end":534,"height":10,"n_words":6,"text":"investor readiness). programme (up to 10","line_no":416}
+{"page":24,"col":1,"y":407,"x":432,"x_end":487,"height":10,"n_words":1,"text":"companies)","line_no":417}
+{"page":24,"col":1,"y":429,"x":76,"x_end":504,"height":10,"n_words":7,"text":"Validation of AI-based pilot projects The feasibility,","line_no":418}
+{"page":24,"col":1,"y":450,"x":432,"x_end":557,"height":10,"n_words":3,"text":"commercial potential, and","line_no":419}
+{"page":24,"col":1,"y":470,"x":432,"x_end":545,"height":10,"n_words":5,"text":"ROI of AI solutions are","line_no":420}
+{"page":24,"col":1,"y":491,"x":432,"x_end":507,"height":10,"n_words":2,"text":"assessed (AIRE","line_no":421}
+{"page":24,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"24","line_no":422}
+{"page":25,"col":1,"y":74,"x":432,"x_end":546,"height":10,"n_words":4,"text":"methodology) (up to 20","line_no":423}
+{"page":25,"col":1,"y":95,"x":432,"x_end":520,"height":10,"n_words":2,"text":"validation reports)","line_no":424}
+{"page":25,"col":1,"y":116,"x":76,"x_end":760,"height":10,"n_words":16,"text":"Support for the development of AI-based pilot projects (grant estimated Companies have Tehnopol Q1 EUR 380,000","line_no":425}
+{"page":25,"col":1,"y":137,"x":76,"x_end":675,"height":10,"n_words":13,"text":"at EUR 40,000–50,000 per project + consultancy) developed projects using Science and 2023","line_no":426}
+{"page":25,"col":1,"y":158,"x":432,"x_end":617,"height":10,"n_words":5,"text":"AI solutions (6–8 pilot Business","line_no":427}
+{"page":25,"col":1,"y":178,"x":432,"x_end":596,"height":10,"n_words":2,"text":"projects) Park","line_no":428}
+{"page":25,"col":1,"y":200,"x":76,"x_end":757,"height":10,"n_words":17,"text":"Funding AI solutions in horizontal (i.e., non-sector specific) support measures. Under several support measures, companies can apply","line_no":429}
+{"page":25,"col":1,"y":220,"x":76,"x_end":462,"height":10,"n_words":11,"text":"for support for the development of, among other things, AI-based solutions.","line_no":430}
+{"page":25,"col":1,"y":241,"x":76,"x_end":733,"height":10,"n_words":18,"text":"To support automation and the introduction of digital technologies and Companies are investing in MEAC, 2022– EUR 56","line_no":431}
+{"page":25,"col":1,"y":262,"x":76,"x_end":728,"height":10,"n_words":16,"text":"robots in companies (in the fields of manufacturing, mining, and automation and promoter EE 2025 million","line_no":432}
+{"page":25,"col":1,"y":283,"x":76,"x_end":528,"height":10,"n_words":10,"text":"logistics). AI is being used more widely. digitalisation, or the","line_no":433}
+{"page":25,"col":1,"y":304,"x":432,"x_end":539,"height":10,"n_words":3,"text":"introduction of robots,","line_no":434}
+{"page":25,"col":1,"y":324,"x":432,"x_end":549,"height":10,"n_words":5,"text":"with the aim of reducing","line_no":435}
+{"page":25,"col":1,"y":345,"x":432,"x_end":525,"height":10,"n_words":4,"text":"the need for human","line_no":436}
+{"page":25,"col":1,"y":366,"x":432,"x_end":563,"height":10,"n_words":3,"text":"intervention and increasing","line_no":437}
+{"page":25,"col":1,"y":386,"x":432,"x_end":559,"height":10,"n_words":4,"text":"supply chain efficiency by","line_no":438}
+{"page":25,"col":1,"y":407,"x":432,"x_end":552,"height":10,"n_words":3,"text":"optimising processes and","line_no":439}
+{"page":25,"col":1,"y":428,"x":432,"x_end":552,"height":10,"n_words":4,"text":"using and managing data","line_no":440}
+{"page":25,"col":1,"y":448,"x":432,"x_end":484,"height":10,"n_words":1,"text":"efficiently.","line_no":441}
+{"page":25,"col":1,"y":470,"x":76,"x_end":748,"height":10,"n_words":19,"text":"To support companies that carry out applied research and experimental Increase in the volume of MEAC, 2021– EUR 16.48","line_no":442}
+{"page":25,"col":1,"y":490,"x":76,"x_end":737,"height":10,"n_words":17,"text":"development (grant for the applied research programme twice per year product development promoter EE 2027 million +","line_no":443}
+{"page":25,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"25","line_no":444}
+{"page":26,"col":1,"y":74,"x":76,"x_end":742,"height":10,"n_words":8,"text":"+ continuous upstream consultancy) following R&D, increase budgetary","line_no":445}
+{"page":26,"col":1,"y":95,"x":76,"x_end":720,"height":10,"n_words":6,"text":"https://www.eas.ee/teenus/rakendusuuringuteprogramm/ in the sales revenue funds","line_no":446}
+{"page":26,"col":1,"y":115,"x":432,"x_end":753,"height":10,"n_words":5,"text":"generated by companies according to","line_no":447}
+{"page":26,"col":1,"y":136,"x":432,"x_end":751,"height":10,"n_words":5,"text":"from new or significantly possibilities","line_no":448}
+{"page":26,"col":1,"y":157,"x":432,"x_end":542,"height":10,"n_words":2,"text":"modified technologies,","line_no":449}
+{"page":26,"col":1,"y":177,"x":432,"x_end":531,"height":10,"n_words":3,"text":"products, or services","line_no":450}
+{"page":26,"col":1,"y":199,"x":76,"x_end":742,"height":10,"n_words":15,"text":"Provision of innovation and development shares to businesses (current Increased cooperation MEAC, 2021– EUR 8.24","line_no":451}
+{"page":26,"col":1,"y":219,"x":76,"x_end":728,"height":10,"n_words":11,"text":"call for applications) between small or medium- promoter EE 2027 million","line_no":452}
+{"page":26,"col":1,"y":240,"x":76,"x_end":532,"height":10,"n_words":13,"text":"The innovation share makes it possible to develop innovative solutions sized enterprises and","line_no":453}
+{"page":26,"col":1,"y":261,"x":76,"x_end":521,"height":10,"n_words":11,"text":"to development challenges, test new materials, gather knowledge on knowledge service","line_no":454}
+{"page":26,"col":1,"y":281,"x":76,"x_end":551,"height":10,"n_words":12,"text":"technological feasibility, carry out research in the intellectual property providers through small-","line_no":455}
+{"page":26,"col":1,"y":302,"x":76,"x_end":554,"height":10,"n_words":5,"text":"databases. https://www.eas.ee/teenus/innovatsiooniosak/ scale innovation projects.","line_no":456}
+{"page":26,"col":1,"y":323,"x":76,"x_end":413,"height":10,"n_words":11,"text":"The development share also allows for the additional costs of carrying","line_no":457}
+{"page":26,"col":1,"y":343,"x":76,"x_end":413,"height":10,"n_words":11,"text":"out a feasibility study, hiring an R&D person, and acquiring materials.","line_no":458}
+{"page":26,"col":1,"y":364,"x":76,"x_end":267,"height":10,"n_words":1,"text":"https://www.eas.ee/teenus/arendusosak/","line_no":459}
+{"page":26,"col":1,"y":385,"x":76,"x_end":748,"height":10,"n_words":16,"text":"To support business research and development and innovation The use of services MEAC, 2021– EUR 19.84","line_no":460}
+{"page":26,"col":1,"y":406,"x":76,"x_end":728,"height":10,"n_words":13,"text":"(R&D&I) related awareness and capacity developed by EE has promoter EE 2027 million","line_no":461}
+{"page":26,"col":1,"y":427,"x":58,"x_end":547,"height":10,"n_words":13,"text":"1. The expert support service for R&D cooperation enables the increased the awareness","line_no":462}
+{"page":26,"col":1,"y":445,"x":76,"x_end":560,"height":10,"n_words":11,"text":"identification of companies’ development, testing, analysis, or and capacity of companies","line_no":463}
+{"page":26,"col":1,"y":468,"x":76,"x_end":560,"height":10,"n_words":13,"text":"certification needs, the identification of suitable service providers and to increase technology and","line_no":464}
+{"page":26,"col":1,"y":489,"x":432,"x_end":558,"height":10,"n_words":2,"text":"knowledge-based R&D&I","line_no":465}
+{"page":26,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"26","line_no":466}
+{"page":27,"col":1,"y":74,"x":76,"x_end":539,"height":10,"n_words":11,"text":"cooperation partners among RTOs and innovation service providers, activities and improve","line_no":467}
+{"page":27,"col":1,"y":95,"x":76,"x_end":536,"height":10,"n_words":10,"text":"negotiation advice, etc. Permanently open from 2019. Link. business performance","line_no":468}
+{"page":27,"col":1,"y":115,"x":58,"x_end":353,"height":10,"n_words":9,"text":"2. Technology intelligence aims at the early identification of","line_no":469}
+{"page":27,"col":1,"y":133,"x":76,"x_end":388,"height":13,"n_words":8,"text":"technological risks and opportunities in a company’s competitive","line_no":470}
+{"page":27,"col":1,"y":157,"x":76,"x_end":395,"height":10,"n_words":7,"text":"technological environment. Searching for suitable technologies for","line_no":471}
+{"page":27,"col":1,"y":177,"x":76,"x_end":403,"height":10,"n_words":7,"text":"companies, analysing competitor and sector development portfolios,","line_no":472}
+{"page":27,"col":1,"y":198,"x":76,"x_end":389,"height":10,"n_words":8,"text":"technology foresight, identifying freedom to operate and novelty.","line_no":473}
+{"page":27,"col":1,"y":219,"x":76,"x_end":309,"height":10,"n_words":7,"text":"Permanently open from 1 December 2021. Link.","line_no":474}
+{"page":27,"col":1,"y":239,"x":58,"x_end":417,"height":10,"n_words":8,"text":"3. Intellectual property consultation. Development and implementation of","line_no":475}
+{"page":27,"col":1,"y":258,"x":76,"x_end":400,"height":13,"n_words":8,"text":"the company’s intellectual property (IP) strategy, development, and","line_no":476}
+{"page":27,"col":1,"y":281,"x":76,"x_end":399,"height":10,"n_words":9,"text":"implementation of protection strategies for specific products and IP","line_no":477}
+{"page":27,"col":1,"y":302,"x":76,"x_end":364,"height":10,"n_words":6,"text":"objects, IP (development/collaboration) contracts, etc. Link.","line_no":478}
+{"page":27,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"27","line_no":479}
+{"page":28,"col":1,"y":80,"x":90,"x_end":212,"height":12,"n_words":3,"text":"R&D and Education","line_no":480}
+{"page":28,"col":1,"y":106,"x":90,"x_end":143,"height":10,"n_words":1,"text":"Overview:","line_no":481}
+{"page":28,"col":1,"y":125,"x":90,"x_end":763,"height":13,"n_words":20,"text":"In the period 2019–2021, seven research areas were supported through the IT Academy’s research action in cooperation between the state,","line_no":482}
+{"page":28,"col":1,"y":148,"x":90,"x_end":764,"height":10,"n_words":22,"text":"entrepreneurship, and the academy, of which about half, amounting to EUR 4.5 million, were related to AI, data science, and automation. The","line_no":483}
+{"page":28,"col":1,"y":168,"x":90,"x_end":764,"height":10,"n_words":21,"text":"IT Academy also supported the development of non-ICT electives in AI, with around half of the curriculum development projects related to","line_no":484}
+{"page":28,"col":1,"y":189,"x":90,"x_end":764,"height":10,"n_words":21,"text":"AI. The NUTIKAS measure allocated more than EUR 6 million for 25 applied research projects carried out in partnership between businesses","line_no":485}
+{"page":28,"col":1,"y":207,"x":90,"x_end":764,"height":13,"n_words":18,"text":"and research institutions. From the perspective of infrastructure, Estonia’s accession to the EuroHPC Joint Undertaking and the LUMI","line_no":486}
+{"page":28,"col":1,"y":231,"x":90,"x_end":764,"height":10,"n_words":19,"text":"consortium is an important development, as a result of which Estonian research institutions and companies have access to world-class","line_no":487}
+{"page":28,"col":1,"y":251,"x":90,"x_end":271,"height":10,"n_words":4,"text":"supercomputing resources from 2022.","line_no":488}
+{"page":28,"col":1,"y":283,"x":90,"x_end":764,"height":10,"n_words":25,"text":"In the new period, there will be a greater emphasis on competence and skills. The Education Strategy 2035 sets as one of its strategic objectives","line_no":489}
+{"page":28,"col":1,"y":304,"x":90,"x_end":764,"height":10,"n_words":19,"text":"to match learning opportunities to the evolving needs of society and the labour market. Information and communication technology (ICT),","line_no":490}
+{"page":28,"col":1,"y":325,"x":90,"x_end":764,"height":10,"n_words":19,"text":"which is represented as a priority area in the Estonian Research and Development, Innovation and Entrepreneurship Strategy (R&D&I 2035)","line_no":491}
+{"page":28,"col":1,"y":343,"x":90,"x_end":764,"height":13,"n_words":27,"text":"in the form of the focus area ‘Digital solutions in all areas of life’, is an area in need of priority development in society, which is integrated","line_no":492}
+{"page":28,"col":1,"y":364,"x":90,"x_end":764,"height":10,"n_words":21,"text":"into general, vocational, and higher education through various measures. AI has a significant role to play in today’s ICT environment, and","line_no":493}
+{"page":28,"col":1,"y":387,"x":90,"x_end":765,"height":10,"n_words":21,"text":"one question is where the state needs to intervene and ensure that AI-related issues are addressed separately, and where self-regulation is","line_no":494}
+{"page":28,"col":1,"y":408,"x":90,"x_end":138,"height":10,"n_words":1,"text":"sufficient.","line_no":495}
+{"page":28,"col":1,"y":439,"x":90,"x_end":764,"height":10,"n_words":23,"text":"R&D activities in the field of ICT, which fall outside the main instruments for research funding, are mainly targeted and funded through the","line_no":496}
+{"page":28,"col":1,"y":458,"x":90,"x_end":764,"height":13,"n_words":26,"text":"IT Academy research measure. The role of R&D, both now and in the future, is to take our knowledge in these areas further so that Estonia’s","line_no":497}
+{"page":28,"col":1,"y":481,"x":90,"x_end":764,"height":10,"n_words":22,"text":"higher education, research, business, and wider society reap the maximum benefits. In the case of small languages, it is also important to","line_no":498}
+{"page":28,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"28","line_no":499}
+{"page":29,"col":1,"y":79,"x":90,"x_end":764,"height":10,"n_words":25,"text":"develop the possibilities of language technology to the next level, as one of the guarantees of the existence of a small culture is whether we","line_no":500}
+{"page":29,"col":1,"y":100,"x":90,"x_end":764,"height":10,"n_words":19,"text":"can communicate in Estonian with our devices and numerous services. The role of scientific infrastructure, in this case high-performance","line_no":501}
+{"page":29,"col":1,"y":120,"x":90,"x_end":468,"height":10,"n_words":13,"text":"computing (HPC), is to provide the technical capacity and skills to develop AI.","line_no":502}
+{"page":29,"col":1,"y":152,"x":90,"x_end":193,"height":10,"n_words":2,"text":"Strategic objectives:","line_no":503}
+{"page":29,"col":1,"y":173,"x":90,"x_end":764,"height":10,"n_words":25,"text":"The activities in the field of education are mostly in the planning phase and the corresponding metric will be specified during or by the end","line_no":504}
+{"page":29,"col":1,"y":194,"x":90,"x_end":764,"height":10,"n_words":30,"text":"of the period, so the main metric to look at initially would be the volume of R&D activities in the field of AI, which at the time of the adoption","line_no":505}
+{"page":29,"col":1,"y":215,"x":90,"x_end":576,"height":10,"n_words":20,"text":"of the strategy is estimated at EUR 1.5 million per year, with the aim that this level will not decrease.","line_no":506}
+{"page":29,"col":1,"y":291,"x":76,"x_end":298,"height":12,"n_words":4,"text":"R&D and Education-Based Activities","line_no":507}
+{"page":29,"col":1,"y":335,"x":76,"x_end":332,"height":10,"n_words":6,"text":"Development of awareness, competence, and skills","line_no":508}
+{"page":29,"col":1,"y":356,"x":76,"x_end":741,"height":10,"n_words":5,"text":"Activity Result Responsible Term Budget","line_no":509}
+{"page":29,"col":1,"y":377,"x":597,"x_end":640,"height":10,"n_words":1,"text":"authority","line_no":510}
+{"page":29,"col":1,"y":398,"x":76,"x_end":759,"height":10,"n_words":22,"text":"Objective: To promote interest at various levels of education in the possibilities and tools of IT, including AI. To integrate general knowledge","line_no":511}
+{"page":29,"col":1,"y":419,"x":76,"x_end":671,"height":10,"n_words":18,"text":"on AI into horizontal measures, in particular in-service training, and general education, and go deeper into higher education.","line_no":512}
+{"page":29,"col":1,"y":440,"x":76,"x_end":750,"height":10,"n_words":22,"text":"3.1 Development of skills to On the in-service training side, it is important to raise the skills of MER 2022– The total","line_no":513}
+{"page":29,"col":1,"y":461,"x":76,"x_end":755,"height":10,"n_words":16,"text":"support businesses in the diverse levels of entrepreneurship (specialists, managers), which is a 2023 volume of","line_no":514}
+{"page":29,"col":1,"y":482,"x":76,"x_end":721,"height":10,"n_words":14,"text":"digital transition prerequisite for a successful digital transition. To this end, training and the","line_no":515}
+{"page":29,"col":1,"y":502,"x":240,"x_end":762,"height":10,"n_words":11,"text":"re-training programmes will be set up, horizontally integrating an measure, of","line_no":516}
+{"page":29,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"29","line_no":517}
+{"page":30,"col":1,"y":71,"x":240,"x_end":751,"height":10,"n_words":16,"text":"awareness of the potential of AI – AI is increasingly all around us, and which AI","line_no":518}
+{"page":30,"col":1,"y":95,"x":240,"x_end":755,"height":10,"n_words":15,"text":"it is therefore important that staff at various levels are able to part is not","line_no":519}
+{"page":30,"col":1,"y":115,"x":240,"x_end":764,"height":10,"n_words":9,"text":"understand its potential role and set realistic expectations. identifiable,","line_no":520}
+{"page":30,"col":1,"y":134,"x":258,"x_end":757,"height":10,"n_words":12,"text":"• ICT in-service training and re-training modules will be is EUR 10","line_no":521}
+{"page":30,"col":1,"y":157,"x":276,"x_end":744,"height":10,"n_words":7,"text":"launched in at least five areas million.","line_no":522}
+{"page":30,"col":1,"y":176,"x":258,"x_end":558,"height":10,"n_words":10,"text":"• At least 2,000 people participate in training and re-training","line_no":523}
+{"page":30,"col":1,"y":198,"x":276,"x_end":335,"height":10,"n_words":1,"text":"programmes","line_no":524}
+{"page":30,"col":1,"y":219,"x":76,"x_end":750,"height":10,"n_words":18,"text":"3.2 Raising interest in IT ProgeTiiger supports the development of IT electives and teaching MER, 2022– The total","line_no":525}
+{"page":30,"col":1,"y":240,"x":76,"x_end":755,"height":10,"n_words":16,"text":"among young people materials, in-service training of IT teachers and popularisation from HARNO 2023 volume of","line_no":526}
+{"page":30,"col":1,"y":261,"x":240,"x_end":721,"height":10,"n_words":12,"text":"primary to secondary school. The broader aim is to generate early the","line_no":527}
+{"page":30,"col":1,"y":281,"x":240,"x_end":762,"height":10,"n_words":17,"text":"interest in IT in general, but AI as a topic can be integrated into the measure, of","line_no":528}
+{"page":30,"col":1,"y":302,"x":240,"x_end":751,"height":10,"n_words":10,"text":"curriculum development, together with possibilities and examples (see which AI","line_no":529}
+{"page":30,"col":1,"y":323,"x":240,"x_end":755,"height":10,"n_words":11,"text":"clause 3.1 on horizontal AI integration for comparison). part is not","line_no":530}
+{"page":30,"col":1,"y":343,"x":76,"x_end":764,"height":10,"n_words":19,"text":"3.3 Integration of AI skills into In IT vocational education and training, there are curricula (e.g., MER, 2022– identifiable,","line_no":531}
+{"page":30,"col":1,"y":362,"x":76,"x_end":742,"height":13,"n_words":21,"text":"IT vocational education and software developer) where it is important in today’s IT job market to be HARNO 2023 is EUR","line_no":532}
+{"page":30,"col":1,"y":385,"x":76,"x_end":728,"height":10,"n_words":17,"text":"training curricula aware of the possibilities offered by AI and to have the skills to use 11.4","line_no":533}
+{"page":30,"col":1,"y":406,"x":240,"x_end":758,"height":10,"n_words":13,"text":"these tools in the development process. It is therefore important to million for","line_no":534}
+{"page":30,"col":1,"y":425,"x":240,"x_end":755,"height":10,"n_words":12,"text":"integrate AI into the curricula supported by the IT Academy’s the period","line_no":535}
+{"page":30,"col":1,"y":447,"x":240,"x_end":761,"height":10,"n_words":6,"text":"vocational education and training programme. 2022–2029","line_no":536}
+{"page":30,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"30","line_no":537}
+{"page":31,"col":1,"y":74,"x":76,"x_end":696,"height":10,"n_words":19,"text":"3.4 Increasing of the number of The measure for sustainable ICT higher education will support the next MER, 2022–","line_no":538}
+{"page":31,"col":1,"y":95,"x":76,"x_end":690,"height":10,"n_words":14,"text":"IT professionals and generation of ICT workers and ensure high-quality professionals for MEAC, 2023","line_no":539}
+{"page":31,"col":1,"y":116,"x":76,"x_end":639,"height":10,"n_words":14,"text":"researchers through higher employers. The content of the measure is currently under development HARNO","line_no":540}
+{"page":31,"col":1,"y":136,"x":76,"x_end":561,"height":10,"n_words":11,"text":"education and in the working version the objectives are horizontal, including:","line_no":541}
+{"page":31,"col":1,"y":155,"x":258,"x_end":411,"height":10,"n_words":7,"text":"• 80 IT PhD students per year","line_no":542}
+{"page":31,"col":1,"y":176,"x":258,"x_end":563,"height":10,"n_words":11,"text":"• To increase IT doctoral admissions to 100 PhD students per","line_no":543}
+{"page":31,"col":1,"y":198,"x":276,"x_end":296,"height":10,"n_words":1,"text":"year","line_no":544}
+{"page":31,"col":1,"y":219,"x":240,"x_end":540,"height":10,"n_words":14,"text":"The field of AI is an organic part of IT higher education and is","line_no":545}
+{"page":31,"col":1,"y":240,"x":240,"x_end":562,"height":10,"n_words":12,"text":"therefore represented but taking into account the focus area I of the","line_no":546}
+{"page":31,"col":1,"y":258,"x":240,"x_end":577,"height":13,"n_words":13,"text":"R&D&I strategy ‘Digital solutions in all areas of life’ and the fields of","line_no":547}
+{"page":31,"col":1,"y":281,"x":240,"x_end":584,"height":10,"n_words":12,"text":"ICT research measure, clearer vertical foci can be identified to focus on","line_no":548}
+{"page":31,"col":1,"y":302,"x":240,"x_end":351,"height":10,"n_words":4,"text":"(e.g., AI, data science).","line_no":549}
+{"page":31,"col":1,"y":321,"x":76,"x_end":751,"height":13,"n_words":17,"text":"3.5 Supporting the Supporting the development of AI subjects under the IT Academy’s MER, 2022– Based on","line_no":550}
+{"page":31,"col":1,"y":344,"x":76,"x_end":756,"height":10,"n_words":18,"text":"development of electives on AI development projects funding measure. An AI component gives the HARNO 2023 the results","line_no":551}
+{"page":31,"col":1,"y":365,"x":76,"x_end":755,"height":10,"n_words":13,"text":"in non-ICT postgraduate project an extra weight in the assessment. of the call","line_no":552}
+{"page":31,"col":1,"y":385,"x":76,"x_end":720,"height":10,"n_words":2,"text":"studies for","line_no":553}
+{"page":31,"col":1,"y":406,"x":707,"x_end":764,"height":10,"n_words":1,"text":"applications","line_no":554}
+{"page":31,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"31","line_no":555}
+{"page":32,"col":1,"y":95,"x":76,"x_end":103,"height":10,"n_words":1,"text":"R&D","line_no":556}
+{"page":32,"col":1,"y":116,"x":76,"x_end":760,"height":10,"n_words":21,"text":"Objective: To support critical R&D for the development of AI and develop access to the high-performance computing power needed to create","line_no":557}
+{"page":32,"col":1,"y":136,"x":76,"x_end":138,"height":10,"n_words":2,"text":"AI solutions.","line_no":558}
+{"page":32,"col":1,"y":158,"x":76,"x_end":659,"height":10,"n_words":21,"text":"3.6 Reflection of AI in the AI topics are represented in the roadmap of the R&D&I MEAC and MER 2022 -","line_no":559}
+{"page":32,"col":1,"y":178,"x":76,"x_end":494,"height":10,"n_words":14,"text":"roadmap of the R&D&I focus area I. This, in turn, will provide strategic direction","line_no":560}
+{"page":32,"col":1,"y":197,"x":76,"x_end":484,"height":10,"n_words":14,"text":"strategy’s focus area I to, among others, the IT Academy and its ICT research","line_no":561}
+{"page":32,"col":1,"y":217,"x":76,"x_end":262,"height":13,"n_words":5,"text":"‘Digital solutions for all measure.","line_no":562}
+{"page":32,"col":1,"y":240,"x":76,"x_end":139,"height":10,"n_words":3,"text":"areas of life.’","line_no":563}
+{"page":32,"col":1,"y":262,"x":76,"x_end":759,"height":10,"n_words":20,"text":"3.7 Supporting R&D in AI The ICT research measure of the IT Academy currently MER, MEAC, 2022– From 2022–2023, the","line_no":564}
+{"page":32,"col":1,"y":282,"x":220,"x_end":762,"height":10,"n_words":13,"text":"supports three related research areas: AI and machine HARNO 2023 ICT research measure","line_no":565}
+{"page":32,"col":1,"y":303,"x":220,"x_end":752,"height":10,"n_words":12,"text":"learning; data science and big data; and robot-human will have a capacity","line_no":566}
+{"page":32,"col":1,"y":324,"x":220,"x_end":758,"height":10,"n_words":15,"text":"collaboration. The future may also hold that AI will be of EUR 3 million per","line_no":567}
+{"page":32,"col":1,"y":344,"x":220,"x_end":734,"height":10,"n_words":14,"text":"present among the priorities of the focus area I of the year for projects","line_no":568}
+{"page":32,"col":1,"y":363,"x":220,"x_end":716,"height":13,"n_words":12,"text":"R&D&I strategy ‘Digital solutions in all areas of life,’ related to AI","line_no":569}
+{"page":32,"col":1,"y":386,"x":220,"x_end":469,"height":10,"n_words":9,"text":"and thus the thematic R&D programme will need to","line_no":570}
+{"page":32,"col":1,"y":407,"x":220,"x_end":376,"height":10,"n_words":4,"text":"support relevant R&D activities.","line_no":571}
+{"page":32,"col":1,"y":428,"x":76,"x_end":741,"height":10,"n_words":21,"text":"3.8 Development of The aim is to ensure the development, high quality, and MEAC / MER / 2022– EUR 3.57 million","line_no":572}
+{"page":32,"col":1,"y":448,"x":76,"x_end":636,"height":10,"n_words":14,"text":"Estonian language introduction of the key components of the Estonian IEL / ISA 2023","line_no":573}
+{"page":32,"col":1,"y":469,"x":76,"x_end":475,"height":10,"n_words":11,"text":"technology and language language, and thereby ensure the sustainability of the","line_no":574}
+{"page":32,"col":1,"y":490,"x":76,"x_end":121,"height":10,"n_words":1,"text":"resources","line_no":575}
+{"page":32,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"32","line_no":576}
+{"page":33,"col":1,"y":74,"x":220,"x_end":452,"height":10,"n_words":6,"text":"Estonian language and improved accessibility of","line_no":577}
+{"page":33,"col":1,"y":95,"x":220,"x_end":261,"height":10,"n_words":1,"text":"services.","line_no":578}
+{"page":33,"col":1,"y":115,"x":220,"x_end":311,"height":10,"n_words":2,"text":"Activities planned:","line_no":579}
+{"page":33,"col":1,"y":136,"x":220,"x_end":489,"height":10,"n_words":7,"text":"- Implementation of the Estonian Language Technology","line_no":580}
+{"page":33,"col":1,"y":157,"x":220,"x_end":317,"height":10,"n_words":2,"text":"Strategy 2022–2024","line_no":581}
+{"page":33,"col":1,"y":177,"x":220,"x_end":476,"height":10,"n_words":8,"text":"- Supporting, through the activities of the 2017–2027","line_no":582}
+{"page":33,"col":1,"y":198,"x":220,"x_end":465,"height":10,"n_words":6,"text":"Estonian Language Technology Strategy, the R&D","line_no":583}
+{"page":33,"col":1,"y":219,"x":220,"x_end":492,"height":10,"n_words":9,"text":"activities (ICT levels ~1–3) and language corpus that are","line_no":584}
+{"page":33,"col":1,"y":239,"x":220,"x_end":488,"height":10,"n_words":8,"text":"the basis and prerequisites for next-level applications of","line_no":585}
+{"page":33,"col":1,"y":260,"x":220,"x_end":235,"height":10,"n_words":1,"text":"AI.","line_no":586}
+{"page":33,"col":1,"y":281,"x":220,"x_end":417,"height":10,"n_words":7,"text":"- To ensure funding for the development,","line_no":587}
+{"page":33,"col":1,"y":302,"x":220,"x_end":480,"height":10,"n_words":6,"text":"implementation, and support of language technologies","line_no":588}
+{"page":33,"col":1,"y":322,"x":220,"x_end":461,"height":10,"n_words":8,"text":"across administrative sectors in the new SF period","line_no":589}
+{"page":33,"col":1,"y":343,"x":220,"x_end":480,"height":10,"n_words":11,"text":"- To establish a centre of excellence, based on the IEL","line_no":590}
+{"page":33,"col":1,"y":364,"x":220,"x_end":457,"height":10,"n_words":8,"text":"and the ISA, for the development of transnational","line_no":591}
+{"page":33,"col":1,"y":384,"x":220,"x_end":484,"height":10,"n_words":7,"text":"language technology solutions and secure core funding","line_no":592}
+{"page":33,"col":1,"y":406,"x":76,"x_end":758,"height":10,"n_words":17,"text":"3.9 High-quality access to The development of AI is computationally extremely MER, Estonian 2022– EUR 660,000 (2021–","line_no":593}
+{"page":33,"col":1,"y":426,"x":76,"x_end":756,"height":10,"n_words":15,"text":"high-performance intensive. On the research infrastructure side, the Scientific 2023 2026, in total EUR 2","line_no":594}
+{"page":33,"col":1,"y":444,"x":76,"x_end":694,"height":13,"n_words":12,"text":"computing (HPC) objectives of the strategy are supported by Estonia’s Computing million)","line_no":595}
+{"page":33,"col":1,"y":468,"x":76,"x_end":571,"height":10,"n_words":12,"text":"capacities for Estonian participation in the EuroHPC Joint Undertaking and the Infrastructure","line_no":596}
+{"page":33,"col":1,"y":488,"x":220,"x_end":547,"height":10,"n_words":5,"text":"Finnish CSC-coordinated LUMI pre-exascale (ETAIS)","line_no":597}
+{"page":33,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"33","line_no":598}
+{"page":34,"col":1,"y":74,"x":76,"x_end":482,"height":10,"n_words":9,"text":"research institutions and supercomputing consortium. The LUMI resources will","line_no":599}
+{"page":34,"col":1,"y":95,"x":76,"x_end":455,"height":10,"n_words":8,"text":"businesses be available to Estonian research institutions and","line_no":600}
+{"page":34,"col":1,"y":115,"x":220,"x_end":328,"height":10,"n_words":3,"text":"companies from 2022.","line_no":601}
+{"page":34,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"34","line_no":602}
+{"page":35,"col":1,"y":80,"x":90,"x_end":202,"height":12,"n_words":4,"text":"Data as an enabler","line_no":603}
+{"page":35,"col":1,"y":106,"x":90,"x_end":143,"height":10,"n_words":1,"text":"Overview:","line_no":604}
+{"page":35,"col":1,"y":127,"x":90,"x_end":764,"height":10,"n_words":24,"text":"The lack and insufficient quality of the data are major obstacles to the launch and development of AI projects. Data therefore plays a vital","line_no":605}
+{"page":35,"col":1,"y":148,"x":90,"x_end":764,"height":10,"n_words":25,"text":"role in the development of AI. For projects to succeed, it is necessary to ensure that data is available in a machine-readable format. When the","line_no":606}
+{"page":35,"col":1,"y":166,"x":90,"x_end":764,"height":13,"n_words":21,"text":"drafting of Estonia’s National Artificial Intelligence Strategy was launched in 2018, open data had been made public few times and the","line_no":607}
+{"page":35,"col":1,"y":189,"x":90,"x_end":764,"height":10,"n_words":25,"text":"maturity of the field was low. Today, more than 100 institutions have made open data public, and open data is increasingly being used in the","line_no":608}
+{"page":35,"col":1,"y":210,"x":90,"x_end":764,"height":10,"n_words":21,"text":"development of AI. In order to support the development of AI and to support the sustainable development of Estonian language technology,","line_no":609}
+{"page":35,"col":1,"y":231,"x":90,"x_end":574,"height":10,"n_words":16,"text":"further measures are needed to develop data management and to increase the disclosure of open data.","line_no":610}
+{"page":35,"col":1,"y":263,"x":90,"x_end":193,"height":10,"n_words":3,"text":"Strategic 1. objectives:","line_no":611}
+{"page":35,"col":1,"y":283,"x":90,"x_end":764,"height":10,"n_words":23,"text":"Building on the current state of play, the aim is to support institutions to increasingly disclose open data, to improve data discoverability and","line_no":612}
+{"page":35,"col":1,"y":304,"x":90,"x_end":764,"height":10,"n_words":25,"text":"use, and to ensure data quality. In line with the approach provided in the strategy, the aim is to measure its implementation by the following","line_no":613}
+{"page":35,"col":1,"y":325,"x":90,"x_end":529,"height":10,"n_words":15,"text":"key performance indicator (the target levels for the indicators as of 31 December 2023 are):","line_no":614}
+{"page":35,"col":1,"y":345,"x":108,"x_end":433,"height":10,"n_words":12,"text":"1. Number of open data disclosed in the portal: 1800, baseline 709","line_no":615}
+{"page":35,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"35","line_no":616}
+{"page":36,"col":1,"y":71,"x":76,"x_end":290,"height":15,"n_words":6,"text":"‘Data as an enabler’ based activities","line_no":617}
+{"page":36,"col":1,"y":111,"x":76,"x_end":233,"height":10,"n_words":4,"text":"Enablers for development leap","line_no":618}
+{"page":36,"col":1,"y":132,"x":76,"x_end":712,"height":10,"n_words":5,"text":"Activity Result Responsible Term Budget","line_no":619}
+{"page":36,"col":1,"y":153,"x":514,"x_end":557,"height":10,"n_words":1,"text":"authority","line_no":620}
+{"page":36,"col":1,"y":174,"x":76,"x_end":748,"height":10,"n_words":19,"text":"4.1 Development of Today, major obstacles to the successful implementation of AI Statistics Estonia / Ongoing EUR 3 million","line_no":621}
+{"page":36,"col":1,"y":194,"x":76,"x_end":651,"height":10,"n_words":17,"text":"data management projects are data availability and quality. There is a need to MEAC / ISA activity","line_no":622}
+{"page":36,"col":1,"y":215,"x":200,"x_end":477,"height":10,"n_words":8,"text":"systematically engage in data management and to provide","line_no":623}
+{"page":36,"col":1,"y":236,"x":200,"x_end":325,"height":10,"n_words":4,"text":"support to the institutions.","line_no":624}
+{"page":36,"col":1,"y":257,"x":200,"x_end":290,"height":10,"n_words":2,"text":"Activities planned:","line_no":625}
+{"page":36,"col":1,"y":277,"x":200,"x_end":442,"height":10,"n_words":7,"text":"- Implementation of the data management strategy","line_no":626}
+{"page":36,"col":1,"y":298,"x":200,"x_end":329,"height":10,"n_words":5,"text":"- Training of data stewards","line_no":627}
+{"page":36,"col":1,"y":319,"x":200,"x_end":490,"height":10,"n_words":9,"text":"- Development and deployment of the data management tool","line_no":628}
+{"page":36,"col":1,"y":339,"x":200,"x_end":245,"height":10,"n_words":1,"text":"RIHAKE","line_no":629}
+{"page":36,"col":1,"y":360,"x":200,"x_end":480,"height":10,"n_words":8,"text":"- Development of RIHA, including analysis of data-driven","line_no":630}
+{"page":36,"col":1,"y":381,"x":200,"x_end":274,"height":10,"n_words":2,"text":"reporting needs","line_no":631}
+{"page":36,"col":1,"y":401,"x":200,"x_end":381,"height":10,"n_words":6,"text":"- Modification of the legal framework","line_no":632}
+{"page":36,"col":1,"y":423,"x":76,"x_end":744,"height":10,"n_words":19,"text":"4.2 Promotion of Increasingly, open data is being used in the development of MEAC / ISA Ongoing EUR 800,000","line_no":633}
+{"page":36,"col":1,"y":443,"x":76,"x_end":651,"height":10,"n_words":15,"text":"access to open data AI. Open data is also important for the development of activity","line_no":634}
+{"page":36,"col":1,"y":464,"x":200,"x_end":477,"height":10,"n_words":6,"text":"Estonian language technology. However, data availability","line_no":635}
+{"page":36,"col":1,"y":485,"x":200,"x_end":464,"height":10,"n_words":11,"text":"remains a problem today. To this end, it is necessary to","line_no":636}
+{"page":36,"col":1,"y":506,"x":200,"x_end":490,"height":10,"n_words":8,"text":"systematically promote the availability and usability of open","line_no":637}
+{"page":36,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"36","line_no":638}
+{"page":37,"col":1,"y":74,"x":200,"x_end":222,"height":10,"n_words":1,"text":"data.","line_no":639}
+{"page":37,"col":1,"y":95,"x":200,"x_end":290,"height":10,"n_words":2,"text":"Activities planned:","line_no":640}
+{"page":37,"col":1,"y":115,"x":200,"x_end":425,"height":10,"n_words":8,"text":"- Implementation of the open data activity plan","line_no":641}
+{"page":37,"col":1,"y":136,"x":200,"x_end":466,"height":10,"n_words":9,"text":"- Development and management of the open data portal","line_no":642}
+{"page":37,"col":1,"y":157,"x":200,"x_end":494,"height":10,"n_words":10,"text":"- Provision of support to public authorities in disclosing open","line_no":643}
+{"page":37,"col":1,"y":177,"x":200,"x_end":219,"height":10,"n_words":1,"text":"data","line_no":644}
+{"page":37,"col":1,"y":198,"x":200,"x_end":485,"height":10,"n_words":8,"text":"- Improvement of the capacity to retrieve machine-readable","line_no":645}
+{"page":37,"col":1,"y":219,"x":200,"x_end":331,"height":10,"n_words":4,"text":"data from national registers","line_no":646}
+{"page":37,"col":1,"y":239,"x":200,"x_end":446,"height":10,"n_words":9,"text":"- Conducting of an impact assessment on open data","line_no":647}
+{"page":37,"col":1,"y":261,"x":76,"x_end":752,"height":10,"n_words":23,"text":"4.3 Establishment of On the one hand, to further improve the availability of MEAC / MER / - 2022 I To be specified","line_no":648}
+{"page":37,"col":1,"y":279,"x":76,"x_end":755,"height":10,"n_words":21,"text":"‘high value’ datasets to essential data, there are plans to establish six categories of Institute of the half according to the","line_no":649}
+{"page":37,"col":1,"y":300,"x":76,"x_end":740,"height":10,"n_words":17,"text":"support the ‘high value’ datasets in the European Union. On the other Estonian - 2022 I requirements","line_no":650}
+{"page":37,"col":1,"y":323,"x":76,"x_end":633,"height":10,"n_words":19,"text":"development of AI hand, Estonia has been at the forefront in this field and plans Language / MJ half","line_no":651}
+{"page":37,"col":1,"y":341,"x":200,"x_end":667,"height":10,"n_words":12,"text":"to introduce additional categories of ‘high value’ datasets to - Based on","line_no":652}
+{"page":37,"col":1,"y":364,"x":200,"x_end":629,"height":10,"n_words":11,"text":"support the development of AI. For example, the list of the","line_no":653}
+{"page":37,"col":1,"y":385,"x":200,"x_end":653,"height":10,"n_words":11,"text":"language datasets out those language datasets the use of which analysis","line_no":654}
+{"page":37,"col":1,"y":406,"x":200,"x_end":492,"height":10,"n_words":9,"text":"contributes to the sustainability of the Estonian language and","line_no":655}
+{"page":37,"col":1,"y":426,"x":200,"x_end":466,"height":10,"n_words":7,"text":"supports the development of language technologies and","line_no":656}
+{"page":37,"col":1,"y":447,"x":200,"x_end":459,"height":10,"n_words":8,"text":"improves, among other things, the quality of language","line_no":657}
+{"page":37,"col":1,"y":468,"x":200,"x_end":316,"height":10,"n_words":2,"text":"technology applications.","line_no":658}
+{"page":37,"col":1,"y":488,"x":200,"x_end":290,"height":10,"n_words":2,"text":"Activities planned:","line_no":659}
+{"page":37,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"37","line_no":660}
+{"page":38,"col":1,"y":71,"x":200,"x_end":490,"height":10,"n_words":8,"text":"- Establishment of language datasets as ‘high-value’ datasets","line_no":661}
+{"page":38,"col":1,"y":92,"x":200,"x_end":457,"height":10,"n_words":8,"text":"- Conducting of analysis to map ‘high-value’ datasets","line_no":662}
+{"page":38,"col":1,"y":115,"x":200,"x_end":468,"height":10,"n_words":8,"text":"- Imposing of additional requirements based on analysis","line_no":663}
+{"page":38,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"38","line_no":664}
+{"page":39,"col":1,"y":80,"x":90,"x_end":193,"height":12,"n_words":2,"text":"Legal framework","line_no":665}
+{"page":39,"col":1,"y":106,"x":90,"x_end":143,"height":10,"n_words":1,"text":"Overview:","line_no":666}
+{"page":39,"col":1,"y":125,"x":90,"x_end":764,"height":13,"n_words":25,"text":"In the area of shaping the legal framework, the 2019–2021 AI Strategy aimed to develop a package of the ‘AI laws’ to enable the deployment","line_no":667}
+{"page":39,"col":1,"y":145,"x":90,"x_end":764,"height":10,"n_words":26,"text":"of AI. As part of this, an intention to develop a regulation on the effects of algorithmic systems (the so-called ‘AI VTK’) was drafted with the","line_no":668}
+{"page":39,"col":1,"y":168,"x":90,"x_end":764,"height":10,"n_words":20,"text":"aim of identifying possible changes to existing law to accommodate the introduction of AI. As the European Commission presented an","line_no":669}
+{"page":39,"col":1,"y":189,"x":90,"x_end":764,"height":10,"n_words":20,"text":"initiative in April 2021 for an EU-wide regulation on artificial intelligence (AI), the legislative activity has been redirected towards solving","line_no":670}
+{"page":39,"col":1,"y":210,"x":90,"x_end":764,"height":10,"n_words":22,"text":"specific problems that need to be regulated and can be regulated independently of EU action. In particular, this has meant drafting an","line_no":671}
+{"page":39,"col":1,"y":231,"x":90,"x_end":765,"height":10,"n_words":18,"text":"amendment to the Administrative Procedure Act, which introduces the conditions for the issuance of automatic administrative acts and","line_no":672}
+{"page":39,"col":1,"y":251,"x":90,"x_end":616,"height":10,"n_words":14,"text":"provides for additional formal requirements for the processing of personal data in administrative proceedings.","line_no":673}
+{"page":39,"col":1,"y":283,"x":90,"x_end":193,"height":10,"n_words":2,"text":"Strategic objectives:","line_no":674}
+{"page":39,"col":1,"y":304,"x":90,"x_end":764,"height":10,"n_words":21,"text":"During the period covered by this strategy, the procedure for amending the Administrative Procedure Act is planned to be finalised. Alongside","line_no":675}
+{"page":39,"col":1,"y":325,"x":90,"x_end":764,"height":10,"n_words":22,"text":"this, the main legislative activity is active participation in the drafting of legislation and instruments of the European Union and the Council","line_no":676}
+{"page":39,"col":1,"y":343,"x":90,"x_end":764,"height":13,"n_words":22,"text":"of Europe regulating AI, in order to protect Estonia’s interests in the development of a pan-European legal framework. The focus of these","line_no":677}
+{"page":39,"col":1,"y":366,"x":90,"x_end":765,"height":10,"n_words":24,"text":"initiatives is to regulate the development and use of AI in a human-centred and trustworthy way, i.e., in a reliable, ethical, and lawful way","line_no":678}
+{"page":39,"col":1,"y":387,"x":90,"x_end":562,"height":10,"n_words":19,"text":"that respects fundamental rights, as well as to establish a set of rules on civil liability related to AI.","line_no":679}
+{"page":39,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"39","line_no":680}
+{"page":40,"col":1,"y":74,"x":76,"x_end":311,"height":12,"n_words":6,"text":"Activities based on the legal framework","line_no":681}
+{"page":40,"col":1,"y":120,"x":76,"x_end":764,"height":10,"n_words":5,"text":"Activity Result Responsible Term Budget","line_no":682}
+{"page":40,"col":1,"y":141,"x":521,"x_end":564,"height":10,"n_words":1,"text":"authority","line_no":683}
+{"page":40,"col":1,"y":162,"x":76,"x_end":741,"height":10,"n_words":17,"text":"5.1 Development of the draft Act A general basis for automatic administrative MJ Submission to the ---","line_no":684}
+{"page":40,"col":1,"y":183,"x":76,"x_end":685,"height":10,"n_words":13,"text":"amending the Administrative Procedure acts is established. It also introduces Government of the","line_no":685}
+{"page":40,"col":1,"y":203,"x":76,"x_end":687,"height":10,"n_words":10,"text":"Act additional formal requirements to make the Republic: Q1 2022","line_no":686}
+{"page":40,"col":1,"y":224,"x":285,"x_end":499,"height":10,"n_words":6,"text":"processing of personal data in administrative","line_no":687}
+{"page":40,"col":1,"y":245,"x":285,"x_end":424,"height":10,"n_words":3,"text":"procedures more transparent.","line_no":688}
+{"page":40,"col":1,"y":266,"x":76,"x_end":741,"height":10,"n_words":20,"text":"5.2 Participation in the negotiation of the The Artificial Intelligence Act takes into MEAC / MJ Ongoing involvement in ---","line_no":689}
+{"page":40,"col":1,"y":284,"x":76,"x_end":680,"height":10,"n_words":14,"text":"Regulation of the European Parliament account Estonia’s views to the maximum the EU regulation","line_no":690}
+{"page":40,"col":1,"y":307,"x":76,"x_end":708,"height":10,"n_words":19,"text":"and of the Council laying down extent possible. There is a need to avoid process in 2021 and the","line_no":691}
+{"page":40,"col":1,"y":328,"x":76,"x_end":670,"height":10,"n_words":12,"text":"harmonised rules on artificial proactive over-regulation in a rapidly evolving following years","line_no":692}
+{"page":40,"col":1,"y":349,"x":76,"x_end":501,"height":10,"n_words":13,"text":"intelligence (Artificial Intelligence Act) area. The regulation to be put in place should","line_no":693}
+{"page":40,"col":1,"y":367,"x":76,"x_end":509,"height":10,"n_words":14,"text":"and advocacy of Estonia’s views also aim at enabling the introduction of AI and","line_no":694}
+{"page":40,"col":1,"y":390,"x":285,"x_end":477,"height":10,"n_words":5,"text":"should not create unnecessary obstacles.","line_no":695}
+{"page":40,"col":1,"y":411,"x":76,"x_end":741,"height":10,"n_words":19,"text":"5.3 Participation in the development of Estonia has presented its views on the civil MJ EU public consultation: ---","line_no":696}
+{"page":40,"col":1,"y":432,"x":76,"x_end":650,"height":10,"n_words":16,"text":"civil liability rules for AI and the digital liability of AI in a public consultation. 10/01/2022","line_no":697}
+{"page":40,"col":1,"y":453,"x":76,"x_end":702,"height":10,"n_words":18,"text":"era in the EU, including participation in The future EU draft legislation will take into Future EU legislation:","line_no":698}
+{"page":40,"col":1,"y":471,"x":76,"x_end":716,"height":10,"n_words":16,"text":"the public consultation and participation account Estonia’s views to the maximum subject to the outcome of","line_no":699}
+{"page":40,"col":1,"y":494,"x":76,"x_end":704,"height":10,"n_words":12,"text":"in the negotiation of a future EU extent possible. the public consultation","line_no":700}
+{"page":40,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"40","line_no":701}
+{"page":41,"col":1,"y":74,"x":76,"x_end":713,"height":10,"n_words":10,"text":"legislative initiative and advocacy of and the presentation of a","line_no":702}
+{"page":41,"col":1,"y":92,"x":76,"x_end":695,"height":10,"n_words":5,"text":"Estonia’s views future EU legislative","line_no":703}
+{"page":41,"col":1,"y":115,"x":596,"x_end":637,"height":10,"n_words":1,"text":"proposal","line_no":704}
+{"page":41,"col":1,"y":134,"x":76,"x_end":741,"height":10,"n_words":16,"text":"5.4 Participation in the negotiations of The Convention takes into account Estonia’s MJ Estimated 2022–2023 ---","line_no":705}
+{"page":41,"col":1,"y":157,"x":76,"x_end":472,"height":10,"n_words":11,"text":"the Convention on Artificial Intelligence views to the maximum extent possible.","line_no":706}
+{"page":41,"col":1,"y":178,"x":76,"x_end":264,"height":10,"n_words":7,"text":"of the Council of Europe and advocacy","line_no":707}
+{"page":41,"col":1,"y":196,"x":76,"x_end":164,"height":13,"n_words":3,"text":"of Estonia’s views","line_no":708}
+{"page":41,"col":1,"y":220,"x":76,"x_end":741,"height":10,"n_words":21,"text":"5.5 Participation in policy and legislative It is important to be involved in shaping policy MEAC / MJ Ongoing activity ---","line_no":709}
+{"page":41,"col":1,"y":241,"x":76,"x_end":552,"height":10,"n_words":18,"text":"development in the field of AI at the EU and legislation at the EU and other / MFA","line_no":710}
+{"page":41,"col":1,"y":259,"x":76,"x_end":479,"height":13,"n_words":9,"text":"and other international levels. international levels to promote Estonia’s","line_no":711}
+{"page":41,"col":1,"y":282,"x":285,"x_end":496,"height":10,"n_words":8,"text":"interests and ensure the feasibility of AI and","line_no":712}
+{"page":41,"col":1,"y":303,"x":285,"x_end":507,"height":10,"n_words":8,"text":"its compliance with the principles of a human-","line_no":713}
+{"page":41,"col":1,"y":324,"x":285,"x_end":494,"height":10,"n_words":7,"text":"centred digital state and the requirements of","line_no":714}
+{"page":41,"col":1,"y":344,"x":285,"x_end":358,"height":10,"n_words":2,"text":"trustworthy AI.","line_no":715}
+{"page":41,"col":1,"y":365,"x":285,"x_end":375,"height":10,"n_words":2,"text":"Activities planned:","line_no":716}
+{"page":41,"col":1,"y":386,"x":285,"x_end":449,"height":10,"n_words":5,"text":"- Based on international initiatives","line_no":717}
+{"page":41,"col":1,"y":535,"x":414,"x_end":426,"height":10,"n_words":1,"text":"41","line_no":718}

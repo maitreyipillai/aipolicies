@@ -1,0 +1,1149 @@
+<<<PAGE 2>>>
+WE WILL TRANSFORM THE UAE INTO A
+WORLD LEADER IN AI BY INVESTING IN
+PEOPLE AND INDUSTRIES THAT ARE KEY
+TO OUR SUCCESS.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 3
+
+<<<PAGE 3>>>
+CONTENTS
+Page 6 MINISTERIAL FORWARD
+Page 8 EXECUTIVE SUMMARY
+Page 10 WHERE THE UAE HAS OPPORTUNITIES TO LEAD
+Page 10 Industry Assets & Emerging Sectors
+Page 13 Smart Government
+Page 13 Data Sharing and Governance
+Page 14 New Generation of Regional Talent
+Page 18 EIGHT STRATEGIC OBJECTIVES
+Page 20 OBJECTIVE 1: BUILD A REPUTATION AS AN AI DESTINATION
+Page 20 UAI Brand
+Page 22 OBJECTIVE 2: INCREASE THE UAE COMPETITIVE ASSETS IN PRIORITY
+SECTORS THROUGH DEPLOYMENT OF AI
+Page 22 Existing Assets
+Page 23 Emerging Sectors
+Page 25 Proof-of-Concept Support in Priority Sectors
+Page 26 OBJECTIVE 3: DEVELOP A FERTILE ECOSYSTEM FOR AI
+Page 26 AI Network
+Page 26 Applied AI Accelerator
+Page 28 AI Incentive Scheme for Overseas Companies
+Page 29 Business Support for UAE AI Firms
+Page 30 OBJECTIVE 4: ADOPT AI ACROSS CUSTOMER SERVICES TO IMPROVE
+LIVES AND GOVERNMENT
+Page 30 National AI Challenges
+Page 30 UAE Artificial Intelligence and Blockchain Council
+Page 32 OBJECTIVE 5: ATTRACT AND TRAIN TALENT FOR FUTURE JOBS
+ENABLED BY AI
+Page 33 Public AI Training
+Page 33 Upskilling Students
+Page 33 Government Training
+Page 34 Professional Upskilling
+Page 34 Employment Transition Support
+Page 36 OBJECTIVE 6: BRING WORLD-LEADING RESEARCH CAPABILITY TO
+WORK WITH TARGET INDUSTRIES
+Page 39 National Virtual AI Institute
+Page 39 Key Thinkers Program
+Page 39 AI Library
+Page 40 OBJECTIVE 7: PROVIDE THE DATA AND SUPPORTING INFRASTRUCTURE
+ESSENTIAL TO BECOME A TEST BED FOR AI
+Page 40 Data Sharing
+Page 40 Secure Data Infrastructure
+Page 42 OBJECTIVE 8: ENSURE STRONG GOVERNANCE AND
+EFFECTIVE REGULATION
+Page 42 National Governance Review
+Page 43 Second Global Governance of Artificial Intelligence Roundtable
+Page 43 Intergovernmental Panel on Artificial Intelligence
+Page 44 CONCLUSION
+Page 45 REFERENCES
+
+<<<PAGE 4>>>
+MINISTERIAL FORWARD
+The role of any new minister is to by Google and Amazon, want to put
+set a direction for their tenure and AI at the core of their businesses, and
+orchestrate the vision set by the the UAE hopes to do the same for an
+“WE WANT THE UAE TO BECOME THE leadership. entire nation 1 .” The UAE will build an AI
+economy, not wait for one.
+WORLD’S MOST PREPARED COUNTRY The appointment as the UAE’s Minister The National AI Strategy – UAI – from AI
+of State for Artificial Intelligence has ready to AI leader.
+FOR ARTIFICIAL INTELLIGENCE.” brought the opportunity of a new remit
+without pre-existing boundaries and The UAE has a vision to become one
+His Highness Sheikh Mohammed bin Rashid Al Maktoum constraints. of the leading nations in AI by 2031
+UAE Vice President and Prime Minister and Ruler of Dubai The challenge in this role is balancing in alignment with the UAE Centennial
+a global context that is changing 2071, creating new economic,
+rapidly with a stable direction for our educational, and social opportunities
+nation. Technological and economic for citizens, governments and
+opportunities come thick and fast, businesses and generating up to AED
+as do other nations vying for global 335 billion in extra growth. This report
+leadership in different aspects of AI. breaks down our approach to this goal.
+Developing a roadmap for the UAE’s At the annual World Government
+role required us to contextualize Summit Meeting in February 2018, the
+global debates to the challenges and UAE announced key elements of its
+opportunities of the Middle East, strategy – a welcoming destination for
+particularly the unique situation of developing AI products, new education
+young and ambitious Arab countries. programs and championing good
+We also benefited from conversations governance.
+with companies, politicians and leading
+experts on AI from around the world: We have added more details on
+understanding what they look for when how the UAE could become a fast
+deciding whom to work with and where adopter of emerging AI technologies
+to work. across Government, as well as attract
+top AI talent to experiment with
+The UAE government knows its new technologies and work in a
+strength is in combining a strong vision sophisticated, secure ecosystem to
+with active involvement – investment, solve complex problems.
+legislation and testbeds - for
+technological innovation. Therefore, for With this foundation of talent, as well
+this nation, being the most prepared as better governance of AI, we will
+country means a lot more than have the right conditions to develop
+developing legislation that responds to new AI solutions here in the UAE in
+Omar Sultan Al Olama changes in the world. Instead, it means the coming decade and beyond. These
+proactively changing the world first. A novel technologies have huge economic
+Minister of State for Artificial Intelligence recent article summarizes this attitude: potential, including licensing and export
+“Today’s biggest tech companies, led overseas.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 6 UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 7
+
+<<<PAGE 5>>>
+EXECUTIVE SUMMARY
+The UAE sets a clear vision through its AI • Build a reputation as an AI destination.
+Strategy, to become the world leader in • Increase the UAE competitive assets in
+AI by 2031. Implementing this vision on priority sectors through deployment
+the ground requires rigorous dedication of AI.
+and for success. clear steps Hence, that it outline is essential the path to set • Develop a fertile ecosystem for AI.
+the foundation, the AI Strategy, with • Adopt AI across customer services to
+clear strategic objectives that outline improve lives and government.
+the initiatives that are essential in • Attract and train talent for future jobs
+achieving the milestones. It is notably enabled by AI.
+worth mentioning that the AI Strategy • Bring world-leading research capability
+aligns with the UAE Centennial 2071, to work with target industries.
+to make the UAE the best country in
+the world by 2071. The AI Strategy will • Provide the data and supporting
+contribute significantly in education, infrastructure essential to become a
+economy, government development, and test bed for AI.
+community happiness through various • Ensure strong governance and effective
+AI technologies implementations in regulation.
+different sectors to include energy,
+tourism, and education, to list few. The UAE has a strong foundation
+The UAE AI and Blockchain Council will consisting of cohesive and diversified
+overlook the implementation of the AI multinational community that is a
+Strategy throughout all emirates but fast adapter to new and emerging
+ultimately, the implementation will be a technologies. Therefore, it acts as a
+multi-stakeholders effort and cooperation magnet that attracts the best talents
+from different local and federal entities in from the globe to conduct their
+the UAE. experiments on AI solutions in the
+UAE and open the doors to practical
+There are eight strategic objectives implementations in different sectors.
+outlined in the AI Strategy, namely:
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 8 UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 9
+
+<<<PAGE 6>>>
+WHERE THE UAE HAS
+OPPORTUNITIES TO LEAD
+The UAE’s vision to become a world 1. Industry Assets &
+leader in AI does not mean aiming Emerging Sectors
+for leadership across all technologies The UAE has set priority sectors – these
+and sectors. The country will focus will be the focus of initial activities.
+on domains where it can have This does not mean that the UAE will
+world-leading assets and unique stop working on AI solutions in other
+opportunities. sectors where AI can deliver other
+benefits to society. It is also likely that
+Therefore, the mission for this first these priorities will change over time,
+Ministerial term is to transform the UAE as the UAE economy matures and new
+into a world leader in AI by investing in opportunities arise.
+the people and industries that are key
+to the UAE’s success. But in the first instance, the UAE will
+leverage physical and digital assets in
+The UAE will begin through its two of its strongest existing sectors as
+existing strengths: part of adopting and trialing AI. Support
+1. Industry Assets & Emerging Sectors will also be given to developments
+2. Smart Government in emerging sectors where the UAE
+has the strong potential economic
+And also focus on opportunities gains and where there are pockets of
+where it can lead: opportunity to lead globally.
+3. Data Sharing And Governance
+4. New Generation Of Regional Talent Therefore, the current priority sectors
+are:
+By 2031, the very best version of the
+UAE would package these strengths Resources & Energy: from existing
+and opportunities together. For technology in the extraction industry
+example, early Government adoption of to renewable energy and innovation in
+AI will come with training for domestic utilities.
+talent. Governance frameworks will
+be evaluated by testing them in the Logistics & Transport: longstanding
+UAE’s industry pilots. The existence of air and sea hubs in the UAE make it
+a strong government and government- a valuable location for piloting new
+owned commercial sector in the UAE systems in the sector.
+provides novel opportunities for trialing
+governance, education and product Tourism & Hospitality: opportunity for
+innovation in combination. globally becoming first in customer-
+support AI, creating integrated and
+personalized services for tourists in the
+UAE.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 10
+Healthcare: a small sector with young and resource-rich economies
+opportunity to be world leading in of the Middle East. For example, 85%
+specific treatments, particularly in rare of gains in oil and gas are likely to
+diseases. be in performance rather than labor
+substitution. This is similar in the
+Cybersecurity: a strategic imperative, redesign of the automotive industry
+given the rise of AI, the UAE will also or the large changes we are seeing to
+concentrate on building robust systems consumer marketing techniques.
+for protection.
+Spending on AI is also a significant
+Economic Value of AI economic factor. International Data
+Further details on these choices Corporation estimates annual spending
+are in Objective 2. A core reason for on AI in the Middle East and Africa to
+choosing these sectors came down to reach AED 419.54 million by 2021,
+the potential of AI deployment causing increasing 32% a year.
+disruption as well as pure economics,
+for instance the potential of AED Using the UAE’s national statistics,
+136 billion gain in services and trade the absolute opportunity to increase
+sectors played a significant role in economic output based on current
+choosing Tourism as a priority sector. technology capabilities rather than
+AI in this growing consumer-facing focusing on annual productivity growth
+sector could likely have spillovers into was calculated 3 . Assuming automation
+other service sectors. AED 91 billion happens to the full extent it can in
+in resources and utilities contributed each industry, there is a potential
+to making energy a priority, as did the gain of AED 335 billion in increased
+AED 19 billion in logistics. economic output for the UAE. This is
+the equivalent to 26% increase.
+Estimates for global economic gains
+from automation technologies - 0.3%
+to 2.2 % growth in compound annual
+productivity – are impressive 2 . Using
+this kind of modeling of year on year
+productivity gains, PwC estimated that
+AI will contribute AED 353 billion to
+GDP by 2030 (13.6% of GDP).
+Gains from increased performance
+outweigh those that come from
+replacing labor with machines in some
+sectors, which play a major role in the
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 11
+
+<<<PAGE 7>>>
+Estimated increase in output due to application of AI
+in industries (AED billion in current prices) 3
+Output increase in current prices, by industry (Billion Dirhams)
+335
+103
+86
+39 39
+33
+19
+18
+14 13
+05 03 02
+Finance, Mining Construction Retail Trade Logistics Manufacturing ICT Government Utilities Hospitality Agriculture Total
+Professional Resources and Social
+and Other Services
+Services
+It is almost a coincidence that the PwC estimate for 2030 gain in GDP is similar to the overall
+increase in economic output that we estimated. The methods used to develop these estimates are
+different: the GDP estimate is based on data so far on average annual growth from automation,
+whereas we calculated the effects of specific technologies in different industries. Data from UAE
+FCSA National Accounts Estimates Tables 12, 13 and 15; Analyzed using the team’s review of AI
+applications and desk research.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 12
+2. Smart Government
+The UAE public sector is already a leader in smart public service delivery:
+“We initiated electronic services 16 years ago and
+today we are launching a fresh stage relying on
+Artificial Intelligence… we are seeking to adopt
+all tools and methodologies related to Artificial
+Intelligence to expedite and ensure more efficiency
+for government services at all levels.”
+His Highness Sheikh Mohammed bin Rashid Al Maktoum
+UAE Vice President, Prime Minister and Ruler of Dubai
+The UAE is already taking steps to apply AI in innovative ways across government
+– dynamically adjusting transport timetables to respond to incidents, using AI
+sensors for smart traffic, deploying facial recognition to monitor driver fatigue and
+introducing chatbots to improve customer service.
+Objective 4 explains how the UAE will take steps to increase the amount of
+government experimentation with AI to improve the lives of its citizens.
+3. Data Sharing and Governance
+It is part of the UAE’s ethos to turn ambitious visions into deliverable projects.
+This connection between big ideas and practical implementation will, become
+an asset in AI policy discussions, that can fall easily into abstract or implausible
+science fiction. Combining hands-on experience with new technologies and global
+policy development is a strong way to develop a plausible, positive future for AI.
+How will the UAE ensure AI is used for good?
+Public debates about AI often focus on whether or not it could take over
+important human decisions: from whether we go to war, to who receives
+medication.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 13
+
+<<<PAGE 8>>>
+There continues to be a range of views 4. New Generation of
+about the prospects of AI, and many Regional Talent
+potential UAE change making the today control values. UAE’s societies. are and what it future one still values. can this very that There still scenarios future The more much reflect is actions still clearly will under for those time look AI we human reflects in to like, take the A population in unemployment and It globally. young remains terms Middle of and the is unemployment. East growing often highest in was the described 30.6 regional Arab of any % countries Youth in region only 2016.
+Responding of develop the initiatives a values-driven to this in opportunity, this strategy approach several aim to AI: to But Africa the a high professional the has proportion Middle an unusual East workforce. of and professionals segment North There of is
+The role in UAE designing Government and enabling will play AI a direct already engineering. involved in operations, IT and
+systems society the these country potential UAE systems (objective to practical that unintentional identify, create operate experience 4). ahead the This and consequences. most will of allow time, of value also how the any give for In AI most Iyad both the fact who director Rahwan born fragile there have in and states Aleppo, are come and principal giants Oussama from in Syria. the in some investigator the Middle Iyad Khatib field of is the East. now were of
+These in to 8). objective the This governance schemes approach 2 will and to guide of the governance AI (objective national the approach - pilots of MIT of University. the computer Media Scalable Lab. science Cooperation Oussama at Stanford is a group professor at
+embedded help statements values-driven take the in to worked UAE AI. useable beyond examples guidelines abstract - will for The universities skilled most UAE in-demand professionals offers and access a AI safe roles. to to hub re-skill The world-leading for country highly the
+The guidelines with schemes other on countries will a global advocate and stage, international these working needs position, talent to around and leverage this it. existing on its geographic cohort of
+technological groups (also objective 8).
+Finally, research that keeps to these
+ethical principles will be rewarded
+(objective 6).
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 14
+Out of the job functions reported Learning & Statistical Modeling tools
+on LinkedIn profiles, operations, like Neural Networks 5 .
+information technology and
+engineering are ranked 1, 4 and 6 The UAE is also globally competitive
+respectively 3 . when it comes to the proportion of
+university graduates who study STEM
+There is some evidence that there is a subjects (22% compared to 16% in
+significant subset of these individuals the US). These graduates already have
+already starting to combine technical the base foundational skills relevant
+skills and business operations. Data to AI (computer science, programming
+from jobseekers on the Middle East literacy, and statistical analysis) and
+and South Asia jobs website, Bayt. so can be rapidly upskilled to become
+com, shows that business analysts AI-ready.
+with technical skills often already
+have sophisticated, AI-relevant skills.
+21% of the skills identified among this
+group were associated with business
+intelligence software like IBM Cognos,
+Microsoft Power BI or Qlik Sense.
+20% were to do with data operations
+experience, for example with Hadoop
+or Apache Pig. 8% were Machine
+14 2016 Share of Job Functions in MENA (%) 4
+12
+10
+8
+6
+4
+2
+0
+Operations Sales Entrepreneurship Education Engineering Development Information Technology Finance Administrative Design Services Resources Social Services Accounting Project Management Marketing & Media Communication Research Support Consulting Legal Protective Services Estate Assurance Purchasing Management
+Business & Arts Healthcare Human & Community & Program & Military Real Quality Product
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 15
+
+<<<PAGE 9>>>
+Share of national graduates that are in
+AI-relevant specializations
+(statistics, mathematics, ICT technologies
+and engineering) for selected countries. 6
+UK
+26%
+India
+USA 31%
+16%
+UAE
+22%
+Australia 18
+Estonia 26
+France 25
+India 31 Australia
+Oman 43 18%
+Republic of Korea 31
+Saudi Arabia 24
+Turkey 20
+United Arab Emirates 22
+United Kingdom of Great Britain and 26
+Northern Ireland
+Tunisia 44
+United States of America 16
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 16 UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 17
+
+<<<PAGE 10>>>
+EIGHT STRATEGIC
+OBJECTIVES
+Although priorities are set out above, there will need to be a complete system
+of support to move from a nation that adopts AI to one that is building and
+exporting it.
+Vision
+To become one of the leading nations in AI by 2031
+1.
+reputation Build a as
+an AI destination.
+Eg. UAI brand.
+Leadership
+through competitive Increase in priority of deployment 2. AI. the sectors assets UAE ecosystem Develop a for fertile 3. AI. improve government services Adopt across 4. lives. AI to
+Eg. Proof-of-concept priority sectors. in Eg. accelerator. Applied AI Eg. challenges. National AI
+AI Activity
+5. 6. 7. 8.
+Attract talent for and future train Bring research world-leading capability Provide and supporting the data Ensure strong
+jobs by enabled AI. target to work industries. with essential infracstructure to become a and governance effective
+test bed for AI. regulation.
+Eg. Public training. AI basic Eg. Key program Thinkers Eg. intrastructure. Secure data Eg. on Intergovernmental artifical intelligence. panel
+Foundation
+The UAE’s first steps will build a strong brand through AI activities that
+demonstrate the UAE as a testbed for AI technology. This will come through
+brokering agreements with international firms to base pilots in the UAE (under
+objective 2); it means coordinating access to domestic data systems applications
+(objective 3); and it will require government to take the lead in providing AI-
+enhanced services (objective 4).
+There are also some early steps to be made in starting to build stronger
+foundations in talent, research, data and governance. Publicly accessible
+AI courses have already begun with large tech partners (objective 5); and
+international discussions on the positive use of AI provide an active platform
+for better governance of these technologies (objective 8).
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 18
+Over time, AI activities will include more significant programs – from
+funding for proof-of-concepts to a domestic AI Accelerator. The
+foundation will also start to grow a new generation of AI-ready talent,
+complemented by regular presence from leading global AI researchers
+in the UAE and through playing a leading role
+in international governance initiatives.
+Colleagues in the UAE Government, international bodies, educational
+institutions and global AI firms will play a significant role in achieving
+some of these objectives. The Office of the Minister of State for
+Artificial Intelligence (henceforth ‘AI Office’) will help broker new
+partnerships, particularly in education and governance. In particular,
+the AI Office aims to support other Ministries to make the most of
+world-leading AI technologies in their projects and policies, as well as
+train a generation of AI-ready talent in the UAE.
+The second half of this report provides more detail of the direction
+under each objective. This includes detail of initiatives that are already
+running, ones that to start over the next 3 years, as well as examples
+of successful policies and projects from other nations that could
+provide templates for UAE policymakers.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 19
+
+<<<PAGE 11>>>
+OBJECTIVE 1:
+BUILD A REPUTATION AS
+AN AI DESTINATION
+To become a global AI leader, the UAE This includes a UAI mark recognizing
+needs to compete with destinations high quality, ethical AI companies. It
+around the world that are also trying would reward safe, efficient, verified
+to attract scarce AI talent and grow AI AI technology with a ‘UAI Seal of
+investment. Boston, London, Beijing, Approval’.
+Shenzhen, Toronto and many other
+places are all vying to be the ‘next The UAI will consist of four levels of
+Silicon Valley’ for AI. approval to include Public Sector Level,
+Private Sector Level, Institutional Level,
+Achieving this objective will require and Product Level.
+a brand that is built on what
+differentiates the UAE: its established The certification system is based
+reputation as a bold innovator. on the highest level of world-wide
+standards that will establish the core
+This reputation already brings requirements in obtaining the UAE
+companies to the country. Seal of Approval. This robust, rigorous,
+SparkCognition, the world-leading AI and comprehensive certification
+firm, recently announced their first methodology will ensure verifying the
+international office outside the US to entities with the best AI technology in
+be based in Dubai. the region.
+This objective relies heavily on The UAE is aiming to host key
+achieving the other seven. Those international conferences and forums
+objectives are necessary but not on AI making it a hub for global experts
+sufficient to deliver the UAE as and entrepreneurs. With this, the UAE
+a destination for AI talent and will become the center of AI startups in
+investment. the region.
+There will also need to be a brand Singapore developed a successful
+campaign that explains and illustrates brand campaign called ‘Smart Nation’.
+the UAE AI offering in a compelling and It demonstrated the connection
+authentic form. This brand will provide between digital innovation and
+a practical means to communicate this national priorities, signaling that the
+to the rest of the world. This has been digital revolution is at the center of
+announced as ‘UAI’. Singapore’s national strategy. A brand
+identity was backed up by regular 5 ,
+UAI Brand substantive indicators of progress in
+The UAE is developing a UAI brand the field.
+and will use this to attract talent and
+business from across the globe to come
+to the UAE to test and develop AI.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 20 UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 21
+
+<<<PAGE 12>>>
+OBJECTIVE 2:
+INCREASE THE UAE
+COMPETITIVE ASSETS IN
+PRIORITY SECTORS
+THROUGH DEPLOYMENT OF AI
+AI has the potential to generate up to algorithms to support its operations.
+AED 335 billion in the UAE economy As the UAE makes the transition
+boosting this by supporting industry to renewable energy supplies and
+pilots in sectors where this kind of more efficient water desalination,
+intervention will create the most there is also an opportunity for AI
+economic or social value. systems to play a fundamental role in
+energy sector innovation. There is an
+This objective details our initial priority opportunity to open up this sector to
+sectors. This effort is complemented more companies, and provide support
+by support for government services for proof-of-concept systems developed
+in objective 4. In the medium to long first in the UAE.
+term, these priority sectors could
+change. The UAE is planning a proof-of-concept
+to utilize AI systems in order to focus
+Existing Assets both internally, to make energy saving
+The largest economic gains from AI will decisions, and globally to understand
+come in significant and mature sectors, supply and demand for oil.
+where the AI potential is also high –
+finance, resources, construction and Energy supply and utilities is also an
+retail trade. area of innovation. From smart grids
+to water recycling, there also needs
+Government has a role to play in to be support for small companies and
+supporting industry to achieve these utilities supplies to test and improve
+gains – helping industries to develop AI this infrastructure.
+where a competitive advantage exists,
+incentivizing global AI firms to locate b. Logistics & Transport: The UAE
+in the UAE and local firms to connect is a globally competitive transit hub.
+globally, and finally by supporting 60 million people pass through Dubai
+business more generally with advice Airport each year; 26 million pass
+to become successful in an AI enabled through Abu Dhabi Airport. Jebel Ali
+world. port is the largest marine terminal in
+In three sectors, there are additional the Middle East and provides market
+national assets or need for innovation access to over 2 billion people. Airport
+that make them priorities: and port management companies
+from the UAE continue to expand their
+a. Resources & Energy: The UAE is management of overseas facilities.
+the 5 th largest exporter of oil in the The UAE’s peninsular location between
+world. The existing extraction industry South Asia and East Africa provides
+already uses modelling software and an enduring advantage. There is an
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 22
+opportunity to make the most of these The opportunity in this sector is to
+assets – facilitating test beds for new create partnerships that can boost
+technologies in these locations by tourist numbers in the UAE, where
+deploying AI solutions for air traffic those tourists have AI-driven schedules
+management, baggage handling, and or use automated assistants during
+airplane boarding.. their stay.
+Demonstrator projects that make the a. Healthcare: Government does not
+most of these physical and digital own the healthcare industry in the
+assets in logistics and transport will be UAE, but it plays a significant role
+funded. in it. Dubai Health Authority’s new
+Dubai Genomics program hopes to
+c. Tourism & Hospitality: Tourism bring population-scale whole-genome
+is a highly visible, successful export sequencing to the Emirate. The aim is
+sector for the UAE. There is a particular to use the diverse genetic community
+opportunity to integrate services in the UAE as a resource for new
+attracting tourists to the UAE and the scientific studies, which make it
+packages that are offered once they easier to predict risks associated with
+are here, including business travelers genetic-related illnesses. This kind
+and those on short stopovers. of study, and similar uses of patient
+data from UAE hospitals, could lead to
+The greatest opportunity in Tourism novel opportunities for digital health
+& Hospitality comes from innovations innovation based in the UAE.
+that have potential for spillover into
+other customer service sectors. AI can The opportunities will most likely
+be utilized to predict tourist’s needs be low in number but some could
+and provide customized services. be world-leading or have significant
+impact on the care of individuals with
+Emerging Sectors rare diseases. For example, testing
+There are three other sectors, diagnostics in a clinic that has access
+where the UAE has different kinds to the latest monitoring technology,
+of advantage – these are not about detailed historical patient data and
+existing scale but pockets of a diverse population could provide a
+opportunity that are already visible. rare asset for healthcare companies.
+There have smaller, but valuable data There is also an opportunity to focus
+assets; fast-growth and entrepreneurial on diseases that are prevalent in the
+activities or areas where government region, which receive relatively little
+are taking a lead in the sector. attention from global pharmaceutical
+companies.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 23
+
+<<<PAGE 13>>>
+The AI Office is most interested in b. Cybersecurity: Historically, the UAE
+providing access for companies and has attracted the regional hubs for
+researchers to hospital and national large technology companies like SAP
+databases, where their work could or Microsoft, which often locate to free
+develop specialist capability in zones within the city. More recently,
+diagnostics that use AI, particularly for the UAE has grown or attracted smaller
+common diseases in the region. cybersecurity firms.
+There is significant potential benefit
+The AI Office has funded research for government in developing better
+into developing an AI algorithm for cybersecurity for their own services
+detecting Tuberculosis in patients via and for making the UAE a secure
+diagnosis of X-ray data and the pilot environment for business. There is also
+was launched at the United Nations a strong entrepreneurial segment in
+World Data Forum 2018. cybersecurity, which the government
+wants to encourage.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 24
+There will be more than 7.5 billion establish UAE’s credentials as a world
+Internet users by 2030 (90% of leader in AI and act as a catalyst to
+the projected world population of attract further talent and investment.
+8.5 billion). Like street crime, which Focusing efforts in industries with an
+historically grew in relation to obvious potential for AI development,
+population growth, similar evolution commercialization and export exists
+of cyber crime is being witnessed with will maximize the likelihood of success
+projected damage costs to hit USD and the return on investment.
+6 trillion annually by 2021. Hence,
+cyber security is a big investment
+that requires a priority considering
+the global shift towards maintaining
+safety. Over the next five years, the
+global spending on cyber security will
+cumulatively exceed USD 1 trillion 7 .
+Supporting pilots that demonstrate
+new cybersecurity approaches in the
+UAE first. There is also interest in
+community-building and skills-building
+programs for SMEs and local talent
+that focus specifically on AI as a risk or
+opportunity for cybersecurity.
+Proof-of-Concept Support
+in Priority Sectors
+Within these five priority sectors,
+the UAE government will fund or
+broker pilot projects. These proofs-of-
+concepts could be designed by public
+sector, private sector or consortia.
+Funding will depend on how well
+proposed pilots map onto the reasoning
+for each priority sector as detailed
+above. For example, the AI Office is
+working with various private sector
+companies to develop pilots that use
+quantum computing to support health
+diagnostics and global energy supply
+management.
+Developing AI technology in the UAE
+will help the UAE diversify its economy,
+enhance productivity and find new
+sources of growth. It will also firmly
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 25
+
+<<<PAGE 14>>>
+OBJECTIVE 3:
+DEVELOP A FERTILE
+ECOSYSTEM FOR AI
+A combination of funding, knowledge, fund and the UAE Artificial Intelligence
+and strategic support will be needed to and Blockchain Council (see objective
+develop a domestic AI ecosystem. This 4) could support companies that
+starts with better access to local data need access to government data or
+infrastructure and funding for projects partnerships with Government.
+that make the most of this which will
+lead to opportunities for building new The AI market is estimated to grow
+companies. Once these elements are in to USD 60 billion by 2021, with China
+place, there needs to be incentives for alone aiming to create a USD 150
+world-leading products and services to billion market by 2030 8 . The UAE
+be developed in the UAE. will need to accelerate domestic AI
+commercialization in order to capture
+There are difficulties and uncertainties its share of this growing market. There
+in developing algorithmic services. AI are currently an estimated 2,600 AI-
+systems often require coordination focused startups globally, but the vast
+across several locations, firms or majority of them are in America and
+industries. They also require trusted China, along with economies like the UK
+partners in order to automate products and Japan 9 .
+and services.
+The UAE has an opportunity to become
+Governments can play an important a competitive regional hub for AI
+coordinating role, providing access to entrepreneurs through providing a
+networks, data and finance that can supportive ecosystem. A developed
+help overcome these barriers. ecosystem of local startups will ensure
+that AI solutions are catering to the
+AI Network market needs of the UAE economy,
+In order to encourage more research, rather than being reliant on adapting
+collaboration and commercialization imported ideas and products.
+local expertise will be aggregated
+through the establishment of a network
+of researchers, industry experts and
+policy experts from across the UAE.
+Funding for AI research and companies
+could be provided according to priorities
+identified by the group, backed by
+evidence from a survey of regional AI
+activities.
+The Mohammed bin Rashid Innovation
+Fund has AED 2 billion to support local
+innovators. Collaboration between the
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 26
+Applied AI Accelerator
+The AI Office will support the
+development of a domestic AI startup
+and product development ecosystem
+through incubator funds, mentoring,
+and publication of shared knowledge.
+Zeroth.AI, a Hong Kong based AI
+accelerator, provides USD 120,000
+in seed capital to companies in the
+program for exchange for 10% equity
+stake. They also provide mentoring
+and support to get a long-term visa in
+Hong Kong. Another example, this time
+of a government supporting industry
+development, is in AI Singapore’s
+100 Experiments project. The project
+funds researchers and academics
+with up to USD 250,000 to work on
+industry specific problems for which
+AI technologies may be quickly built,
+but without the need for time and
+resource-consuming research.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 27
+
+<<<PAGE 15>>>
+AI Incentive Scheme for Overseas Companies
+Greater FDI by foreign firms will be a key enabler of industry development,
+bringing technology and skills to the UAE. The scope for greater FDI is real. 70%
+of global executives believe technological change will lead to an increase in global
+FDI 10 . While the UAE is seen as a promising source of FDI, it is not seen as a top
+destination for FDI investment. Planned relaxation of foreign investment laws and
+improving reputation for ease of doing business should facilitate greater FDI 11 .
+Incentives will be developed to encourage UAE firms to partner with global AI
+technology firms to foster greater links into global value chains and enable
+technology transfer from international firms. The incentives will also motivate
+international companies to set up regional offices in the UAE or relocate here.
+For example, a new cyber research center in Stuttgart and Tubingen, Germany
+(the Max Planck Society’s Institute for Intelligence Systems) attracted foreign
+investment from Amazon leading to an estimated 100 jobs over the next five years
+and providing EUR 420,000 per year to fund research students. Foreign investors
+were driven by locating near this known center of talent, which previously had
+not engaged with industry partners. Although the UAE does not have this kind of
+strong AI talent hub, it is building attractors that will grow the technical community
+here quickly.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 28
+Business Support for UAE AI Firms
+Once local systems and companies are in place, the next step is to form more
+ambitious UAE presence in global markets.
+Creating global markets often requires investments that are speculative (e.g.
+international trips, marketing campaigns) or require coordination
+(e.g. trade missions, joint ventures). This can often be difficult for individual
+businesses to undertake. Similarly, investments in new products require large-
+scale investments, which can carry too much risk for any one investor.
+Governments can help business solve this problem by offering guidance,
+financial support, and by acting as a coordinator. Providing support and guidance
+will overcome knowledge barriers to developing AI solutions and strengthen
+connections into international markets, increasing exports and growth.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 29
+
+<<<PAGE 16>>>
+OBJECTIVE 4:
+ADOPT AI ACROSS CUSTOMER
+SERVICES TO IMPROVE
+LIVES AND GOVERNMENT
+Government can play a strong role in ideas will receive funding, mentoring
+making sure AI delivers the greatest and access to data. Importantly, the
+public value, by making citizens safer, program will have the potential to
+healthier and happier. demonstrate the benefit of AI to the
+UAE population and inspire the nation
+The UAE also faces significant social to embrace AI to make lives better.
+and economic challenges, where the
+outcomes for the population are poor UAE Artificial Intelligence
+compared to other countries. For and Blockchain Council
+example, high rates of obesity and
+heart disease, high rates of traffic AI can also be used to improve the
+fatalities, poor air quality and poor experience and cost of government
+education outcomes. Using AI to better transactions and services. There will be
+respond to these challenges has huge fewer time-consuming administrative
+potential benefits. There is a role for processes, fewer errors, and more
+Government in supercharging this – convenient services.
+providing the focus, resources and drive
+to solve these challenges. Building on a successful generation
+of digital government initiatives,
+National AI Challenges the UAE has an opportunity for
+global leadership. But government
+A single program could be set up to entities need support from political
+support the best ideas from across leaders to move key services – such
+government, universities and the as tax filings, applications, regulatory
+private sector, which solve the UAE’s compliance checks, payment of fines –
+most pressing challenges using AI. In to interoperable digital platforms, with
+Australia, the government recently high-quality, complete and accessible
+launched a National Missions Program, data.
+beginning with making the nation the
+healthiest in the world. This included The UAE Artificial Intelligence
+a step-change increase in investment and Blockchain Council includes
+in national genomics and personalized representatives from all emirates
+medicine capability and its integration on both federal and local levels. The
+into medical research and healthcare Council’s main objective is to identify
+systems. how and where AI can be incorporated
+in government and what supporting
+In similar fashion, a nationwide infrastructure it requires.
+program to tackle the UAE’s distinctive
+challenges will be launched. The best
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 30 UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 31
+
+<<<PAGE 17>>>
+OBJECTIVE 5:
+ATTRACT AND TRAIN
+TALENT FOR FUTURE
+JOBS ENABLED BY AI
+A recent study commissioned for the was one in administration i.e. a role
+2018 World Government Summit that may not exist in the future.
+in Dubai argued that for six Middle
+East countries, 45% of the existing These predictions could prove
+work activities in the labor market inaccurate. Working practices in the
+are automatable today based on UAE are often different to US job
+current technologies. This average is descriptions, which are the ones
+slightly below the global average of used to estimate how work can be
+50% 12 . The same study shows that automated. At the same time, the
+this risk is higher in sectors when growing youth population in the region
+employees perform routine tasks like and dominance of job-related visas
+in manufacturing and transportation. in the UAE could have the greatest
+In the arts, education and healthcare, effects on the underlying dynamics of
+where human interaction or creativity is the workforce.
+more important, the risk is much lower.
+Given this, there is a significant low-
+For the UAE, around 43% of existing skilled population whose job can easily
+work activities have the potential be changed by automation, but who
+to be automated across key sectors currently have few skills to make the
+such as administration, government, most of these changes.
+manufacturing and construction. With
+around 70% of Emiratis employed in the 40% of the UAE workforce has good
+public sector, retraining of government digital skills 14 . This is less than the
+workers is particularly critical. It has 56% of people with good digital skills
+been estimated that almost 300,000 in the UK, the top rated-nation in the
+jobs in the UAE in the Administrative AI-Readiness Index 15 .
+and Support and Government sector
+may be impacted by automation, with For most of the population, developing
+around 125,000 of these jobs held by better digital skills and basic
+UAE nationals 13 . This will have a major understanding of AI will help them
+impact on the public sector workforce make better decisions in an economy
+and needs to be carefully managed, where automation technologies enter
+with a 2016 survey of Emirati workers the workplace.
+finding the ideal future role for 54%
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 32
+Digital Skills in the UAE and UK
+Unskilled Novice Competent Expert
+UAE 15 45 35 05
+UK 07 37 46 10
+Unskilled Novice Competent Expert
+Public AI Training PhD places at any one time in AI and
+Free courses are being run for UAE related disciplines, by 2025. In order
+residents to raise awareness and to compete technically on a global
+understanding of AI technologies. The scale the UAE must also be ambitious
+UAE AI Summer Camp took place in the in its targets, to that effect, at the
+summer of 2018 and it supports the February 2018 World Government
+efforts of future knowledge transfer Summit, the Minister of State for
+and building a generation capable of Artificial Intelligence announced that
+adopting advanced technologies in the UAE has the intention to produce
+developing solutions for various future world-class AI talent. This will be
+challenges. Over 5000 UAE residents done through upskilling 1/3 of the
+received specialized training on the UAE’s STEM graduates per year (2000
+fundamentals of AI with hands-on students).
+experience .
+Given the public sector is a major
+Upskilling Students employer and potential user of AI in
+There student small student is population. a similar population, opportunity The UAE but has in a high the a the specific employees. UAE, training The AI Office for government has also started
+percentage areas: ICT , engineering (22%) are in and core natural STEM Government Training
+sciences. Upskilling STEM graduates The AI Office is offering more advanced
+with specialist courses will provide courses for Government employees
+the fastest short-term solution to starting Q4 2018, focused on skills
+increasing the number of AI experts. needed to work with them being the
+This upskilling will also provide a AI Experts (ambassadors) in their
+stronger undertake to to develop build AI pipeline post-graduate systems. the pool of of students UAE training talent able in able to AI entities. complete to ensure in government their that current These a capstone 100% - require job. Director-General, of The project senior participants aim leadership is related to to
+Ministerial and Senior-Ministerial levels
+The United Kingdom has recently - are trained and versed in AI, with
+stated an aggressive target of having more junior government employees
+at least 1,000 government supported being trained on a more ad hoc basis.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 33
+
+<<<PAGE 18>>>
+This illustration summarizes how skills training
+could fit together across different segments of
+the labor market.
+Workers with low AI experts (0.2%)
+digital skills Professionals Funding secondments
+(60% of the workforce) with expert overseas
+digital skills (5%) Short couses on
+specific techniques
+Professionals with digital
+competence (35%)
+Career training for automation those advice services at risk and of Courses and concepts computational on basic digital Project-based opportunities computational using learning concepts
+Apprenticeship Career advice for programmes students Adult Students
+Summer short courses
+Scholarships
+Schools
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 34
+Professional Upskilling
+There is also an opportunity to take professionals with expert digital and analytic skills and
+provide them with the training needed to become specialists in AI. In the New Generation of
+Regional Talent section of this AI Strategy, the strong segment of professionals in the region
+with operational and analytical skills was highlighted. It is the AI Office’s aim to help upskill
+these individuals. Upskilling existing professional workers in the UAE could include specialist-
+training, secondments and study tours overseas.
+Employment Transition Support
+Skills training for 60% of the workforce with low digital skills would benefit from more robust
+data on current skills in the labor force and current job openings. The AI Office supports the
+Minister of State for Higher Education and Advanced Skills in their efforts to improve this data
+collection, and champions efforts to develop a series of career advice tools and services to
+help current and future workers make more informed choices.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 35
+
+<<<PAGE 19>>>
+OBJECTIVE 6:
+BRING WORLD-LEADING
+RESEARCH CAPABILITY
+TO WORK WITH TARGET
+INDUSTRIES
+This objective is concerned with without the overheads of establishing
+building the wider knowledge a new university-scale institution. The
+production in the UAE, including AI Network in Objective 3 will help
+university and commercial R&D. support similar coordination.
+This will need to include increasing
+investment in research and encouraging Even in countries with a well-
+world-class academics to work in the established research base, AI experts
+UAE. are in short supply and highly
+attractive to industry. For example,
+Investing in AI R&D capability is a 65% of Google DeepMind research hires
+necessary first step. The US, France, came from academia 16 . AI ideas are
+UK and China have embraced strategic still emerging and new technologies
+national plans to boost AI’s share are still finding their way to industry.
+of its R&D investments. The UAE is Governments are investing heavily in
+ranked 35 th in the world for overall R&D AI, to supplement but by no means
+investments. match significant investment by private
+companies.
+There are researchers in UAE
+institutions developing or modifying The US and China are world-leaders in
+algorithmic or automated technologies. developing domestic research capacity.
+To provide a targeted boost to R&D in This dominance is visible in AI research
+AI, the focus will be on supporting and output, where the countries also
+expanding the research of this small produce the most number of original
+community. research papers on AI 17 .
+The UK’s national institute for data Countries with fewer researchers are
+science and artificial intelligence was still able to have research impact by
+created as a partnership between building capacity in strategic areas.
+centers of excellence at existing Countries like Canada and Spain have
+universities. Five founding universities already developed hubs in AI-related
+– Cambridge, Edinburgh, Oxford, UCL research.
+and Warwick – and the UK Engineering
+and Physical Sciences Research Council
+created The Alan Turing Institute in
+2017. It provides coordination and
+support for the research community,
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 36 UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 37
+
+<<<PAGE 20>>>
+Percentage of population working as
+full time researchers in science,
+technology, and innovation 18 . The not yet UAE established is a young a country strong that academic has Objective this R&D network. 3 will provide the platform for
+tradition to provide a pipeline of world
+class researchers. It will need to look Key Thinkers Program
+Korea 0.69% for talent. other With ways more to access than half research the world’s A to program visit the to UAE attract will be key initiated. AI thinkers
+Singapore 0.66% population just a five hour flight away, These key AI thinkers will participate
+Norway 0.59% the global UAE research is in a prime talent position to visit the to attract UAE in universities workshops and and businesses. lectures with local
+Netherlands 0.45% to knowledge. help build capacity and share their AI Key incentives Thinkers to will run research also be provided projects with in
+UK 0.44% partnership with these local bodies.
+Short-term opportunities for leading AI
+Germany 0.43% professors to work and experience the In line with objective 4, improving
+Canada 0.43% potential the UAE to in attract the UAE leading may also professors support lives, of AI, and The objective AI Office will 8, good also governance want to
+USA 0.42% in the medium to longer term, and recognize and reward AI research with
+Australia 0.41% develop Saudi Arabia’s UAE university Center for capacity. Complex the award greatest for programs value to with society. outstanding An
+France 0.40% Engineering between the Systems Saudi Government is a partnership governance social impact frameworks would be a or helpful the greatest
+New Zealand 0.38% and MIT, creating a flow of expert incentive.
+academics to Saudi Arabia.
+Greece 0.32% AI Library
+Russia 0.31% National Virtual AI The research gap can be closed if the
+Spain 0.26% Institute To ensure this increase in investment benefit with those of research who have can an be interest shared in AI.
+Italy 0.20% is well targeted, the AI Office will In order to boost further innovation,
+survey current local R&D capacity. This the AI Office will work on creating an
+UAE 0.19% will help identify options for what is open-access digital library of research
+China 0.12% required that can and be directly how best applied to boost to industry, R&D and This papers will be in a first-of-a-kind both English and initiative Arabic.
+Brazil 0.07% providing a medium-longer term to boost the research sector in the
+solution to addressing the UAE’s R&D region. The UAE will also endeavor to
+South Africa 0.04% gap. Following the survey, the UAE will create accessible summaries of UAE
+India 0.02% launch with stakeholder a National partners Virtual AI to Institute aggregate government programs in order funded to AI help research encourage and
+Kuwait 0.01% the best local and global expertise the development of AI solutions. The
+in the region, and to encourage AI Library will be a joint collaboration
+more R&D activity, collaboration and between academia, industry and
+commercialisation. The AI Network in government.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 38 UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 39
+
+<<<PAGE 21>>>
+OBJECTIVE 7:
+PROVIDE THE DATA
+AND SUPPORTING
+INFRASTRUCTURE
+ESSENTIAL TO BECOME
+A TEST BED FOR AI
+Governments around the world are invest into creating a robust data
+increasingly recognizing the value of infrastructure.
+the vast data sets they collate. Machine The UAE’s ambition is to create a
+learning models need access to training data-sharing program, providing shared
+data sets, and open data can also be open and standardized AI-ready data,
+used to test and improve AI systems’ collected through a consistent data
+performance. standard.
+The UAE has taken steps towards The X-Road platform in Estonia
+opening data to improve transparency, supports access and combination of
+but still significantly lags behind other government and private databases,
+countries in the number of open data setting the stage for the application
+sets it releases. 537 datasets are of machine learning tools. The data
+currently available, whereas Turkey solution saves citizens over 800 years
+has shared 1,280 and Canada has over of working time per annum.
+10,000.
+Secure Data
+Data Sharing Infrastructure
+The UAE has an opportunity to become A secure data infrastructure will be
+a leader in available open data for necessary to facilitate data sharing,
+training and developing AI systems. and manage privacy concerns. Investing
+The greatest advantage that the in a single AI data infrastructure makes
+UAE has is in its diversified culture, it easier to do this efficiently, and
+with more than 200 nationalities makes it simpler to access data relevant
+residing in the UAE. Given the unique to research or developing new products
+mixture of cultures in the UAE, the and services.
+data sets that the country holds is
+impeccable. This data in combination Some countries have already
+with machine learning can aid in experimented with virtual data
+accurately diagnosing diseases such libraries. Australia’s SURE (Secure
+as Tuberculosis (TB) using Artificial User Research Environment) allows
+Intelligence. The UAE realizes that researchers to access data in hospitals,
+the oil of the future is data and will
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 40
+general practice and cancer registries.
+While designed to handle health data,
+it is now being used by other agencies
+with sensitive data, e.g. the Australian
+Taxation Office and the Australian
+Department of Social Services. SURE
+offers a data repository service, where
+a user can purchase secure, hosted
+space for multiple datasets and projects
+and set their own data governance
+framework, if approved by SURE. SURE
+also offers single project workspaces
+where SURE manages both the data
+governance and technical aspects
+of hosting. In these cases, a user
+must seek research ethics committee
+approval for the research before a
+workspace will be granted.
+Beyond national datasets, there
+is also a need for data protection
+and authentication as part of good
+corporate practice in the UAE. As the
+consultative group under objective 8
+develops, they will begin to address
+these issues. Europe’s General Data
+Protection Regulation includes new
+rights for consumers; it provides
+an opportunity to re-consider how
+consumer data is handled, even for
+customers who are not European
+citizens.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 41
+
+<<<PAGE 22>>>
+OBJECTIVE 8:
+ENSURE STRONG
+GOVERNANCE AND
+EFFECTIVE REGULATION
+The speed of developments in AI is a digital disruption.
+challenge for governance. With vast Cyberwarfare capability will continue
+research efforts around the globe, it to grow, meaning that cybersecurity
+is difficult to ensure this technology will become increasingly important.
+is developed in a safe and ethical In the absence of a coherent national
+environment. strategy, cybersecurity would be
+developed on an ad hoc basis. This
+As Governments and leading AI is inefficient and risks leaving gaps.
+thinkers around the world grapple This will be addressed through the
+with this challenge, there is an governance review.
+opportunity for the UAE to learn from
+the best and collaborate with others National Governance
+to ensure effective governance and Review
+regulation of AI, both domestically and
+internationally. The UAE Artificial Intelligence and
+Blockchain Council will add to its remit
+The UAE has the ambition to take a to review national approaches to issues
+leading role in the development of such as data management, ethics and
+responsible AI and advancing the cybersecurity. They will also review the
+regulation of AI. For example, the UAE latest international best practices in
+has an important contribution to make legislation and global risks from AI.
+to this global discussion by connecting Furthermore, the Council will ultimately
+abstract discussions to pilots run by, or oversee the implementation of the AI
+in partnership with government. Strategy in the UAE.
+This will also mean working to make Other countries have developed
+sure the UAE has the legal environment advisory structures that combine
+to support innovation in general expertise in technical fields and
+and the adoption of AI in particular. regulation. The 2016 White House
+Innovations in AI technology often Artificial Intelligence Strategy formed
+require rapid changes in regulatory a standing committee consisted of
+settings and can create risks to society. regulators and industry experts.
+The adoption of interconnected data California’s Little Hoover Commission
+systems and the growing dependence is currently studying the impact of
+of major industries on software also AI on regulatory settings through a
+makes an economy more vulnerable to committee of experts. France has
+created a national AI ethics committee,
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 42
+as well as ethics-by-design training Intergovernmental Panel
+for tech developers to build ethical on Artificial Intelligence
+considerations into their projects.
+A natural evolution of the Roundtable
+Globally, the UAE has begun work on a is in the formulation of an
+number of initiatives to help develop intergovernmental body, dedicated
+responsible AI. to providing a mechanism for
+governments and private companies to
+During the World Government Summit better understand AI and its impact on
+in February 2018, over 100 leading societies in order to help give a solid
+experts at the inaugural Global framework for future regulation, in a
+Governance of Artificial Intelligence more tangible and enforceable manner.
+Roundtable were hosted. This In March 2018, President Macron, at
+collection of AI experts debated how the launch of the French Artificial
+governments could best navigate the Intelligence Strategy, announced
+challenges posed by the rapid rise of AI. a Artificial desire to Intelligence” establish an – referring “IPCC for to the
+Second Global Intergovernmental Change. The UAE has Panel expressed on Climate
+Governance of Artificial a desire to work with France and
+Intelligence Roundtable other governments in creating the
+For the 2019 World Government foundations for such a body. The AI
+Summit, The AI Office is working with Office is actively working toward
+UNESCO, OECD, IEEE and the Council making this happen.
+on Extended Intelligence in identifying
+the foremost experts and themes to
+explore. All of these working groups
+will then present their outcomes at a
+High Level Ministerial Panel composed
+of the world’s foremost Minister’s of
+Digital, Technology and ICT who are
+responsible for the development and
+use of AI in their countries.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 43
+
+<<<PAGE 23>>>
+CONCLUSION
+“We, in the UAE, have no such word as “impossible”;
+it does not exist in our lexicon. Such a word is used
+by the lazy and the weak, who fear challenges
+and progress. When one doubts his potential and
+capabilities as well as his confidence, he will lose the
+compass that leads him to success and excellence,
+thus failing to achieve his goal.”
+His Highness Sheikh Mohammed bin Rashid Al Maktoum
+UAE Vice President, Prime Minister and Ruler of Dubai
+The UAE is unlike any other country in its diversified population, comprising of
+unique talents – we aim to give this human potential the best opportunities to
+nourish and flourish. Given this human potential, the UAE has always aimed at not
+just being better, but to become the best.
+The AI National Strategy is a cornerstone of the UAE Centennial 2071 and is a
+major variable in the overall equation. It will bring transformation to a new level
+by 2031 and set the foundations for future generations in the UAE to become the
+best.
+As one of the first movers in paving the path for AI nationally, a plethora of
+challenges is certain to arise, but we are true believers in that nothing is
+impossible in the UAE. We are a country that is known for tackling challenges
+head on, creating new opportunities, and deploying innovative solutions.
+As Minister of State for Artificial Intelligence, I aim to catalyze the responsible
+development of AI within our country, in order to help us reach the UAE Centennial
+2071 – and to act as an inspiration for other nations to harness this technology
+for the betterment of humankind.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 44
+REFERENCES
+1: Futurism.com, “An Inside Look at the First Nation With a State Minister for Artificial
+Intelligence” (2017).
+2: McKinsey & Company, “The Future of Jobs in the Middle East” (2018). SOURCES:
+Nicholas Crafts, “Steam as a general purpose technology: A growth accounting
+perspective,” Economic Journal, volume 114, issue 495, April 2004; Mary O’Mahony
+and Marcel P. Timmer, “Output, input, and productivity measures at the industry level:
+The EU KLEMS database,” Economic Journal, volume 119, issue 538, June 2009; Georg
+Graetz and Guy Michaels, Robots at work, Centre for Economic Performance discussion
+paper 1335, March 2015; McKinsey Global Institute analysis.
+3: Data from UAE FCSA National Accounts Estimates Tables 12, 13 and 15.
+4: LinkedIn data, analyzed for: World Economic Forum, “The Future of Jobs and Skills in
+the Middle East and North Africa Preparing the Region for the Fourth Industrial
+Revolution” (2017).
+5: Analysis by Bayt.com data librarians.
+6: UNESCO Institute for Statistics, latest data for each nation (2015 onwards).
+7: Cybersecurity Ventures Official Annual Cybercrime Report.
+8: Forrester, “Predictions 2017: Artificial Intelligence Will Drive The Insights Revolution”
+(2016) and Government of China, “A Next Generation Artificial Intelligence
+Development Plan” (2017).
+9: Tencent, “Global AI Talent White Paper” (2017).
+10: UNCTAD, IPA survey (2017).
+11: World Bank, Ease of Doing Business Index (2018).
+12: McKinsey & Company, “The Future of Jobs in the Middle East” (2018).
+13: Ibid
+14: Digital skills classifications based on our team’s analysis of occupations and
+classifications with data from UAE Labor Force Survey. Additional data from the UK
+ONS Labor Force Survey and Digital Skills Taskforce and McKinsey & Company, “The
+Future of Jobs in the Middle East” (2018). 2030 projection based on estimated
+historical rate of change.
+15: Oxford Insights, AI readiness Index (2017).
+16: Nature, “AI talent grab sparks excitement and concern” (2016).
+17: Based on analysis of Elsevier/ Scopus data. Times Higher Education, “Countries and
+Universities leading on AI research” (2017).
+18: Based on latest UNESCO data. 2015 data for majority of countries.
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 45
+
+<<<PAGE 24>>>
+www.ai.gov.ae
+UAE NATIONAL STRATEGY FOR ARTIFICIAL INTELLIGENCE 2031 | 46
+

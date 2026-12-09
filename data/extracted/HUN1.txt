@@ -1,0 +1,111 @@
+<<<PAGE 1>>>
+Hungary’s National AI Strategy
+2020-2030
+András HLÁCS
+Digital Counsellor at the Premanent Delegation of Hungary to OECD &
+Co-Chair of the OECD Network of Experts on AI working group on policies for AI
+22/06/2021
+
+<<<PAGE 2>>>
+HUNGARY’S ARTIFICIAL INTELLIGENCE STRATEGY 2020-2030
+Coordination, governance mechanism
+strategic vision and policy actions
+08/09/2020 announced in a
+Governmental Decree
+Preparation Implementation Monitoring
+2018-2020
+
+<<<PAGE 3>>>
+HUNGARY’S ARTIFICIAL INTELLIGENCE STRATEGY 2020-2030
+Objectives and priorities
+ Objectives
+ To support and boost AI value chain
+ To strengthen the foundation pillars of the Hungarian AI ecosystem
+ To provide policy actions for specific sectors
+ To present transformative programs with long term goals such as tackling the COVID-
+19 crisis and climate change
+ Priorities
+ Stakeholder participation and consultation
+ Business innovation and technology transfer
+ Public research capabilities, skills
+ Environmental challenges
+ International cooperation on Science Technology & Innovation
+
+<<<PAGE 4>>>
+HUNGARY’S ARTIFICIAL INTELLIGENCE STRATEGY 2020-2030
+Transformative
+programs Introduction Energy optimalization Network Data wallet automated AI supported Automated Climate
+of focusing on and customer personal administrative driven
+autonomous personalized service in competence procedure in
+systems renewable energy data services Hungarian development Hungarian agriculture
+sources
+Development of AI Sectoral efficiency increase
+focus Industry)
+and Technological Machine Intelligent Detection manufacturing and Recognition Manufacturing
+Sectoral (Priority NLP Reliable technology AI Healthcare Agriculture Logistics Mobility
+Anonymisation Public Administration Energy industry
+Mathematical foundation of AI
+Preparation of
+Regulatory
+widespread Founding Pillars Data Triggering economy the Innovation R&D AI Application adaption Competence Society and Infrastructure Development Frameworks and Ethical
+Development
+AI value chain Frameworks
+
+<<<PAGE 5>>>
+HUNGARY’S ARTIFICIAL INTELLIGENCE STRATEGY
+Funded initiatives
+
+Ex ante
+ AI Lab, AI EDIH- network, stakeholder forum
+ Grants for business R&D and innovation, Dedicated R&D procurement
+fund
+ Corporate AI experimental and support fund
+ AI Innovation Centre
+ Climate-driven agriculture
+
+Ex post
+ Innovation Award for the Application of AI
+
+Budget: national and European funding
+
+<<<PAGE 6>>>
+HUNGARY’S ARTIFICIAL INTELLIGENCE STRATEGY IS IN LINE WITH THE OECD AI PRINCIPLES
+1. Promoting investment in AI R&D 2. Ecosystem
+• strengthening the foundation pillars of the Hungarian AI • Strengthening ecosystem
+ecosystem o Building network - Innovation Centre for Artificial
+o Establish the data economy- promote & support the Intelligence
+secondary usage of datasets to support AI research • Human capacity building, public awareness campaigns
+environment o AI Challenge - education, awareness
+o Research development and innovation (R&D&I) • Transformativeprograms that offer direct benefits to
+o AI uptake & supporting application by SME’s citizens
+o Education and competence development o autonomous systems and self-driving vehicles
+o Infrastructure deployment o health-consciousness in a digital world
+o Regulatory and ethical framework o climate-driven agriculture
+• public (long term) and private investment in R & D -ex ante o data-wallet and personalized services
+funding o AI-supported development of personal competences
+• strengthening the foundation pillars of the Hungarian AI o automated administration procedures in Hungarian
+ecosystem energy networks focused on renewable sources of
+energy
+
+<<<PAGE 7>>>
+HUNGARY’S ARTIFICIAL INTELLIGENCE STRATEGY IS IN LINE WITH THE OECD AI PRINCIPLES
+3. Policy environment 4. International cooperation for trustworthy AI
+• To provide policy actions for specific sectors and • OECD ONE AI
+technology fields • European Commission
+o o o manufacturing healthcare education • • European Digital Europe Digital Program Innovation Hubs (EDIHs)
+o agriculture
+o public administration
+o transportation
+o logistics and energy
+• The Hungarian AI Coalition – stakeholder
+consultation forum with expert groups
+• Existing policy framework
+o Digital Education Strategy
+o Digital Start-up Strategy of Hungary
+o The Digital Export Development Strategy of Hungary
+o National Digitalisation Strategy (2021-2030)
+
+<<<PAGE 8>>>
+Thank you for your kind attention!
+andras.hlacs@mfa.gov.hu
+

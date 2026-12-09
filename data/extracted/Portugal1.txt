@@ -1,0 +1,1440 @@
+<<<PAGE 1>>>
+AI PORTUGAL 2030
+AI PORTUGAL
+2030
+PORTUGUESE NATIONAL
+INITIATIVE ON DIGITAL SKILLS
+An innovation and growth strategy
+to foster Artificial Intelligence in
+Portugal in the European context
+1
+
+<<<PAGE 2>>>
+AI PORTUGAL 2030
+Promoted through the Coordination Office of INCoDe.2030 Initiative in close cooperation with the Portuguese
+Science and Technology Foundation (FCT), The Portuguese Innovation Agency (ANI), Ciência Viva and the
+Portuguese Agency for Administrative Modernisation (AMA).
+2
+
+<<<PAGE 3>>>
+AI PORTUGAL 2030
+AI PORTUGAL
+2030
+PORTUGUESE NATIONAL
+INITIATIVE ON DIGITAL SKILLS
+An innovation and growth strategy to foster Artificial
+Intelligence in Portugal in the European context
+3
+
+<<<PAGE 4>>>
+AI PORTUGAL 2030
+a dynamic and evolutive process
+MARCH 2018
+7 DECEMBER 2017 launching of “FCT´s Mobilising
+First National programme to foster AI in the
+Forum on public administration”, through a
+Digital INCoDe.2030, including Skills specific - JANUARY preparatory 2018 competitive promoted by call FCT; for R&D projects
+sessions on AI meetings and
+consultations
+for developing
+new research OCTOBER 2018
+SEPTEMBER 2016 activities and presentation of 19 R&D
+initial preparation further developing projects funded by FCT,
+of INCoDe.2030, competences in under the ”FCT´s Mobilising
+a national AI within Public programme to foster AI in
+initiative to foster Administration in public administration”
+digital skills Portugal
+JANUARY 2018 APRIL 2018
+Portugal Portugal signs
+APRIL 2017 participates actively the “European AI
+formal launching of in the preparation declaration”, during
+INCoDe.2030, with five of the “European the second EU digital
+lines of action: inclusion, AI declaration” Day, Brussels
+education, qualification with the EC´s DG
+for employment, Connect
+specialisation and
+research FEBRUARY 2018
+Identification and OCTOBER 2018
+launching of four kick-off for a
+pilot R&D projects to specialised team
+foster AI within Public to prepare an AI
+Administration, in close Portugal 2030 strategy
+interaction between within the scope of
+FCT and AMA INCoDe.2030
+4
+
+<<<PAGE 5>>>
+FEBRUARY 15 TH , 2019
+presentation and public
+discussion of the AI Portugal
+2030 strategy at FCUP,
+JANUARY – FEBRUARY 2019 Porto, with representatives
+consultations with different of research centres working
+entities and business on AI
+enterprises
+MARCH 1 ST , 2019
+“FCT´s Mobilizing
+FEBRUARY 1 ST , 2019 programme to
+presentation and expert foster AI in public
+discussion of the AI Portugal administration”,
+NOVEMBER 2018 2030 strategy at Carnegie through a
+preparatory meetings Mellon University, Pittsburg, in competitive call
+and consultations the context of the Carnegie for R&D projects
+for AI Portugal 2030 Mellon-Portugal Programme promoted by FCT
+strategy – second edition
+FEBRUARY 25 TH , 2019
+JANUARY 14 TH , 2019 presentation and
+launch of a call within the System public discussion of
+to Support the Modernisation the AI Portugal 2030
+DECEMBER 12 TH , 2018 and Capacitation of Public strategy in Porto,
+presentation and Administration (SAMA2020) together with the
+public discussion to finance Data Science and presentation of OECD
+of a draft version Artificial Intelligence projects 2018 S&T Outlook
+of AI Portugal 2030 within Public Administration
+strategy in the second FEBRUARY 12 TH , 2019
+National Forum on presentation and
+Digital Skills public discussion of
+- INCoDe.2030 the AI Portugal 2030
+strategy at INL, Braga,
+with EC´s Deputy DG
+Connect
+5
+
+<<<PAGE 6>>>
+AI PORTUGAL 2030
+6
+
+<<<PAGE 7>>>
+AI PORTUGAL 2030
+CONTENTS
+Foreword 08
+Manuel Heitor, Minister of Science, Technology and Higher Education 08
+Alípio Jorge, Coordinator of the “AI Portugal 2030” National Strategy 10
+Preamble 11
+Introduction 14
+What is AI? 16
+Portugal in Technology and AI Now 17
+The Portuguese AI ecosystem 18
+A brief digital perspective of the Portuguese Education System 19
+AI in the World 20
+Vision 22
+Detailed Vision 22
+Objectives 24
+Strategy 25
+Actions 27
+Areas of specialisation in Portugal with international impact 28
+Areas for research and innovation in European and international networks 24
+Public administration and its modernisation 32
+Inclusion and Education: disseminating generalist knowledge on AI 34
+New developments and supporting areas in European and international networks 35
+Facing societal challenges brought by AI: Ethics and safety 35
+This Document’s Life Cycle 35
+7
+
+<<<PAGE 8>>>
+AI PORTUGAL 2030
+01
+FOREWORD
+The goal of our “AI Portugal 2030” AI technologies
+strategy is to foster a collective pro- should be easily
+cess mobilising citizens at large and
+key stake holders in particular, to- available to promote
+wards building-up a knowledge in- the efficiency
+tensive labour-market with a strong
+community of forefront companies and quality of all
+producing and exporting AI tech- activities, including
+nologies supported by research and
+Manuel innovation communities involved in SMEs, public services
+Heitor excellent high level research. and every citizen.
+In the coming decade, AI technol-
+ogies should be easily available to This requires
+Minister promote the efficiency and quality
+of Science, of all activities, including SMEs, pub- qualifying the
+Technology lic services, and every citizen. This labour force and
+and Higher requires qualifying the labour force
+Education and a guarantee that Portugal will to guarantee that
+be at the forefront of AI Education Portugal will be in
+for all. AI will improve the quality of
+services and the efficiency of pro- the forefront of AI
+cesses while guarantying fairness, Education for all
+wellbeing, and quality of life.
+8
+
+<<<PAGE 9>>>
+AI PORTUGAL 2030
+This strategy is fully aligned with the as a dynamic and collective effort ADDED ECONOMIC GROWTH,
+Coordinated Action plan of the EU with annual reviews and a system- SCIENTIFIC EXCELLENCE AND
+and their Member States and is in- atic process of mobilising citizens at HUMAN DEVELOPMENT
+cluded in INCoDe.2030, the Portu- large, and key stake holders in par-
+guese initiative to foster digital skills. ticular. The main general objectives
+It considers and promotes a coordi- include added economic growth, sci-
+nated approach at a European lev- entific excellence, and human devel- clear vision of the impacts of AI in de-
+el encouraging the use of this pow- opment increasing dramatically the mocracy, privacy, security, fairness,
+erful technology to help solve the qualifications of the labour force, the labour market, governmental
+world’s biggest challenges, from particularly its technological quali- and commercial transparency,
+health to climate, from transport to fications, while promoting inclusion and equity. Although AI is highly
+agriculture, and from cybersecurity and awareness at all levels of edu- disruptive in all these dimensions, it
+to industry in general. cation. also provides, when it is made ethi-
+The current text is the result of a But it should be clear that the grow- cal-by-design, a set of powerful tools
+long dialogue over the last two ing usage of AI must also strength- to actually improve society and de-
+years and should continously evolve en societal robustness by building a mocracy.
+9
+
+<<<PAGE 10>>>
+AI PORTUGAL 2030
+to the growing flood of data com- porating ethical principles by design.
+ing from Enterprise Information Sys- Portugal, mainly through the Ministry
+tems, the World Wide Web and the of Science, Technology, and Higher
+enormous spread of sensors in our Education led by Manuel Heitor, and
+cars, our phones, our gadgets, our the Ministry of Economy led by Pedro
+environments, and our homes. This Siza Vieira, is actively involved in this
+abundance of data combined with effort. It also naturally articulates with
+the ever-growing computational the national programme for digital
+power and a strong business innova- skills, INCoDe.2030 coordinated by
+Alípio tion landscape gave rise to new ma- Pedro Guedes de Oliveira. This docu-
+Jorge chine learning models, which during ment for the Portuguese AI strategy is
+this decade boosted the whole of AI the result of the first round of discus-
+Coordinator to a golden era. Other developments sions made by many representatives
+of the “AI and achievements in autonomous from Research, Academia, Compa-
+Portugal vehicles, robotics, game playing and nies, and Public Administration. Just
+2030” National natural language understanding as the new AI revolution is only be-
+Strategy made the field emerge to a broad ginning, this document is the starting
+public recognition. Artificial Intelli- point of a strategy that aims to bring
+gence has now reached the econ- together AI producers, researchers,
+omy in the developed world and up-takers, consumers, policy makers
+More than two thirds of a century beyond and is a main asset of big and the society as a whole in order to
+ago, Alan Turing, a European, pub- and small technological compa- push Europe and Portugal to a bright
+lished an article with the question nies. It is predicted that AI technolo- future. I was the main editor and this
+“Can Machines Think?” where he gies will have a significant impact in would not have been possible with-
+proposed the “Imitation Game”, a test the economic growth of the devel- out the contributions of many who
+that intended to determine wheth- oped countries and of the world as a suggested, rewrote, reviewed, insert-
+er or not an artificial agent could whole over the next decade. Europe ed, underlined and criticised parts of
+be considered intelligent. The exact has pioneered and excelled in AI and it. To all these contributors my per-
+term Artificial Intelligence (AI) would technological research, it has strong sonal acknowledgement.
+appear in 1955 branded by McCar- worldwide players and it is definitely
+thy, Minsky, Rochester and Shannon, well positioned to develop and adopt
+four American pioneers in AI and AI. However, Europe also faces the It is predicted
+Computer Science. After that, the threat of increasingly depending on
+area has developed worldwide to a technology that is not made here. that AI
+mature scientific field with important The US is leading in many AI do- technologies
+applications in Robotics, Planning, mains; China dominates the micro-
+Expert Systems, Natural Language chip industry and is investing heavily will have a
+and Game Playing. In Portugal, the to become the AI world leader by significant
+field started to grow in the 80s with a 2030. Most importantly, the conven-
+few pioneers working in areas such ience of the widespread adoption of impact in the
+as Knowledge Representation, Log- AI cannot hinder the human-centred economic
+ic Programming, Machine Learning, European values. Privacy protection,
+Natural Language Processing and safety, transparency, fairness and growth of the
+Multi Agent Systems. By that time, we inclusion must be ensured in the Eu- developed
+had the first Portuguese Conference ropean space. In 2018, the Member
+on AI and the launching of the Portu- States of the European Union agreed countries and
+guese AI Association. But until recent- on defining a Coordinated Action of the world as
+ly, the society and the media saw AI Plan, which would help shape and
+mainly as a science fiction must. articulate the national strategies of a whole in the
+Through the 90s, however, the sce- each country, promoting strong AI next decade
+nario started to change rapidly due research and innovation and incor-
+10
+
+<<<PAGE 11>>>
+AI PORTUGAL 2030
+02
+PREAMBLE
+AI and INCoDe.2030
+INCoDe.2030 MAIN ACTORS
+ACTION LINES
+SPECIALISATION QUALIFICATION RESEARCH EDUCATION AI SP E TE C C HN I C UNG POP IA UL L A IST L L S Y A Q T I O U PO A N LIFIELD P UL A TI O N WO GENE IN R K F O R C E R&D CENTRES HIGHER MINISTRY AND AND IEFP* EDUCATION OTHER UNIVERSITIES IAPMEI** OF PLAYERS EDUCATION INA***
+INCLUSION YO L A R CCDI* AND MUNICIPALITIES
+Following in the footsteps of mass opportunities. The impact on peo- and cultural landscape, the role of
+digitisation, which has already been ple´s life and the challenging pace government, and how to involve the
+changing world economy and so- of change of technology enhance research community in the entire
+cietal fabric, AI will accelerate and the importance of an AI National process. However, the setting upon
+amplify the process. To think ahead Strategy that builds on the analysis which the so-called AI revolution will
+and prepare action plans in digi- of its developments and applications unravel is far larger than an AI Strate-
+tal matters is important not only to to focus on domain specific ques- gy can handle, so INCoDe.2030, in all
+properly handle the pitfalls but also tions such as the AI preparedness its five action lines, has to prepare the
+to take advantage of the emerging of Portuguese economic, social, ground for its sound implementation.
+11
+
+<<<PAGE 12>>>
+AI PORTUGAL 2030
+Inclusion
+Digital inclusion aims at providing FOR SOME COMMUNITIES, DUE TO DEEPER EXCLUSION FACTORS
+the vast majority of Portuguese RANGING FROM AGE AND LACK OF QUALIFICATIONS TO ETHNICAL
+population with minimum knowl- ISSUES OR OTHER, DIGITAL AUTONOMY IS HARD TO ACHIEVE AND
+edge and skills that will allow for CAN ONLY BE REACHED BY TAILORED AND NETWORKED SOLUTIONS
+them to use the tools available in
+their current life to understand the
+potential benefits that new digital
+and frequently AI based solutions
+can bring to their lives, but also to
+understand the risks and threats
+they have to face, from being
+screened and targeted with false
+information to being driven to op-
+tions that are not necessarily in
+their benefit. Moreover, safety and
+privacy are critical issues where an
+acute sense of risk and responsibili-
+ty should be achieved.
+“Creative Communities for Digital
+Inclusion” (CCDIs) that, under IN-
+CoDe.2030, are being developed
+around the country and in close
+cooperation with municipalities
+and other local organisations to
+help vulnerable and digital exclud-
+ed communities develop the nec-
+essary competences and under- learning through its integration in the curriculum of other disciplines. More-
+stand the living context induced over, given its importance, concepts of AI should also be considered at an
+by the Digital Transformation and early stage of schooling. This could be done through examples like
+particularly AI. For some commu- i) teaching young students the fundamentals of machine learning using
+nities, due to deeper factors of ex- Ciência Viva Clubs located in schools and Science Clubs – already present
+clusion ranging from age and lack in many places –, taking as examples of challenges current global prob-
+of qualifications to ethnical or other lems from biodiversity or pollution studies;
+issues, digital autonomy is hard to i) developing creative / collaborative multimedia contents in science, be it
+achieve and can only be reached on key Science, Technology, Engineering, Mathematics (STEM) subjects
+by tailored and networked solutions like human biology and the energy ecosystem, or on Portuguese regions,
+attaining at each cultural environ- geography, and history, and many other subjects.
+ment counting on mentors and as- i) developing programming capabilities and leveraging on the high expres-
+sistants who have to be trained to siveness of programming languages and platforms to create original and
+help and assist on a daily basis. creative contents.
+In this process, students will be able to not only learn how to reason and
+Education solve problems digitally, but also to create and define new ones drawing on
+their creative capability and critical thinking.
+It is very important to contemplate Moreover, young students should understand the risks and threats that
+an education strategy with an ear- they face in the same way as the rest of the community aggravated with
+ly introduction of the fundamental the fact that they spend most of their time immersed in cyberspace with
+concepts of Computer Science the false feeling that since they are “digital natives”, so at ease with technol-
+complemented by Information and ogy and devices, their – frail and superficial - expertise protects them from
+Communication Technology (ICT) hazards and attacks.
+12
+
+<<<PAGE 13>>>
+AI PORTUGAL 2030
+Qualification
+AI brings enormous potential for productivity growth from agriculture to PORTUGUESE HIGHER EDUCATION
+high-technology services, but it requires a qualified workforce trained to SYSTEM HAS BEEN PREPARING
+identify the best AI opportunities, develop engineering solutions, adapt cur- HIGHLY SKILLED PROFESSIONALS
+rent working environments, and deploy AI applications following safe and IN COMPUTER SCIENCE AND
+ethical standards. To this extent, a proper qualification of the workforce in ENGINEERING, AS WELL AS IN
+ICT in general, and in AI in particular, is fundamental to enable Portuguese STRONGLY RELATED FIELDS LIKE
+economic development and sustainability. Over the last couple of years, ELECTRICAL AND ELECTRONIC
+Portugal has become a very attractive place for international high-tech ENGINEERING, COMMUNICATIONS,
+companies because of its secure and friendly social fabric as well as the MATHEMATICS AND PHYSICS
+technical quality of its workers. Moreover, it has become a fertile environ-
+ment for start-ups that have taken an international stand and in various
+cases become first class players. But success has also shown the shortage
+of a qualified workforce and a very strong effort has to be made to over-
+come this problem. Research
+The actions to tackle this challenge must take place at various stages:
+i) to extend the professional training of unemployed and active workers Research on AI, which holds a long
+in ICT and AI, to allow them to be active agents in the application and tradition in Portuguese academ-
+support of AI in various industrial and service sectors. For this purpose, ia, should also be intensified as an
+private companies or enterprise associations and public institutions ample domain per se. Today’s
+like IAPMEI1 and IEFP2 must play an important role; challenges are very diversified and
+i) to improve the quality of public services through a better qualified complex, such as for example:
+public administration, the responsibility of which relies heavily on INA3; i) improving learning methodolo-
+i) to re-skill professionals from less employable sectors and up-skill pro- gies like learning with small data
+grammers and engineers through advanced training programmes sets and through the generali-
+in AI and through a strong involvement of Polytechnic Institutes and sation of outliers;
+Universities. ii) understanding context con-
+necting each statement with
+Specialisation everything that came before;
+iii) understanding causality and,
+The Portuguese higher education system has been preparing highly skilled being able to differentiate cor-
+professionals in computer science and engineering, as well as in highly relation and causality;
+related fields like electrical and electronic engineering, communications, iv) …
+mathematics and physics. The intake of STEM students in Portuguese uni- But also considering ethics, one of
+versities and polytechnic institutes is higher than the EU average. Moreover, the most challenging aspects in AI
+more than half of these students pursue their studies to an MSc degree and today, and building trust through
+the number of PhD programmes and students in areas related to AI and data curation in order to avoid bias-
+data science have steadily increased over the past decade. es assuring transparency in the way
+At the same time, the Lisbon Machine Learning School, an international judgements are made promoting
+summer course, is almost at its 9 th edition while in Porto a similar organisation accountability and explainability.
+on The Future of Computation will be in its 2 nd edition this year, both of which AI research also induces the de-
+aim at researchers and graduate students, computer scientists and industry velopment of neighbouring areas
+practitioners who desire a more in-depth understanding of these subjects. like advanced computing and the
+The interest in AI, data science and their application and implementation emergence of new areas like quan-
+in various domains has been growing among students and academic and tum or neuromorphic computing,
+research staff, and the transfer of technology and solutions to industry and and everything that deals with the
+services is creating a bridge over the so-called “death valley”. blend of digital and the physical
+world. New services and industrial
+1 2 IAPMEI IEFP – Portuguese – Portuguese Institute Institute for for Employment Support to and SMEs Professional Training processes will emerge and they will
+3 INA – Portuguese Institute for Public Administration certainly have a role in sustainability.
+13
+
+<<<PAGE 14>>>
+AI PORTUGAL 2030
+03
+INTRODUCTION
+Artificial Intelligence is already a for development and mitigate risks The global
+powerful and transformative tech- for the citizens and society. outlook is that
+nology driving all sorts of changes The aim of this document is to set
+and with a wide-ranging effect in the basis of a national strategy for AI will become
+different domains from health to the development of the Portuguese increasingly
+education, from work and organ- economy and society through the
+isational cultures to the environ- use of Artificial Intelligence in pub- important for
+ment. The global outlook is that AI lic and private activities and the
+economic growth
+will become increasingly important consolidation of fundamental and
+for economic growth and develop- applied research on AI. This strate- and development
+ment at least during the next five to gy is fully aligned with the Coordi-
+at least during the
+ten years. Its promises and potential nated Action Plan of the EU and its
+may be harnessed for the social Member States and it is included in next five to ten
+common good and for all 4 , but it INCoDe.2030, the Portuguese initia-
+may also unleash complex risks to tive to foster digital skills. years
+society. Portugal has an active and In 2018, Europe made a strong
+rapidly growing AI ecosystem, in- commitment to strengthen Euro-
+cluding academia, industry and the pean Research, Development and
+public sector, and must act to fully Innovation (R&D&I) in AI in order to
+benefit from this revolution. In order face an accelerated competition in
+to be prepared for it, Portugal must the global market. With this in mind,
+foster a strong investment in AI at the development of a Coordinated
+national and European terms, mo- Action Plan on Artificial Intelligence
+bilise key actors, identify key areas in Europe has been launched in
+4 Communication from the Commission to the European Parliament, The European Council,
+the Council, the European Economic and Social Committee and the Committee of the Regions
+– Artificial Intelligence for Europe - COM(2018) 237 final, 25.04.2018.
+14
+
+<<<PAGE 15>>>
+AI PORTUGAL 2030
+mitigated so that the opportunities
+it brings can be fully reaped. With
+this in mind, Portugal’s AI Strategy
+PORTUGAL MUST FOSTER STRONG INVESTMENT IN AI AT
+will be based on the fundamen-
+NATIONAL AND EUROPEAN TERMS, MOBILIZE KEY ACTORS, tal principle of not compromising
+IDENTIFY KEY AREAS FOR DEVELOPMENT AND MITIGATE RISKS the dignity of citizens, strongly an-
+FOR THE CITIZENS AND THE SOCIETY chored by the promotion of wellbe-
+ing, fairness and quality of life.
+Portugal is already active in many
+research, innovation and deploy-
+ment projects in the field of AI
+April 2018 and formally accepted by the Council in December 2018 5 . Rec- particularly in regard to machine
+ognising that AI is transforming our world and present challenges and op- learning, multi-agent systems, big
+portunities that need to be faced with ambition and by joining forces, the data, remote sensing, robotics, ad-
+Action Plan calls for a coordinated approach at European level encour- vanced analytics, augmented re-
+aging the use of this powerful technology to help solve the world’s biggest ality, intelligent systems, monitoring,
+challenges, from health to climate, from transport to agriculture, and from simulation, and maintenance to
+cybersecurity to industry in general. name a few applied to automated
+Portugal has joined these efforts from the first preparatory meetings so that manufacturing, autonomous vehi-
+Europe is at the forefront in investing and developing AI and in exploring cles, anomaly and fraud detection,
+the opportunities offered by AI. It is essential to scale up public and private
+investments and to mobilise all actors concerned around common stra-
+tegic interests, from research and innovation to bringing state-of-the-art
+AI applications into the market so that the economy and the public sector
+uptake the foreseeable benefits of AI. In line with the Declaration signed by It is essential to
+the EU Member States in April 2018 6 , Portugal wants to rise to the expecta- scale up public and
+tion of this ambitious European approach.
+AI needs an interdisciplinary and collaborative approach. The opacity often private investments
+seen around the implications of AI may be an obstacle for the wider society and to mobilise all
+to make sense of it and take part in the dialogue. AI needs to integrate cog-
+nitive diversity to foster social inclusion and transformation. Therefore, we actors concerned
+need a diversity of specialists that will foster different perspectives to better around common
+solve complex problems. But we also need the whole population to take
+part in the debate and to get involved in designing AI by voicing priorities strategic interests,
+of what AI should address in a human-centred approach. Championing from research
+diversity, a source of innovation, in AI brings together different forms of col-
+lective and distributed intelligence to solve problems 7 . The value of AI also and innovation,
+relies on its ability to become democratically distributed. In order to achieve to bringing state-
+this, we need to invest in the creation of mechanisms to store, make avail-
+able and distribute data as well as in the development of digital education of-the art AI
+and skills to citizens.
+applications into
+We know that AI will have, and is already having, a strong positive impact
+on Portugal and Europe. Albeit this technology becoming a driver for eco- the market so
+nomic growth and, transforming the labour market, industry, and society
+as a whole, we also know that it carries risks that have to be identified and that the economy
+and the public
+5 Communication from the Commission to the European Parliament, The European Council,
+the Council, the European Economic and Social Committee, and the Committee of the Regions sector uptake
+– Coordinated Plan on Artificial Intelligence - COM(2018) 795 final, 7.12.2018.
+6 European Commission: https://ec.europa.eu/digital-single-market/en/news/eu-member- the foreseeable
+states-sign-cooperate-artificial-intelligence
+7 Levy, P. (1997) Collective Intelligence: mankind’s emerging world in cyberspace. Cambridge, benefits of AI
+UK: Perseus.
+15
+
+<<<PAGE 16>>>
+AI PORTUGAL 2030
+WE NEED A DIVERSITY OF SPECIALISTS THAT WILL FOSTER
+DIFFERENT PERSPECTIVES TO BETTER SOLVE COMPLEX
+PROBLEMS. BUT WE ALSO NEED THE WHOLE POPULATION
+TO TAKE PART IN THE DEBATE AND TO GET INVOLVED IN
+DESIGNING AI BY VOICING PRIORITIES OF WHAT AI SHOULD
+ADDRESS, IN A HUMAN-CENTRIC APPROACH
+energy efficiency, critical infrastruc- (but not necessarily limited to): au-
+tures management, precision agri- tonomy, problem solving, complex
+culture, oceans, transport, mobility, planning, negotiation, reasoning,
+environment, and health. inference, decision making, diagno-
+Ultimately, we want to foster the sis, prediction, monitoring, learning
+impact of AI on transport, agricul- from experience, adaptation to new
+ture, energy and sustainable ener- situations, language understanding
+gy systems, aeronautics and space, and generation, explanation, argu-
+security and industry in general. mentation, visual/audio recognition,
+Other areas of the utmost impor- object recognition and the gener-
+tance are the blue economy, urban ation of complex artefacts. For this
+development and mobility, Earth strategy, we will focus on emerging
+Observation and biodiversity. AI technologies.
+In industry , AI will completely
+change the paradigm of human
+machine interface and the decision Acknowledging
+processes based on several devel-
+opments, including robots, to adapt that people are the
+to new working environments with central element
+little to none reprogramming need-
+ed and systems with real time con- of research,
+trol capabilities. innovation,
+Acknowledging that people are the
+central element of research, inno- deployment and
+vation, deployment and usage of usage of any AI
+any AI manifestation, the outlined
+AI strategy deliberately puts at the manifestation, the
+core of its action plan the empow- outlined AI strategy
+ering of people with the necessary
+knowledge, skills and means to deliberately puts at
+thrive in an AI enabled world. its core action plan
+What is AI? the empowering
+of people with
+Artificial Intelligence is a broad term
+with a large number of formal and the necessary
+informal definitions. For the scope of
+knowledge, skills
+this initiative we refer to AI as the sci-
+entific area and the suite of technol- and means to thrive
+ogies that use programs and phys-
+ical devices to mimic advanced in an AI enabled
+facets of human intelligence. AI ar- world
+tefacts can display abilities such as
+16
+
+<<<PAGE 17>>>
+AI PORTUGAL 2030
+04
+PORTUGAL
+IN TECHNOLOGY
+AND AI NOW
+Portugal is showing good results in sources in advanced technological been improving. The R&D expend-
+some innovation indicators (includ- areas, mostly in terms of higher ed- iture of the business sector has
+ing but not limited to AI), although in ucation (67% of the EU average in considerably improved since 2015
+many of them we have been typi- 2017) but also in lifelong learning and represents about 52% of gross
+cally placed below the average of (88.8%) and new PhDs (94%). Em- expenditure in R&D. SMEs are do-
+the European Union 8 . Portuguese ployment in knowledge intensive ing quite well in innovations in the
+institutions are particularly well po- activities is low (57% of EU) but it is product or the process (158.8%)
+sitioned in terms of international re- slightly above average in fast-grow- and in marketing/organisation lev-
+search collaborations, broadband ing enterprises (103.2%). els (112%).
+penetration and product/process in- Research: Portuguese research has Infrastructure: The best indicator
+novations in Small and Medium-size a high level of international collabora- of Portugal in the 2018 European In-
+Enterprises (SME). Portugal has been tion (185% of the EU average in 2017) novation Scoreboard is broadband
+relatively successful as an innova- participating in the 10% most cited penetration (200%). Despite us hav-
+tion-friendly environment and has works (82.6%) and in the attraction of ing a low level of Internet usage (be-
+an attractive research system. foreign PhD students (98.3%). low 60% of the households in 2017) 9
+Human Resources: Numbers Innovation: The slice of employ- including e-commerce and internet
+from 2017 show that Portugal has ment of fast-growing companies banking with a better performance
+a shortage of qualified human re- in the most innovative sectors has in the use of social networks.
+8 “European Innovation Scoreboard 2018” and “Country Report Portugal 2018
+Including an In-Depth Review on the prevention and correction of macroeconomic imbalances”, COMMISSION STAFF WORKING DOCUMENT
+9 Digital economy and digital society statistics at regional level, https://ec.europa.eu/eurostat/statistics-explained/
+17
+
+<<<PAGE 18>>>
+AI PORTUGAL 2030
+The Portuguese AI ecosystem PORTUGUESE
+RESEARCH HAS
+Portuguese universities and polytechnic institutes offer a broad range of A HIGH LEVEL OF
+first, second and third cycle degrees in Information Technology. The offer INTERNATIONAL
+of MSc and PhD degrees in AI related topics is also noteworthy and growing COLLABORATION
+steadily. However, companies in Portugal report a lack of human resources
+in these areas. The offer in post-graduate conversion courses and focused
+specialisations is limited but growing, most of which are carried out in co-
+operation with companies.
+Academia hosts a good number of research centres that have been de-
+voted to AI (including robotics) for some decades. Scientific societies have
+been active in the promotion of AI as a scientific and technological field.
+The Portuguese AI Society (APPIA), Robotics Society (SPR) and Pattern
+Recognition Society (APRP) are the most established in the field. Funda-
+mental and applied research on AI has been conducted in Portugal since
+at least 1980 and the Portuguese AI community has since built a solid
+world reputation both through researchers working in Portugal as well as
+Portuguese doing AI research abroad. In terms of activity, Portugal ranks
+21 st in the world of all-time AI related scientific publications per capita 10 .
+The increased number of new technological companies involved with AI
+has been impressive. Young scale-ups and delegations of European mul-
+tinationals have become important in hiring (hundreds of IT and AI spe-
+cialists) and development (innovation, collaboration with universities, and
+knowledge-intensive exports). However, a 2018 study conducted by Mi-
+crosoft 11 reports that only 4% of the universe of 277 relevant companies
+consulted consider themselves to be in a mature stage of AI usage, 61%
+are still planning or in the pilot stage, and 57% of the companies expect AI
+to have a high impact on new business areas. These joint ventures gather aca-
+Collaboration between companies and academia is becoming increasingly demia, companies and other im-
+common, both in terms of collaborative R&D as well as in the recruitment portant stakeholders.
+flow. However, top companies working in Portugal on AI recognise that they Portugal has three Digital Innovation
+have to improve their competence in forging partnerships with Academia. Hubs (DIHs) already established
+The Portuguese Public Sector (PPS) comprehends a very large number of en- and aims to enlarge the network
+tities. In 2018, the scientific funding agency (FCT) supported 19 new projects of DIHs. These one-stop-shops
+between research units and PPS entities focused on the application of AI to im- help companies to become more
+prove public administration. Other initiatives along the same line are prepared competitive with regard to their
+for 2019 with a tendency to increase the innovation indicators within the PPS. business/production processes,
+Collaborative Laboratories (CoLABs) are a new form of partnership be- products, and services using digital
+tween industry and society for market-driven innovation and skilled job cre- technologies, including AI. DIH are
+ation. CoLABs’ main goals are to create qualified and scientific employment one of the most important pillars of
+in Portugal through the implementation of R&I agendas oriented towards the Digitise European Industry effort
+the creation of economic and social value eliminating the gap between re- as they are composed of the most
+search and innovation activities; reinforcing the collaboration between differ- relevant business groups in the re-
+ent institutions (public and private) in co-responsibility of knowledge-based spective areas as well as start-ups,
+strategies; combining public based, competitive, and private funding. There SMEs and academia in order to en-
+are currently 21 CoLABs 12 , some of which have activities related with AI. sure the broad dissemination and
+transfer of know-how by and to the
+business community. The three DIH
+10 Source: www.scopus.com. are Produtech (production technol-
+11 Artificial Intelligence in Europe: Portugal, Outlook for 2019 and Beyond. Report by Microsoft ogies), iMan Norte Hub (manufac-
+12 https://www.fct.pt/apoios/CoLAB/docs/Lista_homologada_titulo_de_CoLAB.pdf https://www.fct.pt/apoios/CoLAB/docs/lista_homologada_titulo_de_colab_lote2.pdf turing) and HUB4AGRi (agriculture).
+18
+
+<<<PAGE 19>>>
+AI PORTUGAL 2030
+A brief digital perspective THE INTRODUCTION
+of the Portuguese OF COMPUTER
+Education System SCIENCE CONTENTS
+SUPPORTING
+Portugal has been following an AI, POSSIBLY
+ICT strategy in education similar to ARTICULATED WITH
+some Organisation for Economic
+Co-operation and Development OTHER DISCIPLINES,
+(OECD) countries with a strong in- SHOULD BE WELL
+vestment in technology and its use. RECEIVED BY
+The 2015 OECD report on “Stu- STUDENTS
+dents, Computers, and Learning:
+Making the Connection” indicates
+that boys are significantly more like-
+ly than girls to start using computers
+early. Surprisingly, the report also
+observes that access to computers
+in schools is not a predictor of stu-
+dent performance. In fact, students
+who use computers very frequent-
+ly at school do a lot worse in most
+learning outcomes, even when
+social background and student
+demographics is considered. The
+study results also show that strong
+investments in ICT for education
+produced no significant improve-
+ments in student achievement in
+reading, mathematics, or science.
+Inversely, students with a baseline
+level of proficiency in reading and
+mathematics perform better in dig-
+ital competences. This context must
+also take into consideration the fast
+pace of technology change, which
+deprecates technology usage at
+the same rate and increases the
+risk of future adults being left with
+very little useful knowledge after
+several years of education.
+According to the same OECD re- The R&D
+port, Portugal is still below average
+in many relevant Digital Education expenditure of
+indicators for the preparation of the business
+youngsters for an AI world, namely
+the number of students who report- sector has
+ed the use of computers in Maths
+considerably
+lessons; differences in early expo-
+sure to computers and the Internet improved since
+between boys and girls; the success
+rate on tasks that require the use of 2015
+19
+computers to solve problems; per-
+formance in digital reading; and the
+index of ICT use at school.
+However, it is noteworthy that Por-
+tugal is among the best OECD
+countries in the use of ICT outside of
+school for schoolwork while lagging
+behind OECD average in the use of
+ICT at school, which seems to sup-
+port that Portuguese students are
+aware of the importance of ICT in
+education and use it as a common
+tool for study. This also suggests
+that the introduction of Comput-
+er Science contents supporting AI,
+possibly articulated with other dis-
+ciplines, should be well received by
+students.
+
+<<<PAGE 20>>>
+AI PORTUGAL 2030
+05
+AI IN THE
+WORLD
+AI in the world THE EUROPEAN UNION dominate electronic commerce
+SIGNED IN APRIL 2018 and commodity web services. Chi-
+The year 2018 was the year AI re- A DECLARATION OF na launches their own AI strategy
+appeared as a practical and pow- COOPERATION AND with the aim of being in line with the
+erful technology with the ability to world by 2020 and to lead in some
+bring a significant added growth ANNOUNCED THE AI areas in 2025. They are highly in-
+to the world economy in a short to COMMUNICATION OF vesting in the development of skills,
+medium term. The burst of com- “ARTIFICIAL INTELLIGENCE which is a major weakness for the
+prehensive information systems in FOR EUROPE” Chinese ecosystem, research and
+companies in the turn of the 90s, industrialisation. Chinese protective
+the almost simultaneous tremen- The exponentially increasing com- information regulation provided the
+dous growth of the World Wide puting power and storage capacity opportunity for their own tech gi-
+Web and the ubiquitous dissemi- made a small but visible fraction of ants to rise. Canada has been in-
+nation of sensors made available a this endeavour possible. The United vesting hugely in the research and
+huge quantity and variety of data States has been one of the main development of skills fostering inno-
+that potentially enabled the auto- leaders of this revolution through vation through university-industry
+mation of many decisions in line their technological giants and top collaborations and attracting the
+with the widening of the impor- universities. US companies gather offices of US tech companies. Can-
+tance of robotics and automation. data from all over the world and ada is also home to some of the
+20
+
+<<<PAGE 21>>>
+The burst of
+comprehensive
+information
+systems in
+companies in
+the turn of the
+90’s, the almost
+simultaneous
+tremendous
+growth of the
+World Wide
+Web and the
+ubiquitous
+dissemination of
+sensors made
+available a huge
+quantity and
+variety of data
+that potentially
+enabled the
+automation of
+many decisions
+in line with the
+widening of
+the importance
+of robotics and
+automation
+AI PORTUGAL 2030
+founders of deep learning, possibly the AI technology that mostly boosted
+the ongoing AI revolution. These researchers have recently won the prestig-
+ious Turing Award on account of their scientific contributions. France plans
+to invest 1.5 billion Euros on strengthening the AI ecosystem and developing
+an open data policy. Germany has been home to the Industry 4.0 which
+acknowledges the power of the digital and AI in the development of indus-
+try and economy. Finland’s strategy stresses the importance of digital skills
+and human capital for innovation and societal development. Meanwhile,
+many other nations in the world have announced their own view of the
+roads to be taken in this AI revolution.
+The European Union signed in April 2018 a declaration of cooperation and
+announced the communication of “Artificial Intelligence for Europe”. The
+High-Level Expert Group was nominated shortly after that. The Group on
+“Digitising European Industry and AI” with representatives from all Member
+States and propelled by DG-Connect promoted several meetings and pro-
+duced a “Coordinated Action Plan” in December 2018. The strategies of the
+Member States should be defined by mid-2019.
+21
+
+<<<PAGE 22>>>
+AI PORTUGAL 2030
+06
+VISION
+By 2030, Portugal will have a knowl- Detailed Vision
+edge intensive labour market with
+a strong community of forefront Promoting a better society: AI will improve the quality of services and effi-
+companies producing and export- ciency of processes while guarantying human dignity as well as wellbe-
+ing AI technologies supported by ing and quality of life. The economy will grow at a faster pace due to the
+an academia involved in high-level, adoption of AI. Important societal problems such as sustainability, resource
+fundamental and applied research. management, and unemployment will be successfully handled using AI
+AI technologies will be easily avail- and data science technologies. Strong ethical guidelines will protect the
+able to promote the efficiency and fundamental rights of citizens and our core values.
+quality of all activities, including Fostering AI skills and “digital minds” for all: Portugal will be at the forefront of
+SMEs, public services and every cit- AI Education with every student prepared with Computer Science knowl-
+izen. The labour force will be high- edge capable of leveraging AI general skills as well as promoting specialists
+ly qualified and Portugal will be at and attracting AI talent from Portugal and abroad. The Computer Science
+the forefront of AI Education for all. based strategy of AI skills and related skills will spread to earlier stages of
+AI will improve the quality of servic- education and to lifelong learning.
+es and the efficiency of processes Promoting new jobs and developing an economy of AI services: All compa-
+while guarantying fairness, wellbe- nies and public services will consume AI. A supply chain of AI services will
+ing and quality of life. bring AI from the research labs to society. Services will be accessible to
+22
+
+<<<PAGE 23>>>
+AI PORTUGAL 2030
+SMEs through the adoption of AI as The growing
+a service (AI-on-demand). Spe- application of AI
+cialised companies will be able to
+develop and adapt AI algorithms by Portuguese
+and put them in the national and companies will
+international markets. A data mar-
+ket and a model market will flourish motivate the
+together with other AI-related di- development
+rect and indirect markets. Portugal
+will adopt AI technologies at a fast of innovative
+pace modernising industry and the algorithms and
+public sector and competing in the
+global market. methodologies,
+Fostering Portugal as a living lab for and the Portuguese
+the experimentation of new develop-
+ments: Portuguese innovative sec- AI community will
+tors will be promoted as “living labs”
+participate in the
+for new experimentation at a glob-
+al level, including in: i) AI for urban development of
+transformation through sustainable
+cities; ii) AI for sustainable energy future AI
+networks; iii) AI for biodiversity, from
+forests and green economy to ma-
+rine species and blue economy; iv)
+AI for autonomous driving; v) AI for
+cybersecurity; and vi) Quantum
+materials for AI; vii) adaptive learn-
+ing curricula for students.
+Securing AI niche markets through
+key specialised services in Portugal:
+areas of specialisation will be fur- of innovative algorithms and meth-
+ther developed, namely: i) Natural odologies, and the Portuguese AI
+Language Processing with appli- community will participate in the
+cation in automatic translation and development of future AI.
+other automatable services; ii) Real Provide better public services for
+time AI with application in secure citizens and businesses, and adopt
+business and financial transactions; evidence-based approaches on
+iii) AI for software development; iv) public policies and decision-making
+AI for edge-computing. processes: AI and data science will
+Contributing to new knowledge and become an important tool to pur-
+developments through AI research sue the vision laid out in the 2020
+and innovation: AI knowledge will ICT Strategy changing from a re- AI WILL IMPROVE
+keep evolving rapidly over the next active paradigm to an anticipa- THE QUALITY OF
+decade. The research communi- tory service provision paradigm. At SERVICES AND THE
+ty will strengthen their presence in the same time, public policies and EFFICIENCY OF
+the world through the development decision-making processes will be PROCESSES, WHILE
+of edge-cutting research in coop- increasingly supported by evidence GUARANTYING THE
+eration with the best international and not by intuition making use of
+research teams. The growing appli- the vast amount of administrative HUMAN DIGNITY AS
+cation of AI by Portuguese compa- data already collected for opera- WELL AS WELLBEING
+nies will motivate the development tional purposes. AND QUALITY OF LIFE
+23
+
+<<<PAGE 24>>>
+AI PORTUGAL 2030
+07
+OBJECTIVES
+Our main general objectives to
+reach by 2030 are the following.
+> Added Economic Growth: the add-
+ed value brought by AI technologies
+to the economic growth should be
+significant.
+> Scientific Excellence: improve the
+front-line position in fundamen-
+tal and applied AI research of the The growing application of AI must
+Portuguese Academia (universities,
+polytechnic schools and research also strengthen societal robustness, by
+institutions) measured in terms of building a clear vision of the impacts of AI
+publication impact, international
+leaderships, and international col- in democracy, privacy, security, fairness,
+laborations. the labour market, governmental and
+> Human Development: Increase dra-
+matically the qualifications of the commercial transparency and equity
+labour force, in particular the tech-
+nological qualifications, while pro-
+moting inclusion and awareness at The awareness of AI capabilities and how it can be used to boost business
+all levels of education. and overall quality of services should spread to the whole of society including
+In the process we expect to ob- SMEs, and the public sector, as well as to citizens in their everyday life.
+serve a significant increase in the The growing application of AI must also strengthen societal robustness by
+number and volume of knowledge-in- building a clear vision of the impacts of AI on democracy, privacy, security,
+tensive AI companies displaying a fairness, the labour market, governmental and commercial transparency
+considerable R&D effort and in- and equity. Although AI is highly disruptive in all these dimensions it also
+creased collaboration between aca- provides, if made ethical-by-design, a set of powerful tools to actually im-
+demia and companies/public sector. prove society and democracy.
+24
+
+<<<PAGE 25>>>
+AI PORTUGAL 2030
+08
+STRATEGY
+The strategy will revolve around four of patents and the multiplication of
+main interacting processes. innovation-based businesses.
+> The attractiveness of Portugal > The research potential in AI and
+for knowledge intensive young other areas will grow due to the
+companies and international pro- larger share of private investment
+duction units is high and has the and because of the added value
+conditions for improvement. These induced by the challenges brought
+units work in different sectors but by innovating companies. Moreover,
+have the need for development of researchers will gain insight into the
+specialised AI software and high- future of AI itself as a fundamental
+tech devices for export in common. scientific field. Expected outcomes
+The collaboration with academia is are a higher attraction of research The
+growing in two axes: joint research talent (and as a consequence of
+uptake (joint projects and CoLabs) professional talent), a higher impact attractiveness
+and the qualification pipeline. of scientific publications and an in- of Portugal
+> The development of this ecosys- creased ability to join international
+tem will motivate the increase of the research networks of excellence. for knowledge
+currently developing innovation lev- These scientific results will in turn re- intensive young
+els for a vast number of companies vert back to the productive sectors.
+and organisations, including start- > Academia alone and in collabo- companies and
+ups, SMEs, and the Government ration with the Industry will increase international
+Sector through business networking its capacity and develop diferent
+and by benefiting from the ma- levels of qualification programmes production
+turing collaboration platforms with in AI and related areas. Other ed- units is high and
+academia. These include AI-on- ucational institutions working at
+demand pipelines and Digital Inno- different education levels will also has conditions
+vation Hubs. Expected outcomes be motivated to invest in skilling, to improve
+include an increase in the number reskilling and lifelong learning aim-
+25
+
+<<<PAGE 26>>>
+AI PORTUGAL 2030
+The
+development of
+this ecosystem
+will motivate
+the increase of
+the currently
+developing
+innovation
+levels for a
+vast number of
+companies and
+organizations
+ing at tailored qualifications. As an
+outcome, Portugal will increase the
+qualification levels of its profession-
+als and increase the level of knowl-
+edge-intensive employment.
+Each of these four processes will be
+accelerated through the following > Creation of qualification vouchers;
+instruments. > Attraction and retention of talent
+> Innovation funding programmes through internationalisation cam-
+for forefront AI-driven companies paigns.
+and for joint uptakes with the re-
+search community; At the same time, it is of the utmost
+> Creation of national and interna- importance to ensure our core val-
+tional sandboxes and testing facil- ues and understand the impacts of
+ities for the development of cut- AI.
+ting-edge technologies; > Define regulatory frameworks
+> Early development of knowl- (also through the creation of regu-
+edge-transfer platforms (Digital latory sandboxes);
+Innovation Hubs) that will gradual- > Define and deploy guidelines for
+ly be self-sustained as well as the ethical-by-design AI through an
+consolidation of an infrastructural ethical committee for AI and Auto-
+initiative towards full digitalisation of mation; ACADEMIA ALONE AND
+the activities; > Spread awareness on AI and IN COLLABORATION
+> Refinement of the innovation technology in the entire population WITH INDUSTRY WILL
+voucher instrument; to promote inclusion; INCREASE ITS CAPACITY
+> Support for application based and > Study the impacts of AI on society AND DEVELOP
+fundamental research that will be (i.e. employment, democracy, QUALIFICATION
+multiplied by private funding; and fairness) through focused
+> Support and improvement of observations and by promoting PROGRAMS OF
+working conditions for the develop- research in the respective scientific DIFFERENT LEVELS IN AI
+ment of qualification programmes; areas. AND RELATED AREAS
+26
+
+<<<PAGE 27>>>
+AI PORTUGAL 2030
+09
+ACTIONS
+Areas of specialisation Natural Language Processing
+in Portugal with
+international impact Portugal has developed an active research community in the area of com-
+putational linguistics / natural language processing as well as successful
+Portugal currently has strong play- companies (i.e. Unbabel and Priberam among others). Independent lan-
+ers in some areas that may serve guage resources that can be used by the diversity of European and world
+as inspiring examples and help languages and Portuguese in particular should be further promoted. Tex-
+drive innovation and research. The tual data is ubiquitous and improving its processing will have a significant
+following list identifies some of these impact on all domains of application.
+areas where Portugal will make a
+specific effort to lead in Europe.
+SPECIFIC OBJECTIVES
+> Affirm international leadership in a few key areas, as listed below, by means of joint actions of companies
+and academia leading to innovation, edge-cutting research and involvement in international networks.
+> Increase the impact of these areas in the Portuguese economy.
+> Identify other emerging research/innovation lines of AI and related technologies.
+SPECIFIC ACTIONS
+> Foster access to new and sophisticated markets worldwide;
+> Enable data and technology sharing for promoting research development and collaboration between
+academia and companies.
+> Enable platforms for companies and academia to share best practices.
+> Promote the availability of an adequate computing infrastructure.
+27
+
+<<<PAGE 28>>>
+AI PORTUGAL 2030
+Real Time decision making with AI
+In many applications, AI algorithms need to respond in real time and au-
+tonomously and be able to absorb new data and adjust learned models.
+Data comes in volume and velocity from trading or business transactions,
+from sensors in automobiles or in industrial pipelines, from electrical and
+telecommunications networks, from interactions with the environment,
+from smart city installations, from robots moving in challenging environ-
+ments, from cybersecurity installations, and from highly intensive games
+or simulation interactions. Data has to be processed fast, models have to
+adapt fast, and algorithms have to decide promptly and accurately. Por-
+tugal has a strong research community in data stream learning and many
+companies have expertise in dealing with this kind of scenario.
+AI for Software Development
+The effort of software development can be aided by AI. The abstraction
+level of programming can be increased through AI in specific domains
+making coding easier and accessible to a wider audience. Development
+can be faster and automated improving the entire software production li-
+fecycle and reducing maintenance costs. This can also be central for the
+dissemination of specific domain skills in software development. This is an
+area where Portugal is already well equipped with a strong offer in rapid AI for Edge-computing
+software development processes and platforms, which must continue to
+improve and innovate through AI. Portugal can play an important role
+The effort in the area of Internet of Things (IoT)
+of software and edge-computing. Industrial
+units produce hardware devices for
+development different industries such as automo-
+tive, agricultural, and industrial ma-
+can itself be
+chines and environments (i.e. for cit-
+aided by AI. ies, factories, autonomous vehicles,
+and including current major firms).
+The abstraction
+level of Areas for research and
+innovation in European
+programming and international
+can be networks
+increased In the area of AI there is relevant in-
+through AI vestment of European companies
+in Portugal in several domains, such
+in specific as automotive, car multimedia and
+domains, intermodal transports; information
+systems; components and services
+making coding for 5G networks; smart cities and
+easier and security; banking; and bioeconomy
+and biorefineries. Some outstand-
+accessible to a ing examples with companies, re-
+wider audience searchers and joint ventures already
+in action are referred hereafter.
+28
+
+<<<PAGE 29>>>
+AI PORTUGAL 2030
+SPECIFIC OBJECTIVES
+> Make AI research have an economic and social impact on all the referred areas with emphasis on the
+subjects mentioned below.
+> Have a strong research driven ecosystem of companies, academia, public sector and society including
+start-ups, scale-ups, and established companies.
+> Guarantee that AI is safely and ethically applied to the various domains.
+> Help companies and regulators find appropriate legal frameworks.
+> Identify strategic lines of research that can foster the long-term future of AI.
+SPECIFIC ACTIONS
+> Identify KPI for AI investment evaluation in Portugal.
+> Set up DIHs focusing on AI, working in close collaboration or integrated with the existing sectorial DIH al-
+ready in the field and with European DIH (for example the DIH on cybersecurity at Leon or the DIH on IoT in
+Salamanca).
+> Set up one or more AI-on-demand platforms linked to other similar efforts in Europe to be made available
+through DIH.
+> Promote innovation vouchers and those that facilitate industry-academia cooperation.
+> Further promote the participation in the European effort for developing regulation and protocols for an
+Ethical and Secure AI.
+> Develop regulatory sandboxes articulated with the EU.
+> Foster the collaboration between companies in Portugal and European industrial giants through partici-
+pation in European Networks.
+> Integrate a strategy of closer cooperation between European AI excellence centres around agendas fixed
+together with industry and based on common knowledge and common challenges for the deployment of
+AI-based solutions in the areas where Europe faces major challenges;
+> Engage with international partners in order to align positions and benefit from international cooperation
+in AI, including with Africa, in a variety of areas not forgetting subjects such as standards, ethics and cyber-
+security. Informed and concerted actions in AI are required and international cooperation is essential in all
+activities for a responsible and concerted development of AI.
+> Reinforce the national structure for funding management.
+AI and urban transformation relies on research, on education ergy system challenges. The first
+through sustainable Cities and skills, on innovation, and on the of these is the need to reverse the
+market uptake of new technolo- energy consumption and emission
+Smart cities will rely more and more gies. AI is fundamental for urban trends most nations have seen over
+on AI. Be it in the use of big data, transformation and many leading the past 15 years. Meeting green-
+software application in all aspects projects in Portugal are already house gas emission targets is a
+of life in the city (i.e. traffic control pursuing these challenges from car challenge that calls for new ideas,
+and public safety), or energy effi- multimedia to cyber security. tools, technologies, and policies.
+ciency and autonomous vehicles It is essential to devise strategies
+and logistics, the city will embed AI and sustainable energy for meeting these challenges in
+AI in order to optimise and adapt systems a cost-effectively manner requir-
+these technologies to the inherent ing intelligent energy manage-
+rapid changing environment in a Current debates and trends in en- ment systems as well as new en-
+complex ecosystem that is a city. ergy, both within Portugal and the ergy system methodologies that
+The development of smart cities EU, highlight some significant en- capture the dynamics and driver
+29
+
+<<<PAGE 30>>>
+AI PORTUGAL 2030
+demands – including consumer AI APPLIED TO BIODIVERSITY HAS ALSO AN ENORMOUS
+behaviour, energy resources (es- POTENTIAL IN PORTUGAL, FROM MARINE SPECIES AND
+pecially renewable resources), and HEALTHY OCEANS IN A BLUE ECONOMY TO FORESTS FOR
+the networks that connect the two. A GREEN ECONOMY FOR EUROPE
+It is also of prime importance to en-
+gage industry and governments in
+innovative research programmes
+to develop standard approaches,
+methods, and policies for improving
+the long-term performance of the al platform for scientific and technological cooperation in the Atlantic to-
+energy sector while addressing cli- wards a holistic, integrative and systemic approach to knowledge in space,
+mate change and energy security oceans, climate change impacts, energy and data science. The AIR Centre
+concerns. is meant to become a knowledge and data driven network organisation,
+Digital transformation is reshap- enabling innovative work through bottom-up initiatives that will face new
+ing the energy industry with an and greater challenges and R&D gaps and Innovation. The AIR_DataNet,
+increased use of renewables, resil- a cross-cutting initiative, is a supercomputing network of facilities and ex-
+iency issues and sustainability con- pertise supporting advanced and complex simulation models of the ocean
+cerns to name a few, where digitisa- and atmosphere and large sets of data including the Atlantic Data Cube
+tion and AI enable that change, i.e. and Atlantic GEOSS, two complementary data access tools focused on the
+real time data analytics to improve Atlantic Ocean.
+efficiency; distributed generation; In addition, a new Fraunhofer Portugal Research Centre on precision agri-
+and sensors. Digital transformation culture will soon be operational and will conduct research in this field.
+together with IoT offers both a short
+and long-term solution to coping AI, mobility and autonomous driving
+with varying regulatory and pric-
+ing demands of the energy market Intelligent transport will also open enormous possibilities in AI expertise. The
+and managing costs, uptime and ultimate goal is to foster the impact of AI in the industry and transportation
+service predictably. sector by creating new jobs through introducing real-time itinerary map-
+ping based on traffic conditions and autonomous driving capabilities. The
+AI, environment and combination of AI with the increasing communication capabilities of vehi-
+biodiversity: from forests and cles to interchange information with other vehicles and road and Internet
+green economy to marine infrastructure systems combined with vehicle surrounding perception will
+species and blue economy allow for a fully Intelligent Transport System (ITS) able to improve safety,
+reduce traffic congestions, enhance the experience of drivers, and achieve
+AI applied to biodiversity also has the sustainability of transportation.
+an enormous potential in Portugal,
+from marine species and healthy AI and cybersecurity
+oceans in a blue economy to forests
+for a green economy for Europe, Cybersecurity is increasingly important in a society with growing preva-
+this is a cutting-edge area where lence of information systems, many of which have AI. An increasing num-
+we want to make a difference. ber of these systems will be in control of critical facilities and infrastructures,
+Intelligent data-driven systems ap- which provide essential services to all citizens, such as hospitals, power
+plied to precision agriculture, re- plants, water purification and provisioning systems, transport, and integrat-
+mote sensing and Earth Observa- ed urban management systems. Others will be ubiquitous in smaller units
+tion are showing their added value such as cars and other vehicles, industrial robots and mobile robotic as-
+in new relevant projects. sistants. Cybersecurity algorithms will require the ability to adapt to new
+In many of these fields, the Atlantic kinds of attacks and respond accordingly and autonomously in real time.
+International Research Centre (AIR Moreover, AI will minimise the elapsed time between the detection of an
+Centre) can play a determinant attack and the system’s corresponding reaction. Nevertheless, AI systems
+role. The AIR Centre is a knowledge can be subject to security attacks giving rise to a new and higher level set
+& data driven long-term multilater- of autonomous cybersecurity management practices.
+30
+
+<<<PAGE 31>>>
+AI PORTUGAL 2030
+AI and health specialisation, it is fundamental research that enables the necessary open-
+ness of horizons that help shape the future of AI. Companies and the Public
+Ambient Assisted Healthcare can Sector drive the pull of technologies, but academia has the responsibility of
+benefit enormously from AI and AI ap- promoting the push of new ideas and technologies yet to be proven. Many
+plications. Big data and data sharing fundamental research areas can be listed, some of them already have a tan-
+are essential tools and there is a signif- gible scope of application, while others are motivated by true scientific vision.
+icant potential for AI to deliver benefits Important research lines are emerging, such as: Transparent AI: giving algo-
+in this sector, such as by discovering rithms the ability to explain their own decisions and provide a high level and
+new drugs, reducing costs, diagnosing adaptive account of their workings to promote fairness and accountability;
+diseases, improving patient care, per- Emotional AI: algorithms will utilise emotions to achieve better decisions; Au-
+sonal medicine and public health. tonomous AI: important not only in the automotive sector but also in infor-
+Ambient Assisted Living (AAL) is one mation systems, cybersecurity, smart cities, industry, etc.; AutoML: intelligent
+specific area where AI can play an systems that can use machine learning autonomously; Computational Cre-
+essential role, particularly in the sup- ativity: producing and creating artistic output is nowadays mostly confined
+port of ageing. AAL Fraunhofer Por- to human action. However, there are already good examples, which indi-
+tugal 13 currently materialises itself cate that machines will have a role to play in the cultural industry as well;
+through the Fraunhofer Portugal Re- Computational Ethics: machines that can acquire, learn, discuss and adapt
+search Centre for Assistive Informa- moral principles through algorithmic procedures.
+tion and Communication Solutions
+(AICOS), with consolidated compe-
+tences in Human-Centred Design,
+AI and Cyber-Physical Systems. SPECIFIC OBJECTIVES
+AI and Industry > To promote the excellence of fundamental science.
+> To increase the impact of Portuguese research on AI.
+Industry 4.0 is an important move- > To increase the number of ERC grants on AI brought to Portugal by
+ment based on the digitalisation of candidates working in Portugal.
+industrial processes. AI plays a crucial > To take new technologies for the industry and create new industries.
+role in the monitoring, maintenance
+and autonomous operation of indus- SPECIFIC ACTIONS
+trial processes. Portugal has success
+stories in the digitalisation of sectors > Foster the development of joint projects, ERC grants and networks
+such as the shoe industry. The use of on emergent AI research topics.
+AI will enable a much quicker spread > Influence Scientific European Policy towards the definition of chal-
+of efficient management tools for lenging calls for scientific projects.
+industries. A very relevant initiative is > Foster the long-term collaboration between companies and aca-
+the Portugal i4.0 program, which has demia through framework-contracts.
+been officially launched by the Min- > Participate in the European endeavour to develop a network of
+istry of Economy with the aim of fos- centres of excellence for AI R&D in close cooperation with a wider
+tering the uptake of technology in the spread of digital innovation hubs to ensure AI takeup;
+Portuguese industry, internationally > Strengthen the participation in the ongoing partnerships between
+promote Portuguese technological the Member States and the EU through joint undertakings such as
+companies and attract investment. Electronic Comoponent and Systems for European Leadership
+(ECSEL), for electronic components and systems, EuroHPC-JU the
+Fundamental research European High Performance Computing Joint Undertaking (Euro-
+for the Future AI HPC-JU), for high-performing computing, and the Quantum Flag-
+ship under the Research and Innovation Programme Horizon 2020,
+Despite the essential importance of key to processing big data and sustain further developments in AI;
+application areas and domains of > Lead and participate in proposals for European cross-border Pro-
+jects of Common Interest (energy area).
+13 AAL Fraunhofer Portugal: www.fraunhofer.pt.
+31
+
+<<<PAGE 32>>>
+AI PORTUGAL 2030
+Public administration and its modernisation
+The programme aims to support R&D activities that contribute to strength-
+en scientific and technological competencies to deal with the vast amounts
+of data generated in Public Administration. The goal is to use and combine
+this administrative data with data from other sources to better inform our
+public policies and decision-making processes, which should be increas-
+ingly supported by evidence and not by intuition. And, ultimately, to change
+public service provision from a reactive paradigm to an anticipatory par-
+adigm.
+It will contribute to the appropriation and incorporation of scientific knowl-
+edge to support operational decision systems and to enable the produc-
+tion of new knowledge with the goal of finding solutions for particular and
+real problems in public entities in order to address relevant issues for citi-
+zens in any area of governance.
+Currently 19 R&D projects are being funded through the “FCT´s Mobilising
+programme to foster AI in public administration”: four initial pilot projects
+aim to support already established and mature partnerships between the
+R&D community and public administration; 15 additional projects were se-
+lected by an independent scientific panel under a specific call aiming to
+identify and foster new partnerships. A second call promoted by the FCT
+and a dedicated call promoted within the System to Support the Modern-
+isation and Capacitation of Public Administration (SAMA2020) will fund
+more projects in 2019.
+These 19 ongoing projects result from the cooperation between scientific
+institutions and entities of the public administration and are being devel-
+oped under the innovation axis of INCoDe.2030 (National Digital Compe-
+tencies Initiative). They cover several governance areas such as health,
+education, transportation and urban mobility, economic activity and land
+use planning.
+Qualification and specialisation
+Qualification and Specialisation, two INCoDE axes, are key to the devel-
+opment of AI driven innovation and economy in Portugal. To qualify hu-
+man resources at different levels (professional courses, bachelors, mas-
+ters, post-graduate specialisations, PhD and post-doc) is a challenge for
+a number of different reasons despite the excellent quality of both our in-
+stitutions and students. Most importantly, skills are related to ICT in general
+and AI skills in particular, including data science. However, other supporting
+skills will be important as well.
+Portugal is increasingly chosen as a setup point by international technolog-
+ical companies while national IT firms show a tremendous growth in size
+and number (new ICT companies have doubled per year from 2007 to
+2017). Moreover, non-IT companies hire more and more staff with ICT skills.
+Even though Portugal is close to the European average in terms of digital
+competences (15th in the DESI 2017 Index, Digital Economy and Society Index
+of the European Commission), it needs to reinforce ICT competences. This
+applies to specialists, who need to be able to make the most of the growing
+availability of jobs in the digital market, but also to the entire human capital,
+increasing for example internet usage levels, which are still worryingly low.
+32
+SPECIFIC OBJECTIVES
+> Make administrative data easier
+for research units and, public
+and private to access providing
+a secure access and respecting
+personal privacy issues;
+> Continue to foster
+collaboration between public
+sector entities, businesses and
+research units concerning the
+use of AI;
+> Promote new and innovative
+solutions for administrative
+simplification, namely under the
+SIMPLEX program;
+> Reinforce public sector skills
+and capabilities with respect to
+AI and data science;
+> Assure the ethical use of AI in
+public administration;
+SPECIFIC ACTIONS
+> Develop a National Data
+Infrastructure managed by
+the National Statistics Office
+(INE - Instituto Nacional de
+Estatística), which will constitute
+a centralised repository for
+administrative data;
+> Continue to fund collaborative
+projects between the public
+sector and research units
+to develop administrative
+modernisation innovative
+solutions;
+> Create a Collaborative
+Laboratory for AI in the Public
+Administration led by a public
+sector organisation;
+> Reinforce already existing
+AI and data science skill
+qualification programmes
+within the public sector in
+collaboration with Higher
+Education Institutions;
+> Include public sector
+organisations in the ethics
+committee for AI;
+
+<<<PAGE 33>>>
+AI PORTUGAL 2030
+Portugal offers a training infrastructure as well as the human potential
+capable of being (re)qualified to meet the demands of employment op-
+portunities that are typical of modern societies such as Portugal. However,
+this (re)qualification is a demanding task that requires mobilisation and a PORTUGAL OFFERS
+combination of efforts from different areas of governance and civil society. A TRAINING
+Digital competences are also intrinsically linked to employability - increas- INFRASTRUCTURE
+ing digitalisation in the labour market requires new competences but offers AS WELL AS THE
+a wider range of opportunities. A more skilled active population generates
+HUMAN POTENTIAL
+more jobs as well as innovative markets and products generating more
+competitive and robust economic activities. CAPABLE OF BEING
+At the same time, the country itself must be an active agent in the global effort (RE)QUALIFIED TO
+to produce new scientific computing knowledge and develop the capacity to MEET THE DEMANDS
+manage and use large amounts of information. This will help ensure a better OF EMPLOYMENT
+position in Europe and in the world. We cannot wait to find out what the new OPPORTUNITIES
+technologies will be; we have to create them and work with them. TYPICAL
+Qualification in exploiting AI is, for example, the cornerstone of Industry
+OF MODERN
+4.0. Both specialisation and research have to deal with advanced AI tech-
+niques and solutions mastering them at a theoretical and technological SOCIETIES SUCH AS
+level, developing and implementing new solutions in many different areas, OURS
+such as health, space, maritime, industry, agriculture, cities, services and
+mobility, to name a few.
+SPECIFIC OBJECTIVES
+> Increase the overall number of human resources qualified in ICT in general and in AI in particular at the
+different levels of education, including short cycles for initial training and adult training, as well as graduate
+education/specialisation for adults.
+> Enable the development of transferable skills in academia to industry through their effective acquisition by
+learners in the former, in close cooperation with companies and the public administration.
+> Increase the participation of women in technological areas, namely in ICT in general and AI in particular,
+and thus augment the potential of the human capital.
+> Promote the attractiveness of Portugal to foreign talent, including students, researchers and experienced
+professionals, and reduce border obstacles when justified.
+> Promote the experimentation of new AI ideas and concepts in Portugal, including forms of cooperation
+among national and international higher education institutions and firms or the public administration.
+SPECIFIC ACTIONS
+> Develop qualification at the regional level, including higher education institutions and local, public and
+private actors in the form of “Regional/local Networks for Digital Qualification” following the ongoing
+experience in the development of short cycles in Polytechnics, but further promoting adult training
+for reskilling and upskilling actions (i.e. Switch, Acertar o Rumo, Apostar em TI). It should consider the
+development of focused intensive courses for reskilling in close cooperation with companies and the private
+and public sectors;
+> Further promote the development of graduate specialisation programmes (MSc and PhD) including
+executive education for adults in close cooperation with firms and the public administration.
+> Launch a series of E-Learning courses covering fundamental aspects of AI and specific application domains
+leveraging on the results from Fundação para a Computação Científica Nacional (FCCN)’s project NAU.
+> Foster international AI and ICT talents to come study and/or work in Portugal, including ongoing actions
+through the “Study and research in Portugal” initiative.
+33
+
+<<<PAGE 34>>>
+AI PORTUGAL 2030
+Inclusion and Education: teachers in line with the shift from ICT use to Computing competence (i.e.
+disseminating generalist motivate new networks, communities of practice, and grassroot organisa-
+knowledge on AI tions) involving, first and foremost, current ICT teachers, school headmas-
+ters, the government, academia and private companies and institutions
+Digital Inclusion and Education for that understand and share the importance of this change and are availa-
+all is an essential component of ble to support it in different ways. The beginning of such a movement is of
+AI development. More extensive the utmost importance to prepare future generations for not only dealing
+knowledge and skills will facilitate an with but striving in a digital and AI world.
+adaptation to changes in profes-
+sions. Opportunities for expanding SPECIFIC OBJECTIVES
+qualification contents will be inte-
+grated in education programmes. > Use ICT to change digital education.
+The aim is to avoid highly special- > Provide the necessary basis for education in AI.
+ised competence in an excessively > Disseminate STEM knowledge.
+narrow field. > Promote early acquisition of coding skills.
+Digital Inclusion and Education are
+two main axes of the INCoDe.2030 SPECIFIC ACTIONS
+working towards securing a prom-
+inent place in terms of digital skills > Organisation of workshops involving National stakeholders (ICT
+until the end of the next decade. teachers, school headmasters, government officials, academia and
+interested private sector organisations) and international experts from
+Digital inclusion
+the different aspects of the project.
+> Preparation of support material and digital infrastructure in collab-
+Digital Inclusion actions and pro- oration with Ciência Viva with the help of national and international
+jects may consider the develop- experts and organisations with proven experience: Creation of a com-
+ment of CCDIs taking into account puting study program for each level of education integrated with the
+progress experience in some Portu- study programs for other subjects; development of classroom mate-
+guese regions within the context of rial: classroom activities, schemes of work and evaluation methodol-
+INCoDe.2030. Each project needs ogies; development of a digital platform for communication with and
+to serve specific purposes in terms between all stakeholders, namely for the publication and discussion of
+of local and institutional require- classroom material and activities, national and local events, discussion
+ments. fora, and online (auto)evaluation of teachers and students.
+> Specification of an online evaluation platform for students compre-
+Education
+hending a common corpus of questions and tracking results for ex
+post analysis.
+Portugal needs to change its digital > Promotion of the entire initiative by traditional and digital media.
+education strategy from the use of > Teaching young students the fundamentals of machine learning rep-
+ICT technology to the understand- licating actions already under way i.e. in some Ciência Viva schools,
+ing of its fundamental Computer among others) in schools and in “Science Clubs” (forming trainers that
+Science elements. This knowledge replicate the work in progress).
+will empower students to approach > Development of creative / collaborative multimedia content on sci-
+a wide variety of problems by de- ence through for example networking actions bringing together schools
+veloping new digital solutions as and several Science Clubs for collaborative video creation on key STEM
+well as providing the necessary ba- (Science, Technology, Engineering and Mathematics) subjects.
+sis to support the introduction of AI > Development of programming/coding capabilities by involving teams
+contents. of academia to develop a platform in which schools and Science Clubs
+Performing this change in the digital can launch their own Coding Fests allowing for more events to be held
+education paradigm in schools can during the year. Students will be able to learn not only how to solve
+only be accomplished by a new in- problems but also how to create and define problems drawing on their
+itiative totally devoted to promoting creative capability.
+change and new practices among
+34
+
+<<<PAGE 35>>>
+AI PORTUGAL 2030
+New developments tives of the new system. As such, a complete and true interdiscipli-
+and supporting areas we envisage that a multi-platform nary way with capacity to make
+in European and system may be the best option in pilot production of proof-of-con-
+international networks order to accommodate a broad cepts. Their strong interdisciplinary
+range of applications. research integrates most scientific
+Advanced computing: Existing facilities are: the Min- fields such as physics, electronics,
+supercomputing ho Advanced Computing Centre biology, mathematics, pharmacy,
+(MACC); the recently opened Ad- and medicine. AI is a cornerstone of
+Portugal is actively engaged in con- vanced Computing Centre of the the INL R&D Strategy.
+tributing for an effective European University of Coimbra (UC-LCA)
+strategy on advanced computing. and the C4 – Competence Centre Facing societal challenges
+We wish to be an active contributor in Cloud Computing 14 . brought by AI: Ethics and
+to the EuroHPC future ecosystem in safety
+parallel with our activities in grid and Quantum materials and
+distributed computing. For this pur- quantum computing AI systems will make important
+pose, we are currently conducting and critical decisions auton-
+the installation of a new supercom- Quantum computing and quan- omously. Society will demand
+puter facility optimised to support tum materials are another chal- transparency (the ability to ex-
+a large spectrum of relevant critical lenge we want to embrace. plain the decisions) and audita-
+areas such as artificial intelligence, The International Iberian Nano- bility (the ability to trace the flow
+deep learning, digital modelling technology Laboratory (INL), locat- of decisions and actions from
+and data science, either in close ed in Braga, hosts the Quanta Lab humans to algorithm) in order to
+association with the development and the Academic Hub of the IBM promote safety and ethical princi-
+of frontier research areas or the Q Network. INL is the only Intergov- ples, including privacy protection
+development of new applications ernmental Research Organisation and fairness. We will need best
+and markets in a range of sectors, in the world within the field of Na- practices to assess AI projects in
+including Atlantic Interactions, En- notechnology with a modern and terms of risks to safety and ethics
+ergy systems and services, Earth well-equipped laboratory encom- and mechanisms to detect and
+Observation and new space, preci- passing possibilities to study and prevent misuse of advanced AI
+sion agriculture and smart farming, fabricate everything from DNA- techniques. The legal framework
+health systems, and public adminis- chips to electronics and sensors in will have to be adjusted to deter-
+tration and services, among others. 14 10 C4 – Competence Centre in Cloud mine liability in conflicts with the
+These would be the driving objec- Computing: http://c4.ubi.pt involvement of AI decision making.
+THIS DOCUMENT’S
+This document’s life cycle
+LIFE CYCLE
+The strategy will be monitored by
+a Committee coordinated by FCT
+(Fundação para a Ciência e Tecno-
+logia) and this supporting document
+will be annually reviewed.
+35
+
+<<<PAGE 36>>>
+AI PORTUGAL 2030
+AI PORTUGAL
+2030
+PORTUGUESE NATIONAL
+INITIATIVE ON DIGITAL SKILLS
+An innovation and growth strategy
+to foster Artificial Intelligence in
+Portugal in the European context
+36
+

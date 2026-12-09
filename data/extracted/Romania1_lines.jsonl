@@ -1,0 +1,418 @@
+{"page":1,"col":1,"y":139,"x":115,"x_end":479,"height":45,"n_words":5,"text":"Romania in the era of","line_no":1}
+{"page":1,"col":1,"y":188,"x":117,"x_end":477,"height":45,"n_words":2,"text":"Artificial Intelligence","line_no":2}
+{"page":1,"col":1,"y":315,"x":30,"x_end":569,"height":30,"n_words":9,"text":"A strategy for the development and adoption of AI","line_no":3}
+{"page":1,"col":1,"y":348,"x":142,"x_end":452,"height":30,"n_words":5,"text":"technology at a country level","line_no":4}
+{"page":1,"col":1,"y":819,"x":295,"x_end":300,"height":17,"n_words":1,"text":"1","line_no":5}
+{"page":2,"col":1,"y":57,"x":38,"x_end":165,"height":37,"n_words":1,"text":"Preamble","line_no":6}
+{"page":2,"col":1,"y":120,"x":38,"x_end":549,"height":17,"n_words":9,"text":"Artificial Intelligence (AI) deals broadly with designing intelligent computer","line_no":7}
+{"page":2,"col":1,"y":140,"x":38,"x_end":548,"height":17,"n_words":12,"text":"systems, i.e. systems able to perform complex tasks that normally require human","line_no":8}
+{"page":2,"col":1,"y":159,"x":38,"x_end":548,"height":17,"n_words":14,"text":"intelligence. The rapid development of the field in the last decade and its impact","line_no":9}
+{"page":2,"col":1,"y":179,"x":38,"x_end":548,"height":17,"n_words":12,"text":"indicate its strong potential to generate a technological revolution in the near","line_no":10}
+{"page":2,"col":1,"y":198,"x":38,"x_end":549,"height":17,"n_words":10,"text":"future, with implications in every sector of activity: healthcare, education,","line_no":11}
+{"page":2,"col":1,"y":218,"x":38,"x_end":549,"height":17,"n_words":8,"text":"mobility, public administration, social services, workplace organisation, business","line_no":12}
+{"page":2,"col":1,"y":237,"x":38,"x_end":411,"height":17,"n_words":6,"text":"administration, social interactions, entertainment and more.","line_no":13}
+{"page":2,"col":1,"y":276,"x":38,"x_end":549,"height":17,"n_words":13,"text":"Although the benefits of using AI technologies to enhance people’s lives and gain","line_no":14}
+{"page":2,"col":1,"y":296,"x":38,"x_end":549,"height":17,"n_words":12,"text":"economic growth are significant, they can also cause major disruptions, such as","line_no":15}
+{"page":2,"col":1,"y":315,"x":38,"x_end":550,"height":17,"n_words":9,"text":"increased economic divide between countries or between social strata,","line_no":16}
+{"page":2,"col":1,"y":335,"x":38,"x_end":549,"height":17,"n_words":12,"text":"restructuring of the job market due to automation, violation of (data) privacy","line_no":17}
+{"page":2,"col":1,"y":354,"x":38,"x_end":327,"height":17,"n_words":6,"text":"because of intrusive technologies, and others.","line_no":18}
+{"page":2,"col":1,"y":393,"x":38,"x_end":550,"height":17,"n_words":13,"text":"In order to maximise the benefits while mitigating the associated risks, it is","line_no":19}
+{"page":2,"col":1,"y":413,"x":38,"x_end":549,"height":17,"n_words":13,"text":"paramount that the development and adoption of AI is strategized at a country","line_no":20}
+{"page":2,"col":1,"y":432,"x":38,"x_end":549,"height":17,"n_words":13,"text":"level, such that all the stakeholders are correctly identified and their efforts are","line_no":21}
+{"page":2,"col":1,"y":452,"x":38,"x_end":549,"height":17,"n_words":13,"text":"coordinated in a way that guarantees that the wellbeing of all citizens is","line_no":22}
+{"page":2,"col":1,"y":471,"x":38,"x_end":105,"height":17,"n_words":1,"text":"prioritised.","line_no":23}
+{"page":2,"col":1,"y":510,"x":38,"x_end":548,"height":17,"n_words":11,"text":"This document identifies the stakeholders relevant for Romania and presents a","line_no":24}
+{"page":2,"col":1,"y":530,"x":38,"x_end":548,"height":17,"n_words":11,"text":"recommended roadmap that they should follow to develop and adopt AI","line_no":25}
+{"page":2,"col":1,"y":549,"x":38,"x_end":549,"height":17,"n_words":13,"text":"technologies at a country level and in agreement with the directives of the","line_no":26}
+{"page":2,"col":1,"y":569,"x":38,"x_end":337,"height":17,"n_words":7,"text":"European Union regarding ethics of AI adoption.","line_no":27}
+{"page":2,"col":1,"y":817,"x":294,"x_end":301,"height":17,"n_words":1,"text":"2","line_no":28}
+{"page":3,"col":1,"y":57,"x":38,"x_end":212,"height":37,"n_words":1,"text":"Stakeholders","line_no":29}
+{"page":3,"col":1,"y":137,"x":62,"x_end":115,"height":17,"n_words":1,"text":"General","line_no":30}
+{"page":3,"col":1,"y":146,"x":58,"x_end":258,"height":17,"n_words":2,"text":"category Representatives","line_no":31}
+{"page":3,"col":1,"y":164,"x":280,"x_end":337,"height":17,"n_words":1,"text":"Provider","line_no":32}
+{"page":3,"col":1,"y":203,"x":145,"x_end":178,"height":17,"n_words":1,"text":"Local","line_no":33}
+{"page":3,"col":1,"y":220,"x":145,"x_end":235,"height":17,"n_words":1,"text":"administration","line_no":34}
+{"page":3,"col":1,"y":254,"x":41,"x_end":225,"height":17,"n_words":2,"text":"Public Government","line_no":35}
+{"page":3,"col":1,"y":273,"x":41,"x_end":117,"height":17,"n_words":1,"text":"institutions","line_no":36}
+{"page":3,"col":1,"y":305,"x":145,"x_end":214,"height":17,"n_words":1,"text":"Presidency","line_no":37}
+{"page":3,"col":1,"y":356,"x":145,"x_end":248,"height":17,"n_words":2,"text":"Universities with","line_no":38}
+{"page":3,"col":1,"y":372,"x":145,"x_end":313,"height":17,"n_words":3,"text":"AI programs 🗹","line_no":39}
+{"page":3,"col":1,"y":411,"x":41,"x_end":217,"height":17,"n_words":2,"text":"Education Universities","line_no":40}
+{"page":3,"col":1,"y":428,"x":41,"x_end":313,"height":17,"n_words":4,"text":"entities without AI 🗹","line_no":41}
+{"page":3,"col":1,"y":448,"x":145,"x_end":206,"height":17,"n_words":1,"text":"programs","line_no":42}
+{"page":3,"col":1,"y":479,"x":145,"x_end":313,"height":17,"n_words":3,"text":"High Schools 🗹","line_no":43}
+{"page":3,"col":1,"y":513,"x":145,"x_end":244,"height":17,"n_words":2,"text":"Public institutes","line_no":44}
+{"page":3,"col":1,"y":527,"x":303,"x_end":313,"height":12,"n_words":1,"text":"🗹","line_no":45}
+{"page":3,"col":1,"y":545,"x":41,"x_end":103,"height":17,"n_words":1,"text":"Research","line_no":46}
+{"page":3,"col":1,"y":561,"x":41,"x_end":258,"height":17,"n_words":4,"text":"entities Private institutes /","line_no":47}
+{"page":3,"col":1,"y":580,"x":145,"x_end":313,"height":14.5,"n_words":2,"text":"NGOs 🗹","line_no":48}
+{"page":3,"col":1,"y":623,"x":145,"x_end":228,"height":17,"n_words":2,"text":"IT companies","line_no":49}
+{"page":3,"col":1,"y":637,"x":303,"x_end":313,"height":12,"n_words":1,"text":"🗹","line_no":50}
+{"page":3,"col":1,"y":659,"x":41,"x_end":135,"height":17,"n_words":2,"text":"Private sector","line_no":51}
+{"page":3,"col":1,"y":674,"x":145,"x_end":260,"height":17,"n_words":2,"text":"Non-IT companies","line_no":52}
+{"page":3,"col":1,"y":725,"x":145,"x_end":184,"height":17,"n_words":1,"text":"NGOs","line_no":53}
+{"page":3,"col":1,"y":735,"x":41,"x_end":123,"height":17,"n_words":2,"text":"Civil society","line_no":54}
+{"page":3,"col":1,"y":817,"x":293,"x_end":300,"height":17,"n_words":1,"text":"3","line_no":55}
+{"page":3,"col":2,"y":116,"x":399,"x_end":428,"height":17,"n_words":1,"text":"Role","line_no":56}
+{"page":3,"col":2,"y":164,"x":364,"x_end":539,"height":17,"n_words":2,"text":"Beneficiary Regulator","line_no":57}
+{"page":3,"col":2,"y":218,"x":397,"x_end":407,"height":12,"n_words":1,"text":"🗹","line_no":58}
+{"page":3,"col":2,"y":268,"x":397,"x_end":511,"height":12,"n_words":2,"text":"🗹 🗹","line_no":59}
+{"page":3,"col":2,"y":319,"x":501,"x_end":511,"height":12,"n_words":1,"text":"🗹","line_no":60}
+{"page":3,"col":2,"y":374,"x":397,"x_end":407,"height":12,"n_words":1,"text":"🗹","line_no":61}
+{"page":3,"col":2,"y":485,"x":397,"x_end":407,"height":12,"n_words":1,"text":"🗹","line_no":62}
+{"page":3,"col":2,"y":637,"x":397,"x_end":407,"height":12,"n_words":1,"text":"🗹","line_no":63}
+{"page":3,"col":2,"y":688,"x":397,"x_end":407,"height":12,"n_words":1,"text":"🗹","line_no":64}
+{"page":3,"col":2,"y":739,"x":397,"x_end":407,"height":12,"n_words":1,"text":"🗹","line_no":65}
+{"page":4,"col":1,"y":57,"x":38,"x_end":180,"height":37,"n_words":3,"text":"Our vision :","line_no":66}
+{"page":4,"col":1,"y":119,"x":38,"x_end":543,"height":37,"n_words":4,"text":"Grow responsibly through knowledge","line_no":67}
+{"page":4,"col":1,"y":182,"x":38,"x_end":545,"height":22,"n_words":8,"text":"Romania to enhance Romanian people’s lives through AI","line_no":68}
+{"page":4,"col":1,"y":203,"x":38,"x_end":546,"height":22,"n_words":8,"text":"technology, while becoming an active major contributor to","line_no":69}
+{"page":4,"col":1,"y":225,"x":38,"x_end":371,"height":22,"n_words":6,"text":"the European and global AI ecosystem.","line_no":70}
+{"page":4,"col":1,"y":296,"x":60,"x_end":143,"height":30,"n_words":1,"text":"growth","line_no":71}
+{"page":4,"col":1,"y":362,"x":60,"x_end":186,"height":30,"n_words":1,"text":"knowledge","line_no":72}
+{"page":4,"col":1,"y":428,"x":60,"x_end":216,"height":30,"n_words":1,"text":"responsibility","line_no":73}
+{"page":4,"col":1,"y":494,"x":60,"x_end":191,"height":30,"n_words":1,"text":"community","line_no":74}
+{"page":4,"col":1,"y":817,"x":293,"x_end":301,"height":17,"n_words":1,"text":"4","line_no":75}
+{"page":5,"col":1,"y":57,"x":38,"x_end":140,"height":37,"n_words":1,"text":"Mission","line_no":76}
+{"page":5,"col":1,"y":120,"x":38,"x_end":549,"height":17,"n_words":11,"text":"Increase the quality of people’s lives and obtain significant economic boost","line_no":77}
+{"page":5,"col":1,"y":137,"x":38,"x_end":551,"height":17,"n_words":13,"text":"through the development and adoption of AI technologies at a country level, while","line_no":78}
+{"page":5,"col":1,"y":153,"x":38,"x_end":550,"height":17,"n_words":11,"text":"respecting and reflecting human ethical values, as emphasised in the EU","line_no":79}
+{"page":5,"col":1,"y":170,"x":38,"x_end":548,"height":17,"n_words":14,"text":"guidelines for AI adoption. At the same time, make Romania an active partner and","line_no":80}
+{"page":5,"col":1,"y":186,"x":38,"x_end":548,"height":17,"n_words":12,"text":"contributor at the European and global level, by developing original projects to","line_no":81}
+{"page":5,"col":1,"y":203,"x":38,"x_end":367,"height":17,"n_words":9,"text":"benefit the local region, Europe and the entire world.","line_no":82}
+{"page":5,"col":1,"y":236,"x":38,"x_end":547,"height":17,"n_words":14,"text":"To achieve the objectives set above, all the relevant sectors in Romania - private,","line_no":83}
+{"page":5,"col":1,"y":252,"x":38,"x_end":549,"height":17,"n_words":13,"text":"public and academic - must join efforts and create an optimal framework that","line_no":84}
+{"page":5,"col":1,"y":269,"x":38,"x_end":90,"height":17,"n_words":1,"text":"ensures:","line_no":85}
+{"page":5,"col":1,"y":285,"x":47,"x_end":454,"height":17,"n_words":11,"text":"● the creation, attraction, and retention of AI talent in Romania;","line_no":86}
+{"page":5,"col":1,"y":302,"x":47,"x_end":550,"height":17,"n_words":11,"text":"● the development of innovative concepts, methods, and solutions through AI","line_no":87}
+{"page":5,"col":1,"y":318,"x":74,"x_end":132,"height":17,"n_words":1,"text":"research;","line_no":88}
+{"page":5,"col":1,"y":335,"x":47,"x_end":327,"height":17,"n_words":7,"text":"● the industrialization of AI research ideas;","line_no":89}
+{"page":5,"col":1,"y":351,"x":47,"x_end":548,"height":17,"n_words":13,"text":"● the proactive and effective adoption of AI solutions to generate growth and","line_no":90}
+{"page":5,"col":1,"y":368,"x":74,"x_end":208,"height":17,"n_words":3,"text":"meet people’s needs;","line_no":91}
+{"page":5,"col":1,"y":384,"x":47,"x_end":526,"height":17,"n_words":12,"text":"● the efficient collection of data enabling the development of AI solutions.","line_no":92}
+{"page":5,"col":1,"y":417,"x":38,"x_end":549,"height":17,"n_words":11,"text":"All these objectives must be followed through a human-centric approach to","line_no":93}
+{"page":5,"col":1,"y":434,"x":38,"x_end":548,"height":17,"n_words":12,"text":"guarantee that the development and adoption of AI has maximal positive impact","line_no":94}
+{"page":5,"col":1,"y":450,"x":38,"x_end":549,"height":17,"n_words":16,"text":"on the future of work and wellbeing of the Romanian people and that it will reflect","line_no":95}
+{"page":5,"col":1,"y":467,"x":38,"x_end":421,"height":17,"n_words":9,"text":"human ethical values in line with the international community.","line_no":96}
+{"page":5,"col":1,"y":537,"x":221,"x_end":452,"height":17,"n_words":6,"text":"create, attract, and retain AI Talent","line_no":97}
+{"page":5,"col":1,"y":592,"x":207,"x_end":502,"height":17,"n_words":6,"text":"develop novel solutions through AI research","line_no":98}
+{"page":5,"col":1,"y":635,"x":85,"x_end":115,"height":22,"n_words":1,"text":"key","line_no":99}
+{"page":5,"col":1,"y":647,"x":213,"x_end":521,"height":17,"n_words":8,"text":"turn AI research ideas into products / services","line_no":100}
+{"page":5,"col":1,"y":656,"x":69,"x_end":132,"height":22,"n_words":1,"text":"actions","line_no":101}
+{"page":5,"col":1,"y":704,"x":188,"x_end":516,"height":13,"n_words":7,"text":"regulate to enable adoption of AI-based solutions","line_no":102}
+{"page":5,"col":1,"y":762,"x":216,"x_end":470,"height":17,"n_words":7,"text":"collect data & facilitate access to data","line_no":103}
+{"page":5,"col":1,"y":817,"x":293,"x_end":300,"height":17,"n_words":1,"text":"5","line_no":104}
+{"page":6,"col":1,"y":57,"x":38,"x_end":300,"height":37,"n_words":2,"text":"Strategic directions","line_no":105}
+{"page":6,"col":1,"y":167,"x":47,"x_end":545,"height":17,"n_words":12,"text":"1. AI Talent: develop educational programs on AI to create talent; prioritise","line_no":106}
+{"page":6,"col":1,"y":186,"x":74,"x_end":547,"height":17,"n_words":10,"text":"funding for AI projects (fundamental research, start-ups) that would attract","line_no":107}
+{"page":6,"col":1,"y":206,"x":74,"x_end":550,"height":17,"n_words":11,"text":"and retain people with AI skills; support events and initiatives that","line_no":108}
+{"page":6,"col":1,"y":225,"x":74,"x_end":386,"height":17,"n_words":7,"text":"strengthen and connect the local AI communities.","line_no":109}
+{"page":6,"col":1,"y":245,"x":45,"x_end":545,"height":17,"n_words":10,"text":"2. AI Research & Development: create frameworks to facilitate collaboration","line_no":110}
+{"page":6,"col":1,"y":264,"x":74,"x_end":549,"height":17,"n_words":11,"text":"between academia and industry on AI research projects; joint private and","line_no":111}
+{"page":6,"col":1,"y":284,"x":74,"x_end":548,"height":17,"n_words":13,"text":"public funding for research in AI; align the local research community to the","line_no":112}
+{"page":6,"col":1,"y":303,"x":74,"x_end":220,"height":17,"n_words":2,"text":"international standards.","line_no":113}
+{"page":6,"col":1,"y":323,"x":45,"x_end":548,"height":17,"n_words":11,"text":"3. Industrialization: create incubators / start-up / digital sandbox / accelerators","line_no":114}
+{"page":6,"col":1,"y":342,"x":74,"x_end":435,"height":17,"n_words":9,"text":"to support fast transition from research ideas to products","line_no":115}
+{"page":6,"col":1,"y":362,"x":44,"x_end":547,"height":17,"n_words":13,"text":"4. Education in STEM and Future of work: conduct impact studies on the","line_no":116}
+{"page":6,"col":1,"y":381,"x":74,"x_end":547,"height":17,"n_words":12,"text":"changes brought by AI development and adoption on the job market. Adapt","line_no":117}
+{"page":6,"col":1,"y":401,"x":74,"x_end":548,"height":17,"n_words":13,"text":"the education system and put a focus on STEM disciplines to prepare the","line_no":118}
+{"page":6,"col":1,"y":420,"x":74,"x_end":548,"height":17,"n_words":10,"text":"next generations for these potential changes. Inform and educate the","line_no":119}
+{"page":6,"col":1,"y":440,"x":74,"x_end":300,"height":17,"n_words":6,"text":"population about the potential of AI.","line_no":120}
+{"page":6,"col":1,"y":459,"x":44,"x_end":545,"height":17,"n_words":11,"text":"5. Data: legal framework for data collection and sharing; facilitate the","line_no":121}
+{"page":6,"col":1,"y":479,"x":74,"x_end":547,"height":17,"n_words":9,"text":"development of infrastructure for data collection and sharing; ensure","line_no":122}
+{"page":6,"col":1,"y":498,"x":74,"x_end":543,"height":17,"n_words":10,"text":"privacy, security of private information and protection against data misuse.","line_no":123}
+{"page":6,"col":1,"y":518,"x":44,"x_end":548,"height":17,"n_words":10,"text":"6. European and international cooperation: promotion and sync of Romanian","line_no":124}
+{"page":6,"col":1,"y":537,"x":74,"x_end":549,"height":17,"n_words":10,"text":"interests with EU priorities and global challenges. Collaboration with CLAIRE","line_no":125}
+{"page":6,"col":1,"y":557,"x":74,"x_end":225,"height":17,"n_words":3,"text":"and ELLIS organizations.","line_no":126}
+{"page":6,"col":1,"y":576,"x":44,"x_end":547,"height":17,"n_words":11,"text":"7. Regulation: develop proper regulation that facilitates AI adoption at national","line_no":127}
+{"page":6,"col":1,"y":596,"x":74,"x_end":549,"height":17,"n_words":10,"text":"level, with a focus on boosting public procurement and public-private-","line_no":128}
+{"page":6,"col":1,"y":615,"x":74,"x_end":549,"height":17,"n_words":10,"text":"academic partnerships, as well as on ensuring customer protection and","line_no":129}
+{"page":6,"col":1,"y":635,"x":74,"x_end":549,"height":17,"n_words":9,"text":"cyber security; democratization of access to AI development and","line_no":130}
+{"page":6,"col":1,"y":654,"x":74,"x_end":356,"height":17,"n_words":4,"text":"deployment capabilities/ resources/ services.","line_no":131}
+{"page":6,"col":1,"y":674,"x":45,"x_end":545,"height":17,"n_words":11,"text":"8. Ethics: ensure ethical, security, and safety considerations are taken into","line_no":132}
+{"page":6,"col":1,"y":693,"x":74,"x_end":469,"height":17,"n_words":10,"text":"account in the development and adoption of the AI technology.","line_no":133}
+{"page":6,"col":1,"y":817,"x":293,"x_end":300,"height":17,"n_words":1,"text":"6","line_no":134}
+{"page":7,"col":1,"y":57,"x":38,"x_end":289,"height":37,"n_words":2,"text":"Impacted domains","line_no":135}
+{"page":7,"col":1,"y":120,"x":46,"x_end":251,"height":17,"n_words":4,"text":"1. Agriculture & Environment","line_no":136}
+{"page":7,"col":1,"y":150,"x":38,"x_end":547,"height":17,"n_words":12,"text":"Agriculture is one of Romania’s main sectors of activity, with an agricultural","line_no":137}
+{"page":7,"col":1,"y":170,"x":38,"x_end":549,"height":17,"n_words":11,"text":"capacity of 14.7 million hectares, and contributing about 6% of GDP.","line_no":138}
+{"page":7,"col":1,"y":189,"x":38,"x_end":548,"height":17,"n_words":10,"text":"Approximately 3 million people (almost 30% of Romania’s workforce) are","line_no":139}
+{"page":7,"col":1,"y":209,"x":38,"x_end":189,"height":17,"n_words":3,"text":"employed in agriculture.","line_no":140}
+{"page":7,"col":1,"y":248,"x":38,"x_end":548,"height":17,"n_words":10,"text":"However, the agricultural capacity is heavily underexploited (about 6.8 million","line_no":141}
+{"page":7,"col":1,"y":267,"x":38,"x_end":547,"height":17,"n_words":12,"text":"hectares are not used), due to obsolete technology, fragmentation and erosion of","line_no":142}
+{"page":7,"col":1,"y":287,"x":38,"x_end":368,"height":17,"n_words":7,"text":"soil, desertification, and difficulty in accessing funds.","line_no":143}
+{"page":7,"col":1,"y":326,"x":38,"x_end":548,"height":17,"n_words":11,"text":"Using AI-based systems within a properly regulated framework has a significant","line_no":144}
+{"page":7,"col":1,"y":345,"x":38,"x_end":547,"height":17,"n_words":10,"text":"potential for agriculture, to counteract the aforementioned issues. Examples of","line_no":145}
+{"page":7,"col":1,"y":365,"x":38,"x_end":158,"height":17,"n_words":2,"text":"promising projects:","line_no":146}
+{"page":7,"col":1,"y":384,"x":49,"x_end":189,"height":17,"n_words":3,"text":"- Weather forecasts","line_no":147}
+{"page":7,"col":1,"y":404,"x":49,"x_end":390,"height":17,"n_words":6,"text":"- Autonomous machines (tractors, agribots, drones)","line_no":148}
+{"page":7,"col":1,"y":423,"x":49,"x_end":526,"height":17,"n_words":10,"text":"- Enhanced analytics on collected data (soil sensors, connected livestock)","line_no":149}
+{"page":7,"col":1,"y":443,"x":49,"x_end":202,"height":17,"n_words":3,"text":"- Precision agriculture","line_no":150}
+{"page":7,"col":1,"y":462,"x":49,"x_end":427,"height":17,"n_words":8,"text":"- Wildlife and forest monitoring (including illegal activities)","line_no":151}
+{"page":7,"col":1,"y":482,"x":49,"x_end":543,"height":17,"n_words":12,"text":"- Prediction and/or rapid response in case of events of environmental impact","line_no":152}
+{"page":7,"col":1,"y":501,"x":49,"x_end":272,"height":17,"n_words":4,"text":"- Waste management monitoring","line_no":153}
+{"page":7,"col":1,"y":521,"x":49,"x_end":357,"height":17,"n_words":7,"text":"- Smart automatic control of irrigation systems","line_no":154}
+{"page":7,"col":1,"y":817,"x":294,"x_end":301,"height":17,"n_words":1,"text":"7","line_no":155}
+{"page":8,"col":1,"y":57,"x":38,"x_end":289,"height":37,"n_words":2,"text":"Impacted domains","line_no":156}
+{"page":8,"col":1,"y":120,"x":44,"x_end":147,"height":17,"n_words":2,"text":"2. Healthcare","line_no":157}
+{"page":8,"col":1,"y":153,"x":38,"x_end":551,"height":17,"n_words":13,"text":"Health is the main factor influencing the wellbeing of the people, hence it","line_no":158}
+{"page":8,"col":1,"y":179,"x":38,"x_end":546,"height":17,"n_words":13,"text":"represents a central priority for this strategy. The increase in the percentage of","line_no":159}
+{"page":8,"col":1,"y":204,"x":38,"x_end":550,"height":17,"n_words":13,"text":"aging population and the decrease in density of medical doctors per capita, put","line_no":160}
+{"page":8,"col":1,"y":230,"x":38,"x_end":327,"height":17,"n_words":8,"text":"healthcare at the top of priorities for Romania.","line_no":161}
+{"page":8,"col":1,"y":281,"x":38,"x_end":548,"height":17,"n_words":11,"text":"AI technologies have a tremendous potential to improve access to healthcare","line_no":162}
+{"page":8,"col":1,"y":306,"x":38,"x_end":438,"height":17,"n_words":9,"text":"services and the services themselves, through projects such as:","line_no":163}
+{"page":8,"col":1,"y":332,"x":49,"x_end":388,"height":17,"n_words":6,"text":"- Enhance effectiveness of prevention programmes","line_no":164}
+{"page":8,"col":1,"y":357,"x":49,"x_end":388,"height":17,"n_words":7,"text":"- Education and training of healthcare professionals","line_no":165}
+{"page":8,"col":1,"y":383,"x":49,"x_end":347,"height":17,"n_words":7,"text":"- Support doctors in diagnosis and treatment","line_no":166}
+{"page":8,"col":1,"y":408,"x":49,"x_end":267,"height":17,"n_words":5,"text":"- Monitoring of chronic diseases","line_no":167}
+{"page":8,"col":1,"y":434,"x":49,"x_end":132,"height":17,"n_words":2,"text":"- Research","line_no":168}
+{"page":8,"col":1,"y":459,"x":49,"x_end":457,"height":17,"n_words":10,"text":"- Facilitate access to diagnosis and treatment for rare diseases","line_no":169}
+{"page":8,"col":1,"y":485,"x":49,"x_end":389,"height":17,"n_words":7,"text":"- Improve management of public healthcare system","line_no":170}
+{"page":8,"col":1,"y":510,"x":49,"x_end":549,"height":17,"n_words":13,"text":"- Intelligent bots to assist medical personnel and patients for timely access to","line_no":171}
+{"page":8,"col":1,"y":536,"x":74,"x_end":147,"height":17,"n_words":1,"text":"information","line_no":172}
+{"page":8,"col":1,"y":817,"x":293,"x_end":300,"height":17,"n_words":1,"text":"8","line_no":173}
+{"page":9,"col":1,"y":57,"x":38,"x_end":289,"height":37,"n_words":2,"text":"Impacted domains","line_no":174}
+{"page":9,"col":1,"y":120,"x":44,"x_end":141,"height":17,"n_words":2,"text":"3. Education","line_no":175}
+{"page":9,"col":1,"y":153,"x":38,"x_end":548,"height":17,"n_words":10,"text":"Romania’s future depends on the education system available to young","line_no":176}
+{"page":9,"col":1,"y":179,"x":38,"x_end":550,"height":17,"n_words":11,"text":"generations. The obsolete methods used in teaching combined with the poor","line_no":177}
+{"page":9,"col":1,"y":204,"x":38,"x_end":548,"height":17,"n_words":10,"text":"training of teachers lead to concerning percentages of functional analphabetism","line_no":178}
+{"page":9,"col":1,"y":230,"x":38,"x_end":549,"height":17,"n_words":12,"text":"in Romania, especially in rural areas. AI technologies have the potential to","line_no":179}
+{"page":9,"col":1,"y":255,"x":38,"x_end":420,"height":17,"n_words":8,"text":"revolutionise the education system through projects such as:","line_no":180}
+{"page":9,"col":1,"y":281,"x":49,"x_end":448,"height":17,"n_words":7,"text":"- Personalised content presentation, evaluation and feedback","line_no":181}
+{"page":9,"col":1,"y":306,"x":49,"x_end":364,"height":17,"n_words":8,"text":"- Classes augmented with AR & VR technologies","line_no":182}
+{"page":9,"col":1,"y":332,"x":49,"x_end":469,"height":17,"n_words":9,"text":"- Recommendations for further studying and curation of content","line_no":183}
+{"page":9,"col":1,"y":357,"x":49,"x_end":313,"height":17,"n_words":6,"text":"- Enhanced blended learning through AI","line_no":184}
+{"page":9,"col":1,"y":383,"x":49,"x_end":447,"height":17,"n_words":7,"text":"- Gamification concepts implemented through AI technology","line_no":185}
+{"page":9,"col":1,"y":817,"x":293,"x_end":300,"height":17,"n_words":1,"text":"9","line_no":186}
+{"page":10,"col":1,"y":57,"x":38,"x_end":289,"height":37,"n_words":2,"text":"Impacted domains","line_no":187}
+{"page":10,"col":1,"y":120,"x":43,"x_end":271,"height":17,"n_words":5,"text":"4. Infrastructure and Smart City","line_no":188}
+{"page":10,"col":1,"y":153,"x":38,"x_end":548,"height":17,"n_words":11,"text":"Romania’s infrastructure has been slowly improving but is far behind other","line_no":189}
+{"page":10,"col":1,"y":179,"x":38,"x_end":549,"height":17,"n_words":10,"text":"European countries. Utilizing the existing infrastructure optimally while at the","line_no":190}
+{"page":10,"col":1,"y":204,"x":38,"x_end":549,"height":17,"n_words":12,"text":"same time accelerating the process of improving the existing infrastructure is key","line_no":191}
+{"page":10,"col":1,"y":230,"x":38,"x_end":548,"height":17,"n_words":13,"text":"for Romania to be able to enhance its production and improve people’s wellbeing.","line_no":192}
+{"page":10,"col":1,"y":255,"x":38,"x_end":371,"height":17,"n_words":10,"text":"There is a huge potential to employ AI technology for:","line_no":193}
+{"page":10,"col":1,"y":281,"x":49,"x_end":309,"height":17,"n_words":6,"text":"- Autonomous driving for personal cars","line_no":194}
+{"page":10,"col":1,"y":306,"x":49,"x_end":375,"height":17,"n_words":7,"text":"- Autonomous driving for transportation of goods","line_no":195}
+{"page":10,"col":1,"y":332,"x":49,"x_end":284,"height":17,"n_words":6,"text":"- Scheduling and tracking of goods","line_no":196}
+{"page":10,"col":1,"y":357,"x":49,"x_end":189,"height":17,"n_words":4,"text":"- Smart traffic lights","line_no":197}
+{"page":10,"col":1,"y":383,"x":49,"x_end":359,"height":17,"n_words":6,"text":"- Timetable prediction for public transportation","line_no":198}
+{"page":10,"col":1,"y":408,"x":49,"x_end":365,"height":17,"n_words":7,"text":"- Scheduling and automation of public transport","line_no":199}
+{"page":10,"col":1,"y":434,"x":49,"x_end":337,"height":17,"n_words":8,"text":"- Smart sensors for irrigation in urban areas","line_no":200}
+{"page":10,"col":1,"y":817,"x":290,"x_end":304,"height":17,"n_words":1,"text":"10","line_no":201}
+{"page":11,"col":1,"y":57,"x":38,"x_end":289,"height":37,"n_words":2,"text":"Impacted domains","line_no":202}
+{"page":11,"col":1,"y":122,"x":44,"x_end":309,"height":17,"n_words":5,"text":"5. Energy production and distribution","line_no":203}
+{"page":11,"col":1,"y":155,"x":38,"x_end":548,"height":17,"n_words":11,"text":"Romania has a balanced electricity mix, with coal, hydropower, natural gas,","line_no":204}
+{"page":11,"col":1,"y":180,"x":38,"x_end":550,"height":17,"n_words":12,"text":"nuclear energy, and wind power having comparable shares of capacity and power","line_no":205}
+{"page":11,"col":1,"y":206,"x":38,"x_end":547,"height":17,"n_words":11,"text":"generation. However, almost all units are fairly old. Improving maintenance of","line_no":206}
+{"page":11,"col":1,"y":231,"x":38,"x_end":549,"height":17,"n_words":13,"text":"existing infrastructure is crucial. AI could have a positive impact in the sector","line_no":207}
+{"page":11,"col":1,"y":257,"x":38,"x_end":196,"height":17,"n_words":4,"text":"through projects such as:","line_no":208}
+{"page":11,"col":1,"y":308,"x":49,"x_end":548,"height":17,"n_words":12,"text":"- Better estimates of available resources of petrol and gas to inform","line_no":209}
+{"page":11,"col":1,"y":333,"x":74,"x_end":291,"height":17,"n_words":4,"text":"exploitation and storage decisions;","line_no":210}
+{"page":11,"col":1,"y":359,"x":49,"x_end":549,"height":17,"n_words":11,"text":"- Predict machines and equipment load using smart sensors for better","line_no":211}
+{"page":11,"col":1,"y":384,"x":74,"x_end":158,"height":17,"n_words":1,"text":"maintenance.","line_no":212}
+{"page":11,"col":1,"y":817,"x":292,"x_end":302,"height":17,"n_words":1,"text":"11","line_no":213}
+{"page":12,"col":1,"y":57,"x":38,"x_end":289,"height":37,"n_words":2,"text":"Impacted domains","line_no":214}
+{"page":12,"col":1,"y":122,"x":44,"x_end":173,"height":17,"n_words":2,"text":"6. Manufacturing","line_no":215}
+{"page":12,"col":1,"y":155,"x":38,"x_end":549,"height":17,"n_words":11,"text":"AI has the potential to increase automation and improve productivity in","line_no":216}
+{"page":12,"col":1,"y":180,"x":38,"x_end":365,"height":17,"n_words":6,"text":"manufacturing by exploring the following directions:","line_no":217}
+{"page":12,"col":1,"y":231,"x":49,"x_end":549,"height":17,"n_words":9,"text":"- Improve digitization of manufacturing (e.g. image processing for","line_no":218}
+{"page":12,"col":1,"y":257,"x":74,"x_end":419,"height":17,"n_words":8,"text":"transitioning old model formats to new digital support).","line_no":219}
+{"page":12,"col":1,"y":282,"x":49,"x_end":362,"height":17,"n_words":8,"text":"- Defect & fault detection via image processing.","line_no":220}
+{"page":12,"col":1,"y":308,"x":49,"x_end":467,"height":17,"n_words":8,"text":"- Production demand forecasting for reduced production waste.","line_no":221}
+{"page":12,"col":1,"y":333,"x":49,"x_end":548,"height":17,"n_words":10,"text":"- Improved product development using data science for obtaining insights","line_no":222}
+{"page":12,"col":1,"y":359,"x":74,"x_end":180,"height":17,"n_words":3,"text":"from usage data.","line_no":223}
+{"page":12,"col":1,"y":817,"x":291,"x_end":303,"height":17,"n_words":1,"text":"12","line_no":224}
+{"page":13,"col":1,"y":57,"x":38,"x_end":289,"height":37,"n_words":2,"text":"Impacted domains","line_no":225}
+{"page":13,"col":1,"y":122,"x":46,"x_end":551,"height":17,"n_words":8,"text":"7. IT services, Business administration, Banking, Insurance, Financial","line_no":226}
+{"page":13,"col":1,"y":138,"x":74,"x_end":262,"height":17,"n_words":3,"text":"Services, and Cybersecurity","line_no":227}
+{"page":13,"col":1,"y":174,"x":38,"x_end":548,"height":17,"n_words":13,"text":"Romania, similar to other Eastern European countries, has a large IT and customer","line_no":228}
+{"page":13,"col":1,"y":194,"x":38,"x_end":549,"height":17,"n_words":10,"text":"services sector, oriented mostly to the outsourcing market, rather than","line_no":229}
+{"page":13,"col":1,"y":213,"x":38,"x_end":549,"height":17,"n_words":11,"text":"productization. AI technology can improve the efficiency and quality of these","line_no":230}
+{"page":13,"col":1,"y":233,"x":38,"x_end":224,"height":17,"n_words":4,"text":"services. These could include:","line_no":231}
+{"page":13,"col":1,"y":252,"x":49,"x_end":549,"height":17,"n_words":12,"text":"- NLP tools to improve quality and efficiency of communication in written","line_no":232}
+{"page":13,"col":1,"y":272,"x":74,"x_end":548,"height":17,"n_words":9,"text":"form (e.g. access to information, smart autocomplete, or automated","line_no":233}
+{"page":13,"col":1,"y":291,"x":74,"x_end":409,"height":17,"n_words":5,"text":"information retrieval, automated categorization, etc.);","line_no":234}
+{"page":13,"col":1,"y":311,"x":49,"x_end":549,"height":17,"n_words":10,"text":"- Speech recognition and speech-to-text to transcribe audio to text,","line_no":235}
+{"page":13,"col":1,"y":330,"x":74,"x_end":220,"height":17,"n_words":3,"text":"categorize or prioritize;","line_no":236}
+{"page":13,"col":1,"y":350,"x":49,"x_end":339,"height":17,"n_words":7,"text":"- Automation of tasks using smart chatbots.","line_no":237}
+{"page":13,"col":1,"y":428,"x":44,"x_end":344,"height":17,"n_words":5,"text":"8. E-government and public administration","line_no":238}
+{"page":13,"col":1,"y":467,"x":49,"x_end":493,"height":17,"n_words":11,"text":"- Improve customer interactions e.g. via relying on modern NLP tools","line_no":239}
+{"page":13,"col":1,"y":486,"x":49,"x_end":133,"height":17,"n_words":2,"text":"- Chatbots","line_no":240}
+{"page":13,"col":1,"y":564,"x":44,"x_end":304,"height":17,"n_words":5,"text":"9. Tourism, travel, and entertainment","line_no":241}
+{"page":13,"col":1,"y":603,"x":49,"x_end":221,"height":17,"n_words":3,"text":"- Recommender systems","line_no":242}
+{"page":13,"col":1,"y":623,"x":49,"x_end":227,"height":17,"n_words":4,"text":"- Smart customer support","line_no":243}
+{"page":13,"col":1,"y":642,"x":49,"x_end":201,"height":17,"n_words":3,"text":"- Information retrieval","line_no":244}
+{"page":13,"col":1,"y":711,"x":36,"x_end":374,"height":17,"n_words":6,"text":"10. National security and defense, cybersecurity","line_no":245}
+{"page":13,"col":1,"y":817,"x":291,"x_end":303,"height":17,"n_words":1,"text":"13","line_no":246}
+{"page":14,"col":1,"y":57,"x":38,"x_end":430,"height":37,"n_words":5,"text":"Existing projects related to AI","line_no":247}
+{"page":14,"col":1,"y":155,"x":38,"x_end":292,"height":17,"n_words":4,"text":"Education and research dissemination","line_no":248}
+{"page":14,"col":1,"y":188,"x":38,"x_end":523,"height":17,"n_words":9,"text":"EEML summer school and workshops SSIMA Medical summer school","line_no":249}
+{"page":14,"col":1,"y":204,"x":49,"x_end":422,"height":17,"n_words":8,"text":"- Started in 2018 - Started in 2015","line_no":250}
+{"page":14,"col":1,"y":221,"x":49,"x_end":549,"height":17,"n_words":11,"text":"- Organised by Romanian researchers - Organised by UPB and international","line_no":251}
+{"page":14,"col":1,"y":237,"x":74,"x_end":402,"height":17,"n_words":5,"text":"from abroad and Romania researchers","line_no":252}
+{"page":14,"col":1,"y":254,"x":49,"x_end":247,"height":17,"n_words":4,"text":"- Targeting Eastern European","line_no":253}
+{"page":14,"col":1,"y":270,"x":74,"x_end":133,"height":17,"n_words":1,"text":"countries","line_no":254}
+{"page":14,"col":1,"y":386,"x":38,"x_end":266,"height":17,"n_words":5,"text":"Recent Advances in AI conference","line_no":255}
+{"page":14,"col":1,"y":402,"x":49,"x_end":170,"height":17,"n_words":4,"text":"- Started in 2017;","line_no":256}
+{"page":14,"col":1,"y":419,"x":49,"x_end":288,"height":17,"n_words":5,"text":"- Organiser: University of Bucharest","line_no":257}
+{"page":14,"col":1,"y":435,"x":49,"x_end":318,"height":17,"n_words":2,"text":"- https://conferences.unibuc.ro/raai2019/","line_no":258}
+{"page":14,"col":1,"y":468,"x":38,"x_end":274,"height":17,"n_words":6,"text":"Master and doctoral programs in AI","line_no":259}
+{"page":14,"col":1,"y":485,"x":49,"x_end":377,"height":17,"n_words":9,"text":"- UB, UPB, UPT (coming soon), Iași (coming soon)","line_no":260}
+{"page":14,"col":1,"y":567,"x":38,"x_end":205,"height":17,"n_words":3,"text":"Research & Development","line_no":261}
+{"page":14,"col":1,"y":593,"x":49,"x_end":490,"height":17,"n_words":9,"text":"- Academia (Institutes of the Romanian Academy: RACAI, IMAR)","line_no":262}
+{"page":14,"col":1,"y":618,"x":49,"x_end":291,"height":17,"n_words":5,"text":"- Private sector (companies, RIST)","line_no":263}
+{"page":14,"col":1,"y":817,"x":290,"x_end":303,"height":17,"n_words":1,"text":"14","line_no":264}
+{"page":15,"col":1,"y":47,"x":40,"x_end":458,"height":37,"n_words":5,"text":"Proposed projects related to AI","line_no":265}
+{"page":15,"col":1,"y":127,"x":40,"x_end":107,"height":17,"n_words":1,"text":"Education","line_no":266}
+{"page":15,"col":1,"y":175,"x":44,"x_end":284,"height":17,"n_words":5,"text":"Project title Teach the teachers","line_no":267}
+{"page":15,"col":1,"y":207,"x":44,"x_end":547,"height":17,"n_words":9,"text":"Motivation Several countries and education institutions have stressed the","line_no":268}
+{"page":15,"col":1,"y":223,"x":156,"x_end":547,"height":17,"n_words":9,"text":"need for AI education (Basics of Machine Learning and","line_no":269}
+{"page":15,"col":1,"y":240,"x":156,"x_end":548,"height":17,"n_words":10,"text":"Robotics) to start early on in the education programs, i.e.","line_no":270}
+{"page":15,"col":1,"y":256,"x":156,"x_end":264,"height":17,"n_words":2,"text":"before university.","line_no":271}
+{"page":15,"col":1,"y":287,"x":44,"x_end":548,"height":17,"n_words":10,"text":"Description Create a training program in Romania for high-school teachers","line_no":272}
+{"page":15,"col":1,"y":307,"x":156,"x_end":548,"height":17,"n_words":10,"text":"from all over Europe to provide them with the basic","line_no":273}
+{"page":15,"col":1,"y":326,"x":156,"x_end":548,"height":17,"n_words":11,"text":"knowledge and skills of AI, with the goal of enabling AI","line_no":274}
+{"page":15,"col":1,"y":346,"x":156,"x_end":331,"height":17,"n_words":3,"text":"education before university.","line_no":275}
+{"page":15,"col":1,"y":379,"x":44,"x_end":548,"height":17,"n_words":8,"text":"Requirements Location equipped with modern lecture rooms and","line_no":276}
+{"page":15,"col":1,"y":399,"x":156,"x_end":231,"height":17,"n_words":1,"text":"laboratories","line_no":277}
+{"page":15,"col":1,"y":418,"x":156,"x_end":319,"height":17,"n_words":3,"text":"Cloud compute resources","line_no":278}
+{"page":15,"col":1,"y":438,"x":156,"x_end":547,"height":17,"n_words":8,"text":"Team of international experts delivering the lectures and","line_no":279}
+{"page":15,"col":1,"y":457,"x":156,"x_end":267,"height":17,"n_words":2,"text":"practical sessions","line_no":280}
+{"page":15,"col":1,"y":491,"x":44,"x_end":482,"height":17,"n_words":12,"text":"Why in Cost effective due to lower cost of living in Romania","line_no":281}
+{"page":15,"col":1,"y":508,"x":44,"x_end":412,"height":17,"n_words":6,"text":"Romania Modern buildings available in universities","line_no":282}
+{"page":15,"col":1,"y":524,"x":156,"x_end":378,"height":17,"n_words":5,"text":"Bucharest airport is well connected","line_no":283}
+{"page":15,"col":1,"y":541,"x":156,"x_end":381,"height":17,"n_words":6,"text":"Contribute to develop the EE region","line_no":284}
+{"page":15,"col":1,"y":572,"x":44,"x_end":385,"height":17,"n_words":4,"text":"Stakeholders Education institutions (high-schools)","line_no":285}
+{"page":15,"col":1,"y":603,"x":44,"x_end":266,"height":17,"n_words":3,"text":"Funding European, private","line_no":286}
+{"page":15,"col":1,"y":817,"x":291,"x_end":304,"height":17,"n_words":1,"text":"15","line_no":287}
+{"page":16,"col":1,"y":47,"x":40,"x_end":458,"height":37,"n_words":5,"text":"Proposed projects related to AI","line_no":288}
+{"page":16,"col":1,"y":127,"x":40,"x_end":107,"height":17,"n_words":1,"text":"Education","line_no":289}
+{"page":16,"col":1,"y":179,"x":44,"x_end":361,"height":13,"n_words":5,"text":"Project title International Master’s program","line_no":290}
+{"page":16,"col":1,"y":207,"x":44,"x_end":547,"height":17,"n_words":10,"text":"Motivation Democratization of education in AI is becoming a priority","line_no":291}
+{"page":16,"col":1,"y":223,"x":156,"x_end":545,"height":17,"n_words":8,"text":"within the AI research community. Moreover, many Romanian","line_no":292}
+{"page":16,"col":1,"y":240,"x":156,"x_end":547,"height":17,"n_words":10,"text":"experts from abroad are keen to support the local education","line_no":293}
+{"page":16,"col":1,"y":256,"x":156,"x_end":545,"height":17,"n_words":10,"text":"system. A 1.5 years Master’s program can have a significant","line_no":294}
+{"page":16,"col":1,"y":273,"x":156,"x_end":377,"height":17,"n_words":7,"text":"impact, in a limited amount of time.","line_no":295}
+{"page":16,"col":1,"y":304,"x":44,"x_end":546,"height":17,"n_words":10,"text":"Description Create a Master’s program in a Romanian university with","line_no":296}
+{"page":16,"col":1,"y":323,"x":156,"x_end":547,"height":17,"n_words":9,"text":"lectures given by international and local experts. Ensure high","line_no":297}
+{"page":16,"col":1,"y":343,"x":156,"x_end":444,"height":17,"n_words":8,"text":"standards that will create and attract AI talent.","line_no":298}
+{"page":16,"col":1,"y":376,"x":44,"x_end":548,"height":17,"n_words":8,"text":"Requirements Location equipped with modern lecture rooms and","line_no":299}
+{"page":16,"col":1,"y":396,"x":156,"x_end":231,"height":17,"n_words":1,"text":"laboratories","line_no":300}
+{"page":16,"col":1,"y":415,"x":156,"x_end":319,"height":17,"n_words":3,"text":"Cloud compute resources","line_no":301}
+{"page":16,"col":1,"y":435,"x":156,"x_end":415,"height":17,"n_words":7,"text":"Framework for setting up such a program","line_no":302}
+{"page":16,"col":1,"y":454,"x":156,"x_end":547,"height":17,"n_words":8,"text":"Team of international experts delivering the lectures and","line_no":303}
+{"page":16,"col":1,"y":474,"x":156,"x_end":267,"height":17,"n_words":2,"text":"practical sessions","line_no":304}
+{"page":16,"col":1,"y":508,"x":44,"x_end":482,"height":17,"n_words":12,"text":"Why in Cost effective due to lower cost of living in Romania","line_no":305}
+{"page":16,"col":1,"y":524,"x":44,"x_end":412,"height":17,"n_words":6,"text":"Romania Modern buildings available in universities","line_no":306}
+{"page":16,"col":1,"y":541,"x":156,"x_end":378,"height":17,"n_words":5,"text":"Bucharest airport is well connected","line_no":307}
+{"page":16,"col":1,"y":557,"x":156,"x_end":325,"height":17,"n_words":4,"text":"Develop the EE community","line_no":308}
+{"page":16,"col":1,"y":591,"x":44,"x_end":296,"height":13,"n_words":3,"text":"Stakeholders Romanian Universities","line_no":309}
+{"page":16,"col":1,"y":622,"x":44,"x_end":241,"height":13,"n_words":3,"text":"Funding Mainly private","line_no":310}
+{"page":16,"col":1,"y":817,"x":291,"x_end":304,"height":17,"n_words":1,"text":"16","line_no":311}
+{"page":17,"col":1,"y":47,"x":40,"x_end":458,"height":37,"n_words":5,"text":"Proposed projects related to AI","line_no":312}
+{"page":17,"col":1,"y":127,"x":40,"x_end":107,"height":17,"n_words":1,"text":"Education","line_no":313}
+{"page":17,"col":1,"y":179,"x":44,"x_end":525,"height":13,"n_words":9,"text":"Project title Industry-funded chairs in ML for Romanian Universities","line_no":314}
+{"page":17,"col":1,"y":207,"x":44,"x_end":549,"height":17,"n_words":13,"text":"Motivation AI-skilled experts are highly valued in the job market and it is","line_no":315}
+{"page":17,"col":1,"y":223,"x":156,"x_end":546,"height":17,"n_words":7,"text":"becoming increasingly difficult for universities to compete","line_no":316}
+{"page":17,"col":1,"y":240,"x":156,"x_end":548,"height":17,"n_words":9,"text":"with giant companies in hiring experts, due to limited","line_no":317}
+{"page":17,"col":1,"y":256,"x":156,"x_end":545,"height":17,"n_words":9,"text":"resources. However, even one expert per university, growing a","line_no":318}
+{"page":17,"col":1,"y":273,"x":156,"x_end":546,"height":17,"n_words":9,"text":"team of researchers and PhD students around him/her, can","line_no":319}
+{"page":17,"col":1,"y":289,"x":156,"x_end":548,"height":17,"n_words":10,"text":"have a significant impact and boost the Romanian research in","line_no":320}
+{"page":17,"col":1,"y":306,"x":156,"x_end":172,"height":17,"n_words":1,"text":"AI.","line_no":321}
+{"page":17,"col":1,"y":337,"x":44,"x_end":547,"height":17,"n_words":10,"text":"Description Create a framework for companies to fund positions in","line_no":322}
+{"page":17,"col":1,"y":356,"x":156,"x_end":546,"height":17,"n_words":10,"text":"universities for AI experts to teach and lead research groups.","line_no":323}
+{"page":17,"col":1,"y":376,"x":156,"x_end":547,"height":17,"n_words":7,"text":"Aligned metrics with international standards including focus","line_no":324}
+{"page":17,"col":1,"y":395,"x":156,"x_end":233,"height":17,"n_words":2,"text":"on research.","line_no":325}
+{"page":17,"col":1,"y":429,"x":44,"x_end":285,"height":17,"n_words":3,"text":"Requirements Competitive funding","line_no":326}
+{"page":17,"col":1,"y":448,"x":156,"x_end":319,"height":17,"n_words":3,"text":"Cloud compute resources","line_no":327}
+{"page":17,"col":1,"y":468,"x":156,"x_end":360,"height":17,"n_words":5,"text":"Regulation for such a framework","line_no":328}
+{"page":17,"col":1,"y":502,"x":44,"x_end":540,"height":17,"n_words":11,"text":"Why in Romania has great potential in STEM disciplines, but currently","line_no":329}
+{"page":17,"col":1,"y":518,"x":44,"x_end":473,"height":17,"n_words":10,"text":"Romania it lacks experts to mentor and lead research teams","line_no":330}
+{"page":17,"col":1,"y":552,"x":44,"x_end":296,"height":13,"n_words":3,"text":"Stakeholders Romanian Universities","line_no":331}
+{"page":17,"col":1,"y":583,"x":44,"x_end":241,"height":13,"n_words":3,"text":"Funding Mainly private","line_no":332}
+{"page":17,"col":1,"y":817,"x":291,"x_end":303,"height":17,"n_words":1,"text":"17","line_no":333}
+{"page":18,"col":1,"y":47,"x":40,"x_end":458,"height":37,"n_words":5,"text":"Proposed projects related to AI","line_no":334}
+{"page":18,"col":1,"y":127,"x":40,"x_end":208,"height":17,"n_words":3,"text":"Research & Development","line_no":335}
+{"page":18,"col":1,"y":175,"x":44,"x_end":475,"height":17,"n_words":9,"text":"Project title ML-ELI Machine Learning for High Power Lasers","line_no":336}
+{"page":18,"col":1,"y":207,"x":44,"x_end":549,"height":17,"n_words":13,"text":"Motivation Magurele Laser is the highest power laser in the world, and has","line_no":337}
+{"page":18,"col":1,"y":223,"x":156,"x_end":548,"height":17,"n_words":8,"text":"a great potential to enable high impact biomedical","line_no":338}
+{"page":18,"col":1,"y":240,"x":156,"x_end":547,"height":17,"n_words":8,"text":"technologies. Creating a European team of machine learning","line_no":339}
+{"page":18,"col":1,"y":256,"x":156,"x_end":548,"height":17,"n_words":10,"text":"researchers at Magurele around the experts in the field could","line_no":340}
+{"page":18,"col":1,"y":273,"x":156,"x_end":547,"height":17,"n_words":9,"text":"accelerate progress significantly in the area of high power","line_no":341}
+{"page":18,"col":1,"y":289,"x":156,"x_end":206,"height":17,"n_words":1,"text":"physics.","line_no":342}
+{"page":18,"col":1,"y":320,"x":44,"x_end":547,"height":17,"n_words":9,"text":"Description Create a European Machine Learning Research team around","line_no":343}
+{"page":18,"col":1,"y":340,"x":156,"x_end":277,"height":17,"n_words":3,"text":"the Magurele Laser","line_no":344}
+{"page":18,"col":1,"y":373,"x":44,"x_end":447,"height":17,"n_words":6,"text":"Requirements Location equipped with modern infrastructure","line_no":345}
+{"page":18,"col":1,"y":393,"x":156,"x_end":319,"height":17,"n_words":3,"text":"Cloud compute resources","line_no":346}
+{"page":18,"col":1,"y":412,"x":156,"x_end":546,"height":17,"n_words":9,"text":"Team of international ML experts with interest in high-power","line_no":347}
+{"page":18,"col":1,"y":432,"x":156,"x_end":202,"height":17,"n_words":1,"text":"physics","line_no":348}
+{"page":18,"col":1,"y":466,"x":44,"x_end":541,"height":17,"n_words":10,"text":"Why in Efficient combination of domain knowledge and ML expertise","line_no":349}
+{"page":18,"col":1,"y":482,"x":44,"x_end":477,"height":17,"n_words":8,"text":"Romania Modern facilities available due to European funding","line_no":350}
+{"page":18,"col":1,"y":499,"x":156,"x_end":381,"height":17,"n_words":6,"text":"Contribute to develop the EE region","line_no":351}
+{"page":18,"col":1,"y":530,"x":44,"x_end":353,"height":17,"n_words":4,"text":"Stakeholders Romanian Research Institutions","line_no":352}
+{"page":18,"col":1,"y":561,"x":44,"x_end":216,"height":17,"n_words":2,"text":"Funding European","line_no":353}
+{"page":18,"col":1,"y":817,"x":291,"x_end":304,"height":17,"n_words":1,"text":"18","line_no":354}
+{"page":19,"col":1,"y":47,"x":40,"x_end":458,"height":37,"n_words":5,"text":"Proposed projects related to AI","line_no":355}
+{"page":19,"col":1,"y":127,"x":40,"x_end":208,"height":17,"n_words":3,"text":"Research & Development","line_no":356}
+{"page":19,"col":1,"y":175,"x":44,"x_end":278,"height":17,"n_words":5,"text":"Project title ML for Agriculture","line_no":357}
+{"page":19,"col":1,"y":207,"x":44,"x_end":548,"height":17,"n_words":11,"text":"Motivation Agriculture is a vital sector for Romania. However its resources","line_no":358}
+{"page":19,"col":1,"y":223,"x":156,"x_end":547,"height":17,"n_words":10,"text":"are not utilized in an efficient and sustainable manner. The","line_no":359}
+{"page":19,"col":1,"y":240,"x":156,"x_end":546,"height":17,"n_words":8,"text":"project focuses on bringing AI technology to improve","line_no":360}
+{"page":19,"col":1,"y":256,"x":156,"x_end":548,"height":17,"n_words":9,"text":"monitoring of these resources and hence lead to better","line_no":361}
+{"page":19,"col":1,"y":273,"x":156,"x_end":273,"height":17,"n_words":2,"text":"informed decision.","line_no":362}
+{"page":19,"col":1,"y":304,"x":44,"x_end":546,"height":17,"n_words":11,"text":"Description Create a network of sensors to collect data monitoring natural","line_no":363}
+{"page":19,"col":1,"y":323,"x":156,"x_end":546,"height":17,"n_words":11,"text":"resources such as wildlife, fish, forests, as well as status of","line_no":364}
+{"page":19,"col":1,"y":343,"x":156,"x_end":318,"height":17,"n_words":4,"text":"crops around the country.","line_no":365}
+{"page":19,"col":1,"y":362,"x":156,"x_end":550,"height":17,"n_words":11,"text":"Provide a framework for utilizing the data to build systems able","line_no":366}
+{"page":19,"col":1,"y":382,"x":156,"x_end":545,"height":17,"n_words":10,"text":"to predict events of interest from the data. Use change","line_no":367}
+{"page":19,"col":1,"y":401,"x":156,"x_end":546,"height":17,"n_words":8,"text":"detection for tracking illegal activities related to deforestation.","line_no":368}
+{"page":19,"col":1,"y":435,"x":44,"x_end":447,"height":17,"n_words":6,"text":"Requirements Location equipped with modern infrastructure","line_no":369}
+{"page":19,"col":1,"y":454,"x":156,"x_end":370,"height":17,"n_words":5,"text":"Cloud compute and cloud storage","line_no":370}
+{"page":19,"col":1,"y":474,"x":156,"x_end":447,"height":17,"n_words":8,"text":"Deployment of sensors in order to collect data","line_no":371}
+{"page":19,"col":1,"y":493,"x":156,"x_end":457,"height":17,"n_words":6,"text":"Regulation regarding data collection and access","line_no":372}
+{"page":19,"col":1,"y":513,"x":156,"x_end":485,"height":17,"n_words":10,"text":"Team of experts to provide tools to process the data","line_no":373}
+{"page":19,"col":1,"y":547,"x":44,"x_end":519,"height":17,"n_words":9,"text":"Why in Important problem for Romania’s economy and workforce","line_no":374}
+{"page":19,"col":1,"y":563,"x":44,"x_end":532,"height":17,"n_words":10,"text":"Romania Romania is heavily under-utilizing its capacity in this domain","line_no":375}
+{"page":19,"col":1,"y":594,"x":44,"x_end":333,"height":17,"n_words":4,"text":"Stakeholders Romanian agriculture sector","line_no":376}
+{"page":19,"col":1,"y":625,"x":44,"x_end":311,"height":17,"n_words":4,"text":"Funding Private, Public, European","line_no":377}
+{"page":19,"col":1,"y":817,"x":291,"x_end":304,"height":17,"n_words":1,"text":"19","line_no":378}
+{"page":20,"col":1,"y":47,"x":40,"x_end":458,"height":37,"n_words":5,"text":"Proposed projects related to AI","line_no":379}
+{"page":20,"col":1,"y":127,"x":40,"x_end":208,"height":17,"n_words":3,"text":"Research & Development","line_no":380}
+{"page":20,"col":1,"y":175,"x":44,"x_end":353,"height":17,"n_words":8,"text":"Project title A (AI) doctor for every village","line_no":381}
+{"page":20,"col":1,"y":207,"x":44,"x_end":549,"height":17,"n_words":12,"text":"Motivation Romania has a very low density of medical personal per capita.","line_no":382}
+{"page":20,"col":1,"y":223,"x":156,"x_end":548,"height":17,"n_words":12,"text":"This is particularly true in the rural areas. This project could be","line_no":383}
+{"page":20,"col":1,"y":240,"x":156,"x_end":546,"height":17,"n_words":8,"text":"relevant for other European countries dealing with isolated","line_no":384}
+{"page":20,"col":1,"y":256,"x":156,"x_end":361,"height":17,"n_words":5,"text":"rural areas and aging population.","line_no":385}
+{"page":20,"col":1,"y":287,"x":44,"x_end":548,"height":17,"n_words":10,"text":"Description AI-based system that helps to triaje and automate simple","line_no":386}
+{"page":20,"col":1,"y":307,"x":156,"x_end":548,"height":17,"n_words":10,"text":"medical diagnosis that can be provided in any village. The","line_no":387}
+{"page":20,"col":1,"y":326,"x":156,"x_end":548,"height":17,"n_words":10,"text":"system can include speech synthesis and rely on audio input.","line_no":388}
+{"page":20,"col":1,"y":346,"x":156,"x_end":546,"height":17,"n_words":8,"text":"The system should integrate information in a centralized","line_no":389}
+{"page":20,"col":1,"y":365,"x":156,"x_end":547,"height":17,"n_words":8,"text":"manner, allowing supervision by qualified personnel which can","line_no":390}
+{"page":20,"col":1,"y":385,"x":156,"x_end":531,"height":17,"n_words":11,"text":"intervene or recommend the patient to be seen by a doctor.","line_no":391}
+{"page":20,"col":1,"y":418,"x":44,"x_end":543,"height":17,"n_words":13,"text":"Requirements Team of medical experts and ML experts to set up the system","line_no":392}
+{"page":20,"col":1,"y":438,"x":156,"x_end":520,"height":17,"n_words":8,"text":"Secure and trustworthy cloud compute and cloud storage","line_no":393}
+{"page":20,"col":1,"y":457,"x":156,"x_end":452,"height":17,"n_words":7,"text":"Domain experts that can intervene if necessary","line_no":394}
+{"page":20,"col":1,"y":477,"x":156,"x_end":545,"height":17,"n_words":8,"text":"Regulation regarding processing and storage of sensitive data","line_no":395}
+{"page":20,"col":1,"y":511,"x":44,"x_end":320,"height":17,"n_words":6,"text":"Why in Lack of medical personnel","line_no":396}
+{"page":20,"col":1,"y":527,"x":44,"x_end":101,"height":17,"n_words":1,"text":"Romania","line_no":397}
+{"page":20,"col":1,"y":558,"x":44,"x_end":231,"height":17,"n_words":3,"text":"Stakeholders Civil society","line_no":398}
+{"page":20,"col":1,"y":589,"x":44,"x_end":311,"height":17,"n_words":4,"text":"Funding Public, Private, European","line_no":399}
+{"page":20,"col":1,"y":817,"x":289,"x_end":305,"height":17,"n_words":1,"text":"20","line_no":400}
+{"page":21,"col":1,"y":47,"x":40,"x_end":458,"height":37,"n_words":5,"text":"Proposed projects related to AI","line_no":401}
+{"page":21,"col":1,"y":127,"x":40,"x_end":208,"height":17,"n_words":3,"text":"Research & Development","line_no":402}
+{"page":21,"col":1,"y":175,"x":44,"x_end":400,"height":17,"n_words":8,"text":"Project title Romanian corpus of text and speech","line_no":403}
+{"page":21,"col":1,"y":207,"x":44,"x_end":548,"height":17,"n_words":11,"text":"Motivation A large number of services could be improved in Romania","line_no":404}
+{"page":21,"col":1,"y":223,"x":156,"x_end":547,"height":17,"n_words":8,"text":"using intelligent chatbots operating in writing or spoken","line_no":405}
+{"page":21,"col":1,"y":240,"x":156,"x_end":548,"height":17,"n_words":9,"text":"language. To produce maximal impact, these should be trained","line_no":406}
+{"page":21,"col":1,"y":256,"x":156,"x_end":333,"height":17,"n_words":5,"text":"on a large Romanian corpus.","line_no":407}
+{"page":21,"col":1,"y":287,"x":44,"x_end":547,"height":17,"n_words":10,"text":"Description Collect and gather Romanian text and spoken language from","line_no":408}
+{"page":21,"col":1,"y":307,"x":156,"x_end":547,"height":17,"n_words":6,"text":"various sources (customer service support conversations,","line_no":409}
+{"page":21,"col":1,"y":326,"x":156,"x_end":405,"height":17,"n_words":5,"text":"books, wikipedia Romanian version etc.)","line_no":410}
+{"page":21,"col":1,"y":360,"x":44,"x_end":546,"height":17,"n_words":8,"text":"Requirements Regulation regarding processing and storage of potentially","line_no":411}
+{"page":21,"col":1,"y":379,"x":156,"x_end":331,"height":17,"n_words":4,"text":"sensitive data (e.g. medical)","line_no":412}
+{"page":21,"col":1,"y":413,"x":44,"x_end":543,"height":17,"n_words":15,"text":"Why in Most of the existing corpora for NLP are in English, so most of","line_no":413}
+{"page":21,"col":1,"y":430,"x":44,"x_end":483,"height":17,"n_words":9,"text":"Romania the AI-based tools are sub-optimal when applied for","line_no":414}
+{"page":21,"col":1,"y":446,"x":156,"x_end":221,"height":17,"n_words":1,"text":"Romanian.","line_no":415}
+{"page":21,"col":1,"y":477,"x":44,"x_end":287,"height":17,"n_words":3,"text":"Stakeholders Research institutions","line_no":416}
+{"page":21,"col":1,"y":508,"x":44,"x_end":311,"height":17,"n_words":4,"text":"Funding Public, Private, European","line_no":417}
+{"page":21,"col":1,"y":817,"x":291,"x_end":303,"height":17,"n_words":1,"text":"21","line_no":418}
